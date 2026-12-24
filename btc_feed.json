@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T13:38:00.174877+00:00",
+ "generated_at_utc": "2026-12-24T13:52:07.850191+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48665.41,
+  "live_at_export": null,
   "last_closed_close": 48505.62,
   "snapshot_as_of_tpe": "2026-12-24T21:02:15+08:00"
  },
@@ -52,9 +52,9 @@
   "updated_at": "2026-12-24T21:02:15+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T13:36:57.272983+00:00",
-  "news_raw": -0.55,
-  "news_smoothed": 3.05,
+  "generated_at_utc": "2026-12-24T13:51:56.165289+00:00",
+  "news_raw": 3.44,
+  "news_smoothed": 3.09,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,7 +65,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 3.05,
+    "favorable_score": 3.09,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 5,
@@ -88,7 +88,7 @@
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -3.05,
+    "favorable_score": -3.09,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 8,
@@ -110,7 +110,7 @@
     "state_updated_at": "2026-12-24T21:02:15+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 3.05,
+    "favorable_score": 3.09,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 5,
@@ -172,6 +172,18 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin Trades Above $48,000 as Fear Gauge Remains in Extreme Fear",
+    "url": "https://econotimes.com/Bitcoin-Trades-Above-48-000-as-Fear-Gauge-Remains-in-Extreme-Fear-1789554",
+    "published_at": "2026-12-24T13:04:51Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin Treasury Snapshot Shows 79 of 89 Companies Below Cost",
     "url": "https://econotimes.com/Bitcoin-Treasury-Snapshot-Shows-79-of-89-Companies-Below-Cost-1789541",
     "published_at": "2026-12-24T12:25:26Z",
@@ -190,7 +202,7 @@
     "source": "asymmetry.news",
     "direction_score": 7,
     "authenticity": 55,
-    "composite": 0.96,
+    "composite": 3.85,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -215,18 +227,6 @@
     "direction_score": 8,
     "authenticity": 55,
     "composite": 4.4,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "bitcoin ETFs draw $19.8M; ether loses $13.7M",
-    "url": "https://cryptowatchdesk.com/news/etf-desk-dec-23-bitcoin-etfs-19-8-million-inflow-ibit-ether-13-7-million-outflow",
-    "published_at": "2026-12-24T12:08:00Z",
-    "source": "cryptowatchdesk.com",
-    "direction_score": -2,
-    "authenticity": 55,
-    "composite": -1.1,
     "hard_event": false,
     "hard_event_relevance": null
    },

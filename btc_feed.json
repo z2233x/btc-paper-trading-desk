@@ -1,0 +1,600 @@
+{
+ "schema_version": 1,
+ "generated_at_utc": "2026-12-24T12:34:51.390458+00:00",
+ "mode": "paper_trading_shadow_validation",
+ "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
+ "cadence": {
+  "signal": "1h",
+  "scores": "15m",
+  "price": "frontend_direct_binance_recommended"
+ },
+ "price": {
+  "symbol": "BTCUSDT",
+  "live_at_export": 48411.61,
+  "last_closed_close": 48318.37,
+  "snapshot_as_of_tpe": "2026-12-24T20:02:04+08:00"
+ },
+ "engine": {
+  "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
+  "equity_usdt": 10000.045545335941,
+  "equity_cost2_usdt": 9985.353225337083,
+  "peak_equity_usdt": 10007.86416287956,
+  "max_drawdown": -0.0007812473687062171,
+  "halted": false,
+  "position": {
+   "dir": 1,
+   "entry_open_ms": 1798092000000,
+   "entry_px": 47743.94,
+   "hard_stop": 46965.96820732647,
+   "extreme_close": 48318.37,
+   "trail_px": 47367.524399171685,
+   "notional_frac": 0.6136975716809198,
+   "atr_signal": 388.9858963367672,
+   "signal_open_ms": 1798088400000
+  },
+  "pending_entry": null,
+  "pending_exit": null,
+  "stats": {
+   "trades": 2,
+   "wins": 1,
+   "sum_net_ret": -0.0002491572650131532,
+   "sum_net_ret_cost2": -0.003049157265013153,
+   "cur_losing_streak": 1,
+   "longest_losing_streak": 1
+  },
+  "bollinger": {
+   "upper": 48370.59,
+   "mid": 47387.59,
+   "lower": 46404.59,
+   "atr14": 380.34,
+   "position": "inside"
+  },
+  "updated_at": "2026-12-24T20:02:04+08:00"
+ },
+ "scores": {
+  "generated_at_utc": "2026-12-24T12:21:59.022988+00:00",
+  "news_raw": -0.97,
+  "news_smoothed": 3.38,
+  "leading_raw": -1.01,
+  "leading_smoothed": -0.09,
+  "composite": 1.645,
+  "agreement": false,
+  "leading_detail": {
+   "source": "OKX public API (BTC-USDT-SWAP / BTC contracts) + Binance vision spot klines",
+   "funding_rate": 4.75208095301e-05,
+   "oi": 33340.577200000196,
+   "oi_usd": 1610936672.9187295,
+   "oi_change_1h": 0.00025,
+   "oi_change_4h": 0.01388,
+   "price_change_1h": 0.00021,
+   "price_change_4h": 0.00497,
+   "long_short_ratio": 1.95,
+   "taker_ratio": 0.7897,
+   "components": {
+    "funding": 0.39,
+    "oi_price": 0.93,
+    "long_short": -1.28,
+    "taker": -1.05
+   },
+   "missing": [],
+   "errors": {},
+   "leading_score": -1.01
+  },
+  "hard_events": [],
+  "hypothetical_adjustment": {
+   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
+   "if_long": {
+    "favorable_score": 3.38,
+    "action": "放寬移動停利（冷卻中，本次不重複調整）",
+    "direction": "loosen",
+    "pct": 5,
+    "pct_basis": "移動停利距離 |trail_px - extreme_close|",
+    "basis_distance": 950.85,
+    "hypothetical_trail_px": 47319.98,
+    "hypothetical_hard_stop_px": 46965.96820732647,
+    "hard_event": false,
+    "hard_event_adverse": false,
+    "hard_event_favorable": false,
+    "exit_evaluation": false,
+    "cooldown": {
+     "active": true,
+     "last_direction": "loosen",
+     "last_at_utc": "2026-12-24T08:36:59.004294+00:00",
+     "last_pct": 1,
+     "next_allowed_at_utc": "2026-12-24T12:36:59.004294+00:00"
+    },
+    "suggested_pct": 5,
+    "effective_pct": 0
+   },
+   "if_short": {
+    "favorable_score": -3.38,
+    "action": "收緊移動停利",
+    "direction": "tighten",
+    "pct": 8,
+    "pct_basis": "移動停利距離 |trail_px - extreme_close|",
+    "basis_distance": 950.85,
+    "hypothetical_trail_px": null,
+    "hypothetical_hard_stop_px": 46965.96820732647,
+    "hard_event": false,
+    "hard_event_adverse": false,
+    "hard_event_favorable": false,
+    "exit_evaluation": false
+   },
+   "current_position": {
+    "dir": 1,
+    "entry_px": 47743.94,
+    "hard_stop": 46965.96820732647,
+    "trail_px": 47367.524399171685,
+    "extreme_close": 48318.37,
+    "state_updated_at": "2026-12-24T20:02:04+08:00"
+   },
+   "applies_to_current": {
+    "favorable_score": 3.38,
+    "action": "放寬移動停利（冷卻中，本次不重複調整）",
+    "direction": "loosen",
+    "pct": 5,
+    "pct_basis": "移動停利距離 |trail_px - extreme_close|",
+    "basis_distance": 950.85,
+    "hypothetical_trail_px": 47319.98,
+    "hypothetical_hard_stop_px": 46965.96820732647,
+    "hard_event": false,
+    "hard_event_adverse": false,
+    "hard_event_favorable": false,
+    "exit_evaluation": false,
+    "cooldown": {
+     "active": true,
+     "last_direction": "loosen",
+     "last_at_utc": "2026-12-24T08:36:59.004294+00:00",
+     "last_pct": 1,
+     "next_allowed_at_utc": "2026-12-24T12:36:59.004294+00:00"
+    },
+    "suggested_pct": 5,
+    "effective_pct": 0
+   }
+  },
+  "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin is Back Above US$47,000: Is the Crypto Market Finally Recovering?",
+    "url": "https://analyticsinsight.net/cryptocurrency-analytics-insight/bitcoin-is-back-above-us47000-is-the-crypto-market-finally-recovering",
+    "published_at": "2026-12-24T11:45:00Z",
+    "source": "analyticsinsight.net",
+    "direction_score": 10,
+    "authenticity": 55,
+    "composite": 0.55,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Strategy purchases 1,500 Bitcoin for $68 million, raising its treasury to 855,000 BTC. - Charming Daily",
+    "url": "https://charming-bag.online/2026/12/24/strategy-purchases-1500-bitcoin-for-68-million-raising-its-treasury-to-855000-btc",
+    "published_at": "2026-12-24T11:17:07Z",
+    "source": "charming-bag.online",
+    "direction_score": 3,
+    "authenticity": 45,
+    "composite": 1.35,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Ether Open Interest Rises 7.48% in Five-Market Futures Snapshot",
+    "url": "https://econotimes.com/Ether-Open-Interest-Rises-7-48-in-Five-Market-Futures-Snapshot-1789527",
+    "published_at": "2026-12-24T11:14:48Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin ETFs Post $274.27 Million in Net Outflows for the Week",
+    "url": "https://econotimes.com/Bitcoin-ETFs-Post-274-27-Million-in-Net-Outflows-for-the-Week-1789524",
+    "published_at": "2026-12-24T11:04:49Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Coinbase, Circle, Robinhood And Strategy All Sank In 2026 — Who Lost The Most?",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-circle-robinhood-strategy-sank-110011287.html",
+    "published_at": "2026-12-24T11:00:11Z",
+    "source": "finance.yahoo.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin and Asian Stocks Rally After US-China Trade Truce Extension - Crypto Economy",
+    "url": "https://crypto-economy.com/bitcoin-asian-stocks-us-china-trade-truce",
+    "published_at": "2026-12-24T10:33:45Z",
+    "source": "crypto-economy.com",
+    "direction_score": 2,
+    "authenticity": 45,
+    "composite": 0.9,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Faces $10,000 Make-or-Break Move as Analyst Flags Critical Price Levels — Crypto Bettors Wager on BTC’s Fate",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faces-10-000-break-103036136.html",
+    "published_at": "2026-12-24T10:30:36Z",
+    "source": "finance.yahoo.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin ETF Outflows Rise: Are Institutions Losing Interest?",
+    "url": "https://coingabbar.com/en/bitcoin-etf-outflows-rise-institutional-investors-interest",
+    "published_at": "2026-12-24T10:08:00Z",
+    "source": "coingabbar.com",
+    "direction_score": -7,
+    "authenticity": 55,
+    "composite": -3.85,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "social",
+    "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
+    "url": "https://x.com/btcnewsalerts",
+    "published_at": null,
+    "source": "x.com",
+    "direction_score": 6,
+    "authenticity": 15,
+    "composite": 0.11,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "social",
+    "title": "Michael Saylor (@saylor)",
+    "url": "https://x.com/Saylor",
+    "published_at": null,
+    "source": "x.com",
+    "direction_score": -4,
+    "authenticity": 15,
+    "composite": -0.03,
+    "hard_event": false,
+    "hard_event_relevance": null
+   }
+  ]
+ },
+ "entry_shadow": {
+  "design": {
+   "score_entry": "新聞平滑分穿越 ±2.0 進場，反向穿越出場+冷卻 4h",
+   "breakout_filter": "BB 突破且分數同向 |分|>=0.5 才進場，跳過者另帳模擬",
+   "exits": "硬停損 2xATR / 移動停利 2.5xATR，鏡像現行引擎",
+   "cost_per_side": 0.0007,
+   "risk_frac": 0.01
+  },
+  "summaries": {
+   "score_entry": {
+    "mode": "score_entry",
+    "trades": 2,
+    "wins": 1,
+    "win_rate": 0.5,
+    "expectancy_net_ret": -0.002404,
+    "total_pnl_usdt": -27.69,
+    "equity": 9972.31,
+    "max_drawdown": -0.003224,
+    "halted": false,
+    "open_position": {
+     "dir": 1,
+     "entry_px": 47113.6,
+     "entry_bar_utc": "2026-12-24T02:00:00Z",
+     "hard_stop": 46296.54,
+     "trail_px": 47367.52
+    },
+    "pending_entry": null,
+    "pending_exit": null
+   },
+   "breakout_filter": {
+    "mode": "breakout_filter",
+    "trades": 0,
+    "wins": 0,
+    "win_rate": null,
+    "expectancy_net_ret": null,
+    "total_pnl_usdt": 0.0,
+    "equity": 10000.0,
+    "max_drawdown": 0.0,
+    "halted": false,
+    "open_position": {
+     "dir": 1,
+     "entry_px": 47743.94,
+     "entry_bar_utc": "2026-12-24T06:00:00Z",
+     "hard_stop": 46965.97,
+     "trail_px": 47367.52
+    },
+    "pending_entry": null,
+    "pending_exit": null
+   },
+   "breakout_skipped": {
+    "mode": "breakout_skipped",
+    "trades": 1,
+    "wins": 0,
+    "win_rate": 0.0,
+    "expectancy_net_ret": -0.001628,
+    "total_pnl_usdt": -7.81,
+    "equity": 9992.19,
+    "max_drawdown": -0.000781,
+    "halted": false,
+    "open_position": null,
+    "pending_entry": null,
+    "pending_exit": null
+   },
+   "breakout_baseline": {
+    "mode": "breakout_baseline",
+    "trades": 1,
+    "wins": 0,
+    "win_rate": 0.0,
+    "expectancy_net_ret": -0.001628,
+    "total_pnl_usdt": -7.81,
+    "equity": 9992.19,
+    "max_drawdown": -0.000781,
+    "halted": false,
+    "open_position": {
+     "dir": 1,
+     "entry_px": 47743.94,
+     "entry_bar_utc": "2026-12-24T06:00:00Z",
+     "hard_stop": 46965.97,
+     "trail_px": 47367.52
+    },
+    "pending_entry": null,
+    "pending_exit": null
+   }
+  }
+ },
+ "exit_shadow": {
+  "design": {
+   "peak_lock": "峰值浮盈達 +1.5xATR 啟動，停利下限=進場+峰值獲利x60%，只進不退",
+   "news_tighten": "新聞平滑分同向轉不利、有利分數<=-2.0 連續2次讀數確認，停利距離收緊50%，冷卻4h 且須回同向重新武裝",
+   "combo": "兩者取較有利停利價",
+   "entry": "BB 突破鏡像現行引擎，硬停損 2xATR",
+   "cost_per_side": 0.0007,
+   "risk_frac": 0.01
+  },
+  "summaries": {
+   "baseline": {
+    "mode": "baseline",
+    "trades": 1,
+    "wins": 0,
+    "win_rate": 0.0,
+    "expectancy_net_ret": -0.001628,
+    "total_pnl_usdt": -7.81,
+    "equity": 9992.19,
+    "max_drawdown": -0.000781,
+    "avg_capture_rate": -0.0063,
+    "capture_samples": 1,
+    "halted": false,
+    "open_position": {
+     "dir": 1,
+     "entry_px": 47743.94,
+     "entry_bar_utc": "2026-12-24T06:00:00Z",
+     "hard_stop": 46965.97,
+     "base_trail_px": 47367.52,
+     "lock_floor": null,
+     "tighten_floor": null,
+     "effective_trail": 47367.52,
+     "peak_profit_px": 574.43,
+     "tighten_count": 0,
+     "capture_if_exit_at_trail": -0.6553,
+     "capture_if_exit_at_last_close": 1.0
+    },
+    "pending_entry": null,
+    "pending_exit": null
+   },
+   "lock_only": {
+    "mode": "lock_only",
+    "trades": 1,
+    "wins": 1,
+    "win_rate": 1.0,
+    "expectancy_net_ret": 0.019409,
+    "total_pnl_usdt": 93.11,
+    "equity": 10093.11,
+    "max_drawdown": 0.0,
+    "avg_capture_rate": 0.5759,
+    "capture_samples": 1,
+    "halted": false,
+    "open_position": {
+     "dir": 1,
+     "entry_px": 47743.94,
+     "entry_bar_utc": "2026-12-24T06:00:00Z",
+     "hard_stop": 46965.97,
+     "base_trail_px": 47367.52,
+     "lock_floor": null,
+     "tighten_floor": null,
+     "effective_trail": 47367.52,
+     "peak_profit_px": 574.43,
+     "tighten_count": 0,
+     "capture_if_exit_at_trail": -0.6553,
+     "capture_if_exit_at_last_close": 1.0
+    },
+    "pending_entry": null,
+    "pending_exit": null
+   },
+   "tighten_only": {
+    "mode": "tighten_only",
+    "trades": 1,
+    "wins": 0,
+    "win_rate": 0.0,
+    "expectancy_net_ret": -0.001628,
+    "total_pnl_usdt": -7.81,
+    "equity": 9992.19,
+    "max_drawdown": -0.000781,
+    "avg_capture_rate": -0.0063,
+    "capture_samples": 1,
+    "halted": false,
+    "open_position": {
+     "dir": 1,
+     "entry_px": 47743.94,
+     "entry_bar_utc": "2026-12-24T06:00:00Z",
+     "hard_stop": 46965.97,
+     "base_trail_px": 47367.52,
+     "lock_floor": null,
+     "tighten_floor": null,
+     "effective_trail": 47367.52,
+     "peak_profit_px": 574.43,
+     "tighten_count": 0,
+     "capture_if_exit_at_trail": -0.6553,
+     "capture_if_exit_at_last_close": 1.0
+    },
+    "pending_entry": null,
+    "pending_exit": null
+   },
+   "combo": {
+    "mode": "combo",
+    "trades": 1,
+    "wins": 1,
+    "win_rate": 1.0,
+    "expectancy_net_ret": 0.019409,
+    "total_pnl_usdt": 93.11,
+    "equity": 10093.11,
+    "max_drawdown": 0.0,
+    "avg_capture_rate": 0.5759,
+    "capture_samples": 1,
+    "halted": false,
+    "open_position": {
+     "dir": 1,
+     "entry_px": 47743.94,
+     "entry_bar_utc": "2026-12-24T06:00:00Z",
+     "hard_stop": 46965.97,
+     "base_trail_px": 47367.52,
+     "lock_floor": null,
+     "tighten_floor": null,
+     "effective_trail": 47367.52,
+     "peak_profit_px": 574.43,
+     "tighten_count": 0,
+     "capture_if_exit_at_trail": -0.6553,
+     "capture_if_exit_at_last_close": 1.0
+    },
+    "pending_entry": null,
+    "pending_exit": null
+   }
+  }
+ },
+ "recent_events": [
+  {
+   "ts": "2026-12-24T14:02:01+08:00",
+   "event": "entry_signal",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-24T05:00:00+00:00",
+   "dir": 1,
+   "signal_close": 47743.94,
+   "bb_upper": 47543.82,
+   "bb_mid": 47064.08,
+   "bb_lower": 46584.35,
+   "atr14": 388.99,
+   "planned_entry": "next_open",
+   "planned_hard_stop_dist": 777.97,
+   "equity": 10000.05
+  },
+  {
+   "ts": "2026-12-24T15:02:03+08:00",
+   "event": "entry_fill",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-24T06:00:00+00:00",
+   "dir": 1,
+   "fill_px": 47743.94,
+   "hard_stop": 46965.97,
+   "notional_frac": 0.613698,
+   "notional_usdt": 6137.0,
+   "equity": 10000.05
+  },
+  {
+   "ts": "2026-12-24T15:02:03+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-24T06:00:00+00:00",
+   "dir": 1,
+   "close": 47624.14,
+   "extreme_close": 47624.14,
+   "trail_px": 46642.32,
+   "hard_stop": 46965.97
+  },
+  {
+   "ts": "2026-12-24T16:02:01+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-24T07:00:00+00:00",
+   "dir": 1,
+   "close": 47820.59,
+   "extreme_close": 47820.59,
+   "trail_px": 46860.69,
+   "hard_stop": 46965.97
+  },
+  {
+   "ts": "2026-12-24T17:02:02+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-24T08:00:00+00:00",
+   "dir": 1,
+   "close": 48089.55,
+   "extreme_close": 48089.55,
+   "trail_px": 47112.48,
+   "hard_stop": 46965.97
+  },
+  {
+   "ts": "2026-12-24T18:02:03+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-24T09:00:00+00:00",
+   "dir": 1,
+   "close": 48248.32,
+   "extreme_close": 48248.32,
+   "trail_px": 47286.29,
+   "hard_stop": 46965.97
+  },
+  {
+   "ts": "2026-12-24T19:02:03+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-24T10:00:00+00:00",
+   "dir": 1,
+   "close": 48223.17,
+   "extreme_close": 48248.32,
+   "trail_px": 47302.37,
+   "hard_stop": 46965.97
+  },
+  {
+   "ts": "2026-12-24T20:02:04+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-24T11:00:00+00:00",
+   "dir": 1,
+   "close": 48318.37,
+   "extreme_close": 48318.37,
+   "trail_px": 47367.52,
+   "hard_stop": 46965.97
+  }
+ ],
+ "field_notes": {
+  "engine.position.dir": "1=做多 -1=做空 null=空手",
+  "scores.*_smoothed": "EMA 平滑分，-10~+10，正偏多負偏空",
+  "scores.hypothetical_adjustment": "影子假設調整，未套用",
+  "exit_shadow.summaries.*.avg_capture_rate": "出場獲利/峰值獲利"
+ }
+}

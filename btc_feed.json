@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T16:37:15.667681+00:00",
+ "generated_at_utc": "2026-12-24T16:52:10.499396+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49798.46,
+  "live_at_export": 49769.24,
   "last_closed_close": 49370.35,
   "snapshot_as_of_tpe": "2026-12-25T00:02:03+08:00"
  },
@@ -52,9 +52,9 @@
   "updated_at": "2026-12-25T00:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T16:36:55.758871+00:00",
-  "news_raw": 4.89,
-  "news_smoothed": 2.13,
+  "generated_at_utc": "2026-12-24T16:51:55.472784+00:00",
+  "news_raw": 9.3,
+  "news_smoothed": 2.99,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,13 +65,13 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.13,
+    "favorable_score": 2.99,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 3,
+    "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1126.23,
-    "hypothetical_trail_px": 48210.33,
+    "hypothetical_trail_px": 48199.07,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -84,14 +84,14 @@
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 3,
+    "suggested_pct": 4,
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -2.13,
+    "favorable_score": -2.99,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 7,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1126.23,
     "hypothetical_trail_px": null,
@@ -110,13 +110,13 @@
     "state_updated_at": "2026-12-25T00:02:03+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.13,
+    "favorable_score": 2.99,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 3,
+    "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1126.23,
-    "hypothetical_trail_px": 48210.33,
+    "hypothetical_trail_px": 48199.07,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -129,11 +129,47 @@
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 3,
+    "suggested_pct": 4,
     "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "深夜，全线拉升！比特币大涨6%，逼近50000美元 | 每经网",
+    "url": "https://nbd.com.cn/articles/2026-12-25/4686965.html",
+    "published_at": "2026-12-25T00:00:00Z",
+    "source": "nbd.com.cn",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Recovery Faces Risks Ahead of Christmas Options Expiry",
+    "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+    "published_at": "2026-12-24T16:26:00Z",
+    "source": "cointelegraph.com",
+    "direction_score": 2,
+    "authenticity": 75,
+    "composite": 1.12,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin climbs 6.6% to about $49,755 as shorts are liquidated",
+    "url": "https://thecircuitry.to/article/bitcoin-climbs-66-to-about-49755-as-shorts-are-liquidated-my1rqmyp",
+    "published_at": "2026-12-24T16:21:35Z",
+    "source": "thecircuitry.to",
+    "direction_score": -3,
+    "authenticity": 55,
+    "composite": -0.17,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Binance Moves 340,525 BTC to New Addresses: Do Users Need to Act?",
@@ -143,6 +179,18 @@
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/buying-strategy-while-bitcoin-bleeds-155708426.html",
+    "published_at": "2026-12-24T15:57:08Z",
+    "source": "finance.yahoo.com",
+    "direction_score": 10,
+    "authenticity": 55,
+    "composite": 4.12,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -183,62 +231,14 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Michael Saylor predicts Bitcoin’s future after 2140",
-    "url": "https://finwire.io/news/crypto-news/michael-saylor-predicts-bitcoins-future-after-2140",
-    "published_at": "2026-12-24T15:30:00Z",
-    "source": "finwire.io",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Price Exceeds $49,000, XRP Rises Over 7%",
-    "url": "https://en.bitcoinsistemi.com/bitcoin-price-exceeds-49-000-xrp-rises-over-7",
-    "published_at": "2026-12-24T15:10:13Z",
-    "source": "en.bitcoinsistemi.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Rises 1.85% in One Hour to $49,382 on Binance",
-    "url": "https://tokenpost.com/news/investing/81957",
-    "published_at": "2026-12-24T15:08:11Z",
-    "source": "tokenpost.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin rallies 5.7% past $49,000 as Ether jumps 5.7% ahead of $10B Christmas options expiry",
-    "url": "https://tradereviewed.com/news/bitcoin-rallies-past-49000-ether-jumps-christmas-options-expiry",
-    "published_at": "2026-12-24T15:06:23Z",
-    "source": "tradereviewed.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 25,
-    "composite": 0.19,
+    "authenticity": 15,
+    "composite": 0.45,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -249,8 +249,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": -4,
-    "authenticity": 25,
-    "composite": -0.05,
+    "authenticity": 15,
+    "composite": -0.07,
     "hard_event": false,
     "hard_event_relevance": null
    }

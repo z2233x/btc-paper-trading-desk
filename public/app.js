@@ -372,6 +372,7 @@ function renderAgentCards() {
   const dir = pos?.dir ?? null;
   const newsVal = sc.news_smoothed == null ? NaN : Number(sc.news_smoothed);
   const newsRawVal = sc.news_raw == null ? NaN : Number(sc.news_raw);
+  const newsAuthSqVal = sc.news_smoothed_auth_sq == null ? NaN : Number(sc.news_smoothed_auth_sq);
   let stratAlignPill = `<span class="pill pill-muted">空手待確認</span>`;
   if (!Number.isFinite(newsVal)) {
     stratAlignPill = `<span class="pill pill-muted">新聞分數待更新</span>`;
@@ -435,6 +436,7 @@ function renderAgentCards() {
       </div>
       <div>${scoreBarHtml(newsVal)}</div>
       <div class="text-xs muted break-any" style="line-height:1.55;">
+        可信度平方變體（影子）：<strong style="color:#f8fafc;">${fmtSignedNum(newsAuthSqVal, 2)}</strong><br/>
         硬事件：<strong style="color:#f8fafc;">${hardEventsTxt}</strong> · 共 ${Array.isArray(sc.news_items) ? sc.news_items.length : 0} 則<br/>
         影子建議：<strong style="color:#fcd34d;">${esc(appCur?.action || "無持倉動作")}</strong>
         · 建議 ${appCur?.suggested_pct ?? appCur?.pct ?? 0}% ／ 實際套用 <strong>${appCur?.effective_pct ?? 0}%</strong>（未套用）

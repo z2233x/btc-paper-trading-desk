@@ -547,17 +547,19 @@ function renderBollingerBar() {
 
   // %B: 0% = lower band, 50% = mid band, 100% = upper band
   const pctB = livePx != null ? ((livePx - lower) / width) * 100 : 50;
-  // Map band to [12%..88%] of visual track so breakouts outside bands remain clearly visible
-  const mapX = (px) => {
-    const raw = 12 + ((px - lower) / width) * 76;
-    return Math.max(2, Math.min(98, raw));
-  };
+  // Domain includes bands, stops, entry and live price, with padding at both
+  // ends so edge labels (lower band / hard stop) are never cut off.
+  const domainPts = [lower, mid, upper, livePx, pos?.hard_stop, pos?.trail_px, pos?.entry_px]
+    .filter((v) => Number.isFinite(v));
+  const domPad = width * 0.08;
+  const domMin = Math.min(...domainPts) - domPad;
+  const domMax = Math.max(...domainPts) + domPad;
+  const mapX = (px) => 8 + ((px - domMin) / Math.max(1e-6, domMax - domMin)) * 84;
 
   if (badge) {
-    const posText = bb.position || "—";
     const liveRelation =
       livePx > upper ? "突破上軌上方" : livePx < lower ? "跌破下軌下方" : `通道內 (%B ${pctB.toFixed(1)}%)`;
-    badge.textContent = `${posText} · ${liveRelation}`;
+    badge.textContent = liveRelation;
     badge.className =
       "pill " + (livePx > upper ? "pill-green" : livePx < lower ? "pill-red" : "pill-sky");
   }
@@ -574,14 +576,28 @@ function renderBollingerBar() {
     if (Number.isFinite(pos.entry_px)) points.push({ name: "進場點", px: pos.entry_px, color: "#a78bfa" });
   }
   if (livePx != null) points.push({ name: "現價", px: livePx, color: "#ffffff", live: true });
-  const laneTop = ["-62px", "-36px", "24px", "50px"]; // 上二軌、下二軌（相對軌道）
+  const laneTop = ["-66px", "-38px", "22px", "50px"]; // 上二軌、下二軌（相對軌道）
   const sorted = [...points].sort((a, b) => a.px - b.px);
-  sorted.forEach((pt, i) => { pt.lane = i % 4; });
+  // Greedy lane assignment: a label only reuses a lane when far enough
+  // (in track %) from the previous label in that lane, so close points
+  // like mid-band vs trailing stop never overlap.
+  const laneLastX = [-Infinity, -Infinity, -Infinity, -Infinity];
+  sorted.forEach((pt) => {
+    const x = mapX(pt.px);
+    let lane = laneLastX.findIndex((last) => x - last >= 13);
+    if (lane < 0) lane = laneLastX.indexOf(Math.min(...laneLastX));
+    pt.lane = lane;
+    laneLastX[lane] = x;
+  });
   const pinsHtml = points.map((pt) => {
     const x = mapX(pt.px);
-    const labelLeft = `clamp(46px, ${x}%, calc(100% - 46px))`;
+    const labelLeft = `clamp(52px, ${x}%, calc(100% - 52px))`;
+    const above = pt.lane < 2;
+    const leaderTop = above ? laneTop[pt.lane] : "12px";
+    const leaderH = above ? `calc(0px - (${laneTop[pt.lane]}))` : `calc(${laneTop[pt.lane]} - 12px)`;
     return `
           <div class="${pt.live ? "bb-marker" : "bb-subpin"}" style="left:${x}%;${pt.live ? "" : `background:${pt.color};`}" title="${pt.name} ${fmtUsd(pt.px, 2)}"></div>
+          <div class="bb-leader" style="left:${x}%;top:${leaderTop};height:${leaderH};background:${pt.color};"></div>
           <div class="bb-point-label" style="left:${labelLeft};top:${laneTop[pt.lane]};border-color:${pt.color};color:${pt.color};">${pt.name}<span>${fmtUsd(pt.px, 0)}</span></div>`;
   }).join("");
   const legendHtml = points.map((pt) =>

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T12:34:51.390458+00:00",
+ "generated_at_utc": "2026-12-24T12:37:21.950949+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48411.61,
+  "live_at_export": 48443.49,
   "last_closed_close": 48318.37,
   "snapshot_as_of_tpe": "2026-12-24T20:02:04+08:00"
  },
@@ -52,39 +52,39 @@
   "updated_at": "2026-12-24T20:02:04+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T12:21:59.022988+00:00",
-  "news_raw": -0.97,
-  "news_smoothed": 3.38,
-  "leading_raw": -1.01,
-  "leading_smoothed": -0.09,
-  "composite": 1.645,
+  "generated_at_utc": "2026-12-24T12:36:58.132560+00:00",
+  "news_raw": 3.14,
+  "news_smoothed": 3.35,
+  "leading_raw": 0.13,
+  "leading_smoothed": -0.07,
+  "composite": 1.64,
   "agreement": false,
   "leading_detail": {
    "source": "OKX public API (BTC-USDT-SWAP / BTC contracts) + Binance vision spot klines",
-   "funding_rate": 4.75208095301e-05,
-   "oi": 33340.577200000196,
-   "oi_usd": 1610936672.9187295,
-   "oi_change_1h": 0.00025,
-   "oi_change_4h": 0.01388,
-   "price_change_1h": 0.00021,
-   "price_change_4h": 0.00497,
-   "long_short_ratio": 1.95,
-   "taker_ratio": 0.7897,
+   "funding_rate": 5.38531159651e-05,
+   "oi": 33528.9773000002,
+   "oi_usd": 1623644078.6502397,
+   "oi_change_1h": 0.00235,
+   "oi_change_4h": 0.016,
+   "price_change_1h": 0.00265,
+   "price_change_4h": 0.00743,
+   "long_short_ratio": 1.92,
+   "taker_ratio": 0.9849,
    "components": {
-    "funding": 0.39,
-    "oi_price": 0.93,
-    "long_short": -1.28,
-    "taker": -1.05
+    "funding": 0.35,
+    "oi_price": 1.07,
+    "long_short": -1.21,
+    "taker": -0.08
    },
    "missing": [],
    "errors": {},
-   "leading_score": -1.01
+   "leading_score": 0.13
   },
   "hard_events": [],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 3.38,
+    "favorable_score": 3.35,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 5,
@@ -107,7 +107,7 @@
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -3.38,
+    "favorable_score": -3.35,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 8,
@@ -129,7 +129,7 @@
     "state_updated_at": "2026-12-24T20:02:04+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 3.38,
+    "favorable_score": 3.35,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 5,
@@ -155,13 +155,49 @@
   "news_items": [
    {
     "type": "news",
+    "title": "Bitcoin Treasury Snapshot Shows 79 of 89 Companies Below Cost",
+    "url": "https://econotimes.com/Bitcoin-Treasury-Snapshot-Shows-79-of-89-Companies-Below-Cost-1789541",
+    "published_at": "2026-12-24T12:25:26Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Crypto Overnight: Bitcoin Climbs 2.4% to $48,300 as ETF Inflows Return Before a $9.3 Billion Options Expiry",
+    "url": "https://asymmetry.news/crypto-overnight-december-24-2026",
+    "published_at": "2026-12-24T12:21:00Z",
+    "source": "asymmetry.news",
+    "direction_score": 7,
+    "authenticity": 55,
+    "composite": 0.39,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Current price of Bitcoin for December 24, 2026",
+    "url": "https://fortune.com/article/price-of-bitcoin-12-24-2026",
+    "published_at": "2026-12-24T12:00:00Z",
+    "source": "fortune.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin is Back Above US$47,000: Is the Crypto Market Finally Recovering?",
     "url": "https://analyticsinsight.net/cryptocurrency-analytics-insight/bitcoin-is-back-above-us47000-is-the-crypto-market-finally-recovering",
     "published_at": "2026-12-24T11:45:00Z",
     "source": "analyticsinsight.net",
     "direction_score": 10,
     "authenticity": 55,
-    "composite": 0.55,
+    "composite": 1.38,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -214,42 +250,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Bitcoin and Asian Stocks Rally After US-China Trade Truce Extension - Crypto Economy",
-    "url": "https://crypto-economy.com/bitcoin-asian-stocks-us-china-trade-truce",
-    "published_at": "2026-12-24T10:33:45Z",
-    "source": "crypto-economy.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Faces $10,000 Make-or-Break Move as Analyst Flags Critical Price Levels — Crypto Bettors Wager on BTC’s Fate",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-faces-10-000-break-103036136.html",
-    "published_at": "2026-12-24T10:30:36Z",
-    "source": "finance.yahoo.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETF Outflows Rise: Are Institutions Losing Interest?",
-    "url": "https://coingabbar.com/en/bitcoin-etf-outflows-rise-institutional-investors-interest",
-    "published_at": "2026-12-24T10:08:00Z",
-    "source": "coingabbar.com",
-    "direction_score": -7,
-    "authenticity": 55,
-    "composite": -3.85,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
@@ -257,7 +257,7 @@
     "source": "x.com",
     "direction_score": 6,
     "authenticity": 15,
-    "composite": 0.11,
+    "composite": 0.05,
     "hard_event": false,
     "hard_event_relevance": null
    },

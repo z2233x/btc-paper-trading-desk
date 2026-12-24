@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T20:37:07.739076+00:00",
+ "generated_at_utc": "2026-12-24T20:52:08.650737+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48341.98,
+  "live_at_export": 48405.22,
   "last_closed_close": 48363.15,
   "snapshot_as_of_tpe": "2026-12-25T04:02:29+08:00"
  },
@@ -55,9 +55,9 @@
   "updated_at": "2026-12-25T04:02:29+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T20:36:57.163925+00:00",
-  "news_raw": 3.06,
-  "news_smoothed": 4.98,
+  "generated_at_utc": "2026-12-24T20:51:55.702132+00:00",
+  "news_raw": 5.79,
+  "news_smoothed": 5.07,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -68,13 +68,13 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.98,
+    "favorable_score": 5.07,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 7,
+    "pct": 8,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48556.78,
+    "hypothetical_trail_px": 48545.22,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -87,14 +87,14 @@
      "last_pct": 4,
      "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
     },
-    "suggested_pct": 7,
+    "suggested_pct": 8,
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -4.98,
+    "favorable_score": -5.07,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 12,
+    "pct": 13,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
     "hypothetical_trail_px": null,
@@ -113,13 +113,13 @@
     "state_updated_at": "2026-12-25T04:02:29+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 4.98,
+    "favorable_score": 5.07,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 7,
+    "pct": 8,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48556.78,
+    "hypothetical_trail_px": 48545.22,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -132,7 +132,7 @@
      "last_pct": 4,
      "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
     },
-    "suggested_pct": 7,
+    "suggested_pct": 8,
     "effective_pct": 0
    }
   },
@@ -163,13 +163,37 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin’s Path to $55,939 Hinges on Breaking Persistent $50,000 Resistance",
+    "url": "https://investing.com/analysis/bitcoins-path-to-55939-hinges-on-breaking-persistent-50000-resistance-200694235",
+    "published_at": "2026-12-24T19:36:43Z",
+    "source": "investing.com",
+    "direction_score": 4,
+    "authenticity": 45,
+    "composite": 1.8,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Strategy (NASDAQ:MSTR) Stock Jumps 7% as Bitcoin Holdings Reach 855,000 Coins After Latest Purchase",
+    "url": "https://kalkine.com/news/financial/strategy-nasdaqmstr-stock-jumps-7-as-bitcoin-holdings-reach-855000-coins-after-latest-purchase",
+    "published_at": "2026-12-24T19:33:00Z",
+    "source": "kalkine.com",
+    "direction_score": 3,
+    "authenticity": 55,
+    "composite": 1.65,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Every $1,000 Bitcoin Move Now Shifts Strategy's Holdings by $855 Million",
     "url": "https://finance.yahoo.com/markets/crypto/articles/every-1-000-bitcoin-move-191731522.html",
     "published_at": "2026-12-24T19:17:31Z",
     "source": "finance.yahoo.com",
     "direction_score": 2,
     "authenticity": 55,
-    "composite": 0.28,
+    "composite": 1.1,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -210,30 +234,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "XRP, SOL, ZEC and HYPE Drive 2026 Altcoin ETF Flows · Basis Desk",
-    "url": "https://basisdesk.news/news/xrp-solana-zec-hype-altcoin-etf-inflows-2026",
-    "published_at": "2026-12-24T17:11:05Z",
-    "source": "basisdesk.news",
-    "direction_score": 3,
-    "authenticity": 55,
-    "composite": 1.65,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Strategy (MSTR) Stock Rises 7.6% as Bitcoin Nears $50,000",
-    "url": "https://wallstreetobserver.com/articles/mstr-stock-bitcoin-rally",
-    "published_at": "2026-12-24T17:05:00Z",
-    "source": "wallstreetobserver.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
@@ -241,7 +241,7 @@
     "source": "x.com",
     "direction_score": 6,
     "authenticity": 25,
-    "composite": 0.08,
+    "composite": 0.19,
     "hard_event": false,
     "hard_event_relevance": null
    },

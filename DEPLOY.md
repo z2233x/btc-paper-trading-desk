@@ -19,19 +19,17 @@ gcloud run deploy sol-quant-desk \
 
 把本 zip 解壓後的檔案交給 Antigravity，請它以現有專案覆蓋部署；或把修改後的 `public/app.js`、`public/index.html`、`server.js`、`README.md` 貼回原專案再部署。
 
-## feed 連結到期換新（重要）
+## feed 來源與環境變數設定
 
-- 目前預設 feed 連結是快照：`https://muse.ai/files/1517294921466230/1852178482779151/beokvt578ji7mv7zfg5f3v1g/btc_feed.json`
-- **2026-12-26 19:06（台北時間）到期失效**，且內容凍結在 2026-12-24 19:05 匯出，不會自動更新。新鮮度黃燈會在數據超過 20 分鐘時標示「數據可能凍結」。
-- 換新連結不用改程式碼，設定環境變數即可：
+- 目前預設 feed 端點為自動更新來源：`https://raw.githubusercontent.com/z2233x/btc-paper-trading-desk/feed/btc_feed.json`
+- 上游每 15 分鐘自動推送最新數據至 `feed` 分支，不再有快照到期問題；前端每 60 秒重新抓取 `/api/btc-feed`。
+- 未來如需更換端點不用改程式碼，設定環境變數 `BTC_FEED_URL` 即可：
 
 ```bash
-gcloud run services update sol-quant-desk \
-  --region asia-east1 \
+gcloud run services update antigravity-quant-desk \
+  --region asia-southeast1 \
   --set-env-vars BTC_FEED_URL=<新的 btc_feed.json 連結>
 ```
-
-- 長期方案（擇一）：定期取得新快照連結更新 `BTC_FEED_URL`，或改接會自動更新的接口端點。
 
 ## 本機驗證
 

@@ -2,7 +2,7 @@
  * BTC Paper Trading & Shadow Validation Trading Desk
  * - Real-time price via direct browser Binance WebSocket:
  *   wss://data-stream.binance.vision/ws/btcusdt@aggTrade
- * - Real feed data from /api/btc-feed (backend CORS proxy to muse.ai btc_feed.json),
+ * - Real feed data from /api/btc-feed (backend proxy to BTC_FEED_URL / GitHub feed branch),
  *   polled every 60 seconds (upstream updates every 15 minutes).
  * - Zero fabricated numbers; all values come strictly from btc_feed.json & Binance WS.
  */

@@ -5,10 +5,10 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
 
-// 可用環境變數 BTC_FEED_URL 覆寫（快照連結到期換新時不用改程式碼）
+// 可用環境變數 BTC_FEED_URL 覆寫（預設接 GitHub feed 分支，每 15 分鐘自動更新）
 const BTC_FEED_URL =
   process.env.BTC_FEED_URL ||
-  "https://muse.ai/files/1517294921466230/1852178482779151/beokvt578ji7mv7zfg5f3v1g/btc_feed.json";
+  "https://raw.githubusercontent.com/z2233x/btc-paper-trading-desk/feed/btc_feed.json";
 
 const feedCache = {
   data: null,
@@ -33,7 +33,8 @@ async function fetchUpstreamFeed(force = false) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 8000);
   try {
-    const resp = await fetch(`${BTC_FEED_URL}?_t=${now}`, {
+    const sep = BTC_FEED_URL.includes("?") ? "&" : "?";
+    const resp = await fetch(`${BTC_FEED_URL}${sep}_t=${now}`, {
       signal: controller.signal,
       headers: {
         Accept: "application/json",

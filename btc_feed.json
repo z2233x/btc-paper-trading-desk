@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T22:37:13.166754+00:00",
+ "generated_at_utc": "2026-12-24T22:52:09.897167+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49245.5,
+  "live_at_export": 49137.84,
   "last_closed_close": 48598.96,
   "snapshot_as_of_tpe": "2026-12-25T06:02:02+08:00"
  },
@@ -42,9 +42,9 @@
   "updated_at": "2026-12-25T06:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T22:36:56.281915+00:00",
+  "generated_at_utc": "2026-12-24T22:51:56.093429+00:00",
   "news_raw": -0.52,
-  "news_smoothed": 3.1,
+  "news_smoothed": 2.67,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -55,10 +55,10 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 3.1,
+    "favorable_score": 2.67,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 5,
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1198.23,
     "hypothetical_trail_px": null,
@@ -69,10 +69,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -3.1,
+    "favorable_score": -2.67,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 8,
+    "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1198.23,
     "hypothetical_trail_px": null,
@@ -88,12 +88,24 @@
   "news_items": [
    {
     "type": "news",
+    "title": "深夜，全线拉升！比特币大涨6%，逼近50000美元",
+    "url": "https://finance.sina.cn/stock/jdts/2026-12-25/detail-inkfhiiz7398329.d.html?cid=76993&node_id=76993&oid=%E6%B2%88%E9%98%B3%E9%9D%A0%E8%B0%B1%E5%93%81%E8%8C%B6%E7%BB%8F%E7%BA%AA%E4%BA%BA%EF%BC%88%E7%A7%81%E4%BA%BA%E4%BC%B4%E6%B8%B8%EF%BC%89%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F%E5%BE%AE%E4%BF%A1%20%EF%BC%881177%E2%91%A7%E2%91%A4%E2%91%A83%EF%BC%89%E7%9C%9F%E5%AE%9E%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%9C%A8%E9%A3%9E%E7%A9%BA%E5%A7%90%E5%9C%A8%E8%81%8C%E4%BA%BA%E5%91%98L0By6tKaJQNdkFP5g9m4M0330&vt=4",
+    "published_at": "2026-12-25T00:14:08Z",
+    "source": "finance.sina.cn",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "深夜，全线拉升！比特币大涨6%，逼近50000美元 | 每经网",
     "url": "https://nbd.com.cn/articles/2026-12-25/4686965.html",
     "published_at": "2026-12-25T00:00:00Z",
     "source": "nbd.com.cn",
     "direction_score": 0,
-    "authenticity": 45,
+    "authenticity": 55,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
@@ -104,6 +116,18 @@
     "url": "https://fool.com/coverage/stock-market-today/2026/12/24/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-wall-street-s-holiday-optimism-spills-into-crypto",
     "published_at": "2026-12-24T22:21:22Z",
     "source": "fool.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "ราคาบิทคอยน์วันนี้ 25 ธ.ค. 2569 เฉียด 5 หมื่นดอลลาร์ก่อนย่อ จับตาออปชัน 9 พันล้านดอลลาร์ หมดอายุบ่าย 3",
+    "url": "https://th.investing.com/news/cryptocurrency-news/article-864482",
+    "published_at": "2026-12-24T21:59:05Z",
+    "source": "th.investing.com",
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
@@ -155,30 +179,6 @@
     "direction_score": -1,
     "authenticity": 45,
     "composite": -0.45,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Why Did a USD 10 Billion Bitcoin Options Expiry Draw Attention on Christmas Day?",
-    "url": "https://kalkine.com/news/general-news/why-did-a-usd-10-billion-bitcoin-options-expiry-draw-attention-on-christmas-day",
-    "published_at": "2026-12-24T20:14:00Z",
-    "source": "kalkine.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "What Is the USD 60,000 Strike in the Christmas Bitcoin Options Expiry?",
-    "url": "https://kalkine.com/news/general-news/what-is-the-usd-60000-strike-in-the-christmas-bitcoin-options-expiry",
-    "published_at": "2026-12-24T20:14:00Z",
-    "source": "kalkine.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },

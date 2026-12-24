@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T14:22:22.019223+00:00",
+ "generated_at_utc": "2026-12-24T14:37:09.222656+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48451.16,
+  "live_at_export": 48375.15,
   "last_closed_close": 48579.28,
   "snapshot_as_of_tpe": "2026-12-24T22:02:07+08:00"
  },
@@ -52,9 +52,9 @@
   "updated_at": "2026-12-24T22:02:07+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T14:21:59.730348+00:00",
-  "news_raw": -1.44,
-  "news_smoothed": 2.12,
+  "generated_at_utc": "2026-12-24T14:36:56.126011+00:00",
+  "news_raw": -0.92,
+  "news_smoothed": 1.76,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,7 +65,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.12,
+    "favorable_score": 1.76,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 3,
@@ -88,10 +88,10 @@
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -2.12,
+    "favorable_score": -1.76,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 930.45,
     "hypothetical_trail_px": null,
@@ -110,7 +110,7 @@
     "state_updated_at": "2026-12-24T22:02:07+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.12,
+    "favorable_score": 1.76,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 3,
@@ -134,6 +134,18 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin lost half its value over the year but has started to recover: what changed",
+    "url": "https://unn.ua/en/news/bitcoin-lost-half-its-value-over-the-year-but-has-started-to-recover-what-changed",
+    "published_at": "2026-12-24T14:16:53Z",
+    "source": "unn.ua",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bitcoin price nears $50,000 before $10B Christmas expiry",
@@ -219,18 +231,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Bitcoin Treasury Snapshot Shows 79 of 89 Companies Below Cost",
-    "url": "https://econotimes.com/Bitcoin-Treasury-Snapshot-Shows-79-of-89-Companies-Below-Cost-1789541",
-    "published_at": "2026-12-24T12:25:26Z",
-    "source": "econotimes.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
@@ -238,7 +238,7 @@
     "source": "x.com",
     "direction_score": 6,
     "authenticity": 25,
-    "composite": 0.19,
+    "composite": 0.75,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -250,7 +250,7 @@
     "source": "x.com",
     "direction_score": -4,
     "authenticity": 15,
-    "composite": -0.03,
+    "composite": -0.07,
     "hard_event": false,
     "hard_event_relevance": null
    }

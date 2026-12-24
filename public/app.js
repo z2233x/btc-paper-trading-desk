@@ -600,34 +600,39 @@ function renderBollingerBar() {
       "pill " + (livePx > upper ? "pill-green" : livePx < lower ? "pill-red" : "pill-sky");
   }
 
-  let subPins = "";
+  // 每個點都標註名稱與價格，依位置輪流分配上下共 4 條標籤軌，避免重疊
+  const points = [
+    { name: "下軌", px: lower, color: "#94a3b8" },
+    { name: "中軌", px: mid, color: "#38bdf8" },
+    { name: "上軌", px: upper, color: "#34d399" },
+  ];
   if (pos?.dir) {
-    if (Number.isFinite(pos.hard_stop)) {
-      subPins += `<div class="bb-subpin" style="left:${mapX(pos.hard_stop)}%;background:#f43f5e;" title="硬停損 ${fmtUsd(pos.hard_stop, 2)}"></div>`;
-    }
-    if (Number.isFinite(pos.trail_px)) {
-      subPins += `<div class="bb-subpin" style="left:${mapX(pos.trail_px)}%;background:#f59e0b;" title="移動停利 ${fmtUsd(pos.trail_px, 2)}"></div>`;
-    }
-    if (Number.isFinite(pos.entry_px)) {
-      subPins += `<div class="bb-subpin" style="left:${mapX(pos.entry_px)}%;background:#38bdf8;" title="進場價 ${fmtUsd(pos.entry_px, 2)}"></div>`;
-    }
+    if (Number.isFinite(pos.hard_stop)) points.push({ name: "硬停損", px: pos.hard_stop, color: "#f43f5e" });
+    if (Number.isFinite(pos.trail_px)) points.push({ name: "移動停利", px: pos.trail_px, color: "#f59e0b" });
+    if (Number.isFinite(pos.entry_px)) points.push({ name: "進場點", px: pos.entry_px, color: "#a78bfa" });
   }
+  if (livePx != null) points.push({ name: "現價", px: livePx, color: "#ffffff", live: true });
+  const laneTop = ["-62px", "-36px", "24px", "50px"]; // 上二軌、下二軌（相對軌道）
+  const sorted = [...points].sort((a, b) => a.px - b.px);
+  sorted.forEach((pt, i) => { pt.lane = i % 4; });
+  const pinsHtml = points.map((pt) => {
+    const x = mapX(pt.px);
+    const labelLeft = `clamp(46px, ${x}%, calc(100% - 46px))`;
+    return `
+          <div class="${pt.live ? "bb-marker" : "bb-subpin"}" style="left:${x}%;${pt.live ? "" : `background:${pt.color};`}" title="${pt.name} ${fmtUsd(pt.px, 2)}"></div>
+          <div class="bb-point-label" style="left:${labelLeft};top:${laneTop[pt.lane]};border-color:${pt.color};color:${pt.color};">${pt.name}<span>${fmtUsd(pt.px, 0)}</span></div>`;
+  }).join("");
+  const legendHtml = points.map((pt) =>
+    `<span class="bb-legend-item"><i style="background:${pt.color};"></i>${pt.name} <b class="mono">${fmtUsd(pt.px, 2)}</b></span>`
+  ).join("");
 
   box.innerHTML = `
     <div class="subcard">
       <div class="bb-bar-wrap">
         <div class="bb-track">
-          <div class="bb-tick" style="left:12%;" title="下軌 Lower"></div>
-          <div class="bb-tick bb-tick-mid" style="left:50%;" title="中軌 Mid"></div>
-          <div class="bb-tick" style="left:88%;" title="上軌 Upper"></div>
-          ${subPins}
-          ${livePx != null ? `<div class="bb-marker" style="left:${mapX(livePx)}%;" title="現價 ${fmtUsd(livePx, 2)}"></div>` : ""}
+          ${pinsHtml}
         </div>
-        <div class="bb-labels mono muted">
-          <span>下軌 ${fmtUsd(lower, 2)}</span>
-          <span class="txt-sky">中軌 ${fmtUsd(mid, 2)}</span>
-          <span>上軌 ${fmtUsd(upper, 2)}</span>
-        </div>
+        <div class="bb-legend">${legendHtml}</div>
       </div>
 
       <div class="bb-kv-grid mono" style="margin-top:8px;">

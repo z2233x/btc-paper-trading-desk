@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T15:22:30.621390+00:00",
+ "generated_at_utc": "2026-12-24T15:37:09.366223+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49415.67,
+  "live_at_export": 49438.5,
   "last_closed_close": 49049.29,
   "snapshot_as_of_tpe": "2026-12-24T23:02:01+08:00"
  },
@@ -52,9 +52,9 @@
   "updated_at": "2026-12-24T23:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T15:22:01.750647+00:00",
-  "news_raw": 0.54,
-  "news_smoothed": 0.36,
+  "generated_at_utc": "2026-12-24T15:36:56.306417+00:00",
+  "news_raw": 1.59,
+  "news_smoothed": 0.51,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,33 +65,33 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 0.36,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": 0.51,
+    "action": "放寬移動停利（冷卻中，本次不重複調整）",
+    "direction": "loosen",
+    "pct": 1,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1041.03,
-    "hypothetical_trail_px": null,
+    "hypothetical_trail_px": 47997.85,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-24T12:51:57.879739+00:00",
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 0,
+    "suggested_pct": 1,
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -0.36,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": -0.51,
+    "action": "收緊移動停利",
+    "direction": "tighten",
+    "pct": 1,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1041.03,
     "hypothetical_trail_px": null,
@@ -110,30 +110,42 @@
     "state_updated_at": "2026-12-24T23:02:01+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.36,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": 0.51,
+    "action": "放寬移動停利（冷卻中，本次不重複調整）",
+    "direction": "loosen",
+    "pct": 1,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1041.03,
-    "hypothetical_trail_px": null,
+    "hypothetical_trail_px": 47997.85,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-24T12:51:57.879739+00:00",
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 0,
+    "suggested_pct": 1,
     "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin rallies 5.7% past $49,000 as Ether jumps 5.7% ahead of $10B Christmas options expiry",
+    "url": "https://tradereviewed.com/news/bitcoin-rallies-past-49000-ether-jumps-christmas-options-expiry",
+    "published_at": "2026-12-24T15:06:23Z",
+    "source": "tradereviewed.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Crypto News December 24, 2026: Bitcoin Back Above $47,000 as ETF Inflows Return Before Christmas",
@@ -172,6 +184,18 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin ETFs Lost $6.5 Billion in a Month. Who Buys in 2027?",
+    "url": "https://tradingview.com/news/newsbtc:e38725f17094b:0-bitcoin-etfs-lost-6-5-billion-in-a-month-who-buys-in-2027",
+    "published_at": "2026-12-24T14:29:45Z",
+    "source": "tradingview.com",
+    "direction_score": 8,
+    "authenticity": 55,
+    "composite": 4.4,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "JPMorgan Increases Bet on World's Largest Bitcoin Treasury Firm by 50%",
     "url": "https://u.today/jpmorgan-increases-bet-on-worlds-largest-bitcoin-treasury-firm-by-50",
     "published_at": "2026-12-24T14:28:09Z",
@@ -203,30 +227,6 @@
     "direction_score": 2,
     "authenticity": 45,
     "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin price nears $50,000 before $10B Christmas expiry",
-    "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry",
-    "published_at": "2026-12-24T13:58:42Z",
-    "source": "crypto.news",
-    "direction_score": 2,
-    "authenticity": 55,
-    "composite": 1.1,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Rises Above $48,000 in Thin Holiday Trading --- Update",
-    "url": "https://marketscreener.com/news/bitcoin-rises-above-48-000-in-thin-holiday-trading-update-ce7959dbd88ef021",
-    "published_at": "2026-12-24T13:35:19Z",
-    "source": "marketscreener.com",
-    "direction_score": 5,
-    "authenticity": 45,
-    "composite": 2.25,
     "hard_event": false,
     "hard_event_relevance": null
    },

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T14:07:21.469436+00:00",
+ "generated_at_utc": "2026-12-24T14:22:22.019223+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48483.02,
+  "live_at_export": 48451.16,
   "last_closed_close": 48579.28,
   "snapshot_as_of_tpe": "2026-12-24T22:02:07+08:00"
  },
@@ -52,9 +52,9 @@
   "updated_at": "2026-12-24T22:02:07+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T14:06:57.978130+00:00",
-  "news_raw": -0.94,
-  "news_smoothed": 2.61,
+  "generated_at_utc": "2026-12-24T14:21:59.730348+00:00",
+  "news_raw": -1.44,
+  "news_smoothed": 2.12,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,13 +65,13 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.61,
+    "favorable_score": 2.12,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 4,
+    "pct": 3,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 930.45,
-    "hypothetical_trail_px": 47611.61,
+    "hypothetical_trail_px": 47620.91,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -84,14 +84,14 @@
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 4,
+    "suggested_pct": 3,
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -2.61,
+    "favorable_score": -2.12,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 5,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 930.45,
     "hypothetical_trail_px": null,
@@ -110,13 +110,13 @@
     "state_updated_at": "2026-12-24T22:02:07+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.61,
+    "favorable_score": 2.12,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 4,
+    "pct": 3,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 930.45,
-    "hypothetical_trail_px": 47611.61,
+    "hypothetical_trail_px": 47620.91,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -129,11 +129,35 @@
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 4,
+    "suggested_pct": 3,
     "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin price nears $50,000 before $10B Christmas expiry",
+    "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry",
+    "published_at": "2026-12-24T13:58:42Z",
+    "source": "crypto.news",
+    "direction_score": 2,
+    "authenticity": 55,
+    "composite": 1.1,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Rises Above $48,000 in Thin Holiday Trading --- Update",
+    "url": "https://marketscreener.com/news/bitcoin-rises-above-48-000-in-thin-holiday-trading-update-ce7959dbd88ef021",
+    "published_at": "2026-12-24T13:35:19Z",
+    "source": "marketscreener.com",
+    "direction_score": 5,
+    "authenticity": 45,
+    "composite": 2.25,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bitcoin Leads Listed Five-Hour Token Inflows With $46.16 Million",
@@ -189,7 +213,7 @@
     "published_at": "2026-12-24T13:04:51Z",
     "source": "econotimes.com",
     "direction_score": 0,
-    "authenticity": 55,
+    "authenticity": 45,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
@@ -200,30 +224,6 @@
     "url": "https://econotimes.com/Bitcoin-Treasury-Snapshot-Shows-79-of-89-Companies-Below-Cost-1789541",
     "published_at": "2026-12-24T12:25:26Z",
     "source": "econotimes.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto Overnight: Bitcoin Climbs 2.4% to $48,300 as ETF Inflows Return Before a $9.3 Billion Options Expiry",
-    "url": "https://asymmetry.news/crypto-overnight-december-24-2026",
-    "published_at": "2026-12-24T12:21:00Z",
-    "source": "asymmetry.news",
-    "direction_score": 7,
-    "authenticity": 55,
-    "composite": 3.85,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Quantum Exposure Hits Record Low as 1.8M BTC Moves",
-    "url": "https://coincentral.com/bitcoin-quantum-exposure-hits-record-low-as-1-8m-btc-moves",
-    "published_at": "2026-12-24T12:15:51Z",
-    "source": "coincentral.com",
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
@@ -280,7 +280,7 @@
      "entry_px": 47114.1,
      "entry_bar_utc": "2026-12-24T02:00:00Z",
      "hard_stop": 46299.94,
-     "trail_px": 47647.64
+     "trail_px": 47651.27
     },
     "pending_entry": null,
     "pending_exit": null
@@ -300,7 +300,7 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "trail_px": 47647.64
+     "trail_px": 47651.27
     },
     "pending_entry": null,
     "pending_exit": null
@@ -334,7 +334,7 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "trail_px": 47647.64
+     "trail_px": 47651.27
     },
     "pending_entry": null,
     "pending_exit": null

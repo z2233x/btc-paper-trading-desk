@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T16:22:08.895096+00:00",
+ "generated_at_utc": "2026-12-24T16:37:15.667681+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49762.9,
+  "live_at_export": 49798.46,
   "last_closed_close": 49370.35,
   "snapshot_as_of_tpe": "2026-12-25T00:02:03+08:00"
  },
@@ -52,9 +52,9 @@
   "updated_at": "2026-12-25T00:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T16:21:55.258386+00:00",
-  "news_raw": 6.68,
-  "news_smoothed": 1.76,
+  "generated_at_utc": "2026-12-24T16:36:55.758871+00:00",
+  "news_raw": 4.89,
+  "news_smoothed": 2.13,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,7 +65,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.76,
+    "favorable_score": 2.13,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 3,
@@ -88,10 +88,10 @@
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -1.76,
+    "favorable_score": -2.13,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 4,
+    "pct": 5,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1126.23,
     "hypothetical_trail_px": null,
@@ -110,7 +110,7 @@
     "state_updated_at": "2026-12-25T00:02:03+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.76,
+    "favorable_score": 2.13,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 3,
@@ -134,6 +134,18 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Binance Moves 340,525 BTC to New Addresses: Do Users Need to Act?",
+    "url": "https://weex.com/learn/articles/binance-moves-340525-btc-to-new-addresses-do-users-need-to-act-c4inulonnkn82nupbfrkgddg",
+    "published_at": "2026-12-24T16:08:40Z",
+    "source": "weex.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bitcoin gained more than 7% — Binance",
@@ -166,7 +178,7 @@
     "source": "blockonomi.com",
     "direction_score": 5,
     "authenticity": 55,
-    "composite": 0.69,
+    "composite": 2.75,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -215,18 +227,6 @@
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto News December 24, 2026: Bitcoin Back Above $47,000 as ETF Inflows Return Before Christmas",
-    "url": "https://crypto-calculator-imran.blogspot.com/2026/12/crypto-news-december-24-2026-bitcoin.html",
-    "published_at": "2026-12-24T14:58:00Z",
-    "source": "crypto-calculator-imran.blogspot.com",
-    "direction_score": 7,
-    "authenticity": 55,
-    "composite": 3.85,
     "hard_event": false,
     "hard_event_relevance": null
    },

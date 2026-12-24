@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T20:52:08.650737+00:00",
+ "generated_at_utc": "2026-12-24T21:07:07.278843+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,54 +10,41 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48405.22,
-  "last_closed_close": 48363.15,
-  "snapshot_as_of_tpe": "2026-12-25T04:02:29+08:00"
+  "live_at_export": 48478.11,
+  "last_closed_close": 48593.35,
+  "snapshot_as_of_tpe": "2026-12-25T05:02:03+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
-  "equity_usdt": 10000.045545335941,
-  "equity_cost2_usdt": 9985.353225337083,
-  "peak_equity_usdt": 10007.86416287956,
+  "equity_usdt": 10071.04567733778,
+  "equity_cost2_usdt": 10047.669860310623,
+  "peak_equity_usdt": 10071.04567733778,
   "max_drawdown": -0.0007812473687062171,
   "halted": false,
-  "position": {
-   "dir": 1,
-   "entry_open_ms": 1798092000000,
-   "entry_px": 47743.94,
-   "hard_stop": 46965.96820732647,
-   "extreme_close": 49793.51,
-   "trail_px": 48637.68585386977,
-   "notional_frac": 0.6136975716809198,
-   "atr_signal": 388.9858963367672,
-   "signal_open_ms": 1798088400000
-  },
+  "position": null,
   "pending_entry": null,
-  "pending_exit": {
-   "reason": "atr_trail",
-   "signal_open_ms": 1798138800000
-  },
+  "pending_exit": null,
   "stats": {
-   "trades": 2,
-   "wins": 1,
-   "sum_net_ret": -0.0002491572650131532,
-   "sum_net_ret_cost2": -0.003049157265013153,
-   "cur_losing_streak": 1,
+   "trades": 3,
+   "wins": 2,
+   "sum_net_ret": 0.011320027934197488,
+   "sum_net_ret_cost2": 0.007120027934197489,
+   "cur_losing_streak": 0,
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 49828.24,
-   "mid": 48185.16,
-   "lower": 46542.09,
-   "atr14": 504.88,
+   "upper": 49825.32,
+   "mid": 48263.61,
+   "lower": 46701.9,
+   "atr14": 500.39,
    "position": "inside"
   },
-  "updated_at": "2026-12-25T04:02:29+08:00"
+  "updated_at": "2026-12-25T05:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T20:51:55.702132+00:00",
-  "news_raw": 5.79,
-  "news_smoothed": 5.07,
+  "generated_at_utc": "2026-12-24T21:06:54.735571+00:00",
+  "news_raw": 3.77,
+  "news_smoothed": 4.92,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -68,73 +55,35 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 5.07,
-    "action": "放寬移動停利（冷卻中，本次不重複調整）",
+    "favorable_score": 4.92,
+    "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 8,
-    "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48545.22,
-    "hypothetical_hard_stop_px": 46965.96820732647,
-    "hard_event": false,
-    "hard_event_adverse": false,
-    "hard_event_favorable": false,
-    "exit_evaluation": false,
-    "cooldown": {
-     "active": true,
-     "last_direction": "loosen",
-     "last_at_utc": "2026-12-24T17:07:01.167336+00:00",
-     "last_pct": 4,
-     "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
-    },
-    "suggested_pct": 8,
-    "effective_pct": 0
-   },
-   "if_short": {
-    "favorable_score": -5.07,
-    "action": "收緊移動停利",
-    "direction": "tighten",
-    "pct": 13,
-    "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1155.82,
+    "pct": 7,
+    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
+    "basis_distance": 1250.97,
     "hypothetical_trail_px": null,
-    "hypothetical_hard_stop_px": 46965.96820732647,
+    "hypothetical_hard_stop_px": null,
     "hard_event": false,
     "hard_event_adverse": false,
     "hard_event_favorable": false,
     "exit_evaluation": false
    },
-   "current_position": {
-    "dir": 1,
-    "entry_px": 47743.94,
-    "hard_stop": 46965.96820732647,
-    "trail_px": 48637.68585386977,
-    "extreme_close": 49793.51,
-    "state_updated_at": "2026-12-25T04:02:29+08:00"
-   },
-   "applies_to_current": {
-    "favorable_score": 5.07,
-    "action": "放寬移動停利（冷卻中，本次不重複調整）",
-    "direction": "loosen",
-    "pct": 8,
-    "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48545.22,
-    "hypothetical_hard_stop_px": 46965.96820732647,
+   "if_short": {
+    "favorable_score": -4.92,
+    "action": "收緊移動停利",
+    "direction": "tighten",
+    "pct": 12,
+    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
+    "basis_distance": 1250.97,
+    "hypothetical_trail_px": null,
+    "hypothetical_hard_stop_px": null,
     "hard_event": false,
     "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": false,
-    "cooldown": {
-     "active": true,
-     "last_direction": "loosen",
-     "last_at_utc": "2026-12-24T17:07:01.167336+00:00",
-     "last_pct": 4,
-     "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
-    },
-    "suggested_pct": 8,
-    "effective_pct": 0
-   }
+    "exit_evaluation": false
+   },
+   "current_position": null,
+   "applies_to_current": null
   },
   "news_items": [
    {
@@ -146,6 +95,54 @@
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin News: BTC Rallies 5% Despite $7.7 Billion in Annual ETF Outflows",
+    "url": "https://coinpaper.com/41235/bitcoin-news-btc-rallies-5-despite-7-7-billion-in-annual-etf-outflows",
+    "published_at": "2026-12-24T20:52:33Z",
+    "source": "coinpaper.com",
+    "direction_score": -3,
+    "authenticity": 55,
+    "composite": -0.41,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Did Bitcoin Surge Near USD 49,800 Before the Christmas Options Expiry?",
+    "url": "https://kalkine.com/news/general-news/did-bitcoin-surge-near-usd-49800-before-the-christmas-options-expiry",
+    "published_at": "2026-12-24T20:14:00Z",
+    "source": "kalkine.com",
+    "direction_score": -1,
+    "authenticity": 45,
+    "composite": -0.45,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Why Did a USD 10 Billion Bitcoin Options Expiry Draw Attention on Christmas Day?",
+    "url": "https://kalkine.com/news/general-news/why-did-a-usd-10-billion-bitcoin-options-expiry-draw-attention-on-christmas-day",
+    "published_at": "2026-12-24T20:14:00Z",
+    "source": "kalkine.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin ETF flows turn negative as tokenized stocks gain ground",
+    "url": "https://tradersunion.com/news/cryptocurrency-news/show/4859926-bitcoin-etf-flows-tokenized-stocks",
+    "published_at": "2026-12-24T20:10:42Z",
+    "source": "tradersunion.com",
+    "direction_score": 2,
+    "authenticity": 55,
+    "composite": 1.1,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -180,56 +177,8 @@
     "published_at": "2026-12-24T19:33:00Z",
     "source": "kalkine.com",
     "direction_score": 3,
-    "authenticity": 55,
-    "composite": 1.65,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Every $1,000 Bitcoin Move Now Shifts Strategy's Holdings by $855 Million",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/every-1-000-bitcoin-move-191731522.html",
-    "published_at": "2026-12-24T19:17:31Z",
-    "source": "finance.yahoo.com",
-    "direction_score": 2,
-    "authenticity": 55,
-    "composite": 1.1,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Strategy (NASDAQ: MSTR) Faces $1.26 Billion Annual Obligations As Schiff Pushes For Full Bitcoin Selloff",
-    "url": "https://foreignpolicyjournal.com/2026/12/24/strategy-nasdaq-mstr-faces-1-26-billion-annual-obligations-as-schiff-pushes-for-full-bitcoin-selloff",
-    "published_at": "2026-12-24T19:10:00Z",
-    "source": "foreignpolicyjournal.com",
-    "direction_score": -10,
-    "authenticity": 55,
-    "composite": -5.5,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Why are crypto prices rising today? Bitcoin (BTC USD) nears $50,000, XRP, Ethereum (ETH USD) and Zcash surges",
-    "url": "https://economictimes.indiatimes.com/world/business/why-are-crypto-prices-rising-today-bitcoin-btc-usd-nears-50000-xrp-ethereum-eth-usd-and-zcash-surges-amid-300-million-in-crypto-liquidations-ahead-of-christmas-10-billion-options-expiry/articleshow/137023320.cms",
-    "published_at": "2026-12-24T18:42:51Z",
-    "source": "economictimes.indiatimes.com",
-    "direction_score": 4,
-    "authenticity": 55,
-    "composite": 2.2,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Rises Above $49K as ETH Nears $1,600, Shorts Lose $100M",
-    "url": "https://blockonomi.com/bitcoin-rises-above-49k-as-eth-nears-1600-shorts-lose-100m",
-    "published_at": "2026-12-24T17:14:55Z",
-    "source": "blockonomi.com",
-    "direction_score": 8,
-    "authenticity": 55,
-    "composite": 4.4,
+    "authenticity": 45,
+    "composite": 1.35,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -240,8 +189,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 25,
-    "composite": 0.19,
+    "authenticity": 15,
+    "composite": 0.45,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -252,8 +201,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": -4,
-    "authenticity": 25,
-    "composite": -0.05,
+    "authenticity": 15,
+    "composite": -0.07,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -270,47 +219,31 @@
   "summaries": {
    "score_entry": {
     "mode": "score_entry",
-    "trades": 2,
-    "wins": 1,
-    "win_rate": 0.5,
-    "expectancy_net_ret": -0.002435,
-    "total_pnl_usdt": -27.76,
-    "equity": 9972.24,
+    "trades": 3,
+    "wins": 2,
+    "win_rate": 0.6667,
+    "expectancy_net_ret": 0.006747,
+    "total_pnl_usdt": 117.15,
+    "equity": 10117.15,
     "max_drawdown": -0.003199,
     "halted": false,
-    "open_position": {
-     "dir": 1,
-     "entry_px": 47114.1,
-     "entry_bar_utc": "2026-12-24T02:00:00Z",
-     "hard_stop": 46299.94,
-     "trail_px": 48642.09
-    },
+    "open_position": null,
     "pending_entry": null,
-    "pending_exit": {
-     "reason": "atr_trail"
-    }
+    "pending_exit": null
    },
    "breakout_filter": {
     "mode": "breakout_filter",
-    "trades": 0,
-    "wins": 0,
-    "win_rate": null,
-    "expectancy_net_ret": null,
-    "total_pnl_usdt": 0.0,
-    "equity": 10000.0,
+    "trades": 1,
+    "wins": 1,
+    "win_rate": 1.0,
+    "expectancy_net_ret": 0.01157,
+    "total_pnl_usdt": 71.04,
+    "equity": 10071.04,
     "max_drawdown": 0.0,
     "halted": false,
-    "open_position": {
-     "dir": 1,
-     "entry_px": 47743.9,
-     "entry_bar_utc": "2026-12-24T06:00:00Z",
-     "hard_stop": 46966.36,
-     "trail_px": 48642.09
-    },
+    "open_position": null,
     "pending_entry": null,
-    "pending_exit": {
-     "reason": "atr_trail"
-    }
+    "pending_exit": null
    },
    "breakout_skipped": {
     "mode": "breakout_skipped",
@@ -328,25 +261,17 @@
    },
    "breakout_baseline": {
     "mode": "breakout_baseline",
-    "trades": 1,
-    "wins": 0,
-    "win_rate": 0.0,
-    "expectancy_net_ret": -0.001674,
-    "total_pnl_usdt": -7.99,
-    "equity": 9992.01,
+    "trades": 2,
+    "wins": 1,
+    "win_rate": 0.5,
+    "expectancy_net_ret": 0.004948,
+    "total_pnl_usdt": 63.0,
+    "equity": 10063.0,
     "max_drawdown": -0.000799,
     "halted": false,
-    "open_position": {
-     "dir": 1,
-     "entry_px": 47743.9,
-     "entry_bar_utc": "2026-12-24T06:00:00Z",
-     "hard_stop": 46966.36,
-     "trail_px": 48642.09
-    },
+    "open_position": null,
     "pending_entry": null,
-    "pending_exit": {
-     "reason": "atr_trail"
-    }
+    "pending_exit": null
    }
   }
  },
@@ -363,34 +288,19 @@
   "summaries": {
    "baseline": {
     "mode": "baseline",
-    "trades": 1,
-    "wins": 0,
-    "win_rate": 0.0,
-    "expectancy_net_ret": -0.001674,
-    "total_pnl_usdt": -7.99,
-    "equity": 9992.01,
+    "trades": 2,
+    "wins": 1,
+    "win_rate": 0.5,
+    "expectancy_net_ret": 0.004948,
+    "total_pnl_usdt": 63.0,
+    "equity": 10063.0,
     "max_drawdown": -0.000799,
-    "avg_capture_rate": -0.0076,
-    "capture_samples": 1,
+    "avg_capture_rate": 0.1468,
+    "capture_samples": 2,
     "halted": false,
-    "open_position": {
-     "dir": 1,
-     "entry_px": 47743.9,
-     "entry_bar_utc": "2026-12-24T06:00:00Z",
-     "hard_stop": 46966.36,
-     "base_trail_px": 48642.09,
-     "lock_floor": null,
-     "tighten_floor": null,
-     "effective_trail": 48642.09,
-     "peak_profit_px": 2055.7,
-     "tighten_count": 0,
-     "capture_if_exit_at_trail": 0.4369,
-     "capture_if_exit_at_last_close": 0.3021
-    },
+    "open_position": null,
     "pending_entry": null,
-    "pending_exit": {
-     "reason": "atr_trail"
-    }
+    "pending_exit": null
    },
    "lock_only": {
     "mode": "lock_only",
@@ -426,34 +336,19 @@
    },
    "tighten_only": {
     "mode": "tighten_only",
-    "trades": 1,
-    "wins": 0,
-    "win_rate": 0.0,
-    "expectancy_net_ret": -0.001674,
-    "total_pnl_usdt": -7.99,
-    "equity": 9992.01,
+    "trades": 2,
+    "wins": 1,
+    "win_rate": 0.5,
+    "expectancy_net_ret": 0.004948,
+    "total_pnl_usdt": 63.0,
+    "equity": 10063.0,
     "max_drawdown": -0.000799,
-    "avg_capture_rate": -0.0076,
-    "capture_samples": 1,
+    "avg_capture_rate": 0.1468,
+    "capture_samples": 2,
     "halted": false,
-    "open_position": {
-     "dir": 1,
-     "entry_px": 47743.9,
-     "entry_bar_utc": "2026-12-24T06:00:00Z",
-     "hard_stop": 46966.36,
-     "base_trail_px": 48642.09,
-     "lock_floor": null,
-     "tighten_floor": null,
-     "effective_trail": 48642.09,
-     "peak_profit_px": 2055.7,
-     "tighten_count": 0,
-     "capture_if_exit_at_trail": 0.4369,
-     "capture_if_exit_at_last_close": 0.3021
-    },
+    "open_position": null,
     "pending_entry": null,
-    "pending_exit": {
-     "reason": "atr_trail"
-    }
+    "pending_exit": null
    },
    "combo": {
     "mode": "combo",
@@ -474,18 +369,6 @@
   }
  },
  "recent_events": [
-  {
-   "ts": "2026-12-24T17:02:02+08:00",
-   "event": "trail_update",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": "2026-12-24T08:00:00+00:00",
-   "dir": 1,
-   "close": 48089.55,
-   "extreme_close": 48089.55,
-   "trail_px": 47112.48,
-   "hard_stop": 46965.97
-  },
   {
    "ts": "2026-12-24T18:02:03+08:00",
    "event": "trail_update",
@@ -645,6 +528,27 @@
    "trail_px": 48637.69,
    "extreme_close": 49793.51,
    "planned_exit": "next_open"
+  },
+  {
+   "ts": "2026-12-25T05:02:03+08:00",
+   "event": "exit_fill",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-24T20:00:00+00:00",
+   "dir": 1,
+   "reason": "atr_trail",
+   "entry_px": 47743.94,
+   "exit_px": 48363.14,
+   "entry_bar_utc": "2026-12-24T06:00:00+00:00",
+   "gross_ret": 0.012969,
+   "net_ret": 0.011569,
+   "net_ret_cost2": 0.010169,
+   "notional_frac": 0.613698,
+   "pnl_usdt": 71.0,
+   "pnl_usdt_cost2": 62.32,
+   "equity_after": 10071.05,
+   "equity_cost2_after": 10047.67,
+   "drawdown": 0.0
   }
  ],
  "field_notes": {

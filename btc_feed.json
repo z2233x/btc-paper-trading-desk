@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T13:07:10.939589+00:00",
+ "generated_at_utc": "2026-12-24T13:22:11.430390+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": null,
+  "live_at_export": 48557.0,
   "last_closed_close": 48505.62,
   "snapshot_as_of_tpe": "2026-12-24T21:02:15+08:00"
  },
@@ -52,45 +52,26 @@
   "updated_at": "2026-12-24T21:02:15+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T13:06:54.474752+00:00",
-  "news_raw": 7.89,
-  "news_smoothed": 3.87,
-  "leading_raw": 0.26,
-  "leading_smoothed": -0.03,
-  "composite": 1.92,
-  "agreement": false,
-  "leading_detail": {
-   "source": "OKX public API (BTC-USDT-SWAP / BTC contracts) + Binance vision spot klines",
-   "funding_rate": 7.01196438082e-05,
-   "oi": 33949.500200000206,
-   "oi_usd": 1650417607.77279,
-   "oi_change_1h": 0.01212,
-   "oi_change_4h": 0.02591,
-   "price_change_1h": 0.00281,
-   "price_change_4h": 0.00816,
-   "long_short_ratio": 1.94,
-   "taker_ratio": 0.9148,
-   "components": {
-    "funding": 0.22,
-    "oi_price": 1.73,
-    "long_short": -1.26,
-    "taker": -0.43
-   },
-   "missing": [],
-   "errors": {},
-   "leading_score": 0.26
-  },
+  "generated_at_utc": "2026-12-24T13:21:58.624170+00:00",
+  "news_raw": 1.1,
+  "news_smoothed": 3.54,
+  "leading_raw": null,
+  "leading_smoothed": null,
+  "composite": null,
+  "agreement": null,
+  "leading_detail": null,
+  "leading_composite_discontinued": "2026-12-24",
   "hard_events": [],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 3.87,
+    "favorable_score": 3.54,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 6,
+    "pct": 5,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 943.71,
-    "hypothetical_trail_px": 47505.28,
+    "hypothetical_trail_px": 47514.72,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -103,14 +84,14 @@
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 6,
+    "suggested_pct": 5,
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -3.87,
+    "favorable_score": -3.54,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 10,
+    "pct": 9,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 943.71,
     "hypothetical_trail_px": null,
@@ -129,13 +110,13 @@
     "state_updated_at": "2026-12-24T21:02:15+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 3.87,
+    "favorable_score": 3.54,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 6,
+    "pct": 5,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 943.71,
-    "hypothetical_trail_px": 47505.28,
+    "hypothetical_trail_px": 47514.72,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -148,11 +129,23 @@
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 6,
+    "suggested_pct": 5,
     "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "'Spy Sheikh' Dumps 49% Trump Crypto Stake as Democrats Close in on Explosive Congressional Probes",
+    "url": "https://ibtimes.co.uk/uae-royal-trump-crypto-stake-congressional-scrutiny-1840787",
+    "published_at": "2026-12-24T13:06:46Z",
+    "source": "ibtimes.co.uk",
+    "direction_score": 0,
+    "authenticity": 40,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bitcoin Treasury Snapshot Shows 79 of 89 Companies Below Cost",
@@ -191,6 +184,30 @@
    },
    {
     "type": "news",
+    "title": "Strategy (MSTR) Says Bitcoin Quantum Protections Should Stay Voluntary As Holdings Grow",
+    "url": "https://finance.yahoo.com/news/strategy-mstr-says-bitcoin-quantum-121029503.html",
+    "published_at": "2026-12-24T12:10:29Z",
+    "source": "finance.yahoo.com",
+    "direction_score": 8,
+    "authenticity": 55,
+    "composite": 1.1,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "bitcoin ETFs draw $19.8M; ether loses $13.7M",
+    "url": "https://cryptowatchdesk.com/news/etf-desk-dec-23-bitcoin-etfs-19-8-million-inflow-ibit-ether-13-7-million-outflow",
+    "published_at": "2026-12-24T12:08:00Z",
+    "source": "cryptowatchdesk.com",
+    "direction_score": -2,
+    "authenticity": 55,
+    "composite": -1.1,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Current price of Bitcoin for December 24, 2026",
     "url": "https://fortune.com/article/price-of-bitcoin-12-24-2026",
     "published_at": "2026-12-24T12:00:00Z",
@@ -214,50 +231,14 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Bitcoin is Back Above US$47,000: Is the Crypto Market Finally Recovering?",
-    "url": "https://analyticsinsight.net/cryptocurrency-analytics-insight/bitcoin-is-back-above-us47000-is-the-crypto-market-finally-recovering",
-    "published_at": "2026-12-24T11:45:00Z",
-    "source": "analyticsinsight.net",
-    "direction_score": 10,
-    "authenticity": 55,
-    "composite": 5.5,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Strategy purchases 1,500 Bitcoin for $68 million, raising its treasury to 855,000 BTC. - Charming Daily",
-    "url": "https://charming-bag.online/2026/12/24/strategy-purchases-1500-bitcoin-for-68-million-raising-its-treasury-to-855000-btc",
-    "published_at": "2026-12-24T11:17:07Z",
-    "source": "charming-bag.online",
-    "direction_score": 3,
-    "authenticity": 45,
-    "composite": 1.35,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Ether Open Interest Rises 7.48% in Five-Market Futures Snapshot",
-    "url": "https://econotimes.com/Ether-Open-Interest-Rises-7-48-in-Five-Market-Futures-Snapshot-1789527",
-    "published_at": "2026-12-24T11:14:48Z",
-    "source": "econotimes.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 15,
-    "composite": 0.11,
+    "authenticity": 25,
+    "composite": 0.19,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -268,8 +249,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": -4,
-    "authenticity": 15,
-    "composite": -0.03,
+    "authenticity": 25,
+    "composite": -0.05,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -605,7 +586,8 @@
  ],
  "field_notes": {
   "engine.position.dir": "1=做多 -1=做空 null=空手",
-  "scores.*_smoothed": "EMA 平滑分，-10~+10，正偏多負偏空",
+  "scores.news_smoothed": "新聞 EMA 平滑分，-10~+10，正偏多負偏空",
+  "scores.leading_raw/leading_smoothed/composite/agreement/leading_detail": "領先指標與合成分數已於 2026-12-24 停止測試，固定 null（schema 相容保留）",
   "scores.hypothetical_adjustment": "影子假設調整，未套用",
   "exit_shadow.summaries.*.avg_capture_rate": "出場獲利/峰值獲利"
  }

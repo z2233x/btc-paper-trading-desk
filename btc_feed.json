@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T23:43:10.659465+00:00",
+ "generated_at_utc": "2026-12-24T23:52:08.468143+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49328.82,
+  "live_at_export": 49310.28,
   "last_closed_close": 49055.1,
   "snapshot_as_of_tpe": "2026-12-25T07:02:03+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T07:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T23:43:00.152668+00:00",
-  "news_raw": -0.58,
-  "news_smoothed": 1.75,
-  "news_raw_auth_sq": -0.94,
-  "news_smoothed_auth_sq": 1.43,
+  "generated_at_utc": "2026-12-24T23:51:55.365957+00:00",
+  "news_raw": 0.77,
+  "news_smoothed": 1.68,
+  "news_raw_auth_sq": 0.28,
+  "news_smoothed_auth_sq": 1.34,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.75,
+    "favorable_score": 1.68,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
@@ -76,7 +76,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.75,
+    "favorable_score": -1.68,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 4,
@@ -131,6 +131,18 @@
    },
    {
     "type": "news",
+    "title": "Analyst spots bullish Bitcoin signal after 2 months",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/analyst-spots-bullish-bitcoin-signal-230000565.html",
+    "published_at": "2026-12-24T23:00:00Z",
+    "source": "finance.yahoo.com",
+    "direction_score": 3,
+    "authenticity": 45,
+    "composite": 1.35,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "量子破譯疑慮降溫 比特幣週四強彈近6%逼近5萬美元",
     "url": "https://n.yam.com/Article/20261225784576",
     "published_at": "2026-12-24T22:36:27Z",
@@ -173,18 +185,6 @@
     "source": "news.bacoor.io",
     "direction_score": 0,
     "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "ราคาบิทคอยน์วันนี้ 25 ธ.ค. 2569 เฉียด 5 หมื่นดอลลาร์ก่อนย่อ จับตาออปชัน 9 พันล้านดอลลาร์ หมดอายุบ่าย 3",
-    "url": "https://th.investing.com/news/cryptocurrency-news/article-864482",
-    "published_at": "2026-12-24T21:59:05Z",
-    "source": "th.investing.com",
-    "direction_score": 0,
-    "authenticity": 55,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null

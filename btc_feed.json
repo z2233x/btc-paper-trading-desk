@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T21:07:07.278843+00:00",
+ "generated_at_utc": "2026-12-24T21:22:14.301431+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48478.11,
+  "live_at_export": 48446.71,
   "last_closed_close": 48593.35,
   "snapshot_as_of_tpe": "2026-12-25T05:02:03+08:00"
  },
@@ -42,9 +42,9 @@
   "updated_at": "2026-12-25T05:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T21:06:54.735571+00:00",
-  "news_raw": 3.77,
-  "news_smoothed": 4.92,
+  "generated_at_utc": "2026-12-24T21:21:57.113208+00:00",
+  "news_raw": 2.42,
+  "news_smoothed": 4.62,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -55,7 +55,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.92,
+    "favorable_score": 4.62,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 7,
@@ -69,7 +69,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -4.92,
+    "favorable_score": -4.62,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 12,
@@ -136,6 +136,18 @@
    },
    {
     "type": "news",
+    "title": "What Is the USD 60,000 Strike in the Christmas Bitcoin Options Expiry?",
+    "url": "https://kalkine.com/news/general-news/what-is-the-usd-60000-strike-in-the-christmas-bitcoin-options-expiry",
+    "published_at": "2026-12-24T20:14:00Z",
+    "source": "kalkine.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin ETF flows turn negative as tokenized stocks gain ground",
     "url": "https://tradersunion.com/news/cryptocurrency-news/show/4859926-bitcoin-etf-flows-tokenized-stocks",
     "published_at": "2026-12-24T20:10:42Z",
@@ -167,18 +179,6 @@
     "direction_score": 4,
     "authenticity": 45,
     "composite": 1.8,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Strategy (NASDAQ:MSTR) Stock Jumps 7% as Bitcoin Holdings Reach 855,000 Coins After Latest Purchase",
-    "url": "https://kalkine.com/news/financial/strategy-nasdaqmstr-stock-jumps-7-as-bitcoin-holdings-reach-855000-coins-after-latest-purchase",
-    "published_at": "2026-12-24T19:33:00Z",
-    "source": "kalkine.com",
-    "direction_score": 3,
-    "authenticity": 45,
-    "composite": 1.35,
     "hard_event": false,
     "hard_event_relevance": null
    },

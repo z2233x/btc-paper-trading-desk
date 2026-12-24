@@ -1,0 +1,7 @@
+node_modules/
+.env*
+logs/
+.firebaserc
+firebase-applet-config.json
+firebase-blueprint.json
+firestore.rules

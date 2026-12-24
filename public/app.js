@@ -1,0 +1,882 @@
+/**
+ * BTC Paper Trading & Shadow Validation Trading Desk
+ * - Real-time price via direct browser Binance WebSocket:
+ *   wss://data-stream.binance.vision/ws/btcusdt@aggTrade
+ * - Real feed data from /api/btc-feed (backend CORS proxy to muse.ai btc_feed.json),
+ *   polled every 60 seconds (upstream updates every 15 minutes).
+ * - Zero fabricated numbers; all values come strictly from btc_feed.json & Binance WS.
+ */
+
+const BINANCE_WS_PRIMARY = "wss://data-stream.binance.vision/ws/btcusdt@aggTrade";
+const BINANCE_WS_FALLBACK = "wss://stream.binance.com:9443/ws/btcusdt@aggTrade";
+const POLL_SECONDS = 60;
+
+const state = {
+  feed: null,
+  fetchedAtMs: null,
+  stale: false,
+  feedError: null,
+  livePrice: null,
+  prevPrice: null,
+  lastQty: null,
+  lastTradeBuyerMaker: null,
+  lastTradeMs: null,
+  wsStatus: "connecting",
+  wsAttempt: 0,
+  ws: null,
+  countdown: POLL_SECONDS,
+  // Track distinct score_update timestamps observed across polls so terminal shows live score updates
+  scoreHistory: [],
+};
+
+function esc(v) {
+  return String(v ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
+function fmtUsd(v, digits = 2) {
+  const n = Number(v);
+  if (!Number.isFinite(n)) return "—";
+  return (
+    "$" +
+    n.toLocaleString("en-US", {
+      minimumFractionDigits: digits,
+      maximumFractionDigits: digits,
+    })
+  );
+}
+
+function fmtSignedUsd(v, digits = 2) {
+  const n = Number(v);
+  if (!Number.isFinite(n)) return "—";
+  const sign = n > 0 ? "+" : n < 0 ? "-" : "";
+  return `${sign}${fmtUsd(Math.abs(n), digits)}`;
+}
+
+function fmtSignedNum(v, digits = 2) {
+  const n = Number(v);
+  if (!Number.isFinite(n)) return "—";
+  return `${n > 0 ? "+" : ""}${n.toFixed(digits)}`;
+}
+
+function fmtPct(v, digits = 2, scale100 = false) {
+  const n = Number(v);
+  if (!Number.isFinite(n)) return "—";
+  const val = scale100 ? n * 100 : n;
+  return `${val > 0 ? "+" : ""}${val.toFixed(digits)}%`;
+}
+
+function fmtTpe(isoOrMs) {
+  if (isoOrMs == null || isoOrMs === "") return "—";
+  const d = typeof isoOrMs === "number" ? new Date(isoOrMs) : new Date(isoOrMs);
+  if (Number.isNaN(d.getTime())) return String(isoOrMs);
+  return d.toLocaleString("zh-TW", {
+    timeZone: "Asia/Taipei",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: false,
+  });
+}
+
+function fmtTpeShort(isoOrMs) {
+  if (isoOrMs == null || isoOrMs === "") return "—";
+  const d = typeof isoOrMs === "number" ? new Date(isoOrMs) : new Date(isoOrMs);
+  if (Number.isNaN(d.getTime())) return String(isoOrMs);
+  return d.toLocaleString("zh-TW", {
+    timeZone: "Asia/Taipei",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: false,
+  });
+}
+
+function scoreTone(score) {
+  const n = Number(score);
+  if (!Number.isFinite(n)) return "muted";
+  if (n >= 0.5) return "txt-green";
+  if (n <= -0.5) return "txt-red";
+  return "txt-amber";
+}
+
+function scoreBarHtml(score) {
+  const n = Number(score);
+  const clamped = Number.isFinite(n) ? Math.max(-10, Math.min(10, n)) : 0;
+  const pct = ((clamped + 10) / 20) * 100;
+  const left = clamped >= 0 ? 50 : pct;
+  const width = Math.max(1.5, Math.abs(pct - 50));
+  const color = clamped >= 0.5 ? "#10b981" : clamped <= -0.5 ? "#f43f5e" : "#f59e0b";
+  return `
+    <div class="score-track">
+      <div class="score-mid"></div>
+      <div class="score-fill" style="left:${left.toFixed(1)}%;width:${width.toFixed(1)}%;background:${color};"></div>
+    </div>
+    <div class="flex justify-between muted mono" style="font-size:10px;margin-top:3px;">
+      <span>-10</span><span>0</span><span>+10</span>
+    </div>
+  `;
+}
+
+function updateTaipeiClock() {
+  const el = document.getElementById("tpeClock");
+  if (el) el.textContent = fmtTpe(Date.now()) + " TPE";
+}
+
+// =========================================================================
+// Binance WebSocket (Direct Browser Connection: btcusdt@aggTrade)
+// =========================================================================
+let reconnectTimer = null;
+
+function connectBinanceWs() {
+  if (state.ws) {
+    try {
+      state.ws.close();
+    } catch {
+      // ignore
+    }
+  }
+  const url = state.wsAttempt % 2 === 0 ? BINANCE_WS_PRIMARY : BINANCE_WS_FALLBACK;
+  state.wsStatus = "connecting";
+  renderTopStatus();
+
+  let ws;
+  try {
+    ws = new WebSocket(url);
+  } catch {
+    scheduleWsReconnect();
+    return;
+  }
+  state.ws = ws;
+
+  ws.onopen = () => {
+    state.wsStatus = "connected";
+    state.wsAttempt = 0;
+    renderTopStatus();
+  };
+
+  ws.onmessage = (ev) => {
+    try {
+      const msg = JSON.parse(ev.data);
+      // aggTrade fields: p (price), q (qty), T (trade time ms), m (is buyer maker)
+      const px = Number(msg.p);
+      if (Number.isFinite(px) && px > 0) {
+        state.prevPrice = state.livePrice;
+        state.livePrice = px;
+        state.lastQty = Number(msg.q);
+        state.lastTradeBuyerMaker = Boolean(msg.m);
+        state.lastTradeMs = Number(msg.T || Date.now());
+        renderLivePrice();
+        if (state.feed) {
+          renderPositionPanel();
+          renderBollingerBar();
+        }
+      }
+    } catch {
+      // ignore malformed message
+    }
+  };
+
+  ws.onerror = () => {
+    state.wsStatus = "error";
+    renderTopStatus();
+  };
+
+  ws.onclose = () => {
+    state.wsStatus = "reconnecting";
+    renderTopStatus();
+    scheduleWsReconnect();
+  };
+}
+
+function scheduleWsReconnect() {
+  if (reconnectTimer) return;
+  const delay = Math.min(12_000, 2000 + state.wsAttempt * 1500);
+  state.wsAttempt++;
+  reconnectTimer = setTimeout(() => {
+    reconnectTimer = null;
+    connectBinanceWs();
+  }, delay);
+}
+
+// =========================================================================
+// Renderers (All 7 Required Sections)
+// =========================================================================
+function renderLivePrice() {
+  const pxEl = document.getElementById("btcLivePrice");
+  const metaEl = document.getElementById("btcLastTradeMeta");
+  if (!pxEl) return;
+
+  const px = state.livePrice ?? state.feed?.price?.live_at_export ?? null;
+  pxEl.textContent = px !== null ? fmtUsd(px, 2) : "—";
+
+  pxEl.classList.remove("txt-green", "txt-red");
+  if (state.livePrice !== null && state.prevPrice !== null) {
+    if (state.livePrice > state.prevPrice) pxEl.classList.add("txt-green");
+    else if (state.livePrice < state.prevPrice) pxEl.classList.add("txt-red");
+  } else if (state.lastTradeBuyerMaker !== null) {
+    pxEl.classList.add(state.lastTradeBuyerMaker ? "txt-red" : "txt-green");
+  }
+
+  if (metaEl) {
+    if (state.livePrice !== null && state.lastQty !== null) {
+      const sideTxt = state.lastTradeBuyerMaker ? "賣方主動" : "買方主動";
+      const sideCls = state.lastTradeBuyerMaker ? "txt-red" : "txt-green";
+      metaEl.innerHTML = `<span class="${sideCls}">${sideTxt}</span> · ${state.lastQty.toFixed(4)} BTC · ${fmtTpeShort(state.lastTradeMs)}`;
+    } else if (state.feed?.price?.last_closed_close) {
+      metaEl.textContent = `匯出時價格 ${fmtUsd(state.feed.price.live_at_export, 2)} · 前收 ${fmtUsd(state.feed.price.last_closed_close, 2)}`;
+    }
+  }
+}
+
+function renderTopStatus() {
+  const ledWs = document.getElementById("ledWs");
+  const ledWsText = document.getElementById("ledWsText");
+  if (ledWs && ledWsText) {
+    if (state.wsStatus === "connected") {
+      ledWs.className = "led led-green";
+      ledWsText.textContent = "Binance WS 即時串流";
+    } else if (state.wsStatus === "connecting") {
+      ledWs.className = "led led-amber";
+      ledWsText.textContent = "Binance WS 連線中";
+    } else {
+      ledWs.className = "led led-red";
+      ledWsText.textContent = "Binance WS 重連中";
+    }
+  }
+
+  const ledEngine = document.getElementById("ledEngine");
+  const ledEngineText = document.getElementById("ledEngineText");
+  if (ledEngine && ledEngineText && state.feed?.engine) {
+    const halted = Boolean(state.feed.engine.halted);
+    const pos = state.feed.engine.position;
+    const posTxt = pos?.dir === 1 ? "持多" : pos?.dir === -1 ? "持空" : "空手";
+    ledEngine.className = halted ? "led led-red" : "led led-green";
+    ledEngineText.textContent = halted ? "引擎已熔斷" : `紙上引擎運行中（${posTxt}）`;
+  }
+
+  const ledFeed = document.getElementById("ledFeed");
+  const ledFeedText = document.getElementById("ledFeedText");
+  if (ledFeed && ledFeedText) {
+    if (state.feedError && !state.feed) {
+      ledFeed.className = "led led-red";
+      ledFeedText.textContent = `接口異常：${state.feedError}`;
+    } else if (state.stale) {
+      ledFeed.className = "led led-amber";
+      ledFeedText.textContent = "接口暫用快取";
+    } else if (state.feed) {
+      ledFeed.className = "led led-green";
+      ledFeedText.textContent = "btc_feed 已同步";
+    } else {
+      ledFeed.className = "led led-amber";
+      ledFeedText.textContent = "接口載入中";
+    }
+  }
+
+  const cdEl = document.getElementById("countdownText");
+  if (cdEl) cdEl.textContent = `${state.countdown}s`;
+
+  const discEl = document.getElementById("disclaimerText");
+  if (discEl && state.feed?.disclaimer) {
+    discEl.textContent = state.feed.disclaimer;
+  }
+
+  const updEl = document.getElementById("feedUpdatedAt");
+  if (updEl && state.feed?.generated_at_utc) {
+    updEl.textContent = `匯出時間 ${fmtTpeShort(state.feed.generated_at_utc)} TPE`;
+  }
+
+  const cadEl = document.getElementById("feedCadenceText");
+  if (cadEl && state.feed?.cadence) {
+    cadEl.textContent = `訊號 ${state.feed.cadence.signal} · 接口 ${state.feed.cadence.scores} 更新 · 前端每 60s 重抓`;
+  }
+}
+
+function renderAgentCards() {
+  const grid = document.getElementById("agentCardsGrid");
+  const tsEl = document.getElementById("scoresTimestamp");
+  if (!grid || !state.feed) return;
+
+  const eng = state.feed.engine || {};
+  const sc = state.feed.scores || {};
+  const pos = eng.position;
+  const bb = eng.bollinger || {};
+  const ld = sc.leading_detail || {};
+  const comp = ld.components || {};
+  const appCur = sc.hypothetical_adjustment?.applies_to_current;
+
+  if (tsEl) {
+    tsEl.textContent = `分數產出 ${fmtTpeShort(sc.generated_at_utc)} TPE`;
+  }
+
+  // Direction alignment check between Strategy Engine position and Composite score
+  const dir = pos?.dir ?? null;
+  const compVal = Number(sc.composite ?? 0);
+  let stratAlignPill = `<span class="pill pill-muted">空手待確認</span>`;
+  if (dir === 1) {
+    stratAlignPill =
+      compVal >= 0.5
+        ? `<span class="pill pill-green">與合成同向偏多</span>`
+        : compVal <= -0.5
+        ? `<span class="pill pill-red">與合成反向警示</span>`
+        : `<span class="pill pill-amber">合成中性</span>`;
+  } else if (dir === -1) {
+    stratAlignPill =
+      compVal <= -0.5
+        ? `<span class="pill pill-green">與合成同向偏空</span>`
+        : compVal >= 0.5
+        ? `<span class="pill pill-red">與合成反向警示</span>`
+        : `<span class="pill pill-amber">合成中性</span>`;
+  }
+
+  const dirTitle = dir === 1 ? "做多 LONG (+1)" : dir === -1 ? "做空 SHORT (-1)" : "空手 FLAT (0)";
+  const dirClass = dir === 1 ? "txt-green" : dir === -1 ? "txt-red" : "muted";
+  const agreePill = sc.agreement
+    ? `<span class="pill pill-green">同向確認：一致</span>`
+    : `<span class="pill pill-red">同向確認：分歧</span>`;
+
+  const hardEventsTxt =
+    Array.isArray(sc.hard_events) && sc.hard_events.length
+      ? sc.hard_events.map((e) => esc(e.title || e)).join("、")
+      : "無硬事件";
+
+  const newsAlignTxt =
+    sc.news_smoothed > 0 && sc.leading_smoothed > 0
+      ? "與領先同向偏多"
+      : sc.news_smoothed < 0 && sc.leading_smoothed < 0
+      ? "與領先同向偏空"
+      : "與領先方向分歧";
+
+  grid.innerHTML = `
+    <!-- Card 1: 策略引擎 -->
+    <div class="subcard flex-col gap-2">
+      <div class="flex items-center justify-between gap-2">
+        <span class="font-bold">策略引擎</span>
+        <span class="pill pill-sky">BB20,2</span>
+      </div>
+      <div class="mono font-bold ${dirClass}" style="font-size:22px;">${dirTitle}</div>
+      <div>${stratAlignPill}</div>
+      <div class="text-xs muted mono break-any" style="line-height:1.55;">
+        布林位置：<strong style="color:#f8fafc;">${esc(bb.position || "—")}</strong><br/>
+        掛單：進 ${esc(eng.pending_entry ?? "無")} ／ 出 ${esc(eng.pending_exit ?? "無")}<br/>
+        快照：${fmtTpeShort(eng.updated_at)}
+      </div>
+    </div>
+
+    <!-- Card 2: 新聞評分 -->
+    <div class="subcard flex-col gap-2">
+      <div class="flex items-center justify-between gap-2">
+        <span class="font-bold">新聞評分</span>
+        <span class="pill ${sc.agreement ? "pill-green" : "pill-amber"}">${esc(newsAlignTxt)}</span>
+      </div>
+      <div class="flex items-baseline justify-between gap-2 mono">
+        <span class="font-bold ${scoreTone(sc.news_smoothed)}" style="font-size:26px;">${fmtSignedNum(sc.news_smoothed, 2)}</span>
+        <span class="text-xs muted">Raw ${fmtSignedNum(sc.news_raw, 2)}</span>
+      </div>
+      <div>${scoreBarHtml(sc.news_smoothed)}</div>
+      <div class="text-xs muted break-any">
+        硬事件：<strong style="color:#f8fafc;">${hardEventsTxt}</strong> · 共 ${Array.isArray(sc.news_items) ? sc.news_items.length : 0} 則
+      </div>
+    </div>
+
+    <!-- Card 3: 領先指標 -->
+    <div class="subcard flex-col gap-2">
+      <div class="flex items-center justify-between gap-2">
+        <span class="font-bold">領先指標</span>
+        <span class="pill ${sc.agreement ? "pill-green" : "pill-purple"}">${sc.agreement ? "同向確認" : "獨立訊號"}</span>
+      </div>
+      <div class="flex items-baseline justify-between gap-2 mono">
+        <span class="font-bold ${scoreTone(sc.leading_smoothed)}" style="font-size:26px;">${fmtSignedNum(sc.leading_smoothed, 2)}</span>
+        <span class="text-xs muted">Raw ${fmtSignedNum(sc.leading_raw, 2)}</span>
+      </div>
+      <div>${scoreBarHtml(sc.leading_smoothed)}</div>
+      <div class="comp-grid mono text-xs">
+        <div>費率 <strong class="${scoreTone(comp.funding)}">${fmtSignedNum(comp.funding, 2)}</strong></div>
+        <div>OI量價 <strong class="${scoreTone(comp.oi_price)}">${fmtSignedNum(comp.oi_price, 2)}</strong></div>
+        <div>多空比 <strong class="${scoreTone(comp.long_short)}">${fmtSignedNum(comp.long_short, 2)}</strong></div>
+        <div>Taker <strong class="${scoreTone(comp.taker)}">${fmtSignedNum(comp.taker, 2)}</strong></div>
+      </div>
+      <div class="text-xs muted mono break-any">
+        OI ${ld.oi_usd != null ? "$" + (ld.oi_usd / 1e9).toFixed(2) + "B" : "—"} · L/S ${ld.long_short_ratio ?? "—"} · Taker ${ld.taker_ratio ?? "—"}
+      </div>
+    </div>
+
+    <!-- Card 4: 合成決策 -->
+    <div class="subcard flex-col gap-2">
+      <div class="flex items-center justify-between gap-2">
+        <span class="font-bold">合成決策</span>
+        ${agreePill}
+      </div>
+      <div class="flex items-baseline justify-between gap-2 mono">
+        <span class="font-bold ${scoreTone(sc.composite)}" style="font-size:26px;">${fmtSignedNum(sc.composite, 2)}</span>
+        <span class="text-xs muted">EMA 合成</span>
+      </div>
+      <div>${scoreBarHtml(sc.composite)}</div>
+      <div class="text-xs muted break-any" style="line-height:1.5;">
+        影子建議：<strong style="color:#fcd34d;">${esc(appCur?.action || "無持倉動作")}</strong><br/>
+        建議 ${appCur?.suggested_pct ?? appCur?.pct ?? 0}% ／ 實際套用 <strong>${appCur?.effective_pct ?? 0}%</strong>（未套用）
+      </div>
+    </div>
+  `;
+}
+
+function renderPositionPanel() {
+  const box = document.getElementById("positionPanel");
+  const stratEl = document.getElementById("strategyLabel");
+  if (!box || !state.feed?.engine) return;
+
+  const eng = state.feed.engine;
+  const pos = eng.position;
+  const st = eng.stats || {};
+  const livePx = state.livePrice ?? state.feed.price?.live_at_export ?? state.feed.price?.last_closed_close;
+
+  if (stratEl) stratEl.textContent = eng.strategy || "—";
+
+  const hasPos = Boolean(pos && pos.dir);
+  const isLong = pos?.dir === 1;
+  const notionalUsdt = hasPos ? (pos.notional_frac || 0) * (eng.equity_usdt || 0) : 0;
+  const unrealRet = hasPos && livePx && pos.entry_px ? ((livePx - pos.entry_px) / pos.entry_px) * pos.dir : null;
+  const unrealUsdt = unrealRet !== null ? notionalUsdt * unrealRet : null;
+
+  const hardDist = hasPos && livePx ? ((pos.hard_stop - livePx) / livePx) * 100 : null;
+  const trailDist = hasPos && livePx ? ((pos.trail_px - livePx) / livePx) * 100 : null;
+  const winRateTxt = st.trades > 0 ? `${((st.wins / st.trades) * 100).toFixed(1)}%` : "—";
+
+  box.innerHTML = `
+    <div class="flex flex-wrap items-center justify-between gap-2 subcard">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="pill ${hasPos ? (isLong ? "pill-green" : "pill-red") : "pill-muted"}">
+          ${hasPos ? (isLong ? "目前持倉：做多 LONG" : "目前持倉：做空 SHORT") : "目前持倉：空手 FLAT"}
+        </span>
+        ${hasPos ? `<span class="text-xs mono muted">名目倉位 ${(pos.notional_frac * 100).toFixed(1)}%（約 ${fmtUsd(notionalUsdt, 0)}）· 進場 ATR ${fmtUsd(pos.atr_signal, 2)}</span>` : `<span class="text-xs muted">等待下一個 1h 布林突破訊號</span>`}
+      </div>
+      <div class="mono font-bold ${unrealUsdt === null ? "muted" : unrealUsdt >= 0 ? "txt-green" : "txt-red"}" style="font-size:16px;">
+        未實現損益：${unrealUsdt !== null ? `${fmtSignedUsd(unrealUsdt, 2)} (${fmtPct(unrealRet, 2, true)})` : "—"}
+      </div>
+    </div>
+
+    <div class="pos-stats-grid mono">
+      <div class="kv-box">
+        <div class="kv-label">進場價 Entry</div>
+        <div class="kv-val">${hasPos ? fmtUsd(pos.entry_px, 2) : "—"}</div>
+        <div class="text-xs muted">${hasPos ? `極值收盤 ${fmtUsd(pos.extreme_close, 2)}` : "空手"}</div>
+      </div>
+
+      <div class="kv-box">
+        <div class="kv-label">硬停損 Hard Stop</div>
+        <div class="kv-val txt-red">${hasPos ? fmtUsd(pos.hard_stop, 2) : "—"}</div>
+        <div class="text-xs muted">${hardDist !== null ? `距現價 ${fmtPct(hardDist, 2)}` : "2xATR 保護"}</div>
+      </div>
+
+      <div class="kv-box">
+        <div class="kv-label">移動停利 Trail Stop</div>
+        <div class="kv-val txt-amber">${hasPos ? fmtUsd(pos.trail_px, 2) : "—"}</div>
+        <div class="text-xs muted">${trailDist !== null ? `距現價 ${fmtPct(trailDist, 2)}` : "2.5xATR 追蹤"}</div>
+      </div>
+
+      <div class="kv-box">
+        <div class="kv-label">未實現損益 (即時)</div>
+        <div class="kv-val ${unrealUsdt === null ? "muted" : unrealUsdt >= 0 ? "txt-green" : "txt-red"}">
+          ${unrealUsdt !== null ? fmtSignedUsd(unrealUsdt, 2) : "—"}
+        </div>
+        <div class="text-xs muted">${unrealRet !== null ? fmtPct(unrealRet, 2, true) : "無持倉"}</div>
+      </div>
+
+      <div class="kv-box">
+        <div class="kv-label">紙上權益 Equity</div>
+        <div class="kv-val txt-sky">${fmtUsd(eng.equity_usdt, 2)}</div>
+        <div class="text-xs muted">峰值 ${fmtUsd(eng.peak_equity_usdt, 2)}</div>
+      </div>
+
+      <div class="kv-box">
+        <div class="kv-label">2x 成本壓力權益</div>
+        <div class="kv-val">${fmtUsd(eng.equity_cost2_usdt, 2)}</div>
+        <div class="text-xs muted">最大回撤 <span class="${eng.max_drawdown < 0 ? "txt-red" : "txt-green"}">${fmtPct(eng.max_drawdown, 3, true)}</span></div>
+      </div>
+
+      <div class="kv-box">
+        <div class="kv-label">完成交易數 ／ 勝率</div>
+        <div class="kv-val">${st.trades ?? 0} 筆 · <span class="txt-green">${winRateTxt}</span></div>
+        <div class="text-xs muted">勝 ${st.wins ?? 0} ／ 負 ${(st.trades ?? 0) - (st.wins ?? 0)}</div>
+      </div>
+
+      <div class="kv-box">
+        <div class="kv-label">累計淨報酬 ／ 連虧</div>
+        <div class="kv-val ${(st.sum_net_ret ?? 0) >= 0 ? "txt-green" : "txt-red"}">${fmtPct(st.sum_net_ret, 3, true)}</div>
+        <div class="text-xs muted">連虧 ${st.cur_losing_streak ?? 0}（最長 ${st.longest_losing_streak ?? 0}）</div>
+      </div>
+    </div>
+  `;
+}
+
+function renderBollingerBar() {
+  const box = document.getElementById("bollingerPanel");
+  const badge = document.getElementById("bbPositionBadge");
+  if (!box || !state.feed?.engine?.bollinger) return;
+
+  const bb = state.feed.engine.bollinger;
+  const pos = state.feed.engine.position;
+  const livePx = state.livePrice ?? state.feed.price?.live_at_export ?? state.feed.price?.last_closed_close;
+  const lower = Number(bb.lower);
+  const mid = Number(bb.mid);
+  const upper = Number(bb.upper);
+  const width = Math.max(1e-6, upper - lower);
+
+  // %B: 0% = lower band, 50% = mid band, 100% = upper band
+  const pctB = livePx != null ? ((livePx - lower) / width) * 100 : 50;
+  // Map band to [12%..88%] of visual track so breakouts outside bands remain clearly visible
+  const mapX = (px) => {
+    const raw = 12 + ((px - lower) / width) * 76;
+    return Math.max(2, Math.min(98, raw));
+  };
+
+  if (badge) {
+    const posText = bb.position || "—";
+    const liveRelation =
+      livePx > upper ? "突破上軌上方" : livePx < lower ? "跌破下軌下方" : `通道內 (%B ${pctB.toFixed(1)}%)`;
+    badge.textContent = `${posText} · ${liveRelation}`;
+    badge.className =
+      "pill " + (livePx > upper ? "pill-green" : livePx < lower ? "pill-red" : "pill-sky");
+  }
+
+  let subPins = "";
+  if (pos?.dir) {
+    if (Number.isFinite(pos.hard_stop)) {
+      subPins += `<div class="bb-subpin" style="left:${mapX(pos.hard_stop)}%;background:#f43f5e;" title="硬停損 ${fmtUsd(pos.hard_stop, 2)}"></div>`;
+    }
+    if (Number.isFinite(pos.trail_px)) {
+      subPins += `<div class="bb-subpin" style="left:${mapX(pos.trail_px)}%;background:#f59e0b;" title="移動停利 ${fmtUsd(pos.trail_px, 2)}"></div>`;
+    }
+    if (Number.isFinite(pos.entry_px)) {
+      subPins += `<div class="bb-subpin" style="left:${mapX(pos.entry_px)}%;background:#38bdf8;" title="進場價 ${fmtUsd(pos.entry_px, 2)}"></div>`;
+    }
+  }
+
+  box.innerHTML = `
+    <div class="subcard">
+      <div class="bb-bar-wrap">
+        <div class="bb-track">
+          <div class="bb-tick" style="left:12%;" title="下軌 Lower"></div>
+          <div class="bb-tick bb-tick-mid" style="left:50%;" title="中軌 Mid"></div>
+          <div class="bb-tick" style="left:88%;" title="上軌 Upper"></div>
+          ${subPins}
+          ${livePx != null ? `<div class="bb-marker" style="left:${mapX(livePx)}%;" title="現價 ${fmtUsd(livePx, 2)}"></div>` : ""}
+        </div>
+        <div class="bb-labels mono muted">
+          <span>下軌 ${fmtUsd(lower, 2)}</span>
+          <span class="txt-sky">中軌 ${fmtUsd(mid, 2)}</span>
+          <span>上軌 ${fmtUsd(upper, 2)}</span>
+        </div>
+      </div>
+
+      <div class="bb-kv-grid mono" style="margin-top:8px;">
+        <div class="kv-box">
+          <div class="kv-label">現價 (Binance WS)</div>
+          <div class="kv-val" style="font-size:15px;">${fmtUsd(livePx, 2)}</div>
+        </div>
+        <div class="kv-box">
+          <div class="kv-label">通道位置 %B</div>
+          <div class="kv-val ${pctB > 100 ? "txt-green" : pctB < 0 ? "txt-red" : "txt-sky"}" style="font-size:15px;">${pctB.toFixed(1)}%</div>
+        </div>
+        <div class="kv-box">
+          <div class="kv-label">通道寬度 (上-下)</div>
+          <div class="kv-val" style="font-size:15px;">${fmtUsd(width, 2)}</div>
+        </div>
+        <div class="kv-box">
+          <div class="kv-label">ATR14 波動</div>
+          <div class="kv-val txt-amber" style="font-size:15px;">${fmtUsd(bb.atr14, 2)}</div>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderNewsList() {
+  const box = document.getElementById("newsList");
+  const countEl = document.getElementById("newsCountBadge");
+  if (!box || !state.feed) return;
+
+  const items = (state.feed.scores?.news_items || []).slice(0, 10);
+  if (countEl) countEl.textContent = `最新 ${items.length} 則`;
+
+  if (!items.length) {
+    box.innerHTML = `<div class="muted text-xs">接口暫無新聞項目。</div>`;
+    return;
+  }
+
+  box.innerHTML = items
+    .map((n, idx) => {
+      const dir = Number(n.direction_score);
+      const dirPill =
+        dir > 0 ? "pill-green" : dir < 0 ? "pill-red" : "pill-muted";
+      const hardTag = n.hard_event ? `<span class="pill pill-red">硬事件</span>` : "";
+      return `
+        <article class="news-card">
+          <div class="flex items-start justify-between gap-2">
+            <a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" class="news-title">
+              <span class="mono muted">${String(idx + 1).padStart(2, "0")}.</span> ${esc(n.title)}
+            </a>
+            <span class="pill ${dirPill} mono shrink-0">方向 ${dir > 0 ? "+" : ""}${dir}</span>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs muted mono" style="margin-top:6px;">
+            <span class="break-any">${esc(n.source || "unknown")} · ${fmtTpeShort(n.published_at)} ${hardTag}</span>
+            <span>可信度 ${n.authenticity ?? "—"} · 綜合 ${fmtSignedNum(n.composite, 2)}</span>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+}
+
+function recordScoreSnapshot(feed) {
+  const sc = feed?.scores;
+  if (!sc?.generated_at_utc) return;
+  const exists = state.scoreHistory.some((x) => x.ts === sc.generated_at_utc);
+  if (!exists) {
+    state.scoreHistory.push({
+      ts: sc.generated_at_utc,
+      event: "score_update",
+      news_smoothed: sc.news_smoothed,
+      leading_smoothed: sc.leading_smoothed,
+      composite: sc.composite,
+      agreement: sc.agreement,
+      action: sc.hypothetical_adjustment?.applies_to_current?.action || null,
+    });
+    if (state.scoreHistory.length > 20) state.scoreHistory.shift();
+  }
+}
+
+function renderEventTerminal() {
+  const box = document.getElementById("eventTerminal");
+  const countEl = document.getElementById("eventCountBadge");
+  if (!box || !state.feed) return;
+
+  const engineEvents = (state.feed.recent_events || []).map((ev) => ({
+    ...ev,
+    _sortMs: Date.parse(ev.ts) || 0,
+  }));
+  const scoreEvents = state.scoreHistory.map((ev) => ({
+    ...ev,
+    _sortMs: Date.parse(ev.ts) || 0,
+  }));
+
+  const combined = [...engineEvents, ...scoreEvents].sort((a, b) => b._sortMs - a._sortMs);
+  if (countEl) countEl.textContent = `$ tail -f btc_engine.log (${combined.length})`;
+
+  if (!combined.length) {
+    box.innerHTML = `<div class="muted text-xs">暫無引擎或分數事件。</div>`;
+    return;
+  }
+
+  box.innerHTML = combined
+    .map((ev) => {
+      const name = ev.event || "event";
+      let pillCls = "pill-muted";
+      if (name === "entry_fill") pillCls = "pill-green";
+      else if (name === "entry_signal") pillCls = "pill-sky";
+      else if (name === "score_update") pillCls = "pill-purple";
+      else if (name.includes("exit") || name.includes("stop")) pillCls = "pill-red";
+      else if (name === "trail_update") pillCls = "pill-amber";
+
+      const parts = [];
+      if (name === "score_update") {
+        parts.push(`新聞 ${fmtSignedNum(ev.news_smoothed, 2)}`);
+        parts.push(`領先 ${fmtSignedNum(ev.leading_smoothed, 2)}`);
+        parts.push(`合成 ${fmtSignedNum(ev.composite, 2)}`);
+        parts.push(ev.agreement ? "同向一致" : "方向分歧");
+        if (ev.action) parts.push(`影子:${ev.action}`);
+      } else {
+        if (ev.dir != null) parts.push(ev.dir === 1 ? "LONG" : "SHORT");
+        if (ev.fill_px != null) parts.push(`成交 ${fmtUsd(ev.fill_px, 2)}`);
+        if (ev.signal_close != null) parts.push(`訊號價 ${fmtUsd(ev.signal_close, 2)}`);
+        if (ev.close != null) parts.push(`收盤 ${fmtUsd(ev.close, 2)}`);
+        if (ev.extreme_close != null) parts.push(`極值 ${fmtUsd(ev.extreme_close, 2)}`);
+        if (ev.trail_px != null) parts.push(`移停 ${fmtUsd(ev.trail_px, 2)}`);
+        if (ev.hard_stop != null) parts.push(`硬損 ${fmtUsd(ev.hard_stop, 2)}`);
+        if (ev.notional_usdt != null) parts.push(`倉位 ${fmtUsd(ev.notional_usdt, 0)}`);
+        if (ev.atr14 != null) parts.push(`ATR ${fmtUsd(ev.atr14, 2)}`);
+      }
+
+      return `
+        <div class="term-line">
+          <div class="flex flex-wrap items-center gap-1-5">
+            <span class="muted">${fmtTpeShort(ev.ts)}</span>
+            <span class="pill ${pillCls}">${esc(name)}</span>
+            ${ev.tf ? `<span class="muted">${esc(ev.tf)}</span>` : ""}
+          </div>
+          <div class="break-any" style="margin-top:4px;color:#cbd5e1;">${esc(parts.join(" · "))}</div>
+        </div>
+      `;
+    })
+    .join("");
+}
+
+function renderShadowPanel() {
+  const box = document.getElementById("shadowPanel");
+  if (!box || !state.feed) return;
+
+  const entryShadow = state.feed.entry_shadow || {};
+  const exitShadow = state.feed.exit_shadow || {};
+  const hyp = state.feed.scores?.hypothetical_adjustment;
+  const appCur = hyp?.applies_to_current;
+
+  const entrySummaries = Object.values(entryShadow.summaries || {});
+  const exitSummaries = Object.values(exitShadow.summaries || {});
+
+  const entryCards = entrySummaries
+    .map((m) => {
+      const wr = m.win_rate != null ? `${(m.win_rate * 100).toFixed(0)}%` : "—";
+      const pnlCls = (m.total_pnl_usdt || 0) >= 0 ? "txt-green" : "txt-red";
+      const openTxt = m.open_position
+        ? `影子持倉 ${m.open_position.dir === 1 ? "LONG" : "SHORT"} @ ${fmtUsd(m.open_position.entry_px, 2)} · 移停 ${fmtUsd(m.open_position.trail_px, 2)}`
+        : "影子空手";
+      return `
+        <div class="shadow-card">
+          <div class="flex items-center justify-between gap-2">
+            <span class="mono font-bold txt-sky">${esc(m.mode)}</span>
+            <span class="mono font-bold ${pnlCls}">假設損益 ${fmtSignedUsd(m.total_pnl_usdt, 2)}</span>
+          </div>
+          <div class="flex flex-wrap justify-between gap-2 text-xs mono muted">
+            <span>權益 <strong style="color:#f8fafc;">${fmtUsd(m.equity, 2)}</strong></span>
+            <span>交易 ${m.trades ?? 0} 筆 · 勝率 ${wr}</span>
+            <span>回撤 ${fmtPct(m.max_drawdown, 3, true)}</span>
+          </div>
+          <div class="text-xs muted mono break-any">${openTxt}</div>
+        </div>
+      `;
+    })
+    .join("");
+
+  const exitCards = exitSummaries
+    .map((m) => {
+      const wr = m.win_rate != null ? `${(m.win_rate * 100).toFixed(0)}%` : "—";
+      const pnlCls = (m.total_pnl_usdt || 0) >= 0 ? "txt-green" : "txt-red";
+      const capVal = m.avg_capture_rate != null ? `${(m.avg_capture_rate * 100).toFixed(1)}%` : "—";
+      const capCls =
+        m.avg_capture_rate != null && m.avg_capture_rate > 0
+          ? "txt-green"
+          : m.avg_capture_rate != null && m.avg_capture_rate < 0
+          ? "txt-red"
+          : "muted";
+      const op = m.open_position;
+      const opTxt = op
+        ? `有效移停 ${fmtUsd(op.effective_trail, 2)} · 峰值浮盈 ${fmtUsd(op.peak_profit_px, 2)} · 收緊次數 ${op.tighten_count ?? 0}`
+        : "影子空手";
+      return `
+        <div class="shadow-card">
+          <div class="flex items-center justify-between gap-2">
+            <span class="mono font-bold txt-purple">${esc(m.mode)}</span>
+            <span class="mono font-bold ${pnlCls}">假設損益 ${fmtSignedUsd(m.total_pnl_usdt, 2)}</span>
+          </div>
+          <div class="flex flex-wrap justify-between gap-2 text-xs mono">
+            <span class="muted">捕捉率 <strong class="${capCls}">${capVal}</strong> (${m.capture_samples ?? 0} 樣本)</span>
+            <span class="muted">權益 <strong style="color:#f8fafc;">${fmtUsd(m.equity, 2)}</strong></span>
+            <span class="muted">${m.trades ?? 0} 筆 · 勝率 ${wr}</span>
+          </div>
+          <div class="text-xs muted mono break-any">${opTxt}</div>
+        </div>
+      `;
+    })
+    .join("");
+
+  const hypBanner = appCur
+    ? `
+      <div class="subcard" style="border-color:rgba(245,158,11,0.4);background:rgba(245,158,11,0.06);">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs font-bold txt-amber">現行持倉假設停利調整（未套用）</span>
+          <span class="pill pill-amber">${esc(appCur.direction || "—")} · 建議 ${appCur.suggested_pct ?? appCur.pct ?? 0}% ／ 實際 ${appCur.effective_pct ?? 0}%</span>
+        </div>
+        <div class="text-xs break-any" style="margin-top:6px;color:#f8fafc;">
+          動作：<strong>${esc(appCur.action || "—")}</strong>
+          ${appCur.cooldown?.active ? ` · 冷卻至 ${fmtTpeShort(appCur.cooldown.next_allowed_at_utc)} TPE` : ""}
+        </div>
+        <div class="text-xs muted mono break-any" style="margin-top:4px;">
+          假設移停 ${fmtUsd(appCur.hypothetical_trail_px, 2)} · 假設硬停損（永不放寬）${fmtUsd(appCur.hypothetical_hard_stop_px, 2)} · 基準距離 ${fmtUsd(appCur.basis_distance, 2)}
+        </div>
+      </div>
+    `
+    : "";
+
+  box.innerHTML = `
+    ${hypBanner}
+
+    <div class="flex-col gap-2">
+      <div class="flex flex-wrap items-center justify-between gap-1">
+        <span class="font-bold text-xs txt-sky">A. 進場過濾影子測試（Entry Shadow）</span>
+        <span class="text-xs muted break-any">${esc(entryShadow.design?.breakout_filter || "")}</span>
+      </div>
+      <div class="shadow-cards-grid">${entryCards || '<div class="muted text-xs">暫無資料</div>'}</div>
+    </div>
+
+    <div class="flex-col gap-2">
+      <div class="flex flex-wrap items-center justify-between gap-1">
+        <span class="font-bold text-xs txt-purple">B. 出場鎖定影子測試（Exit Shadow · 含捕捉率）</span>
+        <span class="text-xs muted break-any">${esc(exitShadow.design?.peak_lock || "")}</span>
+      </div>
+      <div class="shadow-cards-grid">${exitCards || '<div class="muted text-xs">暫無資料</div>'}</div>
+    </div>
+  `;
+}
+
+function renderAll() {
+  renderTopStatus();
+  renderLivePrice();
+  renderAgentCards();
+  renderPositionPanel();
+  renderBollingerBar();
+  renderNewsList();
+  renderEventTerminal();
+  renderShadowPanel();
+}
+
+// =========================================================================
+// Feed Polling (Every 60s via /api/btc-feed backend proxy)
+// =========================================================================
+async function fetchFeed(force = false) {
+  try {
+    const resp = await fetch(`/api/btc-feed${force ? "?force=1" : ""}`, { cache: "no-store" });
+    const data = await resp.json();
+    if (data?.ok && data.feed) {
+      state.feed = data.feed;
+      state.fetchedAtMs = data.fetchedAtMs;
+      state.stale = Boolean(data.stale);
+      state.feedError = data.error || null;
+      state.countdown = POLL_SECONDS;
+      recordScoreSnapshot(data.feed);
+      renderAll();
+    } else {
+      state.feedError = data?.error || `HTTP ${resp.status}`;
+      renderTopStatus();
+    }
+  } catch (err) {
+    state.feedError = err?.message || String(err);
+    renderTopStatus();
+  }
+}
+
+document.getElementById("refreshBtn")?.addEventListener("click", () => fetchFeed(true));
+
+updateTaipeiClock();
+connectBinanceWs();
+fetchFeed(false);
+
+// 1s tick for Taipei clock + 60s auto-refresh countdown
+setInterval(() => {
+  updateTaipeiClock();
+  state.countdown--;
+  if (state.countdown <= 0) {
+    state.countdown = POLL_SECONDS;
+    fetchFeed(false);
+  } else {
+    const cdEl = document.getElementById("countdownText");
+    if (cdEl) cdEl.textContent = `${state.countdown}s`;
+  }
+}, 1000);

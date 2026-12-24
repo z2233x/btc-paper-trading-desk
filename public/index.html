@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BTC 紙上交易台 · 影子驗證</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      background: #070b14;
+      color: #e2e8f0;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    body { padding: 10px; }
+    @media (min-width: 768px) { body { padding: 18px; } }
+
+    .wrap {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .panel {
+      background: #0d1322;
+      border: 1px solid #1e293b;
+      border-radius: 14px;
+      padding: 13px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .subcard {
+      background: #080e1b;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      padding: 11px;
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .muted { color: #94a3b8; }
+    .txt-green { color: #34d399; }
+    .txt-red { color: #fb7185; }
+    .txt-amber { color: #fbbf24; }
+    .txt-sky { color: #38bdf8; }
+    .txt-purple { color: #c084fc; }
+    .text-xs { font-size: 12px; }
+    .font-bold { font-weight: 700; }
+    .font-semibold { font-weight: 600; }
+    .min-w-0 { min-width: 0; }
+    .shrink-0 { flex-shrink: 0; }
+    .break-any { overflow-wrap: anywhere; word-break: break-word; }
+
+    .flex { display: flex; }
+    .flex-col { display: flex; flex-direction: column; }
+    .flex-wrap { flex-wrap: wrap; }
+    .items-center { align-items: center; }
+    .items-start { align-items: flex-start; }
+    .items-baseline { align-items: baseline; }
+    .justify-between { justify-content: space-between; }
+    .gap-1 { gap: 4px; }
+    .gap-1-5 { gap: 6px; }
+    .gap-2 { gap: 8px; }
+    .gap-3 { gap: 12px; }
+
+    /* Section Header */
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .sec-title {
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    @media (min-width: 900px) {
+      .topbar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+    .brand-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 15px;
+      color: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 0 20px rgba(245, 158, 11, 0.22);
+    }
+    .live-price-val {
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      transition: color 0.15s ease;
+    }
+    @media (min-width: 640px) {
+      .live-price-val { font-size: 30px; }
+    }
+
+    /* Status LEDs */
+    .led-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .led-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #080e1b;
+      border: 1px solid #1e293b;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 12px;
+      color: #cbd5e1;
+      max-width: 100%;
+    }
+    .led {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+    .led-green { background: #10b981; box-shadow: 0 0 8px #10b981; }
+    .led-amber { background: #f59e0b; box-shadow: 0 0 8px #f59e0b; }
+    .led-red { background: #f43f5e; box-shadow: 0 0 8px #f43f5e; }
+    .led-gray { background: #64748b; }
+
+    /* Pills & Buttons */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid;
+      white-space: nowrap;
+    }
+    .pill-green { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; border-color: rgba(16, 185, 129, 0.45); }
+    .pill-red { background: rgba(244, 63, 94, 0.16); color: #fda4af; border-color: rgba(244, 63, 94, 0.45); }
+    .pill-amber { background: rgba(245, 158, 11, 0.16); color: #fcd34d; border-color: rgba(245, 158, 11, 0.48); }
+    .pill-sky { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border-color: rgba(56, 189, 248, 0.45); }
+    .pill-purple { background: rgba(168, 85, 247, 0.16); color: #d8b4fe; border-color: rgba(168, 85, 247, 0.45); }
+    .pill-muted { background: #1e293b; color: #cbd5e1; border-color: #334155; }
+
+    .btn {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:hover { background: #334155; }
+
+    /* Disclaimer Strip */
+    .disclaimer-strip {
+      background: rgba(245, 158, 11, 0.10);
+      border: 1px solid rgba(245, 158, 11, 0.38);
+      border-radius: 10px;
+      padding: 8px 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: #fde68a;
+    }
+
+    /* Responsive Grids */
+    .agents-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 640px) {
+      .agents-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1060px) {
+      .agents-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
+    .pos-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    @media (min-width: 768px) {
+      .pos-stats-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
+    .bb-kv-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    @media (min-width: 640px) {
+      .bb-kv-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
+    .two-col-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 1024px) {
+      .two-col-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); }
+    }
+
+    .shadow-cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    @media (min-width: 640px) {
+      .shadow-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    .comp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      background: #060a12;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      padding: 7px 9px;
+    }
+
+    /* Score Gauge (-10..+10) */
+    .score-track {
+      position: relative;
+      height: 8px;
+      border-radius: 999px;
+      background: #1e293b;
+      overflow: hidden;
+    }
+    .score-mid {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: #64748b;
+      z-index: 2;
+    }
+    .score-fill {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      border-radius: 999px;
+    }
+
+    /* Bollinger Band Position Bar */
+    .bb-bar-wrap {
+      padding: 16px 6px 8px;
+      position: relative;
+    }
+    .bb-track {
+      position: relative;
+      height: 12px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(244, 63, 94, 0.28) 0%, rgba(56, 189, 248, 0.22) 50%, rgba(16, 185, 129, 0.30) 100%);
+      border: 1px solid #334155;
+    }
+    .bb-tick {
+      position: absolute;
+      top: -4px;
+      width: 2px;
+      height: 20px;
+      background: #64748b;
+      transform: translateX(-50%);
+    }
+    .bb-tick-mid { background: #38bdf8; }
+    .bb-marker {
+      position: absolute;
+      top: -6px;
+      width: 14px;
+      height: 24px;
+      border-radius: 4px;
+      background: #ffffff;
+      border: 2px solid #0ea5e9;
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.85);
+      transform: translateX(-50%);
+      z-index: 3;
+    }
+    .bb-subpin {
+      position: absolute;
+      top: -2px;
+      width: 3px;
+      height: 16px;
+      border-radius: 2px;
+      transform: translateX(-50%);
+      z-index: 2;
+    }
+    .bb-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      margin-top: 8px;
+      gap: 4px;
+    }
+
+    /* News List & Terminal */
+    .scroll-box {
+      max-height: 410px;
+      overflow-y: auto;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .news-card {
+      background: #080e1b;
+      border: 1px solid #1e293b;
+      border-radius: 9px;
+      padding: 10px;
+      min-width: 0;
+    }
+    .news-title {
+      color: #f1f5f9;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13px;
+      line-height: 1.4;
+      display: block;
+      overflow-wrap: anywhere;
+    }
+    .news-title:hover { color: #38bdf8; text-decoration: underline; }
+
+    .terminal-box {
+      background: #050810;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      padding: 10px;
+      max-height: 410px;
+      overflow-y: auto;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .term-line {
+      padding-bottom: 8px;
+      border-bottom: 1px solid #0f172a;
+      font-size: 12px;
+      min-width: 0;
+    }
+    .term-line:last-child { border-bottom: none; padding-bottom: 0; }
+
+    .kv-box {
+      background: #060a12;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+      padding: 8px 10px;
+      min-width: 0;
+    }
+    .kv-label { font-size: 12px; color: #94a3b8; }
+    .kv-val { font-size: 16px; font-weight: 800; margin-top: 2px; }
+
+    .shadow-card {
+      background: #080e1b;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- 1. 頂欄：BTC 紙上交易、即時價格、台北時間、狀態燈 -->
+    <header class="panel" style="display:flex;flex-direction:column;gap:10px;">
+      <div class="topbar">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="brand-icon mono">BTC</div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2">
+              <h1 style="margin:0;font-size:18px;font-weight:800;color:#f8fafc;">BTC 紙上交易</h1>
+              <span class="pill pill-amber">紙上交易 · 影子驗證未套用</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 text-xs muted mono" style="margin-top:4px;">
+              <span>台北時間 <strong id="tpeClock" style="color:#e2e8f0;">—</strong></span>
+              <span>·</span>
+              <span id="feedCadenceText">接口 15m 更新 · 前端每 60s 重抓</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="min-w-0">
+            <div class="text-xs muted">BTCUSDT 即時成交價（Binance aggTrade）</div>
+            <div class="flex items-baseline gap-2 flex-wrap">
+              <span id="btcLivePrice" class="live-price-val mono">—</span>
+              <span id="btcLastTradeMeta" class="text-xs muted mono">等待串流...</span>
+            </div>
+          </div>
+          <button id="refreshBtn" class="btn shrink-0">立即重抓</button>
+        </div>
+      </div>
+
+      <!-- Status LEDs -->
+      <div class="led-row">
+        <span class="led-chip mono">
+          <span id="ledWs" class="led led-amber"></span>
+          <span id="ledWsText">Binance WS 連線中</span>
+        </span>
+        <span class="led-chip mono">
+          <span id="ledEngine" class="led led-gray"></span>
+          <span id="ledEngineText">引擎狀態載入中</span>
+        </span>
+        <span class="led-chip mono">
+          <span id="ledFeed" class="led led-amber"></span>
+          <span id="ledFeedText">接口同步中</span>
+        </span>
+        <span class="led-chip mono">
+          <span class="muted">下次抓取</span>
+          <strong id="countdownText" style="color:#f8fafc;">60s</strong>
+        </span>
+      </div>
+
+      <!-- Disclaimer -->
+      <div class="disclaimer-strip">
+        <span id="disclaimerText" class="break-any">紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。</span>
+        <span id="feedUpdatedAt" class="mono shrink-0" style="color:#fcd34d;">資料時間：—</span>
+      </div>
+    </header>
+
+    <!-- 2. 四張 Agent 卡：策略引擎、新聞評分、領先指標、合成決策 -->
+    <section class="panel">
+      <div class="sec-head">
+        <div class="sec-title">四張 Agent 決策卡</div>
+        <span id="scoresTimestamp" class="text-xs muted mono">分數更新：—</span>
+      </div>
+      <div id="agentCardsGrid" class="agents-grid"></div>
+    </section>
+
+    <!-- 3. 持倉面板：進場價、硬停損、移動停利、未實現損益、權益、完成交易數與勝率 -->
+    <section class="panel">
+      <div class="sec-head">
+        <div class="sec-title">持倉與紙上權益面板</div>
+        <span id="strategyLabel" class="text-xs muted mono break-any">—</span>
+      </div>
+      <div id="positionPanel" class="flex-col gap-2"></div>
+    </section>
+
+    <!-- 4. 布林通道位置條：上軌/中軌/下軌與現價位置 -->
+    <section class="panel">
+      <div class="sec-head">
+        <div class="sec-title">布林通道位置條（BB20,2）</div>
+        <span id="bbPositionBadge" class="pill pill-muted">—</span>
+      </div>
+      <div id="bollingerPanel"></div>
+    </section>
+
+    <!-- 5 & 6. 最新 10 則新聞列表 + 事件日誌終端機 -->
+    <section class="two-col-grid">
+      <div class="panel">
+        <div class="sec-head">
+          <div class="sec-title">最新 10 則新聞</div>
+          <span id="newsCountBadge" class="text-xs muted mono">0 則</span>
+        </div>
+        <div id="newsList" class="scroll-box"></div>
+      </div>
+
+      <div class="panel">
+        <div class="sec-head">
+          <div class="sec-title">事件日誌終端機</div>
+          <span id="eventCountBadge" class="text-xs muted mono">$ tail -f btc_engine.log</span>
+        </div>
+        <div id="eventTerminal" class="terminal-box mono"></div>
+      </div>
+    </section>
+
+    <!-- 7. 影子測試面板：進場過濾與出場鎖定的捕捉率、假設損益 -->
+    <section class="panel">
+      <div class="sec-head">
+        <div class="sec-title">
+          <span>影子測試面板</span>
+          <span class="pill pill-amber">影子驗證未套用</span>
+        </div>
+        <span class="text-xs muted">所有影子模式僅作對照驗證，不影響紙上引擎實時停損停利</span>
+      </div>
+      <div id="shadowPanel" class="flex-col gap-3"></div>
+    </section>
+  </div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T12:37:21.950949+00:00",
+ "generated_at_utc": "2026-12-24T12:52:18.638210+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48443.49,
+  "live_at_export": 48425.01,
   "last_closed_close": 48318.37,
   "snapshot_as_of_tpe": "2026-12-24T20:02:04+08:00"
  },
@@ -52,40 +52,40 @@
   "updated_at": "2026-12-24T20:02:04+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T12:36:58.132560+00:00",
+  "generated_at_utc": "2026-12-24T12:51:57.879739+00:00",
   "news_raw": 3.14,
-  "news_smoothed": 3.35,
-  "leading_raw": 0.13,
+  "news_smoothed": 3.32,
+  "leading_raw": -0.12,
   "leading_smoothed": -0.07,
-  "composite": 1.64,
+  "composite": 1.625,
   "agreement": false,
   "leading_detail": {
    "source": "OKX public API (BTC-USDT-SWAP / BTC contracts) + Binance vision spot klines",
-   "funding_rate": 5.38531159651e-05,
-   "oi": 33528.9773000002,
-   "oi_usd": 1623644078.6502397,
-   "oi_change_1h": 0.00235,
-   "oi_change_4h": 0.016,
-   "price_change_1h": 0.00265,
-   "price_change_4h": 0.00743,
-   "long_short_ratio": 1.92,
-   "taker_ratio": 0.9849,
+   "funding_rate": 6.1444360115e-05,
+   "oi": 33709.625400000215,
+   "oi_usd": 1632860544.7506104,
+   "oi_change_1h": 0.00833,
+   "oi_change_4h": 0.02206,
+   "price_change_1h": 0.00236,
+   "price_change_4h": 0.00713,
+   "long_short_ratio": 1.95,
+   "taker_ratio": 0.8799,
    "components": {
-    "funding": 0.35,
-    "oi_price": 1.07,
-    "long_short": -1.21,
-    "taker": -0.08
+    "funding": 0.29,
+    "oi_price": 1.47,
+    "long_short": -1.28,
+    "taker": -0.6
    },
    "missing": [],
    "errors": {},
-   "leading_score": 0.13
+   "leading_score": -0.12
   },
   "hard_events": [],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 3.35,
-    "action": "放寬移動停利（冷卻中，本次不重複調整）",
+    "favorable_score": 3.32,
+    "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -97,17 +97,17 @@
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-24T08:36:59.004294+00:00",
      "last_pct": 1,
      "next_allowed_at_utc": "2026-12-24T12:36:59.004294+00:00"
     },
     "suggested_pct": 5,
-    "effective_pct": 0
+    "effective_pct": 5
    },
    "if_short": {
-    "favorable_score": -3.35,
+    "favorable_score": -3.32,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 8,
@@ -129,8 +129,8 @@
     "state_updated_at": "2026-12-24T20:02:04+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 3.35,
-    "action": "放寬移動停利（冷卻中，本次不重複調整）",
+    "favorable_score": 3.32,
+    "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -142,14 +142,14 @@
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-24T08:36:59.004294+00:00",
      "last_pct": 1,
      "next_allowed_at_utc": "2026-12-24T12:36:59.004294+00:00"
     },
     "suggested_pct": 5,
-    "effective_pct": 0
+    "effective_pct": 5
    }
   },
   "news_items": [

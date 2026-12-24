@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T18:07:12.590223+00:00",
+ "generated_at_utc": "2026-12-24T18:22:16.722986+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49231.46,
+  "live_at_export": null,
   "last_closed_close": 49602.81,
   "snapshot_as_of_tpe": "2026-12-25T02:02:07+08:00"
  },
@@ -52,9 +52,9 @@
   "updated_at": "2026-12-25T02:02:07+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T18:06:56.078689+00:00",
+  "generated_at_utc": "2026-12-24T18:21:55.023773+00:00",
   "news_raw": 10.0,
-  "news_smoothed": 4.36,
+  "news_smoothed": 5.04,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,13 +65,13 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.36,
+    "favorable_score": 5.04,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 7,
+    "pct": 8,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48556.78,
+    "hypothetical_trail_px": 48545.22,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -84,14 +84,14 @@
      "last_pct": 4,
      "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
     },
-    "suggested_pct": 7,
+    "suggested_pct": 8,
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -4.36,
+    "favorable_score": -5.04,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 11,
+    "pct": 13,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
     "hypothetical_trail_px": null,
@@ -110,13 +110,13 @@
     "state_updated_at": "2026-12-25T02:02:07+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 4.36,
+    "favorable_score": 5.04,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 7,
+    "pct": 8,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48556.78,
+    "hypothetical_trail_px": 48545.22,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -129,7 +129,7 @@
      "last_pct": 4,
      "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
     },
-    "suggested_pct": 7,
+    "suggested_pct": 8,
     "effective_pct": 0
    }
   },
@@ -280,7 +280,7 @@
      "entry_px": 47114.1,
      "entry_bar_utc": "2026-12-24T02:00:00Z",
      "hard_stop": 46299.94,
-     "trail_px": 48640.54
+     "trail_px": 48642.09
     },
     "pending_entry": null,
     "pending_exit": null
@@ -300,7 +300,7 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "trail_px": 48640.54
+     "trail_px": 48642.09
     },
     "pending_entry": null,
     "pending_exit": null
@@ -334,7 +334,7 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "trail_px": 48640.54
+     "trail_px": 48642.09
     },
     "pending_entry": null,
     "pending_exit": null
@@ -369,14 +369,14 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "base_trail_px": 48640.54,
+     "base_trail_px": 48642.09,
      "lock_floor": null,
      "tighten_floor": null,
-     "effective_trail": 48640.54,
+     "effective_trail": 48642.09,
      "peak_profit_px": 2055.7,
      "tighten_count": 0,
-     "capture_if_exit_at_trail": 0.4362,
-     "capture_if_exit_at_last_close": 0.9043
+     "capture_if_exit_at_trail": 0.4369,
+     "capture_if_exit_at_last_close": 0.9044
     },
     "pending_entry": null,
     "pending_exit": null
@@ -398,14 +398,14 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "base_trail_px": 48640.54,
+     "base_trail_px": 48642.09,
      "lock_floor": 48977.32,
      "tighten_floor": null,
      "effective_trail": 48977.32,
      "peak_profit_px": 2055.7,
      "tighten_count": 0,
      "capture_if_exit_at_trail": 0.6,
-     "capture_if_exit_at_last_close": 0.9043
+     "capture_if_exit_at_last_close": 0.9044
     },
     "pending_entry": null,
     "pending_exit": null
@@ -427,14 +427,14 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "base_trail_px": 48640.54,
+     "base_trail_px": 48642.09,
      "lock_floor": 48977.32,
      "tighten_floor": null,
      "effective_trail": 48977.32,
      "peak_profit_px": 2055.7,
      "tighten_count": 0,
      "capture_if_exit_at_trail": 0.6,
-     "capture_if_exit_at_last_close": 0.9043
+     "capture_if_exit_at_last_close": 0.9044
     },
     "pending_entry": null,
     "pending_exit": null
@@ -456,14 +456,14 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "base_trail_px": 48640.54,
+     "base_trail_px": 48642.09,
      "lock_floor": null,
      "tighten_floor": null,
-     "effective_trail": 48640.54,
+     "effective_trail": 48642.09,
      "peak_profit_px": 2055.7,
      "tighten_count": 0,
-     "capture_if_exit_at_trail": 0.4362,
-     "capture_if_exit_at_last_close": 0.9043
+     "capture_if_exit_at_trail": 0.4369,
+     "capture_if_exit_at_last_close": 0.9044
     },
     "pending_entry": null,
     "pending_exit": null
@@ -485,14 +485,14 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "base_trail_px": 48640.54,
+     "base_trail_px": 48642.09,
      "lock_floor": 48977.32,
      "tighten_floor": null,
      "effective_trail": 48977.32,
      "peak_profit_px": 2055.7,
      "tighten_count": 0,
      "capture_if_exit_at_trail": 0.6,
-     "capture_if_exit_at_last_close": 0.9043
+     "capture_if_exit_at_last_close": 0.9044
     },
     "pending_entry": null,
     "pending_exit": null

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T15:37:09.366223+00:00",
+ "generated_at_utc": "2026-12-24T15:52:08.129722+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49438.5,
+  "live_at_export": 49386.13,
   "last_closed_close": 49049.29,
   "snapshot_as_of_tpe": "2026-12-24T23:02:01+08:00"
  },
@@ -52,9 +52,9 @@
   "updated_at": "2026-12-24T23:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T15:36:56.306417+00:00",
-  "news_raw": 1.59,
-  "news_smoothed": 0.51,
+  "generated_at_utc": "2026-12-24T15:51:55.730642+00:00",
+  "news_raw": -1.0,
+  "news_smoothed": 0.33,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,33 +65,33 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 0.51,
-    "action": "放寬移動停利（冷卻中，本次不重複調整）",
-    "direction": "loosen",
-    "pct": 1,
+    "favorable_score": 0.33,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1041.03,
-    "hypothetical_trail_px": 47997.85,
+    "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-24T12:51:57.879739+00:00",
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 1,
+    "suggested_pct": 0,
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -0.51,
-    "action": "收緊移動停利",
-    "direction": "tighten",
-    "pct": 1,
+    "favorable_score": -0.33,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1041.03,
     "hypothetical_trail_px": null,
@@ -110,30 +110,42 @@
     "state_updated_at": "2026-12-24T23:02:01+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.51,
-    "action": "放寬移動停利（冷卻中，本次不重複調整）",
-    "direction": "loosen",
-    "pct": 1,
+    "favorable_score": 0.33,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1041.03,
-    "hypothetical_trail_px": 47997.85,
+    "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-24T12:51:57.879739+00:00",
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 1,
+    "suggested_pct": 0,
     "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Michael Saylor predicts Bitcoin’s future after 2140",
+    "url": "https://finwire.io/news/crypto-news/michael-saylor-predicts-bitcoins-future-after-2140",
+    "published_at": "2026-12-24T15:30:00Z",
+    "source": "finwire.io",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bitcoin rallies 5.7% past $49,000 as Ether jumps 5.7% ahead of $10B Christmas options expiry",
@@ -202,7 +214,7 @@
     "source": "u.today",
     "direction_score": -4,
     "authenticity": 75,
-    "composite": -0.56,
+    "composite": -2.25,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -215,18 +227,6 @@
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html",
-    "published_at": "2026-12-24T14:14:05Z",
-    "source": "finance.yahoo.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
     "hard_event": false,
     "hard_event_relevance": null
    },

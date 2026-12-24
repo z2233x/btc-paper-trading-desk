@@ -5,7 +5,9 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
 
+// 可用環境變數 BTC_FEED_URL 覆寫（快照連結到期換新時不用改程式碼）
 const BTC_FEED_URL =
+  process.env.BTC_FEED_URL ||
   "https://muse.ai/files/1517294921466230/1852178482779151/beokvt578ji7mv7zfg5f3v1g/btc_feed.json";
 
 const feedCache = {

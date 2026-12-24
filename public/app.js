@@ -16,6 +16,8 @@ const state = {
   fetchedAtMs: null,
   stale: false,
   feedError: null,
+  feedFetchOk: null, // null=尚未抓取, true=上次抓取成功, false=上次抓取失敗
+  lastPriceAtMs: null, // 本機收到最後一筆 WS 成交的時間
   livePrice: null,
   prevPrice: null,
   lastQty: null,
@@ -174,6 +176,7 @@ function connectBinanceWs() {
         state.lastQty = Number(msg.q);
         state.lastTradeBuyerMaker = Boolean(msg.m);
         state.lastTradeMs = Number(msg.T || Date.now());
+        state.lastPriceAtMs = Date.now();
         renderLivePrice();
         if (state.feed) {
           renderPositionPanel();
@@ -237,6 +240,31 @@ function renderLivePrice() {
   }
 }
 
+// =========================================================================
+// Freshness (價格與分數分開標示)
+// - 分數/feed：generated_at_utc 距今 <=20 分鐘綠燈、>20 分鐘黃燈「數據可能凍結」、
+//   抓取失敗（前端 fetch 失敗或上游錯誤改用快取）紅燈。
+// - 價格：WS 最後一筆成交 <=10 秒綠燈、10-60 秒黃燈、>60 秒或斷線紅燈。
+// =========================================================================
+const FEED_FRESH_LIMIT_MIN = 20;
+
+function feedAgeMinutes() {
+  const gen = state.feed?.generated_at_utc;
+  if (!gen) return null;
+  const t = new Date(gen).getTime();
+  if (Number.isNaN(t)) return null;
+  return Math.max(0, (Date.now() - t) / 60000);
+}
+
+function fmtAgeMin(min) {
+  if (min == null) return "—";
+  if (min < 1) return "不到 1 分鐘前";
+  if (min < 60) return `${Math.floor(min)} 分鐘前`;
+  const h = Math.floor(min / 60);
+  const m = Math.floor(min % 60);
+  return m > 0 ? `${h} 小時 ${m} 分鐘前` : `${h} 小時前`;
+}
+
 function renderTopStatus() {
   const ledWs = document.getElementById("ledWs");
   const ledWsText = document.getElementById("ledWsText");
@@ -263,21 +291,46 @@ function renderTopStatus() {
     ledEngineText.textContent = halted ? "引擎已熔斷" : `紙上引擎運行中（${posTxt}）`;
   }
 
+  // 價格新鮮度（與分數分開）
+  const ledPrice = document.getElementById("ledPrice");
+  const ledPriceText = document.getElementById("ledPriceText");
+  if (ledPrice && ledPriceText) {
+    const priceAgeSec =
+      state.lastPriceAtMs == null ? null : Math.max(0, (Date.now() - state.lastPriceAtMs) / 1000);
+    if (state.wsStatus === "connected" && priceAgeSec != null && priceAgeSec <= 10) {
+      ledPrice.className = "led led-green";
+      ledPriceText.textContent = `價格即時（${Math.floor(priceAgeSec)} 秒前）`;
+    } else if (priceAgeSec != null && priceAgeSec <= 60) {
+      ledPrice.className = "led led-amber";
+      ledPriceText.textContent = `價格 ${Math.floor(priceAgeSec)} 秒前未更新`;
+    } else if (priceAgeSec != null) {
+      ledPrice.className = "led led-red";
+      ledPriceText.textContent = `價格已凍結（${fmtAgeMin(priceAgeSec / 60)}）`;
+    } else {
+      ledPrice.className = "led led-amber";
+      ledPriceText.textContent = "價格等待串流";
+    }
+  }
+
+  // 分數/feed 新鮮度：抓取失敗紅燈、>20 分鐘黃燈、<=20 分鐘綠燈
   const ledFeed = document.getElementById("ledFeed");
   const ledFeedText = document.getElementById("ledFeedText");
   if (ledFeed && ledFeedText) {
-    if (state.feedError && !state.feed) {
+    const ageMin = feedAgeMinutes();
+    if (state.feedFetchOk === false || (state.feedError && state.stale)) {
       ledFeed.className = "led led-red";
-      ledFeedText.textContent = `接口異常：${state.feedError}`;
-    } else if (state.stale) {
+      ledFeedText.textContent = state.feed
+        ? `分數接口抓取失敗（顯示 ${fmtAgeMin(ageMin)}數據）`
+        : `分數接口抓取失敗：${state.feedError || "無數據"}`;
+    } else if (state.feed && ageMin != null && ageMin > FEED_FRESH_LIMIT_MIN) {
       ledFeed.className = "led led-amber";
-      ledFeedText.textContent = "接口暫用快取";
+      ledFeedText.textContent = `分數數據 ${fmtAgeMin(ageMin)} · 數據可能凍結`;
     } else if (state.feed) {
       ledFeed.className = "led led-green";
-      ledFeedText.textContent = "btc_feed 已同步";
+      ledFeedText.textContent = `分數數據 ${fmtAgeMin(ageMin)} · 已同步`;
     } else {
       ledFeed.className = "led led-amber";
-      ledFeedText.textContent = "接口載入中";
+      ledFeedText.textContent = "分數接口載入中";
     }
   }
 
@@ -291,7 +344,7 @@ function renderTopStatus() {
 
   const updEl = document.getElementById("feedUpdatedAt");
   if (updEl && state.feed?.generated_at_utc) {
-    updEl.textContent = `匯出時間 ${fmtTpeShort(state.feed.generated_at_utc)} TPE`;
+    updEl.textContent = `匯出時間 ${fmtTpeShort(state.feed.generated_at_utc)} TPE（${fmtAgeMin(feedAgeMinutes())}）`;
   }
 
   const cadEl = document.getElementById("feedCadenceText");
@@ -849,15 +902,19 @@ async function fetchFeed(force = false) {
       state.fetchedAtMs = data.fetchedAtMs;
       state.stale = Boolean(data.stale);
       state.feedError = data.error || null;
+      // 上游失敗改用快取（stale）視同抓取失敗，紅燈
+      state.feedFetchOk = !state.stale;
       state.countdown = POLL_SECONDS;
       recordScoreSnapshot(data.feed);
       renderAll();
     } else {
       state.feedError = data?.error || `HTTP ${resp.status}`;
+      state.feedFetchOk = false;
       renderTopStatus();
     }
   } catch (err) {
     state.feedError = err?.message || String(err);
+    state.feedFetchOk = false;
     renderTopStatus();
   }
 }
@@ -871,6 +928,7 @@ fetchFeed(false);
 // 1s tick for Taipei clock + 60s auto-refresh countdown
 setInterval(() => {
   updateTaipeiClock();
+  renderTopStatus(); // 每秒刷新價格/分數新鮮度燈與數據年齡
   state.countdown--;
   if (state.countdown <= 0) {
     state.countdown = POLL_SECONDS;

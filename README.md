@@ -6,7 +6,7 @@
 
 ## 功能特色
 
-1. **頂欄監控**：BTCUSDT 即時成交價（前端直連 Binance WebSocket `wss://data-stream.binance.vision/ws/btcusdt@aggTrade`）、每秒更新之台北時間（TPE）與連線／引擎／接口三燈號。
+1. **頂欄監控**：BTCUSDT 即時成交價（前端直連 Binance WebSocket `wss://data-stream.binance.vision/ws/btcusdt@aggTrade`）、每秒更新之台北時間（TPE）與連線／價格新鮮度／引擎／分數新鮮度四燈號。價格與分數分開標新鮮度：價格最後一筆成交 ≤10 秒綠燈、10–60 秒黃燈、>60 秒紅燈「價格已凍結」；分數 feed `generated_at_utc` 距今 ≤20 分鐘綠燈、>20 分鐘黃燈「數據可能凍結」、抓取失敗（或上游失敗改用快取）紅燈。
 2. **四張 Agent 決策卡**：策略引擎（BB20,2 方向與持倉）、新聞評分、領先指標（含 Funding / OI 量價 / 多空比 / Taker 子因子）、合成決策與同向確認。
 3. **持倉與紙上權益面板**：進場價、硬停損（2xATR）、移動停利（2.5xATR）、依即時成交價動態計算之未實現損益、紙上權益、2x 成本壓力權益、完成交易數與勝率。
 4. **布林通道位置條（BB20,2）**：上軌／中軌／下軌、現價 `%B` 位置與 `ATR14`。

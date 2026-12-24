@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T17:07:15.781877+00:00",
+ "generated_at_utc": "2026-12-24T17:22:14.046705+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49748.95,
+  "live_at_export": null,
   "last_closed_close": 49793.51,
   "snapshot_as_of_tpe": "2026-12-25T01:02:04+08:00"
  },
@@ -52,9 +52,9 @@
   "updated_at": "2026-12-25T01:02:04+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T17:07:01.167336+00:00",
-  "news_raw": 2.65,
-  "news_smoothed": 2.95,
+  "generated_at_utc": "2026-12-24T17:21:57.018214+00:00",
+  "news_raw": -2.57,
+  "news_smoothed": 2.29,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,33 +65,33 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.95,
-    "action": "放寬移動停利",
+    "favorable_score": 2.29,
+    "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 4,
+    "pct": 3,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48591.45,
+    "hypothetical_trail_px": 48603.01,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
-     "last_at_utc": "2026-12-24T12:51:57.879739+00:00",
-     "last_pct": 5,
-     "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
+     "last_at_utc": "2026-12-24T17:07:01.167336+00:00",
+     "last_pct": 4,
+     "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
     },
-    "suggested_pct": 4,
-    "effective_pct": 4
+    "suggested_pct": 3,
+    "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -2.95,
+    "favorable_score": -2.29,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 6,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
     "hypothetical_trail_px": null,
@@ -110,27 +110,27 @@
     "state_updated_at": "2026-12-25T01:02:04+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.95,
-    "action": "放寬移動停利",
+    "favorable_score": 2.29,
+    "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 4,
+    "pct": 3,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48591.45,
+    "hypothetical_trail_px": 48603.01,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
-     "last_at_utc": "2026-12-24T12:51:57.879739+00:00",
-     "last_pct": 5,
-     "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
+     "last_at_utc": "2026-12-24T17:07:01.167336+00:00",
+     "last_pct": 4,
+     "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
     },
-    "suggested_pct": 4,
-    "effective_pct": 4
+    "suggested_pct": 3,
+    "effective_pct": 0
    }
   },
   "news_items": [
@@ -140,6 +140,30 @@
     "url": "https://nbd.com.cn/articles/2026-12-25/4686965.html",
     "published_at": "2026-12-25T00:00:00Z",
     "source": "nbd.com.cn",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Gate Crypto Flash News and Market Updates (Page 1) | Gate US",
+    "url": "https://gate.com/en-us/news/community/detail/MSTR/25213559",
+    "published_at": "2026-12-24T17:04:03Z",
+    "source": "gate.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Before the bell: Crypto turns green just in time for Christmas",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bell-crypto-turns-green-just-164138611.html",
+    "published_at": "2026-12-24T16:41:38Z",
+    "source": "finance.yahoo.com",
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
@@ -203,30 +227,6 @@
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Buying Strategy While Bitcoin Bleeds Is Either Genius or Madness—Either Way, I’m In",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/buying-strategy-while-bitcoin-bleeds-155708426.html",
-    "published_at": "2026-12-24T15:57:08Z",
-    "source": "finance.yahoo.com",
-    "direction_score": 10,
-    "authenticity": 55,
-    "composite": 4.12,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin gained more than 7% — Binance",
-    "url": "https://tass.com/economy/2240707",
-    "published_at": "2026-12-24T15:53:20Z",
-    "source": "tass.com",
-    "direction_score": 2,
-    "authenticity": 55,
-    "composite": 1.1,
     "hard_event": false,
     "hard_event_relevance": null
    },

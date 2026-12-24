@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T20:22:08.257868+00:00",
+ "generated_at_utc": "2026-12-24T20:37:07.739076+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48391.7,
+  "live_at_export": 48341.98,
   "last_closed_close": 48363.15,
   "snapshot_as_of_tpe": "2026-12-25T04:02:29+08:00"
  },
@@ -55,9 +55,9 @@
   "updated_at": "2026-12-25T04:02:29+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T20:21:55.018405+00:00",
+  "generated_at_utc": "2026-12-24T20:36:57.163925+00:00",
   "news_raw": 3.06,
-  "news_smoothed": 5.24,
+  "news_smoothed": 4.98,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -68,13 +68,13 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 5.24,
+    "favorable_score": 4.98,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 8,
+    "pct": 7,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48545.22,
+    "hypothetical_trail_px": 48556.78,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -87,14 +87,14 @@
      "last_pct": 4,
      "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
     },
-    "suggested_pct": 8,
+    "suggested_pct": 7,
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -5.24,
+    "favorable_score": -4.98,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 13,
+    "pct": 12,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
     "hypothetical_trail_px": null,
@@ -113,13 +113,13 @@
     "state_updated_at": "2026-12-25T04:02:29+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 5.24,
+    "favorable_score": 4.98,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 8,
+    "pct": 7,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48545.22,
+    "hypothetical_trail_px": 48556.78,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -132,7 +132,7 @@
      "last_pct": 4,
      "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
     },
-    "suggested_pct": 8,
+    "suggested_pct": 7,
     "effective_pct": 0
    }
   },

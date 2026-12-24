@@ -769,6 +769,7 @@ function renderShadowPanel() {
     })
     .join("");
 
+  const exitLabels={baseline:"現行出場",lock_only:"峰值鎖定 1.5ATR/60%",lock_pct1:"峰值鎖定 1%/60%",tighten_only:"新聞收緊",combo:"組合"};
   const exitCards = exitSummaries
     .map((m) => {
       const wr = m.win_rate != null ? `${(m.win_rate * 100).toFixed(0)}%` : "—";
@@ -787,7 +788,7 @@ function renderShadowPanel() {
       return `
         <div class="shadow-card">
           <div class="flex items-center justify-between gap-2">
-            <span class="mono font-bold txt-purple">${esc(m.mode)}</span>
+            <span class="mono font-bold txt-purple">${esc(exitLabels[m.mode]||m.mode)}</span>
             <span class="mono font-bold ${pnlCls}">假設損益 ${fmtSignedUsd(m.total_pnl_usdt, 2)}</span>
           </div>
           <div class="flex flex-wrap justify-between gap-2 text-xs mono">

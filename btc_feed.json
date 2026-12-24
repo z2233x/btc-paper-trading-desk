@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T17:52:25.386972+00:00",
+ "generated_at_utc": "2026-12-24T18:07:12.590223+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49687.02,
-  "last_closed_close": 49793.51,
-  "snapshot_as_of_tpe": "2026-12-25T01:02:04+08:00"
+  "live_at_export": 49231.46,
+  "last_closed_close": 49602.81,
+  "snapshot_as_of_tpe": "2026-12-25T02:02:07+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -43,18 +43,18 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 49558.69,
-   "mid": 47907.35,
-   "lower": 46256.01,
-   "atr14": 462.33,
-   "position": "above_upper"
+   "upper": 49787.2,
+   "mid": 48039.1,
+   "lower": 46290.99,
+   "atr14": 462.46,
+   "position": "inside"
   },
-  "updated_at": "2026-12-25T01:02:04+08:00"
+  "updated_at": "2026-12-25T02:02:07+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T17:51:56.502608+00:00",
-  "news_raw": 8.05,
-  "news_smoothed": 3.59,
+  "generated_at_utc": "2026-12-24T18:06:56.078689+00:00",
+  "news_raw": 10.0,
+  "news_smoothed": 4.36,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,13 +65,13 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 3.59,
+    "favorable_score": 4.36,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 5,
+    "pct": 7,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48579.89,
+    "hypothetical_trail_px": 48556.78,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -84,14 +84,14 @@
      "last_pct": 4,
      "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
     },
-    "suggested_pct": 5,
+    "suggested_pct": 7,
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -3.59,
+    "favorable_score": -4.36,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 9,
+    "pct": 11,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
     "hypothetical_trail_px": null,
@@ -107,16 +107,16 @@
     "hard_stop": 46965.96820732647,
     "trail_px": 48637.68585386977,
     "extreme_close": 49793.51,
-    "state_updated_at": "2026-12-25T01:02:04+08:00"
+    "state_updated_at": "2026-12-25T02:02:07+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 3.59,
+    "favorable_score": 4.36,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 5,
+    "pct": 7,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1155.82,
-    "hypothetical_trail_px": 48579.89,
+    "hypothetical_trail_px": 48556.78,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -129,7 +129,7 @@
      "last_pct": 4,
      "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
     },
-    "suggested_pct": 5,
+    "suggested_pct": 7,
     "effective_pct": 0
    }
   },
@@ -160,6 +160,18 @@
    },
    {
     "type": "news",
+    "title": "XRP, SOL, ZEC and HYPE Drive 2026 Altcoin ETF Flows · Basis Desk",
+    "url": "https://basisdesk.news/news/xrp-solana-zec-hype-altcoin-etf-inflows-2026",
+    "published_at": "2026-12-24T17:11:05Z",
+    "source": "basisdesk.news",
+    "direction_score": 3,
+    "authenticity": 55,
+    "composite": 0.41,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Strategy (MSTR) Stock Rises 7.6% as Bitcoin Nears $50,000",
     "url": "https://wallstreetobserver.com/articles/mstr-stock-bitcoin-rally",
     "published_at": "2026-12-24T17:05:00Z",
@@ -184,6 +196,30 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin nears $50,000 ahead of Christmas options expiry",
+    "url": "https://thedesk.market/article/bitcoin-approaches-50-000-as-holiday-options-expiry-tests-rebound-f9d27640",
+    "published_at": "2026-12-24T17:01:50Z",
+    "source": "thedesk.market",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Price Near $49,000 as ETFs Take Back $19.8M",
+    "url": "https://financefeeds.com/bitcoin-price-today-near-49000-on-christmas-eve-with-19-8-million-back-into-etfs",
+    "published_at": "2026-12-24T16:53:39Z",
+    "source": "financefeeds.com",
+    "direction_score": 3,
+    "authenticity": 55,
+    "composite": 1.65,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Michael Saylor’s Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week",
     "url": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-strategy-kept-buying-165026270.html",
     "published_at": "2026-12-24T16:50:26Z",
@@ -195,42 +231,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Before the bell: Crypto turns green just in time for Christmas",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/bell-crypto-turns-green-just-164138611.html",
-    "published_at": "2026-12-24T16:41:38Z",
-    "source": "finance.yahoo.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Pushes Toward $50,000 as Whale Accumulation Offsets December ETF Outflows",
-    "url": "https://finance.biggo.com/news/7b4621af-f5af-48b2-9f2f-8f5fe0a7b094",
-    "published_at": "2026-12-24T16:35:21Z",
-    "source": "finance.biggo.com",
-    "direction_score": -4,
-    "authenticity": 55,
-    "composite": -2.2,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Recovery Faces Risks Ahead of Christmas Options Expiry",
-    "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-    "published_at": "2026-12-24T16:26:00Z",
-    "source": "cointelegraph.com",
-    "direction_score": 2,
-    "authenticity": 75,
-    "composite": 1.12,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
@@ -238,7 +238,7 @@
     "source": "x.com",
     "direction_score": 6,
     "authenticity": 25,
-    "composite": 0.08,
+    "composite": 0.19,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -376,7 +376,7 @@
      "peak_profit_px": 2055.7,
      "tighten_count": 0,
      "capture_if_exit_at_trail": 0.4362,
-     "capture_if_exit_at_last_close": 1.0
+     "capture_if_exit_at_last_close": 0.9043
     },
     "pending_entry": null,
     "pending_exit": null
@@ -405,7 +405,7 @@
      "peak_profit_px": 2055.7,
      "tighten_count": 0,
      "capture_if_exit_at_trail": 0.6,
-     "capture_if_exit_at_last_close": 1.0
+     "capture_if_exit_at_last_close": 0.9043
     },
     "pending_entry": null,
     "pending_exit": null
@@ -434,7 +434,7 @@
      "peak_profit_px": 2055.7,
      "tighten_count": 0,
      "capture_if_exit_at_trail": 0.6,
-     "capture_if_exit_at_last_close": 1.0
+     "capture_if_exit_at_last_close": 0.9043
     },
     "pending_entry": null,
     "pending_exit": null
@@ -463,7 +463,7 @@
      "peak_profit_px": 2055.7,
      "tighten_count": 0,
      "capture_if_exit_at_trail": 0.4362,
-     "capture_if_exit_at_last_close": 1.0
+     "capture_if_exit_at_last_close": 0.9043
     },
     "pending_entry": null,
     "pending_exit": null
@@ -492,7 +492,7 @@
      "peak_profit_px": 2055.7,
      "tighten_count": 0,
      "capture_if_exit_at_trail": 0.6,
-     "capture_if_exit_at_last_close": 1.0
+     "capture_if_exit_at_last_close": 0.9043
     },
     "pending_entry": null,
     "pending_exit": null
@@ -657,6 +657,18 @@
    "bar_open_utc": "2026-12-24T16:00:00+00:00",
    "dir": 1,
    "close": 49793.51,
+   "extreme_close": 49793.51,
+   "trail_px": 48637.69,
+   "hard_stop": 46965.97
+  },
+  {
+   "ts": "2026-12-25T02:02:07+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-24T17:00:00+00:00",
+   "dir": 1,
+   "close": 49602.81,
    "extreme_close": 49793.51,
    "trail_px": 48637.69,
    "hard_stop": 46965.97

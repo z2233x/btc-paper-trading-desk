@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T13:52:07.850191+00:00",
+ "generated_at_utc": "2026-12-24T14:07:21.469436+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": null,
-  "last_closed_close": 48505.62,
-  "snapshot_as_of_tpe": "2026-12-24T21:02:15+08:00"
+  "live_at_export": 48483.02,
+  "last_closed_close": 48579.28,
+  "snapshot_as_of_tpe": "2026-12-24T22:02:07+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -26,8 +26,8 @@
    "entry_open_ms": 1798092000000,
    "entry_px": 47743.94,
    "hard_stop": 46965.96820732647,
-   "extreme_close": 48505.62,
-   "trail_px": 47561.90622780228,
+   "extreme_close": 48579.28,
+   "trail_px": 47648.8279258164,
    "notional_frac": 0.6136975716809198,
    "atr_signal": 388.9858963367672,
    "signal_open_ms": 1798088400000
@@ -43,18 +43,18 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 48526.34,
-   "mid": 47475.27,
-   "lower": 46424.19,
-   "atr14": 377.49,
+   "upper": 48682.17,
+   "mid": 47556.81,
+   "lower": 46431.44,
+   "atr14": 372.18,
    "position": "inside"
   },
-  "updated_at": "2026-12-24T21:02:15+08:00"
+  "updated_at": "2026-12-24T22:02:07+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T13:51:56.165289+00:00",
-  "news_raw": 3.44,
-  "news_smoothed": 3.09,
+  "generated_at_utc": "2026-12-24T14:06:57.978130+00:00",
+  "news_raw": -0.94,
+  "news_smoothed": 2.61,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,13 +65,13 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 3.09,
+    "favorable_score": 2.61,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 5,
+    "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 943.71,
-    "hypothetical_trail_px": 47514.72,
+    "basis_distance": 930.45,
+    "hypothetical_trail_px": 47611.61,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -84,16 +84,16 @@
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 5,
+    "suggested_pct": 4,
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -3.09,
+    "favorable_score": -2.61,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 8,
+    "pct": 7,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 943.71,
+    "basis_distance": 930.45,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
@@ -105,18 +105,18 @@
     "dir": 1,
     "entry_px": 47743.94,
     "hard_stop": 46965.96820732647,
-    "trail_px": 47561.90622780228,
-    "extreme_close": 48505.62,
-    "state_updated_at": "2026-12-24T21:02:15+08:00"
+    "trail_px": 47648.8279258164,
+    "extreme_close": 48579.28,
+    "state_updated_at": "2026-12-24T22:02:07+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 3.09,
+    "favorable_score": 2.61,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
-    "pct": 5,
+    "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 943.71,
-    "hypothetical_trail_px": 47514.72,
+    "basis_distance": 930.45,
+    "hypothetical_trail_px": 47611.61,
     "hypothetical_hard_stop_px": 46965.96820732647,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -129,11 +129,23 @@
      "last_pct": 5,
      "next_allowed_at_utc": "2026-12-24T16:51:57.879739+00:00"
     },
-    "suggested_pct": 5,
+    "suggested_pct": 4,
     "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin Leads Listed Five-Hour Token Inflows With $46.16 Million",
+    "url": "https://econotimes.com/Bitcoin-Leads-Listed-Five-Hour-Token-Inflows-With-46-16-Million-1789570",
+    "published_at": "2026-12-24T13:25:58Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Scaramucci Debunks Two Bitcoin Sell-Off Rumours — BlackRock's 2,285 BTC Move Was 'ETF Plumbing', Not a Panic Dump",
@@ -213,20 +225,8 @@
     "published_at": "2026-12-24T12:15:51Z",
     "source": "coincentral.com",
     "direction_score": 0,
-    "authenticity": 55,
+    "authenticity": 45,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Strategy (MSTR) Says Bitcoin Quantum Protections Should Stay Voluntary As Holdings Grow",
-    "url": "https://finance.yahoo.com/news/strategy-mstr-says-bitcoin-quantum-121029503.html",
-    "published_at": "2026-12-24T12:10:29Z",
-    "source": "finance.yahoo.com",
-    "direction_score": 8,
-    "authenticity": 55,
-    "composite": 4.4,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -249,8 +249,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": -4,
-    "authenticity": 25,
-    "composite": -0.05,
+    "authenticity": 15,
+    "composite": -0.03,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -280,7 +280,7 @@
      "entry_px": 47114.1,
      "entry_bar_utc": "2026-12-24T02:00:00Z",
      "hard_stop": 46299.94,
-     "trail_px": 47562.41
+     "trail_px": 47647.64
     },
     "pending_entry": null,
     "pending_exit": null
@@ -300,7 +300,7 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "trail_px": 47562.41
+     "trail_px": 47647.64
     },
     "pending_entry": null,
     "pending_exit": null
@@ -334,7 +334,7 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "trail_px": 47562.41
+     "trail_px": 47647.64
     },
     "pending_entry": null,
     "pending_exit": null
@@ -369,13 +369,13 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "base_trail_px": 47562.41,
+     "base_trail_px": 47651.27,
      "lock_floor": null,
      "tighten_floor": null,
-     "effective_trail": 47562.41,
-     "peak_profit_px": 763.5,
+     "effective_trail": 47651.27,
+     "peak_profit_px": 839.2,
      "tighten_count": 0,
-     "capture_if_exit_at_trail": -0.2377,
+     "capture_if_exit_at_trail": -0.1104,
      "capture_if_exit_at_last_close": 1.0
     },
     "pending_entry": null,
@@ -398,11 +398,11 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "base_trail_px": 47562.41,
-     "lock_floor": 48202.0,
+     "base_trail_px": 47651.27,
+     "lock_floor": 48247.42,
      "tighten_floor": null,
-     "effective_trail": 48202.0,
-     "peak_profit_px": 763.5,
+     "effective_trail": 48247.42,
+     "peak_profit_px": 839.2,
      "tighten_count": 0,
      "capture_if_exit_at_trail": 0.6,
      "capture_if_exit_at_last_close": 1.0
@@ -427,11 +427,11 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "base_trail_px": 47562.41,
-     "lock_floor": 48202.0,
+     "base_trail_px": 47651.27,
+     "lock_floor": 48247.42,
      "tighten_floor": null,
-     "effective_trail": 48202.0,
-     "peak_profit_px": 763.5,
+     "effective_trail": 48247.42,
+     "peak_profit_px": 839.2,
      "tighten_count": 0,
      "capture_if_exit_at_trail": 0.6,
      "capture_if_exit_at_last_close": 1.0
@@ -456,13 +456,13 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "base_trail_px": 47562.41,
+     "base_trail_px": 47651.27,
      "lock_floor": null,
      "tighten_floor": null,
-     "effective_trail": 47562.41,
-     "peak_profit_px": 763.5,
+     "effective_trail": 47651.27,
+     "peak_profit_px": 839.2,
      "tighten_count": 0,
-     "capture_if_exit_at_trail": -0.2377,
+     "capture_if_exit_at_trail": -0.1104,
      "capture_if_exit_at_last_close": 1.0
     },
     "pending_entry": null,
@@ -485,11 +485,11 @@
      "entry_px": 47743.9,
      "entry_bar_utc": "2026-12-24T06:00:00Z",
      "hard_stop": 46966.36,
-     "base_trail_px": 47562.41,
-     "lock_floor": 48202.0,
+     "base_trail_px": 47651.27,
+     "lock_floor": 48247.42,
      "tighten_floor": null,
-     "effective_trail": 48202.0,
-     "peak_profit_px": 763.5,
+     "effective_trail": 48247.42,
+     "peak_profit_px": 839.2,
      "tighten_count": 0,
      "capture_if_exit_at_trail": 0.6,
      "capture_if_exit_at_last_close": 1.0
@@ -611,6 +611,18 @@
    "close": 48505.62,
    "extreme_close": 48505.62,
    "trail_px": 47561.91,
+   "hard_stop": 46965.97
+  },
+  {
+   "ts": "2026-12-24T22:02:07+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-24T13:00:00+00:00",
+   "dir": 1,
+   "close": 48579.28,
+   "extreme_close": 48579.28,
+   "trail_px": 47648.83,
    "hard_stop": 46965.97
   }
  ],

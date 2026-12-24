@@ -291,7 +291,7 @@
 
     /* Bollinger Band Position Bar */
     .bb-bar-wrap {
-      padding: 16px 6px 8px;
+      padding: 74px 6px 8px;
       position: relative;
     }
     .bb-track {
@@ -331,13 +331,38 @@
       transform: translateX(-50%);
       z-index: 2;
     }
-    .bb-labels {
-      display: flex;
-      justify-content: space-between;
-      font-size: 12px;
-      margin-top: 8px;
-      gap: 4px;
+    .bb-point-label {
+      position: absolute;
+      transform: translateX(-50%);
+      background: rgba(8, 14, 27, 0.92);
+      border: 1px solid;
+      border-radius: 6px;
+      padding: 1px 5px;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.25;
+      text-align: center;
+      white-space: nowrap;
+      z-index: 4;
+      pointer-events: none;
     }
+    .bb-point-label span {
+      display: block;
+      font-family: ui-monospace, monospace;
+      font-size: 10px;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+    .bb-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      margin-top: 84px;
+      font-size: 12px;
+      color: #cbd5e1;
+    }
+    .bb-legend-item { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+    .bb-legend-item i { width: 9px; height: 9px; border-radius: 2px; display: inline-block; }
 
     /* News List & Terminal */
     .scroll-box {

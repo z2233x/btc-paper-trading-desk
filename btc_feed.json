@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T23:22:08.866211+00:00",
+ "generated_at_utc": "2026-12-24T23:38:02.381366+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49135.41,
+  "live_at_export": 49303.51,
   "last_closed_close": 49055.1,
   "snapshot_as_of_tpe": "2026-12-25T07:02:03+08:00"
  },
@@ -42,9 +42,9 @@
   "updated_at": "2026-12-25T07:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T23:21:55.939731+00:00",
-  "news_raw": 0.94,
-  "news_smoothed": 2.12,
+  "generated_at_utc": "2026-12-24T23:37:19.219644+00:00",
+  "news_raw": 0.04,
+  "news_smoothed": 1.87,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -55,7 +55,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.12,
+    "favorable_score": 1.87,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
@@ -69,7 +69,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.12,
+    "favorable_score": -1.87,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 5,
@@ -124,6 +124,18 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin Dips on November PCE Data Then Rebounds Above $49,000",
+    "url": "https://coincourier.io/bitcoin-dips-on-november-pce-then-rebounds",
+    "published_at": "2026-12-24T22:35:01Z",
+    "source": "coincourier.io",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
     "url": "https://fool.com/coverage/stock-market-today/2026/12/24/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-wall-street-s-holiday-optimism-spills-into-crypto",
     "published_at": "2026-12-24T22:21:22Z",
@@ -167,18 +179,6 @@
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Can XRP and Dogecoin Rally While Bitcoin’s Dominance Remains High?",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/xrp-dogecoin-rally-while-bitcoin-214919733.html",
-    "published_at": "2026-12-24T21:49:19Z",
-    "source": "finance.yahoo.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
     "hard_event": false,
     "hard_event_relevance": null
    },

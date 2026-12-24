@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T15:07:07.538597+00:00",
+ "generated_at_utc": "2026-12-24T15:22:30.621390+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49346.74,
+  "live_at_export": 49415.67,
   "last_closed_close": 49049.29,
   "snapshot_as_of_tpe": "2026-12-24T23:02:01+08:00"
  },
@@ -52,9 +52,9 @@
   "updated_at": "2026-12-24T23:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T15:06:55.864126+00:00",
-  "news_raw": -7.76,
-  "news_smoothed": 0.34,
+  "generated_at_utc": "2026-12-24T15:22:01.750647+00:00",
+  "news_raw": 0.54,
+  "news_smoothed": 0.36,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,7 +65,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 0.34,
+    "favorable_score": 0.36,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -88,7 +88,7 @@
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -0.34,
+    "favorable_score": -0.36,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -110,7 +110,7 @@
     "state_updated_at": "2026-12-24T23:02:01+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.34,
+    "favorable_score": 0.36,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -136,6 +136,30 @@
   "news_items": [
    {
     "type": "news",
+    "title": "Crypto News December 24, 2026: Bitcoin Back Above $47,000 as ETF Inflows Return Before Christmas",
+    "url": "https://crypto-calculator-imran.blogspot.com/2026/12/crypto-news-december-24-2026-bitcoin.html",
+    "published_at": "2026-12-24T14:58:00Z",
+    "source": "crypto-calculator-imran.blogspot.com",
+    "direction_score": 7,
+    "authenticity": 55,
+    "composite": 0.39,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Flips Key Moving Averages as Analyst Sees $58K Upside Run",
+    "url": "https://coinedition.com/bitcoin-flips-key-moving-averages-as-analyst-sees-58k-upside-run",
+    "published_at": "2026-12-24T14:43:01Z",
+    "source": "coinedition.com",
+    "direction_score": 10,
+    "authenticity": 55,
+    "composite": 1.38,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "BlackRock's Bitcoin ETF Adds $58.7M as Other Funds Lose $38.9M",
     "url": "https://altcoinbuzz.io/bitcoin-etf-inflows-blackrock-ibit",
     "published_at": "2026-12-24T14:34:36Z",
@@ -154,7 +178,7 @@
     "source": "u.today",
     "direction_score": -4,
     "authenticity": 75,
-    "composite": -2.25,
+    "composite": -0.56,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -167,6 +191,18 @@
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html",
+    "published_at": "2026-12-24T14:14:05Z",
+    "source": "finance.yahoo.com",
+    "direction_score": 2,
+    "authenticity": 45,
+    "composite": 0.9,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -195,42 +231,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Bitcoin Rises Above $48,000 in Thin Holiday Trading —- Update",
-    "url": "https://morningstar.com/news/dow-jones/202612241955/bitcoin-rises-above-48000-in-thin-holiday-trading-update",
-    "published_at": "2026-12-24T13:34:00Z",
-    "source": "morningstar.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Leads Listed Five-Hour Token Inflows With $46.16 Million",
-    "url": "https://econotimes.com/Bitcoin-Leads-Listed-Five-Hour-Token-Inflows-With-46-16-Million-1789570",
-    "published_at": "2026-12-24T13:25:58Z",
-    "source": "econotimes.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Scaramucci Debunks Two Bitcoin Sell-Off Rumours — BlackRock's 2,285 BTC Move Was 'ETF Plumbing', Not a Panic Dump",
-    "url": "https://coinsorbit.blogspot.com/2026/12/scaramucci-debunks-two-bitcoin-sell-off.html",
-    "published_at": "2026-12-24T13:24:00Z",
-    "source": "coinsorbit.blogspot.com",
-    "direction_score": -9,
-    "authenticity": 55,
-    "composite": -4.95,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
@@ -238,7 +238,7 @@
     "source": "x.com",
     "direction_score": 6,
     "authenticity": 25,
-    "composite": 0.19,
+    "composite": 0.08,
     "hard_event": false,
     "hard_event_relevance": null
    },

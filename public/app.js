@@ -362,51 +362,50 @@ function renderAgentCards() {
   const sc = state.feed.scores || {};
   const pos = eng.position;
   const bb = eng.bollinger || {};
-  const ld = sc.leading_detail || {};
-  const comp = ld.components || {};
   const appCur = sc.hypothetical_adjustment?.applies_to_current;
 
   if (tsEl) {
     tsEl.textContent = `分數產出 ${fmtTpeShort(sc.generated_at_utc)} TPE`;
   }
 
-  // Direction alignment check between Strategy Engine position and Composite score
+  // Direction alignment check between Strategy Engine position and news score
   const dir = pos?.dir ?? null;
-  const compVal = Number(sc.composite ?? 0);
+  const newsVal = sc.news_smoothed == null ? NaN : Number(sc.news_smoothed);
+  const newsRawVal = sc.news_raw == null ? NaN : Number(sc.news_raw);
   let stratAlignPill = `<span class="pill pill-muted">空手待確認</span>`;
-  if (dir === 1) {
+  if (!Number.isFinite(newsVal)) {
+    stratAlignPill = `<span class="pill pill-muted">新聞分數待更新</span>`;
+  } else if (dir === 1) {
     stratAlignPill =
-      compVal >= 0.5
-        ? `<span class="pill pill-green">與合成同向偏多</span>`
-        : compVal <= -0.5
-        ? `<span class="pill pill-red">與合成反向警示</span>`
-        : `<span class="pill pill-amber">合成中性</span>`;
+      newsVal >= 0.5
+        ? `<span class="pill pill-green">與新聞同向偏多</span>`
+        : newsVal <= -0.5
+        ? `<span class="pill pill-red">與新聞反向警示</span>`
+        : `<span class="pill pill-amber">新聞中性</span>`;
   } else if (dir === -1) {
     stratAlignPill =
-      compVal <= -0.5
-        ? `<span class="pill pill-green">與合成同向偏空</span>`
-        : compVal >= 0.5
-        ? `<span class="pill pill-red">與合成反向警示</span>`
-        : `<span class="pill pill-amber">合成中性</span>`;
+      newsVal <= -0.5
+        ? `<span class="pill pill-green">與新聞同向偏空</span>`
+        : newsVal >= 0.5
+        ? `<span class="pill pill-red">與新聞反向警示</span>`
+        : `<span class="pill pill-amber">新聞中性</span>`;
   }
 
   const dirTitle = dir === 1 ? "做多 LONG (+1)" : dir === -1 ? "做空 SHORT (-1)" : "空手 FLAT (0)";
   const dirClass = dir === 1 ? "txt-green" : dir === -1 ? "txt-red" : "muted";
-  const agreePill = sc.agreement
-    ? `<span class="pill pill-green">同向確認：一致</span>`
-    : `<span class="pill pill-red">同向確認：分歧</span>`;
 
   const hardEventsTxt =
     Array.isArray(sc.hard_events) && sc.hard_events.length
       ? sc.hard_events.map((e) => esc(e.title || e)).join("、")
       : "無硬事件";
 
-  const newsAlignTxt =
-    sc.news_smoothed > 0 && sc.leading_smoothed > 0
-      ? "與領先同向偏多"
-      : sc.news_smoothed < 0 && sc.leading_smoothed < 0
-      ? "與領先同向偏空"
-      : "與領先方向分歧";
+  const newsDirPill = !Number.isFinite(newsVal)
+    ? `<span class="pill pill-muted">分數待更新</span>`
+    : newsVal >= 0.5
+    ? `<span class="pill pill-green">新聞偏多</span>`
+    : newsVal <= -0.5
+    ? `<span class="pill pill-red">新聞偏空</span>`
+    : `<span class="pill pill-amber">新聞中性</span>`;
 
   grid.innerHTML = `
     <!-- Card 1: 策略引擎 -->
@@ -428,54 +427,17 @@ function renderAgentCards() {
     <div class="subcard flex-col gap-2">
       <div class="flex items-center justify-between gap-2">
         <span class="font-bold">新聞評分</span>
-        <span class="pill ${sc.agreement ? "pill-green" : "pill-amber"}">${esc(newsAlignTxt)}</span>
+        ${newsDirPill}
       </div>
       <div class="flex items-baseline justify-between gap-2 mono">
-        <span class="font-bold ${scoreTone(sc.news_smoothed)}" style="font-size:26px;">${fmtSignedNum(sc.news_smoothed, 2)}</span>
-        <span class="text-xs muted">Raw ${fmtSignedNum(sc.news_raw, 2)}</span>
+        <span class="font-bold ${scoreTone(newsVal)}" style="font-size:26px;">${fmtSignedNum(newsVal, 2)}</span>
+        <span class="text-xs muted">Raw ${fmtSignedNum(newsRawVal, 2)}</span>
       </div>
-      <div>${scoreBarHtml(sc.news_smoothed)}</div>
-      <div class="text-xs muted break-any">
-        硬事件：<strong style="color:#f8fafc;">${hardEventsTxt}</strong> · 共 ${Array.isArray(sc.news_items) ? sc.news_items.length : 0} 則
-      </div>
-    </div>
-
-    <!-- Card 3: 領先指標 -->
-    <div class="subcard flex-col gap-2">
-      <div class="flex items-center justify-between gap-2">
-        <span class="font-bold">領先指標</span>
-        <span class="pill ${sc.agreement ? "pill-green" : "pill-purple"}">${sc.agreement ? "同向確認" : "獨立訊號"}</span>
-      </div>
-      <div class="flex items-baseline justify-between gap-2 mono">
-        <span class="font-bold ${scoreTone(sc.leading_smoothed)}" style="font-size:26px;">${fmtSignedNum(sc.leading_smoothed, 2)}</span>
-        <span class="text-xs muted">Raw ${fmtSignedNum(sc.leading_raw, 2)}</span>
-      </div>
-      <div>${scoreBarHtml(sc.leading_smoothed)}</div>
-      <div class="comp-grid mono text-xs">
-        <div>費率 <strong class="${scoreTone(comp.funding)}">${fmtSignedNum(comp.funding, 2)}</strong></div>
-        <div>OI量價 <strong class="${scoreTone(comp.oi_price)}">${fmtSignedNum(comp.oi_price, 2)}</strong></div>
-        <div>多空比 <strong class="${scoreTone(comp.long_short)}">${fmtSignedNum(comp.long_short, 2)}</strong></div>
-        <div>Taker <strong class="${scoreTone(comp.taker)}">${fmtSignedNum(comp.taker, 2)}</strong></div>
-      </div>
-      <div class="text-xs muted mono break-any">
-        OI ${ld.oi_usd != null ? "$" + (ld.oi_usd / 1e9).toFixed(2) + "B" : "—"} · L/S ${ld.long_short_ratio ?? "—"} · Taker ${ld.taker_ratio ?? "—"}
-      </div>
-    </div>
-
-    <!-- Card 4: 合成決策 -->
-    <div class="subcard flex-col gap-2">
-      <div class="flex items-center justify-between gap-2">
-        <span class="font-bold">合成決策</span>
-        ${agreePill}
-      </div>
-      <div class="flex items-baseline justify-between gap-2 mono">
-        <span class="font-bold ${scoreTone(sc.composite)}" style="font-size:26px;">${fmtSignedNum(sc.composite, 2)}</span>
-        <span class="text-xs muted">EMA 合成</span>
-      </div>
-      <div>${scoreBarHtml(sc.composite)}</div>
-      <div class="text-xs muted break-any" style="line-height:1.5;">
-        影子建議：<strong style="color:#fcd34d;">${esc(appCur?.action || "無持倉動作")}</strong><br/>
-        建議 ${appCur?.suggested_pct ?? appCur?.pct ?? 0}% ／ 實際套用 <strong>${appCur?.effective_pct ?? 0}%</strong>（未套用）
+      <div>${scoreBarHtml(newsVal)}</div>
+      <div class="text-xs muted break-any" style="line-height:1.55;">
+        硬事件：<strong style="color:#f8fafc;">${hardEventsTxt}</strong> · 共 ${Array.isArray(sc.news_items) ? sc.news_items.length : 0} 則<br/>
+        影子建議：<strong style="color:#fcd34d;">${esc(appCur?.action || "無持倉動作")}</strong>
+        · 建議 ${appCur?.suggested_pct ?? appCur?.pct ?? 0}% ／ 實際套用 <strong>${appCur?.effective_pct ?? 0}%</strong>（未套用）
       </div>
     </div>
   `;
@@ -686,7 +648,7 @@ function renderNewsList() {
           </div>
           <div class="flex flex-wrap items-center justify-between gap-2 text-xs muted mono" style="margin-top:6px;">
             <span class="break-any">${esc(n.source || "unknown")} · ${fmtTpeShort(n.published_at)} ${hardTag}</span>
-            <span>可信度 ${n.authenticity ?? "—"} · 綜合 ${fmtSignedNum(n.composite, 2)}</span>
+            <span>可信度 ${n.authenticity ?? "—"}</span>
           </div>
         </article>
       `;
@@ -703,9 +665,6 @@ function recordScoreSnapshot(feed) {
       ts: sc.generated_at_utc,
       event: "score_update",
       news_smoothed: sc.news_smoothed,
-      leading_smoothed: sc.leading_smoothed,
-      composite: sc.composite,
-      agreement: sc.agreement,
       action: sc.hypothetical_adjustment?.applies_to_current?.action || null,
     });
     if (state.scoreHistory.length > 20) state.scoreHistory.shift();
@@ -747,9 +706,6 @@ function renderEventTerminal() {
       const parts = [];
       if (name === "score_update") {
         parts.push(`新聞 ${fmtSignedNum(ev.news_smoothed, 2)}`);
-        parts.push(`領先 ${fmtSignedNum(ev.leading_smoothed, 2)}`);
-        parts.push(`合成 ${fmtSignedNum(ev.composite, 2)}`);
-        parts.push(ev.agreement ? "同向一致" : "方向分歧");
         if (ev.action) parts.push(`影子:${ev.action}`);
       } else {
         if (ev.dir != null) parts.push(ev.dir === 1 ? "LONG" : "SHORT");

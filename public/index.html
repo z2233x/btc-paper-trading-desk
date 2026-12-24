@@ -215,9 +215,6 @@
     @media (min-width: 640px) {
       .agents-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
-    @media (min-width: 1060px) {
-      .agents-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    }
 
     .pos-stats-grid {
       display: grid;
@@ -255,15 +252,6 @@
       .shadow-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
 
-    .comp-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 6px;
-      background: #060a12;
-      border: 1px solid #1e293b;
-      border-radius: 8px;
-      padding: 7px 9px;
-    }
 
     /* Score Gauge (-10..+10) */
     .score-track {
@@ -496,10 +484,10 @@
       </div>
     </header>
 
-    <!-- 2. 四張 Agent 卡：策略引擎、新聞評分、領先指標、合成決策 -->
+    <!-- 2. 兩張 Agent 卡：策略引擎、新聞評分 -->
     <section class="panel">
       <div class="sec-head">
-        <div class="sec-title">四張 Agent 決策卡</div>
+        <div class="sec-title">策略引擎與新聞評分</div>
         <span id="scoresTimestamp" class="text-xs muted mono">分數更新：—</span>
       </div>
       <div id="agentCardsGrid" class="agents-grid"></div>

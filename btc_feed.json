@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T13:22:11.430390+00:00",
+ "generated_at_utc": "2026-12-24T13:37:14.094375+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48557.0,
+  "live_at_export": 48537.04,
   "last_closed_close": 48505.62,
   "snapshot_as_of_tpe": "2026-12-24T21:02:15+08:00"
  },
@@ -52,9 +52,9 @@
   "updated_at": "2026-12-24T21:02:15+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T13:21:58.624170+00:00",
-  "news_raw": 1.1,
-  "news_smoothed": 3.54,
+  "generated_at_utc": "2026-12-24T13:36:57.272983+00:00",
+  "news_raw": -0.55,
+  "news_smoothed": 3.05,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -65,7 +65,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 3.54,
+    "favorable_score": 3.05,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 5,
@@ -88,10 +88,10 @@
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -3.54,
+    "favorable_score": -3.05,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 9,
+    "pct": 8,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 943.71,
     "hypothetical_trail_px": null,
@@ -110,7 +110,7 @@
     "state_updated_at": "2026-12-24T21:02:15+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 3.54,
+    "favorable_score": 3.05,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 5,
@@ -136,12 +136,36 @@
   "news_items": [
    {
     "type": "news",
+    "title": "Scaramucci Debunks Two Bitcoin Sell-Off Rumours — BlackRock's 2,285 BTC Move Was 'ETF Plumbing', Not a Panic Dump",
+    "url": "https://coinsorbit.blogspot.com/2026/12/scaramucci-debunks-two-bitcoin-sell-off.html",
+    "published_at": "2026-12-24T13:24:00Z",
+    "source": "coinsorbit.blogspot.com",
+    "direction_score": -9,
+    "authenticity": 55,
+    "composite": -4.95,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "'Spy Sheikh' Dumps 49% Trump Crypto Stake as Democrats Close in on Explosive Congressional Probes",
     "url": "https://ibtimes.co.uk/uae-royal-trump-crypto-stake-congressional-scrutiny-1840787",
     "published_at": "2026-12-24T13:06:46Z",
     "source": "ibtimes.co.uk",
     "direction_score": 0,
     "authenticity": 40,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Crypto stocks climb premarket as Bitcoin tops $48,000 on Christmas Eve",
+    "url": "https://cryptobriefing.com/crypto-stocks-rise-bitcoin-tops-48000",
+    "published_at": "2026-12-24T13:05:19Z",
+    "source": "cryptobriefing.com",
+    "direction_score": 0,
+    "authenticity": 45,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
@@ -190,7 +214,7 @@
     "source": "finance.yahoo.com",
     "direction_score": 8,
     "authenticity": 55,
-    "composite": 1.1,
+    "composite": 4.4,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -203,30 +227,6 @@
     "direction_score": -2,
     "authenticity": 55,
     "composite": -1.1,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Current price of Bitcoin for December 24, 2026",
-    "url": "https://fortune.com/article/price-of-bitcoin-12-24-2026",
-    "published_at": "2026-12-24T12:00:00Z",
-    "source": "fortune.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin's Quantum Backup Plan: What It Means for You",
-    "url": "https://cryptowithblock.com/daily-2026-12-24-what-it-means-for-you",
-    "published_at": "2026-12-24T11:56:28Z",
-    "source": "cryptowithblock.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },

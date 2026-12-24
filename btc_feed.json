@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T23:07:15.406917+00:00",
+ "generated_at_utc": "2026-12-24T23:22:08.866211+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49144.46,
+  "live_at_export": 49135.41,
   "last_closed_close": 49055.1,
   "snapshot_as_of_tpe": "2026-12-25T07:02:03+08:00"
  },
@@ -42,9 +42,9 @@
   "updated_at": "2026-12-25T07:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T23:07:01.452918+00:00",
-  "news_raw": -0.52,
-  "news_smoothed": 2.28,
+  "generated_at_utc": "2026-12-24T23:21:55.939731+00:00",
+  "news_raw": 0.94,
+  "news_smoothed": 2.12,
   "leading_raw": null,
   "leading_smoothed": null,
   "composite": null,
@@ -55,7 +55,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.28,
+    "favorable_score": 2.12,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
@@ -69,10 +69,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.28,
+    "favorable_score": -2.12,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 6,
+    "pct": 5,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1282.57,
     "hypothetical_trail_px": null,
@@ -112,10 +112,34 @@
    },
    {
     "type": "news",
+    "title": "量子破譯疑慮降溫 比特幣週四強彈近6%逼近5萬美元",
+    "url": "https://n.yam.com/Article/20261225784576",
+    "published_at": "2026-12-24T22:36:27Z",
+    "source": "n.yam.com",
+    "direction_score": -1,
+    "authenticity": 45,
+    "composite": -0.34,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
     "url": "https://fool.com/coverage/stock-market-today/2026/12/24/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-wall-street-s-holiday-optimism-spills-into-crypto",
     "published_at": "2026-12-24T22:21:22Z",
     "source": "fool.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Market in 6h - Dec 25, 05:00 - Bitcoin slips to $48,580 before $10.83B options expiry",
+    "url": "https://news.bacoor.io/market/2026-12-25-0500",
+    "published_at": "2026-12-24T22:00:00Z",
+    "source": "news.bacoor.io",
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
@@ -155,30 +179,6 @@
     "direction_score": 2,
     "authenticity": 45,
     "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin News: BTC Rallies 5% Despite $7.7 Billion in Annual ETF Outflows",
-    "url": "https://coinpaper.com/41235/bitcoin-news-btc-rallies-5-despite-7-7-billion-in-annual-etf-outflows",
-    "published_at": "2026-12-24T20:52:33Z",
-    "source": "coinpaper.com",
-    "direction_score": -3,
-    "authenticity": 45,
-    "composite": -1.35,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Did Bitcoin Surge Near USD 49,800 Before the Christmas Options Expiry?",
-    "url": "https://kalkine.com/news/general-news/did-bitcoin-surge-near-usd-49800-before-the-christmas-options-expiry",
-    "published_at": "2026-12-24T20:14:00Z",
-    "source": "kalkine.com",
-    "direction_score": -1,
-    "authenticity": 45,
-    "composite": -0.45,
     "hard_event": false,
     "hard_event_relevance": null
    },

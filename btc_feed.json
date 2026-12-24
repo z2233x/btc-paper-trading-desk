@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T13:37:14.094375+00:00",
+ "generated_at_utc": "2026-12-24T13:38:00.174877+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48537.04,
+  "live_at_export": 48665.41,
   "last_closed_close": 48505.62,
   "snapshot_as_of_tpe": "2026-12-24T21:02:15+08:00"
  },
@@ -345,6 +345,7 @@
   "design": {
    "peak_lock": "峰值浮盈達 +1.5xATR 啟動，停利下限=進場+峰值獲利x60%，只進不退",
    "news_tighten": "新聞平滑分同向轉不利、有利分數<=-2.0 連續2次讀數確認，停利距離收緊50%，冷卻4h 且須回同向重新武裝",
+   "lock_pct1": "峰值浮盈達 +1% 進場價啟動，停利下限=進場+峰值獲利x60%（2026-12-24 新增並行）",
    "combo": "兩者取較有利停利價",
    "entry": "BB 突破鏡像現行引擎，硬停損 2xATR",
    "cost_per_side": 0.0007,
@@ -382,6 +383,35 @@
    },
    "lock_only": {
     "mode": "lock_only",
+    "trades": 1,
+    "wins": 1,
+    "win_rate": 1.0,
+    "expectancy_net_ret": 0.019338,
+    "total_pnl_usdt": 92.24,
+    "equity": 10092.24,
+    "max_drawdown": 0.0,
+    "avg_capture_rate": 0.5754,
+    "capture_samples": 1,
+    "halted": false,
+    "open_position": {
+     "dir": 1,
+     "entry_px": 47743.9,
+     "entry_bar_utc": "2026-12-24T06:00:00Z",
+     "hard_stop": 46966.36,
+     "base_trail_px": 47562.41,
+     "lock_floor": 48202.0,
+     "tighten_floor": null,
+     "effective_trail": 48202.0,
+     "peak_profit_px": 763.5,
+     "tighten_count": 0,
+     "capture_if_exit_at_trail": 0.6,
+     "capture_if_exit_at_last_close": 1.0
+    },
+    "pending_entry": null,
+    "pending_exit": null
+   },
+   "lock_pct1": {
+    "mode": "lock_pct1",
     "trades": 1,
     "wins": 1,
     "win_rate": 1.0,

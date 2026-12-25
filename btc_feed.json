@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T21:51:52.302688+00:00",
+ "generated_at_utc": "2026-12-25T22:06:49.404910+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49783.45,
-  "last_closed_close": 49400.12,
-  "snapshot_as_of_tpe": "2026-12-26T05:02:02+08:00"
+  "live_at_export": 50153.68,
+  "last_closed_close": 49823.55,
+  "snapshot_as_of_tpe": "2026-12-26T06:02:02+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50446.28,
-   "mid": 49720.38,
-   "lower": 48994.47,
-   "atr14": 396.48,
+   "upper": 50456.91,
+   "mid": 49733.82,
+   "lower": 49010.74,
+   "atr14": 416.79,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T05:02:02+08:00"
+  "updated_at": "2026-12-26T06:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T21:51:37.214489+00:00",
+  "generated_at_utc": "2026-12-25T22:06:32.626146+00:00",
   "news_raw": -10.0,
-  "news_smoothed": -5.7,
+  "news_smoothed": -6.21,
   "news_raw_auth_sq": -10.0,
-  "news_smoothed_auth_sq": -6.45,
+  "news_smoothed_auth_sq": -6.88,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -77,12 +77,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -5.7,
+    "favorable_score": -6.21,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 991.2,
+    "basis_distance": 1041.98,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -91,12 +91,12 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 5.7,
+    "favorable_score": 6.21,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 9,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 991.2,
+    "basis_distance": 1041.98,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -129,6 +129,18 @@
     "direction_score": 2,
     "authenticity": 45,
     "composite": 0.68,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Cryptocurrency Prices for Today - Live Crypto Updates, Charts, Price in Dollar",
+    "url": "https://urdupoint.com/business/cryptocurrency/nos-up.html",
+    "published_at": "2026-12-26T00:00:00Z",
+    "source": "urdupoint.com",
+    "direction_score": -4,
+    "authenticity": 55,
+    "composite": -2.2,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -176,7 +188,7 @@
     "source": "cvj.ai",
     "direction_score": 10,
     "authenticity": 55,
-    "composite": 1.38,
+    "composite": 5.5,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -201,18 +213,6 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": -6.75,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "BlackRock and Fidelity Capture Bitcoin ETF Inflows Despite $7.5B Outflow",
-    "url": "https://tlt.ng/news/blackrock-and-fidelity-capture-bitcoin-etf-inflows-despite-7-5b-outflo-mta41x",
-    "published_at": "2026-12-25T18:29:43Z",
-    "source": "tlt.ng",
-    "direction_score": 2,
-    "authenticity": 55,
-    "composite": 1.1,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -249,10 +249,14 @@
     "equity": 10101.55,
     "max_drawdown": -0.003199,
     "halted": false,
-    "open_position": null,
-    "pending_entry": {
-     "dir": -1
+    "open_position": {
+     "dir": -1,
+     "entry_px": 49400.11,
+     "entry_bar_utc": "2026-12-25T21:00:00Z",
+     "hard_stop": 50193.0,
+     "trail_px": 50865.44
     },
+    "pending_entry": null,
     "pending_exit": null
    },
    "breakout_filter": {

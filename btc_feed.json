@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T09:07:07.687092+00:00",
+ "generated_at_utc": "2026-12-25T09:22:13.329970+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49971.5,
+  "live_at_export": 50023.66,
   "last_closed_close": 50065.81,
   "snapshot_as_of_tpe": "2026-12-25T17:02:01+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T17:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T09:06:56.194148+00:00",
-  "news_raw": 10.0,
-  "news_smoothed": 5.26,
-  "news_raw_auth_sq": 10.0,
-  "news_smoothed_auth_sq": 5.31,
+  "generated_at_utc": "2026-12-25T09:21:57.028767+00:00",
+  "news_raw": 9.09,
+  "news_smoothed": 5.72,
+  "news_raw_auth_sq": 9.97,
+  "news_smoothed_auth_sq": 5.87,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,10 +62,10 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 5.26,
+    "favorable_score": 5.72,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 8,
+    "pct": 9,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1145.22,
     "hypothetical_trail_px": null,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -5.26,
+    "favorable_score": -5.72,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 13,
+    "pct": 14,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1145.22,
     "hypothetical_trail_px": null,
@@ -93,6 +93,30 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin ETFs Post $282 Million Christmas Eve Inflow",
+    "url": "https://thedesk.market/article/bitcoin-etfs-take-in-282-million-on-christmas-eve-nudging-week-into-positive-territory-d4cd36a2",
+    "published_at": "2026-12-25T09:01:23Z",
+    "source": "thedesk.market",
+    "direction_score": 5,
+    "authenticity": 55,
+    "composite": 0.28,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Can Bitcoin price hold above $50,000 after an 11.6% Christmas rally?",
+    "url": "https://crypto.news/can-bitcoin-price-hold-above-50000-after-an-11-6-christmas-rally",
+    "published_at": "2026-12-25T08:59:25Z",
+    "source": "crypto.news",
+    "direction_score": -1,
+    "authenticity": 45,
+    "composite": -0.45,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Crypto Liquidations Hit $375M, Bitcoin Slips Below $50,000",
@@ -113,7 +137,7 @@
     "source": "finwire.io",
     "direction_score": -2,
     "authenticity": 55,
-    "composite": -0.11,
+    "composite": -0.28,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -149,7 +173,7 @@
     "source": "financefeeds.com",
     "direction_score": 10,
     "authenticity": 55,
-    "composite": 1.38,
+    "composite": 5.5,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -174,30 +198,6 @@
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "比特幣重返 5 萬美元，百億期權結算前創逾兩週新高",
-    "url": "https://blocktempo.com/bitcoin-reclaims-fifty-thousand-two-week-high-before-deribit-expiry",
-    "published_at": "2026-12-25T08:02:57Z",
-    "source": "blocktempo.com",
-    "direction_score": 10,
-    "authenticity": 75,
-    "composite": 7.5,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Nears $49,700 as Oil Falls and Zcash Rallies",
-    "url": "https://thedesk.market/article/bitcoin-reaches-two-week-high-near-49-700-as-oil-falls-816e20ea",
-    "published_at": "2026-12-25T08:02:12Z",
-    "source": "thedesk.market",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
     "hard_event": false,
     "hard_event_relevance": null
    },

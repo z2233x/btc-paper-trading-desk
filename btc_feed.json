@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T20:07:12.804858+00:00",
+ "generated_at_utc": "2026-12-25T20:13:20.330376+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
   "signal": "1h",
-  "scores": "15m",
+  "scores": "持倉5m/空手15m",
   "price": "frontend_direct_binance_recommended"
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49474.1,
+  "live_at_export": 49346.16,
   "last_closed_close": 49462.01,
   "snapshot_as_of_tpe": "2026-12-26T04:02:04+08:00"
  },

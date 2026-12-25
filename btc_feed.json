@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T19:37:12.498117+00:00",
+ "generated_at_utc": "2026-12-25T19:52:12.393957+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49469.13,
+  "live_at_export": 49480.92,
   "last_closed_close": 49490.85,
   "snapshot_as_of_tpe": "2026-12-26T03:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T03:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T19:37:00.499359+00:00",
+  "generated_at_utc": "2026-12-25T19:52:04.614248+00:00",
   "news_raw": -4.42,
-  "news_smoothed": 0.45,
+  "news_smoothed": -0.14,
   "news_raw_auth_sq": -8.32,
-  "news_smoothed_auth_sq": -0.04,
+  "news_smoothed_auth_sq": -1.04,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,34 +58,11 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [
-   {
-    "title": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-    "reason": "被駭大額損失",
-    "source": "theblock.co",
-    "url": "https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-    "hard_event_relevance": "high",
-    "published_at": "2026-12-25T19:01:02Z"
-   }
-  ],
+  "hard_events": [],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 0.45,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
-    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1068.78,
-    "hypothetical_trail_px": null,
-    "hypothetical_hard_stop_px": null,
-    "hard_event": true,
-    "hard_event_adverse": true,
-    "hard_event_favorable": false,
-    "exit_evaluation": true
-   },
-   "if_short": {
-    "favorable_score": -0.45,
+    "favorable_score": -0.14,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -93,9 +70,23 @@
     "basis_distance": 1068.78,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
+    "exit_evaluation": false
+   },
+   "if_short": {
+    "favorable_score": 0.14,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
+    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
+    "basis_distance": 1068.78,
+    "hypothetical_trail_px": null,
+    "hypothetical_hard_stop_px": null,
+    "hard_event": false,
+    "hard_event_adverse": false,
+    "hard_event_favorable": false,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -135,8 +126,8 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": -6.75,
-    "hard_event": true,
-    "hard_event_relevance": "high"
+    "hard_event": false,
+    "hard_event_relevance": null
    },
    {
     "type": "news",
@@ -369,6 +360,74 @@
   },
   "combo_discontinued": "2026-12-25"
  },
+ "hard_exit_shadow": {
+  "design": {
+   "rule": "持倉中首次不利方向高相關硬事件 -> 假設立即出場（偵測後第一根1m開盤）vs 實際出場對照；每筆交易只取首個觸發事件",
+   "formal_start_utc": "2026-12-25T19:46:00+00:00",
+   "backfilled_note": "正式起算前樣本標 backfilled，不計入正式樣本數",
+   "cost_per_side": 0.0007,
+   "gate_note": "累積至 12/29 閘門檢查與 25 筆檢討一併判讀；未驗證前不套用到硬停損"
+  },
+  "summary": {
+   "formal": {
+    "samples": 0,
+    "settled": 0,
+    "hypo_total_pnl_usdt": 0,
+    "actual_total_pnl_usdt": 0,
+    "delta_total_usdt": 0,
+    "delta_positive": 0
+   },
+   "backfilled": {
+    "samples": 1,
+    "settled": 1,
+    "hypo_total_pnl_usdt": -95.2,
+    "actual_total_pnl_usdt": -108.82,
+    "delta_total_usdt": 13.62,
+    "delta_positive": 1
+   },
+   "all": {
+    "samples": 1,
+    "settled": 1,
+    "hypo_total_pnl_usdt": -95.2,
+    "actual_total_pnl_usdt": -108.82,
+    "delta_total_usdt": 13.62,
+    "delta_positive": 1
+   },
+   "diagnostics": {
+    "events_total": 3,
+    "retrospective_excluded": 2,
+    "low_relevance_in_position": 1,
+    "favorable_in_position": 0,
+    "ignored_after_first": 0
+   }
+  },
+  "samples": [
+   {
+    "id": "trade4:semantic:coinbase:hack_loss:80m",
+    "trade_no": 4,
+    "dir": 1,
+    "entry_px": 50374.99,
+    "entry_ts_utc": "2026-12-25T11:02:05+00:00",
+    "event_ts_utc": "2026-12-25T13:21:53.188506+00:00",
+    "event_title": "Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals",
+    "event_reason": "被駭大額損失",
+    "event_source": "crypto.news",
+    "relevance": "high",
+    "semantic_key": "semantic:coinbase:hack_loss:80m",
+    "entity": "coinbase",
+    "amount_usd": 80000000.0,
+    "backfilled": true,
+    "hypo_exit_px": 49557.1,
+    "hypo_price_source": "cache",
+    "hypo_pnl_usdt": -95.2,
+    "actual_exit_px": 49430.0,
+    "actual_exit_reason": "hard_stop_intraday_15m",
+    "actual_pnl_usdt": -108.82,
+    "delta_usdt": 13.62,
+    "settled": true
+   }
+  ]
+ },
  "recent_events": [
   {
    "ts": "2026-12-25T05:02:03+08:00",
@@ -484,6 +543,7 @@
   "scores.news_smoothed_auth_sq": "可信度平方加權影子變體 EMA 分（2026-12-25 起並行累積，未套用）",
   "scores.leading_raw/leading_smoothed/composite/agreement/leading_detail": "領先指標與合成分數已於 2026-12-24 停止測試，固定 null（schema 相容保留）",
   "scores.hypothetical_adjustment": "影子假設調整，未套用",
-  "exit_shadow.summaries.*.avg_capture_rate": "出場獲利/峰值獲利"
+  "exit_shadow.summaries.*.avg_capture_rate": "出場獲利/峰值獲利",
+  "hard_exit_shadow.summary.*.delta_total_usdt": "假設提前出場-實際出場總損益差，正=提前出場較好（影子未套用）"
  }
 }

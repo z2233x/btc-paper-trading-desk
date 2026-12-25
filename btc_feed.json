@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T21:06:48.427630+00:00",
+ "generated_at_utc": "2026-12-25T21:21:54.598574+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49429.79,
+  "live_at_export": 49458.27,
   "last_closed_close": 49400.12,
   "snapshot_as_of_tpe": "2026-12-26T05:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T05:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T21:06:34.143089+00:00",
-  "news_raw": -9.77,
-  "news_smoothed": -3.69,
+  "generated_at_utc": "2026-12-25T21:21:35.862781+00:00",
+  "news_raw": -10.0,
+  "news_smoothed": -4.45,
   "news_raw_auth_sq": -10.0,
-  "news_smoothed_auth_sq": -4.79,
+  "news_smoothed_auth_sq": -5.42,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,35 +58,50 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "Coinbase deposit bug drains corporate cash, with theft estimated at $85.6M - Cryptopolitan",
+    "reason": "被駭大額損失",
+    "source": "cryptopolitan.com",
+    "url": "https://cryptopolitan.com/coinbase-deposit-bug-drains-corporate-cash-with-theft-estimated-at-85-6m",
+    "snippet": "# Coinbase deposit bug drains corporate cash, with theft estimated at $85.6M\n3 mins read 2026-12-25 20:39 UTC\n![](https://www.cryptopolitan.com/wp-content/uploads/2026/12/Coinbase-deposit-bug-drains-corporate-cash-with-theft-estimated-at-85.6M-768x432.webp)\n- Coinbase confirmed that attackers exploited a deposit processing bug on December 25, stealing an undisclosed amount of corporate funds.\n- Lookonchain identified approximately $85.6 million in suspected stolen assets, although Coinbase has not confirmed the connection.\n- Coinbase has patched the vulnerability and is pursuing fund recovery.",
+    "hard_event_relevance": "high",
+    "published_at": "2026-12-25T20:39:27Z",
+    "semantic_key": "semantic:coinbase:hack_loss:86m",
+    "entity": "coinbase",
+    "event_type": "hack_loss",
+    "amount_usd": 85600000.0,
+    "is_new": false
+   }
+  ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -3.69,
-    "action": "收緊移動停利",
+    "favorable_score": -4.45,
+    "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
-    "pct": 9,
+    "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 991.2,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
-    "hard_event_adverse": false,
+    "hard_event": true,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 3.69,
+    "favorable_score": 4.45,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 6,
+    "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 991.2,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -116,6 +131,18 @@
     "composite": 0.68,
     "hard_event": false,
     "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Coinbase deposit bug drains corporate cash, with theft estimated at $85.6M - Cryptopolitan",
+    "url": "https://cryptopolitan.com/coinbase-deposit-bug-drains-corporate-cash-with-theft-estimated-at-85-6m",
+    "published_at": "2026-12-25T20:39:27Z",
+    "source": "cryptopolitan.com",
+    "direction_score": -10,
+    "authenticity": 45,
+    "composite": -4.5,
+    "hard_event": true,
+    "hard_event_relevance": "high"
    },
    {
     "type": "news",
@@ -186,18 +213,6 @@
     "direction_score": 2,
     "authenticity": 55,
     "composite": 1.1,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "21Shares and ProShares to Close 17 Crypto ETFs by End of Year | KuCoin",
-    "url": "https://kucoin.com/news/flash/21shares-and-proshares-to-close-17-crypto-etfs-by-end-of-year",
-    "published_at": "2026-12-25T18:26:00Z",
-    "source": "kucoin.com",
-    "direction_score": 3,
-    "authenticity": 55,
-    "composite": 1.65,
     "hard_event": false,
     "hard_event_relevance": null
    },

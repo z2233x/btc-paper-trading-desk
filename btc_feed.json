@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T09:22:13.329970+00:00",
+ "generated_at_utc": "2026-12-25T09:37:05.487453+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50023.66,
+  "live_at_export": 50136.51,
   "last_closed_close": 50065.81,
   "snapshot_as_of_tpe": "2026-12-25T17:02:01+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T17:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T09:21:57.028767+00:00",
-  "news_raw": 9.09,
-  "news_smoothed": 5.72,
-  "news_raw_auth_sq": 9.97,
-  "news_smoothed_auth_sq": 5.87,
+  "generated_at_utc": "2026-12-25T09:36:55.057184+00:00",
+  "news_raw": 3.18,
+  "news_smoothed": 5.42,
+  "news_raw_auth_sq": 3.47,
+  "news_smoothed_auth_sq": 5.59,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,10 +62,10 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 5.72,
+    "favorable_score": 5.42,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 9,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1145.22,
     "hypothetical_trail_px": null,
@@ -76,7 +76,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -5.72,
+    "favorable_score": -5.42,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 14,
@@ -101,7 +101,7 @@
     "source": "thedesk.market",
     "direction_score": 5,
     "authenticity": 55,
-    "composite": 0.28,
+    "composite": 0.69,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -131,13 +131,49 @@
    },
    {
     "type": "news",
+    "title": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes",
+    "url": "https://tradingview.com/news/newsbtc:a51b3e1b6094b:0-crypto-liquidations-hit-375-million-bitcoin-loses-50-000-in-minutes",
+    "published_at": "2026-12-25T08:52:31Z",
+    "source": "tradingview.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin jumped above $50 000 for the first time in two weeks",
+    "url": "https://unn.ua/en/news/bitcoin-jumped-above-dollar50-000-for-the-first-time-in-two-weeks",
+    "published_at": "2026-12-25T08:51:29Z",
+    "source": "unn.ua",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin ETFs Draw $282M on Christmas Eve, Reverse Weekly Outflows",
     "url": "https://finwire.io/news/crypto-news/bitcoin-etfs-draw-282m-on-christmas-eve-reverse-weekly-outflows",
     "published_at": "2026-12-25T08:44:07Z",
     "source": "finwire.io",
     "direction_score": -2,
     "authenticity": 55,
-    "composite": -0.28,
+    "composite": -1.1,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "FT: Trump’s Family Crypto Empire Loses $8.5 Billion in Value Over a Year",
+    "url": "https://forklog.com/en/ft-trumps-family-crypto-empire-loses-8-5-billion-in-value-over-a-year",
+    "published_at": "2026-12-25T08:40:00Z",
+    "source": "forklog.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -159,42 +195,6 @@
     "url": "https://econotimes.com/Strategy-s-Saylor-Rules-Out-New-Bonds-and-Bitcoin-BTC-Loans-1789755",
     "published_at": "2026-12-25T08:15:06Z",
     "source": "econotimes.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto ETFs Attract $326.7 Million in Christmas Eve Inflows as Bitcoin Leads Recovery - FinanceFeeds",
-    "url": "https://financefeeds.com/crypto-etfs-attract-326-7-million-in-christmas-eve-inflows-as-bitcoin-leads-recovery",
-    "published_at": "2026-12-25T08:13:07Z",
-    "source": "financefeeds.com",
-    "direction_score": 10,
-    "authenticity": 55,
-    "composite": 5.5,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto Fear and Greed Index Remains at 15 as Bitcoin Climbs Nearly 5% Toward $50,000 - FinanceFeeds",
-    "url": "https://financefeeds.com/crypto-fear-and-greed-index-remains-at-15-as-bitcoin-climbs-nearly-5-toward-50000",
-    "published_at": "2026-12-25T08:12:22Z",
-    "source": "financefeeds.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin tops $50,000 as Christmas options settle below it",
-    "url": "https://onchainbeat.com/news/2026/12/bitcoin-tops-50-000-as-christmas-options-settle-below-it",
-    "published_at": "2026-12-25T08:03:19Z",
-    "source": "onchainbeat.com",
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,

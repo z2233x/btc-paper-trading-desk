@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T02:07:49.264105+00:00",
+ "generated_at_utc": "2026-12-25T02:22:15.795292+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49567.71,
+  "live_at_export": 49456.55,
   "last_closed_close": 49554.56,
   "snapshot_as_of_tpe": "2026-12-25T10:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T10:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T02:07:09.684422+00:00",
-  "news_raw": -0.24,
-  "news_smoothed": 2.74,
-  "news_raw_auth_sq": -0.65,
-  "news_smoothed_auth_sq": 2.64,
+  "generated_at_utc": "2026-12-25T02:22:04.729994+00:00",
+  "news_raw": 4.36,
+  "news_smoothed": 2.93,
+  "news_raw_auth_sq": 4.59,
+  "news_smoothed_auth_sq": 2.88,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.74,
+    "favorable_score": 2.93,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
@@ -76,7 +76,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.74,
+    "favorable_score": -2.93,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 7,
@@ -93,6 +93,18 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin Trades at $49,485 After Four-Hour Gain on Binance",
+    "url": "https://econotimes.com/Bitcoin-Trades-at-49-485-After-Four-Hour-Gain-on-Binance-1789721",
+    "published_at": "2026-12-25T01:54:50Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bitcoin Rebounds to $49,400, Ethereum Breaks $1,600 on December 25 | Gate News",
@@ -113,6 +125,18 @@
     "source": "blocktempo.com",
     "direction_score": 0,
     "authenticity": 75,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin rises 4.8% to $49,367; XRP leads among large coins",
+    "url": "https://11lvl.org/news/crypto/crypto-snapshot-2026-12-25",
+    "published_at": "2026-12-25T01:07:00Z",
+    "source": "11lvl.org",
+    "direction_score": 0,
+    "authenticity": 55,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
@@ -162,30 +186,6 @@
     "direction_score": 4,
     "authenticity": 45,
     "composite": 1.8,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "BlackRock IBIT Led $6 Billion Bitcoin ETF Outflows in Worst Month Since 2024",
-    "url": "https://thecurrencyanalytics.com/bitcoin/blackrock-ibit-bitcoin-etf-outflows-2026-316418",
-    "published_at": "2026-12-25T00:27:36Z",
-    "source": "thecurrencyanalytics.com",
-    "direction_score": -10,
-    "authenticity": 55,
-    "composite": -5.5,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin approaches $50,000 as &#039;quantum problem&#039; concern eases- Moneycontrol.com",
-    "url": "https://moneycontrol.com/news/business/markets/bitcoin-approaches-50-000-as-quantum-problem-concern-eases-14111196.html",
-    "published_at": "2026-12-25T00:24:15Z",
-    "source": "moneycontrol.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
     "hard_event": false,
     "hard_event_relevance": null
    },

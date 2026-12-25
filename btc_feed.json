@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T14:52:04.977405+00:00",
+ "generated_at_utc": "2026-12-25T15:07:04.286738+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49474.9,
-  "last_closed_close": 49769.33,
-  "snapshot_as_of_tpe": "2026-12-25T22:02:01+08:00"
+  "live_at_export": 49392.48,
+  "last_closed_close": 49479.99,
+  "snapshot_as_of_tpe": "2026-12-25T23:02:01+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50723.36,
-   "mid": 49501.61,
-   "lower": 48279.86,
-   "atr14": 474.42,
+   "upper": 50705.39,
+   "mid": 49540.93,
+   "lower": 48376.48,
+   "atr14": 478.29,
    "position": "inside"
   },
-  "updated_at": "2026-12-25T22:02:01+08:00"
+  "updated_at": "2026-12-25T23:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T14:51:54.668007+00:00",
-  "news_raw": -7.53,
-  "news_smoothed": -2.43,
-  "news_raw_auth_sq": -8.23,
-  "news_smoothed_auth_sq": -3.0,
+  "generated_at_utc": "2026-12-25T15:06:53.876737+00:00",
+  "news_raw": -7.01,
+  "news_smoothed": -2.98,
+  "news_raw_auth_sq": -7.66,
+  "news_smoothed_auth_sq": -3.55,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -68,31 +68,31 @@
     "published_at": "2026-12-25T13:30:36Z"
    },
    {
+    "title": "Coinbase Hack: $80M Christmas Bug Mystery Explained | The CyberSec Guru",
+    "reason": "被駭大額損失",
+    "source": "thecybersecguru.com",
+    "url": "https://thecybersecguru.com/news/coinbase-hack-christmas-day-platform-bug",
+    "hard_event_relevance": "high",
+    "published_at": "2026-12-25T13:25:56Z"
+   },
+   {
     "title": "Coinbase Confirms $80M Company Funds Stolen in Platform Exploit",
     "reason": "被駭大額損失",
     "source": "coinlaw.io",
     "url": "https://coinlaw.io/coinbase-exploit-company-funds-stolen",
     "hard_event_relevance": "high",
     "published_at": "2026-12-25T13:21:11Z"
-   },
-   {
-    "title": "Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals",
-    "reason": "被駭大額損失",
-    "source": "crypto.news",
-    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft",
-    "hard_event_relevance": "high",
-    "published_at": "2026-12-25T13:03:17Z"
    }
   ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -2.43,
+    "favorable_score": -2.98,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1186.05,
+    "basis_distance": 1195.73,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -101,12 +101,12 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 2.43,
+    "favorable_score": 2.98,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1186.05,
+    "basis_distance": 1195.73,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -168,6 +168,18 @@
    },
    {
     "type": "news",
+    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+    "url": "https://tradingview.com/news/cointelegraph:67097f57a094b:0-coinbase-confirms-exploit-on-christmas-says-user-funds-safe",
+    "published_at": "2026-12-25T13:31:41Z",
+    "source": "tradingview.com",
+    "direction_score": -3,
+    "authenticity": 55,
+    "composite": -0.17,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Coinbase Says Bug Let Attackers Withdraw $80M in Corporate Cash",
     "url": "https://cryptotimes.io/2026/12/25/coinbase-says-bug-let-attackers-withdraw-80m-in-corporate-cash",
     "published_at": "2026-12-25T13:30:36Z",
@@ -180,13 +192,25 @@
    },
    {
     "type": "news",
+    "title": "Coinbase Hack: $80M Christmas Bug Mystery Explained | The CyberSec Guru",
+    "url": "https://thecybersecguru.com/news/coinbase-hack-christmas-day-platform-bug",
+    "published_at": "2026-12-25T13:25:56Z",
+    "source": "thecybersecguru.com",
+    "direction_score": -5,
+    "authenticity": 55,
+    "composite": -0.69,
+    "hard_event": true,
+    "hard_event_relevance": "high"
+   },
+   {
+    "type": "news",
     "title": "Coinbase Confirms $80M Company Funds Stolen in Platform Exploit",
     "url": "https://coinlaw.io/coinbase-exploit-company-funds-stolen",
     "published_at": "2026-12-25T13:21:11Z",
     "source": "coinlaw.io",
     "direction_score": -10,
     "authenticity": 55,
-    "composite": -1.38,
+    "composite": -5.5,
     "hard_event": true,
     "hard_event_relevance": "high"
    },
@@ -199,30 +223,6 @@
     "direction_score": 2,
     "authenticity": 45,
     "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals",
-    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft",
-    "published_at": "2026-12-25T13:03:17Z",
-    "source": "crypto.news",
-    "direction_score": -10,
-    "authenticity": 55,
-    "composite": -5.5,
-    "hard_event": true,
-    "hard_event_relevance": "high"
-   },
-   {
-    "type": "news",
-    "title": "UAE Investors Exit Trump Family Crypto Venture World Liberty Financial",
-    "url": "https://usnewstop.com/2026/12/uae-investors-exit-trump-family-crypto.html",
-    "published_at": "2026-12-25T12:35:00Z",
-    "source": "usnewstop.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -267,7 +267,9 @@
      "trail_px": 49307.56
     },
     "pending_entry": null,
-    "pending_exit": null
+    "pending_exit": {
+     "reason": "score_reversal"
+    }
    },
    "breakout_filter": {
     "mode": "breakout_filter",
@@ -392,15 +394,6 @@
   "combo_discontinued": "2026-12-25"
  },
  "recent_events": [
-  {
-   "ts": "2026-12-25T03:02:27+08:00",
-   "event": "data_gap",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": null,
-   "reason": "fetch_failed",
-   "error": "fetch failed after 3 tries: IncompleteRead(164359 bytes read, 15287 more expected)"
-  },
   {
    "ts": "2026-12-25T04:02:13+08:00",
    "event": "data_gap",

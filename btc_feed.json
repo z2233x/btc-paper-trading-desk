@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T11:07:06.720977+00:00",
+ "generated_at_utc": "2026-12-25T11:22:06.180079+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50302.3,
+  "live_at_export": 50318.99,
   "last_closed_close": 50419.23,
   "snapshot_as_of_tpe": "2026-12-25T19:02:05+08:00"
  },
@@ -52,11 +52,11 @@
   "updated_at": "2026-12-25T19:02:05+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T11:06:54.743683+00:00",
-  "news_raw": 5.01,
-  "news_smoothed": 2.63,
-  "news_raw_auth_sq": 5.9,
-  "news_smoothed_auth_sq": 2.8,
+  "generated_at_utc": "2026-12-25T11:21:54.979997+00:00",
+  "news_raw": 5.06,
+  "news_smoothed": 2.92,
+  "news_raw_auth_sq": 5.51,
+  "news_smoothed_auth_sq": 3.12,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -72,8 +72,8 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.63,
-    "action": "放寬移動停利",
+    "favorable_score": 2.92,
+    "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -85,17 +85,17 @@
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
-     "last_at_utc": "2026-12-24T17:07:01.167336+00:00",
+     "last_at_utc": "2026-12-25T11:06:54.743683+00:00",
      "last_pct": 4,
-     "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
+     "next_allowed_at_utc": "2026-12-25T15:06:54.743683+00:00"
     },
     "suggested_pct": 4,
-    "effective_pct": 4
+    "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -2.63,
+    "favorable_score": -2.92,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 7,
@@ -117,8 +117,8 @@
     "state_updated_at": "2026-12-25T19:02:05+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.63,
-    "action": "放寬移動停利",
+    "favorable_score": 2.92,
+    "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -130,14 +130,14 @@
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
-     "last_at_utc": "2026-12-24T17:07:01.167336+00:00",
+     "last_at_utc": "2026-12-25T11:06:54.743683+00:00",
      "last_pct": 4,
-     "next_allowed_at_utc": "2026-12-24T21:07:01.167336+00:00"
+     "next_allowed_at_utc": "2026-12-25T15:06:54.743683+00:00"
     },
     "suggested_pct": 4,
-    "effective_pct": 4
+    "effective_pct": 0
    }
   },
   "news_items": [
@@ -162,6 +162,18 @@
     "direction_score": 7,
     "authenticity": 55,
     "composite": 0.39,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin (BTC) Breaks $50,000 for First Time Since December 10",
+    "url": "https://bsc.news/news/bitcoin-btc-breaks-50000-christmas",
+    "published_at": "2026-12-25T10:14:46Z",
+    "source": "bsc.news",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -196,8 +208,8 @@
     "published_at": "2026-12-25T09:24:36Z",
     "source": "tradingview.com",
     "direction_score": -4,
-    "authenticity": 45,
-    "composite": -1.8,
+    "authenticity": 55,
+    "composite": -2.2,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -234,18 +246,6 @@
     "direction_score": 5,
     "authenticity": 55,
     "composite": 2.75,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Can Bitcoin price hold above $50,000 after an 11.6% Christmas rally?",
-    "url": "https://crypto.news/can-bitcoin-price-hold-above-50000-after-an-11-6-christmas-rally",
-    "published_at": "2026-12-25T08:59:25Z",
-    "source": "crypto.news",
-    "direction_score": -1,
-    "authenticity": 45,
-    "composite": -0.45,
     "hard_event": false,
     "hard_event_relevance": null
    },

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T23:06:54.313530+00:00",
+ "generated_at_utc": "2026-12-25T23:22:00.838642+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50036.23,
+  "live_at_export": 49900.35,
   "last_closed_close": 49939.94,
   "snapshot_as_of_tpe": "2026-12-26T07:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T07:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T23:06:40.180167+00:00",
-  "news_raw": 5.1,
-  "news_smoothed": -3.78,
-  "news_raw_auth_sq": 5.38,
-  "news_smoothed_auth_sq": -4.62,
+  "generated_at_utc": "2026-12-25T23:21:41.456089+00:00",
+  "news_raw": 2.75,
+  "news_smoothed": -2.99,
+  "news_raw_auth_sq": 3.16,
+  "news_smoothed_auth_sq": -3.69,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,10 +62,10 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -3.78,
+    "favorable_score": -2.99,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 9,
+    "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1076.08,
     "hypothetical_trail_px": null,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 3.78,
+    "favorable_score": 2.99,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 6,
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1076.08,
     "hypothetical_trail_px": null,
@@ -136,8 +136,32 @@
     "published_at": "2026-12-26T00:00:00Z",
     "source": "urdupoint.com",
     "direction_score": -4,
+    "authenticity": 45,
+    "composite": -1.8,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin ETFs finish holiday week in the green after $282M inflow",
+    "url": "https://cryptopolitan.com/bitcoin-etfs-holiday-week-green-282m-inflow",
+    "published_at": "2026-12-25T23:08:19Z",
+    "source": "cryptopolitan.com",
+    "direction_score": 5,
     "authenticity": 55,
-    "composite": -2.2,
+    "composite": 2.75,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Mendekati US$ 50.000 di Tengah Ancaman Death Cross",
+    "url": "https://koranmanado.co.id/bitcoin-dekati-50000-ancaman-death-cross",
+    "published_at": "2026-12-25T23:00:57Z",
+    "source": "koranmanado.co.id",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -162,30 +186,6 @@
     "direction_score": 0,
     "authenticity": 25,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Trump says will not veto US chip export control bill",
-    "url": "https://dailytimes.com.pk/1601920/trump-says-will-not-veto-us-chip-export-control-bill",
-    "published_at": "2026-12-25T21:32:32Z",
-    "source": "dailytimes.com.pk",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs",
-    "url": "https://gossipwirenews.com/bitcoin-etfs-pull-in-281-7-million-ethereum-etfs",
-    "published_at": "2026-12-25T21:24:14Z",
-    "source": "gossipwirenews.com",
-    "direction_score": 10,
-    "authenticity": 55,
-    "composite": 5.5,
     "hard_event": false,
     "hard_event_relevance": null
    },

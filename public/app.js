@@ -787,7 +787,7 @@ function renderShadowPanel() {
     })
     .join("");
 
-  const exitLabels={baseline:"現行出場",lock_only:"峰值鎖定 1.5ATR/60%",lock_pct1:"峰值鎖定 1%/60%",tighten_only:"新聞收緊",combo:"組合"};
+  const exitLabels={baseline:"現行出場",lock_only:"峰值鎖定 1.5ATR/60%",lock_pct1:"峰值鎖定 1%/60%",tighten_only:"新聞收緊"};
   const exitCards = exitSummaries
     .map((m) => {
       const wr = m.win_rate != null ? `${(m.win_rate * 100).toFixed(0)}%` : "—";

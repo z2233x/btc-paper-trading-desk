@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T08:52:09.237132+00:00",
+ "generated_at_utc": "2026-12-25T09:07:07.687092+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50061.9,
-  "last_closed_close": 49836.98,
-  "snapshot_as_of_tpe": "2026-12-25T16:02:02+08:00"
+  "live_at_export": 49971.5,
+  "last_closed_close": 50065.81,
+  "snapshot_as_of_tpe": "2026-12-25T17:02:01+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50112.92,
-   "mid": 49184.35,
-   "lower": 48255.77,
-   "atr14": 452.62,
+   "upper": 50211.66,
+   "mid": 49262.35,
+   "lower": 48313.05,
+   "atr14": 458.09,
    "position": "inside"
   },
-  "updated_at": "2026-12-25T16:02:02+08:00"
+  "updated_at": "2026-12-25T17:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T08:51:57.018432+00:00",
-  "news_raw": 8.35,
-  "news_smoothed": 4.61,
-  "news_raw_auth_sq": 9.33,
-  "news_smoothed_auth_sq": 4.68,
+  "generated_at_utc": "2026-12-25T09:06:56.194148+00:00",
+  "news_raw": 10.0,
+  "news_smoothed": 5.26,
+  "news_raw_auth_sq": 10.0,
+  "news_smoothed_auth_sq": 5.31,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,12 +62,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.61,
+    "favorable_score": 5.26,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 7,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1131.55,
+    "basis_distance": 1145.22,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -76,12 +76,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -4.61,
+    "favorable_score": -5.26,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 12,
+    "pct": 13,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1131.55,
+    "basis_distance": 1145.22,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -93,6 +93,30 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Crypto Liquidations Hit $375M, Bitcoin Slips Below $50,000",
+    "url": "https://newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas",
+    "published_at": "2026-12-25T08:52:31Z",
+    "source": "newsbtc.com",
+    "direction_score": 2,
+    "authenticity": 55,
+    "composite": 1.1,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin ETFs Draw $282M on Christmas Eve, Reverse Weekly Outflows",
+    "url": "https://finwire.io/news/crypto-news/bitcoin-etfs-draw-282m-on-christmas-eve-reverse-weekly-outflows",
+    "published_at": "2026-12-25T08:44:07Z",
+    "source": "finwire.io",
+    "direction_score": -2,
+    "authenticity": 55,
+    "composite": -0.11,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bitcoin Christmas Options Expiry: Max Pain at $60K",
@@ -119,12 +143,36 @@
    },
    {
     "type": "news",
+    "title": "Crypto ETFs Attract $326.7 Million in Christmas Eve Inflows as Bitcoin Leads Recovery - FinanceFeeds",
+    "url": "https://financefeeds.com/crypto-etfs-attract-326-7-million-in-christmas-eve-inflows-as-bitcoin-leads-recovery",
+    "published_at": "2026-12-25T08:13:07Z",
+    "source": "financefeeds.com",
+    "direction_score": 10,
+    "authenticity": 55,
+    "composite": 1.38,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Crypto Fear and Greed Index Remains at 15 as Bitcoin Climbs Nearly 5% Toward $50,000 - FinanceFeeds",
     "url": "https://financefeeds.com/crypto-fear-and-greed-index-remains-at-15-as-bitcoin-climbs-nearly-5-toward-50000",
     "published_at": "2026-12-25T08:12:22Z",
     "source": "financefeeds.com",
     "direction_score": 0,
-    "authenticity": 45,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin tops $50,000 as Christmas options settle below it",
+    "url": "https://onchainbeat.com/news/2026/12/bitcoin-tops-50-000-as-christmas-options-settle-below-it",
+    "published_at": "2026-12-25T08:03:19Z",
+    "source": "onchainbeat.com",
+    "direction_score": 0,
+    "authenticity": 55,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
@@ -137,7 +185,7 @@
     "source": "blocktempo.com",
     "direction_score": 10,
     "authenticity": 75,
-    "composite": 0.75,
+    "composite": 7.5,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -154,54 +202,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "2026 Crypto ETF Reshuffle: Nearly 10 Billion USD Withdrawn from BTC and ETH",
-    "url": "https://chaincatcher.com/en/article/2315445",
-    "published_at": "2026-12-25T08:00:27Z",
-    "source": "chaincatcher.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Why Is Bitcoin Going Up? ETF Inflows and 3.6% Rebound",
-    "url": "https://bitcoinfoundation.org/news/analysis/bitcoins-christmas-comeback-50-000-within-reach-as-9-5-billion-options-expiry-looms",
-    "published_at": "2026-12-25T07:56:20Z",
-    "source": "bitcoinfoundation.org",
-    "direction_score": 9,
-    "authenticity": 55,
-    "composite": 1.24,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Daily Inflows into Bitcoin ETFs Increased Nearly 14-Fold, Weekly Flow Turned Positive",
-    "url": "https://en.bitcoinsistemi.com/daily-inflows-into-bitcoin-etfs-increased-nearly-14-fold-weekly-flow-turned-positive",
-    "published_at": "2026-12-25T07:38:18Z",
-    "source": "en.bitcoinsistemi.com",
-    "direction_score": 5,
-    "authenticity": 55,
-    "composite": 2.75,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "social",
-    "title": "Michael Saylor (@saylor)",
-    "url": "https://x.com/Saylor",
-    "published_at": null,
-    "source": "x.com",
-    "direction_score": -4,
-    "authenticity": 25,
-    "composite": -0.12,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
@@ -209,7 +209,7 @@
     "source": "x.com",
     "direction_score": 6,
     "authenticity": 25,
-    "composite": 0.08,
+    "composite": 0.19,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -239,7 +239,7 @@
      "entry_px": 49554.56,
      "entry_bar_utc": "2026-12-25T02:00:00Z",
      "hard_stop": 48598.42,
-     "trail_px": 48705.67
+     "trail_px": 48920.82
     },
     "pending_entry": null,
     "pending_exit": null

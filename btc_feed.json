@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T08:22:13.152058+00:00",
+ "generated_at_utc": "2026-12-25T08:37:13.966108+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49642.71,
+  "live_at_export": 49823.03,
   "last_closed_close": 49836.98,
   "snapshot_as_of_tpe": "2026-12-25T16:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T16:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T08:21:56.409116+00:00",
-  "news_raw": 8.1,
-  "news_smoothed": 3.3,
-  "news_raw_auth_sq": 8.52,
-  "news_smoothed_auth_sq": 3.23,
+  "generated_at_utc": "2026-12-25T08:36:55.762487+00:00",
+  "news_raw": 10.0,
+  "news_smoothed": 4.1,
+  "news_raw_auth_sq": 10.0,
+  "news_smoothed_auth_sq": 4.04,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,10 +62,10 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 3.3,
+    "favorable_score": 4.1,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1131.55,
     "hypothetical_trail_px": null,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -3.3,
+    "favorable_score": -4.1,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 8,
+    "pct": 10,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1131.55,
     "hypothetical_trail_px": null,
@@ -93,6 +93,30 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin Christmas Options Expiry: Max Pain at $60K",
+    "url": "https://en.spaziocrypto.com/technical-analysis/bitcoin-christmas-options-expiry-max-pain-short-liquidations",
+    "published_at": "2026-12-25T08:18:44Z",
+    "source": "en.spaziocrypto.com",
+    "direction_score": 5,
+    "authenticity": 55,
+    "composite": 2.75,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Strategy’s Saylor Rules Out New Bonds and Bitcoin (BTC) Loans",
+    "url": "https://econotimes.com/Strategy-s-Saylor-Rules-Out-New-Bonds-and-Bitcoin-BTC-Loans-1789755",
+    "published_at": "2026-12-25T08:15:06Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bitcoin Nears $49,700 as Oil Falls and Zcash Rallies",
@@ -131,6 +155,30 @@
    },
    {
     "type": "news",
+    "title": "Daily Inflows into Bitcoin ETFs Increased Nearly 14-Fold, Weekly Flow Turned Positive",
+    "url": "https://en.bitcoinsistemi.com/daily-inflows-into-bitcoin-etfs-increased-nearly-14-fold-weekly-flow-turned-positive",
+    "published_at": "2026-12-25T07:38:18Z",
+    "source": "en.bitcoinsistemi.com",
+    "direction_score": 5,
+    "authenticity": 55,
+    "composite": 0.69,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin and Ethereum ETFs Attract $318 Million on Christmas Eve as Fidelity Leads Bitcoin Inflows",
+    "url": "https://c.newsnow.com/A/1333194808?-31421:2476829439=",
+    "published_at": "2026-12-25T07:30:03Z",
+    "source": "c.newsnow.com",
+    "direction_score": 10,
+    "authenticity": 55,
+    "composite": 5.5,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin ETFs Pull In $281.7 Million on Christmas Eve — Fidelity and BlackRock Take 98.2%, but Ethereum Funds Still Win the Week",
     "url": "https://coinsorbit.blogspot.com/2026/12/bitcoin-etfs-pull-in-2817-million-on.html",
     "published_at": "2026-12-25T07:25:00Z",
@@ -142,62 +190,14 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Bitcoin Christmas Rally: Why Is Bitcoin Up Today and Can It Hit $50K?",
-    "url": "https://coingabbar.com/en/bitcoin-christmas-rally-why-bitcoin-is-up-today",
-    "published_at": "2026-12-25T07:17:00Z",
-    "source": "coingabbar.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Wall Street Analyst Sees 130% Bitcoin Upside Despite Quantum Fears - SSBCrack News",
-    "url": "https://news.ssbcrack.com/wall-street-analyst-sees-130-bitcoin-upside-despite-quantum-fears",
-    "published_at": "2026-12-25T07:02:37Z",
-    "source": "news.ssbcrack.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETFs attract $281.7 million on Christmas Eve",
-    "url": "https://tradersunion.com/news/cryptocurrency-news/show/4862150-bitcoin-etfs-attract",
-    "published_at": "2026-12-25T07:01:53Z",
-    "source": "tradersunion.com",
-    "direction_score": 5,
-    "authenticity": 55,
-    "composite": 0.69,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETFs take in $281.7M, their most since December 8",
-    "url": "https://onchainbeat.com/news/2026/12/bitcoin-etfs-take-in-281-7m-their-most-since-december-8",
-    "published_at": "2026-12-25T06:57:19Z",
-    "source": "onchainbeat.com",
-    "direction_score": 5,
-    "authenticity": 55,
-    "composite": 2.75,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Michael Saylor (@saylor)",
     "url": "https://x.com/Saylor",
     "published_at": null,
     "source": "x.com",
     "direction_score": -4,
-    "authenticity": 15,
-    "composite": -0.3,
+    "authenticity": 25,
+    "composite": -0.12,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -208,8 +208,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 15,
-    "composite": 0.11,
+    "authenticity": 25,
+    "composite": 0.08,
     "hard_event": false,
     "hard_event_relevance": null
    }

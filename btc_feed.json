@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T15:52:05.894261+00:00",
+ "generated_at_utc": "2026-12-25T16:07:07.494378+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49326.08,
-  "last_closed_close": 49479.99,
-  "snapshot_as_of_tpe": "2026-12-25T23:02:01+08:00"
+  "live_at_export": 49386.05,
+  "last_closed_close": 49463.01,
+  "snapshot_as_of_tpe": "2026-12-26T00:02:02+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50705.39,
-   "mid": 49540.93,
-   "lower": 48376.48,
-   "atr14": 478.29,
+   "upper": 50629.19,
+   "mid": 49595.93,
+   "lower": 48562.66,
+   "atr14": 473.11,
    "position": "inside"
   },
-  "updated_at": "2026-12-25T23:02:01+08:00"
+  "updated_at": "2026-12-26T00:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T15:51:55.376928+00:00",
+  "generated_at_utc": "2026-12-25T16:06:55.036590+00:00",
   "news_raw": -2.8,
-  "news_smoothed": -3.16,
+  "news_smoothed": -3.12,
   "news_raw_auth_sq": -3.47,
-  "news_smoothed_auth_sq": -3.76,
+  "news_smoothed_auth_sq": -3.72,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -71,12 +71,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -3.16,
+    "favorable_score": -3.12,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1195.73,
+    "basis_distance": 1182.78,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -85,12 +85,12 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 3.16,
+    "favorable_score": 3.12,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1195.73,
+    "basis_distance": 1182.78,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -235,25 +235,17 @@
   "summaries": {
    "score_entry": {
     "mode": "score_entry",
-    "trades": 3,
+    "trades": 4,
     "wins": 2,
-    "win_rate": 0.6667,
-    "expectancy_net_ret": 0.006726,
-    "total_pnl_usdt": 116.78,
-    "equity": 10116.78,
+    "win_rate": 0.5,
+    "expectancy_net_ret": 0.004318,
+    "total_pnl_usdt": 101.55,
+    "equity": 10101.55,
     "max_drawdown": -0.003199,
     "halted": false,
-    "open_position": {
-     "dir": 1,
-     "entry_px": 49554.56,
-     "entry_bar_utc": "2026-12-25T02:00:00Z",
-     "hard_stop": 48598.42,
-     "trail_px": 49307.56
-    },
+    "open_position": null,
     "pending_entry": null,
-    "pending_exit": {
-     "reason": "score_reversal"
-    }
+    "pending_exit": null
    },
    "breakout_filter": {
     "mode": "breakout_filter",
@@ -378,15 +370,6 @@
   "combo_discontinued": "2026-12-25"
  },
  "recent_events": [
-  {
-   "ts": "2026-12-25T04:02:13+08:00",
-   "event": "data_gap",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": null,
-   "reason": "fetch_failed",
-   "error": "fetch failed after 3 tries: HTTP Error 418: I'm a teapot"
-  },
   {
    "ts": "2026-12-25T04:02:29+08:00",
    "event": "trail_update",

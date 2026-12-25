@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T07:37:10.910457+00:00",
+ "generated_at_utc": "2026-12-25T07:52:12.497419+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49618.28,
+  "live_at_export": 49991.56,
   "last_closed_close": 49741.92,
   "snapshot_as_of_tpe": "2026-12-25T15:02:14+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T15:02:14+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T07:36:56.737293+00:00",
-  "news_raw": -2.9,
-  "news_smoothed": 2.92,
-  "news_raw_auth_sq": -3.08,
-  "news_smoothed_auth_sq": 2.86,
+  "generated_at_utc": "2026-12-25T07:51:57.179210+00:00",
+  "news_raw": -0.34,
+  "news_smoothed": 2.53,
+  "news_raw_auth_sq": -0.94,
+  "news_smoothed_auth_sq": 2.41,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.92,
+    "favorable_score": 2.53,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.92,
+    "favorable_score": -2.53,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1053.35,
     "hypothetical_trail_px": null,
@@ -113,7 +113,19 @@
     "source": "news.ssbcrack.com",
     "direction_score": 2,
     "authenticity": 55,
-    "composite": 0.28,
+    "composite": 0.11,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin ETFs take in $281.7M, their most since December 8",
+    "url": "https://onchainbeat.com/news/2026/12/bitcoin-etfs-take-in-281-7m-their-most-since-december-8",
+    "published_at": "2026-12-25T06:57:19Z",
+    "source": "onchainbeat.com",
+    "direction_score": 5,
+    "authenticity": 55,
+    "composite": 0.69,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -126,6 +138,18 @@
     "direction_score": -4,
     "authenticity": 55,
     "composite": -2.2,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Jumps Nearly 10% Toward $50,000 as Quantum Fears Ease: BTC Price Prediction for 2027 | Weekly Market Report",
+    "url": "https://mexc.co/learn/article/bitcoin-jumps-10-percent-toward-50k-quantum-fears-ease-btc-price-prediction-2027-weekly-market-report",
+    "published_at": "2026-12-25T06:43:56Z",
+    "source": "mexc.co",
+    "direction_score": -5,
+    "authenticity": 55,
+    "composite": -0.52,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -161,31 +185,7 @@
     "source": "en.coin-turk.com",
     "direction_score": -2,
     "authenticity": 55,
-    "composite": -0.28,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Binance warns crypto theft victims towards faux asset restoration scams - Crypto Dunia",
-    "url": "https://cryptodunia.in/binance-warns-crypto-theft-victims-towards-faux-asset-restoration-scams",
-    "published_at": "2026-12-25T06:33:00Z",
-    "source": "cryptodunia.in",
-    "direction_score": -10,
-    "authenticity": 45,
-    "composite": -3.38,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "US Spot Ether ETF Inflows Snap Outflow Streak as Grayscale Adds $36.4M",
-    "url": "https://livebitcoinnews.com/us-spot-ether-etf-inflows-36-4m-grayscale-mini-eth",
-    "published_at": "2026-12-25T06:19:19Z",
-    "source": "livebitcoinnews.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
+    "composite": -1.1,
     "hard_event": false,
     "hard_event_relevance": null
    },

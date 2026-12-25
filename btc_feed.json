@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T13:07:06.675117+00:00",
+ "generated_at_utc": "2026-12-25T13:22:04.601455+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49886.65,
+  "live_at_export": 49570.61,
   "last_closed_close": 50273.54,
   "snapshot_as_of_tpe": "2026-12-25T21:02:02+08:00"
  },
@@ -52,11 +52,11 @@
   "updated_at": "2026-12-25T21:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T13:06:55.128092+00:00",
-  "news_raw": -5.2,
-  "news_smoothed": 1.89,
-  "news_raw_auth_sq": -6.11,
-  "news_smoothed_auth_sq": 1.74,
+  "generated_at_utc": "2026-12-25T13:21:53.188506+00:00",
+  "news_raw": -0.4,
+  "news_smoothed": 1.62,
+  "news_raw_auth_sq": -0.8,
+  "news_smoothed_auth_sq": 1.43,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -70,6 +70,14 @@
   "leading_composite_discontinued": "2026-12-24",
   "hard_events": [
    {
+    "title": "Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals",
+    "reason": "被駭大額損失",
+    "source": "crypto.news",
+    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft",
+    "hard_event_relevance": "high",
+    "published_at": "2026-12-25T13:03:17Z"
+   },
+   {
     "title": "Newsflash | PANews English",
     "reason": "被駭大額損失",
     "source": "panews.io",
@@ -81,7 +89,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.89,
+    "favorable_score": 1.62,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -95,19 +103,19 @@
     "exit_evaluation": true,
     "cooldown": {
      "active": false,
-     "last_direction": "loosen",
-     "last_at_utc": "2026-12-25T11:06:54.743683+00:00",
-     "last_pct": 4,
-     "next_allowed_at_utc": "2026-12-25T15:06:54.743683+00:00"
+     "last_direction": "tighten",
+     "last_at_utc": "2026-12-25T13:06:55.128092+00:00",
+     "last_pct": 50,
+     "next_allowed_at_utc": "2026-12-25T17:06:55.128092+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    },
    "if_short": {
-    "favorable_score": -1.89,
+    "favorable_score": -1.62,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1111.85,
     "hypothetical_trail_px": null,
@@ -126,7 +134,7 @@
     "state_updated_at": "2026-12-25T21:02:02+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.89,
+    "favorable_score": 1.62,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -140,16 +148,28 @@
     "exit_evaluation": true,
     "cooldown": {
      "active": false,
-     "last_direction": "loosen",
-     "last_at_utc": "2026-12-25T11:06:54.743683+00:00",
-     "last_pct": 4,
-     "next_allowed_at_utc": "2026-12-25T15:06:54.743683+00:00"
+     "last_direction": "tighten",
+     "last_at_utc": "2026-12-25T13:06:55.128092+00:00",
+     "last_pct": 50,
+     "next_allowed_at_utc": "2026-12-25T17:06:55.128092+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals",
+    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft",
+    "published_at": "2026-12-25T13:03:17Z",
+    "source": "crypto.news",
+    "direction_score": -10,
+    "authenticity": 55,
+    "composite": -1.38,
+    "hard_event": true,
+    "hard_event_relevance": "high"
+   },
    {
     "type": "news",
     "title": "Newsflash | PANews English",
@@ -206,7 +226,7 @@
     "source": "bitcoininsider.org",
     "direction_score": 5,
     "authenticity": 55,
-    "composite": 0.28,
+    "composite": 0.69,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -242,19 +262,7 @@
     "source": "ethnews.com",
     "direction_score": 10,
     "authenticity": 55,
-    "composite": 1.38,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Altcoin ETFs Defy Outflows; Treasury Finalizes GENIUS Rules",
-    "url": "https://basisdesk.news/brief/2026-12-25",
-    "published_at": "2026-12-25T11:00:40Z",
-    "source": "basisdesk.news",
-    "direction_score": -3,
-    "authenticity": 55,
-    "composite": -1.65,
+    "composite": 5.5,
     "hard_event": false,
     "hard_event_relevance": null
    },

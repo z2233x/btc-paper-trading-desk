@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-24T23:52:08.468143+00:00",
+ "generated_at_utc": "2026-12-25T00:07:09.488657+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49310.28,
-  "last_closed_close": 49055.1,
-  "snapshot_as_of_tpe": "2026-12-25T07:02:03+08:00"
+  "live_at_export": 49184.97,
+  "last_closed_close": 49212.94,
+  "snapshot_as_of_tpe": "2026-12-25T08:02:01+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 49835.73,
-   "mid": 48432.04,
-   "lower": 47028.35,
-   "atr14": 513.03,
+   "upper": 49850.0,
+   "mid": 48534.27,
+   "lower": 47218.54,
+   "atr14": 503.14,
    "position": "inside"
   },
-  "updated_at": "2026-12-25T07:02:03+08:00"
+  "updated_at": "2026-12-25T08:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-24T23:51:55.365957+00:00",
-  "news_raw": 0.77,
-  "news_smoothed": 1.68,
-  "news_raw_auth_sq": 0.28,
-  "news_smoothed_auth_sq": 1.34,
+  "generated_at_utc": "2026-12-25T00:06:56.746399+00:00",
+  "news_raw": 1.32,
+  "news_smoothed": 1.64,
+  "news_raw_auth_sq": 0.89,
+  "news_smoothed_auth_sq": 1.29,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,12 +62,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.68,
+    "favorable_score": 1.64,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 3,
+    "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1282.57,
+    "basis_distance": 1257.85,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -76,12 +76,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.68,
+    "favorable_score": -1.64,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1282.57,
+    "basis_distance": 1257.85,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -107,6 +107,18 @@
    },
    {
     "type": "news",
+    "title": "BTC USD Binance Historical Data - Investing.com",
+    "url": "https://investing.com/crypto/bitcoin/btc-usd-historical-data?cid=1035793&end_date=1577923200&st_date=1577836800",
+    "published_at": "2026-12-25T00:00:35Z",
+    "source": "investing.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "深夜，全线拉升！比特币大涨6%，逼近50000美元 | 每经网",
     "url": "https://nbd.com.cn/articles/2026-12-25/4686965.html",
     "published_at": "2026-12-25T00:00:00Z",
@@ -114,6 +126,18 @@
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "XRP Spot ETFs Outpace Solana Funds by $360M",
+    "url": "https://coinalertnews.com/news/2026/12/24/xrp-etfs-outpace-solana-funds",
+    "published_at": "2026-12-24T23:41:18Z",
+    "source": "coinalertnews.com",
+    "direction_score": 4,
+    "authenticity": 55,
+    "composite": 0.55,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -159,30 +183,6 @@
     "url": "https://coincourier.io/bitcoin-dips-on-november-pce-then-rebounds",
     "published_at": "2026-12-24T22:35:01Z",
     "source": "coincourier.io",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
-    "url": "https://fool.com/coverage/stock-market-today/2026/12/24/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-wall-street-s-holiday-optimism-spills-into-crypto",
-    "published_at": "2026-12-24T22:21:22Z",
-    "source": "fool.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Market in 6h - Dec 25, 05:00 - Bitcoin slips to $48,580 before $10.83B options expiry",
-    "url": "https://news.bacoor.io/market/2026-12-25-0500",
-    "published_at": "2026-12-24T22:00:00Z",
-    "source": "news.bacoor.io",
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,

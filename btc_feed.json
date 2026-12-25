@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T17:52:13.874559+00:00",
+ "generated_at_utc": "2026-12-25T18:07:05.512852+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49394.93,
-  "last_closed_close": 49538.29,
-  "snapshot_as_of_tpe": "2026-12-26T01:02:10+08:00"
+  "live_at_export": 49350.75,
+  "last_closed_close": 49400.0,
+  "snapshot_as_of_tpe": "2026-12-26T02:02:07+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50569.64,
-   "mid": 49643.17,
-   "lower": 48716.7,
-   "atr14": 457.78,
+   "upper": 50486.77,
+   "mid": 49683.22,
+   "lower": 48879.68,
+   "atr14": 445.41,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T01:02:10+08:00"
+  "updated_at": "2026-12-26T02:02:07+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T17:51:59.763882+00:00",
-  "news_raw": 7.64,
-  "news_smoothed": 2.87,
-  "news_raw_auth_sq": 8.56,
-  "news_smoothed_auth_sq": 3.02,
+  "generated_at_utc": "2026-12-25T18:06:54.036745+00:00",
+  "news_raw": 3.96,
+  "news_smoothed": 3.0,
+  "news_raw_auth_sq": 4.21,
+  "news_smoothed_auth_sq": 3.16,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -71,12 +71,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.87,
+    "favorable_score": 3.0,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1144.45,
+    "basis_distance": 1113.53,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -85,12 +85,12 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -2.87,
+    "favorable_score": -3.0,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1144.45,
+    "basis_distance": 1113.53,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -116,6 +116,30 @@
    },
    {
     "type": "news",
+    "title": "QCSP urges PHL firms, government to prepare for quantum-era cyber threats | Rizal Raoul Reyes",
+    "url": "https://businessmirror.com.ph/2026/12/26/qcsp-urges-phl-firms-government-to-prepare-for-quantum-era-cyber-threats",
+    "published_at": "2026-12-26T00:00:00Z",
+    "source": "businessmirror.com.ph",
+    "direction_score": 2,
+    "authenticity": 55,
+    "composite": 0.82,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Hold Above $50,000 After an 11.6% Christmas Rally?",
+    "url": "https://dinardetectives.com/bitcoin-price-hold-above-50000-after-christmas",
+    "published_at": "2026-12-25T17:38:20Z",
+    "source": "dinardetectives.com",
+    "direction_score": 2,
+    "authenticity": 45,
+    "composite": 0.9,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin ETFs Attract $281.7M on Christmas Eve",
     "url": "https://cointribune.com/en/bitcoin-etfs-attract-281-7m-on-christmas-eve",
     "published_at": "2026-12-25T17:05:00Z",
@@ -123,6 +147,18 @@
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Hits $50,000 as Glassnode Warns of Downside Risk",
+    "url": "https://thedesk.market/article/bitcoin-reaches-50-000-but-glassnode-warns-december-low-could-be-tested-bfdd7260",
+    "published_at": "2026-12-25T17:00:53Z",
+    "source": "thedesk.market",
+    "direction_score": -3,
+    "authenticity": 45,
+    "composite": -1.01,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -175,42 +211,6 @@
     "hard_event_relevance": "high"
    },
    {
-    "type": "news",
-    "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
-    "url": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque",
-    "published_at": "2026-12-25T15:13:47Z",
-    "source": "247wallst.com",
-    "direction_score": 4,
-    "authenticity": 55,
-    "composite": 2.2,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Tops $50,000 on Thin Volume, Whale Buying Figures Under Scrutiny",
-    "url": "https://thecurrencyanalytics.com/bitcoin/bitcoin-50000-thin-volume-whale-accumulation-316522",
-    "published_at": "2026-12-25T15:07:31Z",
-    "source": "thecurrencyanalytics.com",
-    "direction_score": 3,
-    "authenticity": 55,
-    "composite": 1.65,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Strategy Inc Shares Rally as Bitcoin Price Rebound Bolsters Market Value",
-    "url": "https://news.jkn.co.kr/editions/english/post/1196644",
-    "published_at": "2026-12-25T15:04:08Z",
-    "source": "news.jkn.co.kr",
-    "direction_score": 2,
-    "authenticity": 55,
-    "composite": 1.1,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
@@ -218,7 +218,7 @@
     "source": "x.com",
     "direction_score": 6,
     "authenticity": 25,
-    "composite": 0.19,
+    "composite": 0.75,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -370,19 +370,6 @@
   "combo_discontinued": "2026-12-25"
  },
  "recent_events": [
-  {
-   "ts": "2026-12-25T04:02:29+08:00",
-   "event": "exit_signal",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": "2026-12-24T19:00:00+00:00",
-   "dir": 1,
-   "reason": "atr_trail",
-   "signal_close": 48363.15,
-   "trail_px": 48637.69,
-   "extreme_close": 49793.51,
-   "planned_exit": "next_open"
-  },
   {
    "ts": "2026-12-25T05:02:03+08:00",
    "event": "exit_fill",

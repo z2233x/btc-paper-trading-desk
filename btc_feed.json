@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T22:36:48.908294+00:00",
+ "generated_at_utc": "2026-12-25T22:51:53.766168+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49906.73,
+  "live_at_export": 49801.98,
   "last_closed_close": 49823.55,
   "snapshot_as_of_tpe": "2026-12-26T06:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T06:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T22:36:36.459954+00:00",
-  "news_raw": -5.6,
-  "news_smoothed": -6.37,
-  "news_raw_auth_sq": -9.66,
-  "news_smoothed_auth_sq": -7.54,
+  "generated_at_utc": "2026-12-25T22:51:40.909783+00:00",
+  "news_raw": 5.1,
+  "news_smoothed": -4.99,
+  "news_raw_auth_sq": 5.38,
+  "news_smoothed_auth_sq": -5.98,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,56 +58,53 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [
-   {
-    "title": "Coinbase deposit bug drains corporate cash, with theft estimated at $85.6M - Cryptopolitan",
-    "reason": "被駭大額損失",
-    "source": "cryptopolitan.com",
-    "url": "https://cryptopolitan.com/coinbase-deposit-bug-drains-corporate-cash-with-theft-estimated-at-85-6m",
-    "snippet": "# Coinbase deposit bug drains corporate cash, with theft estimated at $85.6M\n3 mins read 2026-12-25 20:39 UTC\n![](https://www.cryptopolitan.com/wp-content/uploads/2026/12/Coinbase-deposit-bug-drains-corporate-cash-with-theft-estimated-at-85.6M-768x432.webp)\n- Coinbase confirmed that attackers exploited a deposit processing bug on December 25, stealing an undisclosed amount of corporate funds.\n- Lookonchain identified approximately $85.6 million in suspected stolen assets, although Coinbase has not confirmed the connection.\n- Coinbase has patched the vulnerability and is pursuing fund recovery.",
-    "hard_event_relevance": "high",
-    "published_at": "2026-12-25T20:39:27Z",
-    "semantic_key": "semantic:coinbase:hack_loss:86m",
-    "entity": "coinbase",
-    "event_type": "hack_loss",
-    "amount_usd": 85600000.0,
-    "is_new": false
-   }
-  ],
+  "hard_events": [],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -6.37,
-    "action": "大幅收緊移動停利＋出場評估",
+    "favorable_score": -4.99,
+    "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 50,
+    "pct": 12,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1041.98,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
-    "hard_event_adverse": true,
+    "hard_event": false,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 6.37,
+    "favorable_score": 4.99,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 10,
+    "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1041.98,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false
    },
    "current_position": null,
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "比特幣重登5萬美元大關 美現貨ETF單日湧入2.8億美元",
+    "url": "https://ripple.yam.com/Article/20261226721650",
+    "published_at": "2026-12-26T06:27:54Z",
+    "source": "ripple.yam.com",
+    "direction_score": 7,
+    "authenticity": 55,
+    "composite": 0.96,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Trump cornered over chip curbs that risk global blowback | Bloomberg News",
@@ -146,6 +143,30 @@
    },
    {
     "type": "news",
+    "title": "ราคาบิทคอยน์วันนี้ 26 ธ.ค. 2569 ทะลุ 50,000 ดอลลาร์วันคริสต์มาส แตะ 50,704 ก่อนร่วงกลับ",
+    "url": "https://th.investing.com/news/cryptocurrency-news/article-864537",
+    "published_at": "2026-12-25T22:08:43Z",
+    "source": "th.investing.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "social",
+    "title": "Michael Saylor (@saylor) on X",
+    "url": "https://x.com/saylor/status/2136577695211303376",
+    "published_at": "2026-12-25T21:39:52Z",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Trump says will not veto US chip export control bill",
     "url": "https://dailytimes.com.pk/1601920/trump-says-will-not-veto-us-chip-export-control-bill",
     "published_at": "2026-12-25T21:32:32Z",
@@ -164,54 +185,6 @@
     "source": "gossipwirenews.com",
     "direction_score": 10,
     "authenticity": 55,
-    "composite": 0.55,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Coinbase deposit bug drains corporate cash, with theft estimated at $85.6M - Cryptopolitan",
-    "url": "https://cryptopolitan.com/coinbase-deposit-bug-drains-corporate-cash-with-theft-estimated-at-85-6m",
-    "published_at": "2026-12-25T20:39:27Z",
-    "source": "cryptopolitan.com",
-    "direction_score": -10,
-    "authenticity": 45,
-    "composite": -4.5,
-    "hard_event": true,
-    "hard_event_relevance": "high"
-   },
-   {
-    "type": "news",
-    "title": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’",
-    "url": "https://forbes.com/sites/digital-assets/2026/12/25/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock",
-    "published_at": "2026-12-25T20:07:43Z",
-    "source": "forbes.com",
-    "direction_score": -10,
-    "authenticity": 85,
-    "composite": -6.38,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "US altcoin ETFs draw billions in 2026 as bitcoin funds shed $6.45 billion",
-    "url": "https://crypto-reporter.com/news/us-altcoin-etfs-draw-billions-in-2026-as-bitcoin-funds-shed-6-45-billion-134799",
-    "published_at": "2026-12-25T20:06:00Z",
-    "source": "crypto-reporter.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "BlackRock, Fidelity Capture 98% of Bitcoin ETF Inflows - CVJ.AI",
-    "url": "https://cvj.ai/briefing/crypto-news/blackrock-fidelity-capture-98-of-bitcoin-etf-inflows",
-    "published_at": "2026-12-25T19:34:30Z",
-    "source": "cvj.ai",
-    "direction_score": 10,
-    "authenticity": 55,
     "composite": 5.5,
     "hard_event": false,
     "hard_event_relevance": null
@@ -224,7 +197,19 @@
     "source": "x.com",
     "direction_score": 6,
     "authenticity": 25,
-    "composite": 0.75,
+    "composite": 0.19,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "social",
+    "title": "Michael Saylor (@saylor)",
+    "url": "https://x.com/saylor",
+    "published_at": null,
+    "source": "x.com",
+    "direction_score": -4,
+    "authenticity": 15,
+    "composite": -0.03,
     "hard_event": false,
     "hard_event_relevance": null
    }

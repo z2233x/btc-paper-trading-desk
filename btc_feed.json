@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T19:22:22.996212+00:00",
+ "generated_at_utc": "2026-12-25T19:37:12.498117+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49386.95,
+  "live_at_export": 49469.13,
   "last_closed_close": 49490.85,
   "snapshot_as_of_tpe": "2026-12-26T03:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T03:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T19:21:58.599724+00:00",
-  "news_raw": 0.72,
-  "news_smoothed": 1.11,
-  "news_raw_auth_sq": 0.68,
-  "news_smoothed_auth_sq": 1.09,
+  "generated_at_utc": "2026-12-25T19:37:00.499359+00:00",
+  "news_raw": -4.42,
+  "news_smoothed": 0.45,
+  "news_raw_auth_sq": -8.32,
+  "news_smoothed_auth_sq": -0.04,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,35 +58,44 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+    "reason": "被駭大額損失",
+    "source": "theblock.co",
+    "url": "https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+    "hard_event_relevance": "high",
+    "published_at": "2026-12-25T19:01:02Z"
+   }
+  ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.11,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 2,
+    "favorable_score": 0.45,
+    "action": "大幅收緊移動停利＋出場評估",
+    "direction": "tighten",
+    "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1068.78,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
-    "hard_event_adverse": false,
+    "hard_event": true,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.11,
-    "action": "收緊移動停利",
-    "direction": "tighten",
-    "pct": 3,
+    "favorable_score": -0.45,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1068.78,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -114,6 +123,30 @@
     "direction_score": 2,
     "authenticity": 45,
     "composite": 0.68,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+    "url": "https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+    "published_at": "2026-12-25T19:01:02Z",
+    "source": "theblock.co",
+    "direction_score": -9,
+    "authenticity": 75,
+    "composite": -6.75,
+    "hard_event": true,
+    "hard_event_relevance": "high"
+   },
+   {
+    "type": "news",
+    "title": "BlackRock and Fidelity Capture Bitcoin ETF Inflows Despite $7.5B Outflow",
+    "url": "https://tlt.ng/news/blackrock-and-fidelity-capture-bitcoin-etf-inflows-despite-7-5b-outflo-mta41x",
+    "published_at": "2026-12-25T18:29:43Z",
+    "source": "tlt.ng",
+    "direction_score": 2,
+    "authenticity": 55,
+    "composite": 1.1,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -160,8 +193,8 @@
     "published_at": "2026-12-25T17:38:39Z",
     "source": "finance.yahoo.com",
     "direction_score": -5,
-    "authenticity": 45,
-    "composite": -2.25,
+    "authenticity": 55,
+    "composite": -2.75,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -174,30 +207,6 @@
     "direction_score": 2,
     "authenticity": 45,
     "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETFs Attract $281.7M on Christmas Eve",
-    "url": "https://cointribune.com/en/bitcoin-etfs-attract-281-7m-on-christmas-eve",
-    "published_at": "2026-12-25T17:05:00Z",
-    "source": "cointribune.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Hits $50,000 as Glassnode Warns of Downside Risk",
-    "url": "https://thedesk.market/article/bitcoin-reaches-50-000-but-glassnode-warns-december-low-could-be-tested-bfdd7260",
-    "published_at": "2026-12-25T17:00:53Z",
-    "source": "thedesk.market",
-    "direction_score": -3,
-    "authenticity": 45,
-    "composite": -1.01,
     "hard_event": false,
     "hard_event_relevance": null
    },

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T09:52:05.870598+00:00",
+ "generated_at_utc": "2026-12-25T10:07:05.345688+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50333.44,
-  "last_closed_close": 50065.81,
-  "snapshot_as_of_tpe": "2026-12-25T17:02:01+08:00"
+  "live_at_export": 50297.86,
+  "last_closed_close": 50374.99,
+  "snapshot_as_of_tpe": "2026-12-25T18:02:02+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -22,7 +22,11 @@
   "max_drawdown": -0.0007812473687062171,
   "halted": false,
   "position": null,
-  "pending_entry": null,
+  "pending_entry": {
+   "dir": 1,
+   "signal_open_ms": 1798189200000,
+   "atr_signal": 469.9354621263552
+  },
   "pending_exit": null,
   "stats": {
    "trades": 3,
@@ -33,20 +37,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50211.66,
-   "mid": 49262.35,
-   "lower": 48313.05,
-   "atr14": 458.09,
-   "position": "inside"
+   "upper": 50363.67,
+   "mid": 49352.14,
+   "lower": 48340.61,
+   "atr14": 469.94,
+   "position": "above_upper"
   },
-  "updated_at": "2026-12-25T17:02:01+08:00"
+  "updated_at": "2026-12-25T18:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T09:51:55.826957+00:00",
-  "news_raw": 4.13,
-  "news_smoothed": 5.26,
-  "news_raw_auth_sq": 4.18,
-  "news_smoothed_auth_sq": 5.42,
+  "generated_at_utc": "2026-12-25T10:06:54.495003+00:00",
+  "news_raw": -1.32,
+  "news_smoothed": 4.47,
+  "news_raw_auth_sq": -1.72,
+  "news_smoothed_auth_sq": 4.56,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,35 +62,44 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "Binance Hack: $4.8M TRX Traced to HitBTC, Investigator Says Exchange Now Works Like a Mixer",
+    "reason": "被駭大額損失",
+    "source": "cryptotimes.io",
+    "url": "https://cryptotimes.io/2026/12/25/binance-hack-4-8m-trx-traced-to-hitbtc-investigator-says-exchange-now-works-like-a-mixer",
+    "hard_event_relevance": "high",
+    "published_at": "2026-12-25T08:58:08Z"
+   }
+  ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 5.26,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 8,
+    "favorable_score": 4.47,
+    "action": "大幅收緊移動停利＋出場評估",
+    "direction": "tighten",
+    "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1145.22,
+    "basis_distance": 1174.85,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
-    "hard_event_adverse": false,
+    "hard_event": true,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -5.26,
+    "favorable_score": -4.47,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 13,
+    "pct": 11,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1145.22,
+    "basis_distance": 1174.85,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -107,13 +120,37 @@
    },
    {
     "type": "news",
+    "title": "Why Is Bitcoin Going Up? ETFs Draw $281.7M",
+    "url": "https://bitcoinfoundation.org/news/bitcoin/bitcoin-rises-4-8-as-spot-etfs-pull-in-281-7m-on-christmas-eve",
+    "published_at": "2026-12-25T09:18:49Z",
+    "source": "bitcoinfoundation.org",
+    "direction_score": -1,
+    "authenticity": 55,
+    "composite": -0.06,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "2026 Crypto ETF Shakeout: Nearly $10 Billion Exits BTC and ETH",
+    "url": "https://odaily.news/en/post/5214608",
+    "published_at": "2026-12-25T09:07:12Z",
+    "source": "odaily.news",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin ETFs Post $282 Million Christmas Eve Inflow",
     "url": "https://thedesk.market/article/bitcoin-etfs-take-in-282-million-on-christmas-eve-nudging-week-into-positive-territory-d4cd36a2",
     "published_at": "2026-12-25T09:01:23Z",
     "source": "thedesk.market",
     "direction_score": 5,
     "authenticity": 55,
-    "composite": 0.69,
+    "composite": 2.75,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -128,6 +165,18 @@
     "composite": -0.45,
     "hard_event": false,
     "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Binance Hack: $4.8M TRX Traced to HitBTC, Investigator Says Exchange Now Works Like a Mixer",
+    "url": "https://cryptotimes.io/2026/12/25/binance-hack-4-8m-trx-traced-to-hitbtc-investigator-says-exchange-now-works-like-a-mixer",
+    "published_at": "2026-12-25T08:58:08Z",
+    "source": "cryptotimes.io",
+    "direction_score": -10,
+    "authenticity": 55,
+    "composite": -5.5,
+    "hard_event": true,
+    "hard_event_relevance": "high"
    },
    {
     "type": "news",
@@ -166,50 +215,14 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Bitcoin ETFs Draw $282M on Christmas Eve, Reverse Weekly Outflows",
-    "url": "https://finwire.io/news/crypto-news/bitcoin-etfs-draw-282m-on-christmas-eve-reverse-weekly-outflows",
-    "published_at": "2026-12-25T08:44:07Z",
-    "source": "finwire.io",
-    "direction_score": -2,
-    "authenticity": 55,
-    "composite": -1.1,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "FT: Trump’s Family Crypto Empire Loses $8.5 Billion in Value Over a Year",
-    "url": "https://forklog.com/en/ft-trumps-family-crypto-empire-loses-8-5-billion-in-value-over-a-year",
-    "published_at": "2026-12-25T08:40:00Z",
-    "source": "forklog.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Christmas Options Expiry: Max Pain at $60K",
-    "url": "https://en.spaziocrypto.com/technical-analysis/bitcoin-christmas-options-expiry-max-pain-short-liquidations",
-    "published_at": "2026-12-25T08:18:44Z",
-    "source": "en.spaziocrypto.com",
-    "direction_score": 5,
-    "authenticity": 55,
-    "composite": 2.75,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 25,
-    "composite": 0.75,
+    "authenticity": 15,
+    "composite": 0.45,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -239,7 +252,7 @@
      "entry_px": 49554.56,
      "entry_bar_utc": "2026-12-25T02:00:00Z",
      "hard_stop": 48598.42,
-     "trail_px": 48920.82
+     "trail_px": 49200.37
     },
     "pending_entry": null,
     "pending_exit": null
@@ -255,7 +268,9 @@
     "max_drawdown": 0.0,
     "halted": false,
     "open_position": null,
-    "pending_entry": null,
+    "pending_entry": {
+     "dir": 1
+    },
     "pending_exit": null
    },
    "breakout_skipped": {
@@ -283,7 +298,9 @@
     "max_drawdown": -0.000799,
     "halted": false,
     "open_position": null,
-    "pending_entry": null,
+    "pending_entry": {
+     "dir": 1
+    },
     "pending_exit": null
    }
   }
@@ -312,7 +329,9 @@
     "capture_samples": 2,
     "halted": false,
     "open_position": null,
-    "pending_entry": null,
+    "pending_entry": {
+     "dir": 1
+    },
     "pending_exit": null
    },
    "lock_only": {
@@ -328,7 +347,9 @@
     "capture_samples": 2,
     "halted": false,
     "open_position": null,
-    "pending_entry": null,
+    "pending_entry": {
+     "dir": 1
+    },
     "pending_exit": null
    },
    "lock_pct1": {
@@ -344,7 +365,9 @@
     "capture_samples": 2,
     "halted": false,
     "open_position": null,
-    "pending_entry": null,
+    "pending_entry": {
+     "dir": 1
+    },
     "pending_exit": null
    },
    "tighten_only": {
@@ -360,25 +383,15 @@
     "capture_samples": 2,
     "halted": false,
     "open_position": null,
-    "pending_entry": null,
+    "pending_entry": {
+     "dir": 1
+    },
     "pending_exit": null
    }
   },
   "combo_discontinued": "2026-12-25"
  },
  "recent_events": [
-  {
-   "ts": "2026-12-24T22:02:07+08:00",
-   "event": "trail_update",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": "2026-12-24T13:00:00+00:00",
-   "dir": 1,
-   "close": 48579.28,
-   "extreme_close": 48579.28,
-   "trail_px": 47648.83,
-   "hard_stop": 46965.97
-  },
   {
    "ts": "2026-12-24T23:02:01+08:00",
    "event": "trail_update",
@@ -499,6 +512,22 @@
    "equity_after": 10071.05,
    "equity_cost2_after": 10047.67,
    "drawdown": 0.0
+  },
+  {
+   "ts": "2026-12-25T18:02:02+08:00",
+   "event": "entry_signal",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-25T09:00:00+00:00",
+   "dir": 1,
+   "signal_close": 50374.99,
+   "bb_upper": 50363.67,
+   "bb_mid": 49352.14,
+   "bb_lower": 48340.61,
+   "atr14": 469.94,
+   "planned_entry": "next_open",
+   "planned_hard_stop_dist": 939.87,
+   "equity": 10071.05
   }
  ],
  "field_notes": {

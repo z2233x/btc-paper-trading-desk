@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T11:37:09.932447+00:00",
+ "generated_at_utc": "2026-12-25T11:52:05.596848+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50266.2,
+  "live_at_export": 50329.51,
   "last_closed_close": 50419.23,
   "snapshot_as_of_tpe": "2026-12-25T19:02:05+08:00"
  },
@@ -52,11 +52,11 @@
   "updated_at": "2026-12-25T19:02:05+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T11:36:58.027950+00:00",
-  "news_raw": 2.67,
-  "news_smoothed": 2.89,
-  "news_raw_auth_sq": 2.87,
-  "news_smoothed_auth_sq": 3.09,
+  "generated_at_utc": "2026-12-25T11:51:55.744924+00:00",
+  "news_raw": 2.31,
+  "news_smoothed": 2.82,
+  "news_raw_auth_sq": 1.91,
+  "news_smoothed_auth_sq": 2.95,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -72,7 +72,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.89,
+    "favorable_score": 2.82,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 4,
@@ -95,7 +95,7 @@
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -2.89,
+    "favorable_score": -2.82,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 7,
@@ -117,7 +117,7 @@
     "state_updated_at": "2026-12-25T19:02:05+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.89,
+    "favorable_score": 2.82,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 4,
@@ -167,6 +167,42 @@
    },
    {
     "type": "news",
+    "title": "Crypto market December 25, 2026: Bitcoin back above $50K",
+    "url": "https://cryptoticker.io/en/crypto-market-december-25-2026",
+    "published_at": "2026-12-25T11:14:35Z",
+    "source": "cryptoticker.io",
+    "direction_score": 4,
+    "authenticity": 55,
+    "composite": 2.2,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Altcoin ETFs Defy Outflows; Treasury Finalizes GENIUS Rules",
+    "url": "https://basisdesk.news/brief/2026-12-25",
+    "published_at": "2026-12-25T11:00:40Z",
+    "source": "basisdesk.news",
+    "direction_score": -3,
+    "authenticity": 55,
+    "composite": -0.17,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Crash Wipes Billions from Trump, Saylor and Crypto Billionaires",
+    "url": "https://share-talk.com/bitcoin-crash-wipes-billions-from-trump-saylor-and-crypto-billionaires",
+    "published_at": "2026-12-25T10:32:26Z",
+    "source": "share-talk.com",
+    "direction_score": -7,
+    "authenticity": 55,
+    "composite": -3.85,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Crypto market today: Bitcoin breaks above $50,000 amid nearly $400 million in liquidations",
     "url": "https://tradersunion.com/news/cryptocurrency-news/show/4863736-bitcoin-breaks-above-50000",
     "published_at": "2026-12-25T10:22:31Z",
@@ -185,7 +221,19 @@
     "source": "newscord.org",
     "direction_score": 7,
     "authenticity": 55,
-    "composite": 0.39,
+    "composite": 0.96,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "比特币圣诞节重返5万美元，但分析师警告明年1月或形成周线“死亡交叉”",
+    "url": "https://news.futunn.com/flash/1008307063/bitcoin-returns-to-50000-during-christmas-but-analysts-warn-of",
+    "published_at": "2026-12-25T10:17:03Z",
+    "source": "news.futunn.com",
+    "direction_score": 3,
+    "authenticity": 55,
+    "composite": 1.24,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -196,56 +244,8 @@
     "published_at": "2026-12-25T10:14:46Z",
     "source": "bsc.news",
     "direction_score": 0,
-    "authenticity": 55,
+    "authenticity": 45,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Price Hits $50,000 on Christmas Day as Buyers Extend Santa Rally",
-    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
-    "published_at": "2026-12-25T09:42:25Z",
-    "source": "cointelegraph.com",
-    "direction_score": 5,
-    "authenticity": 65,
-    "composite": 2.44,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Altcoin ETF Flows 2026: XRP, SOL Lead, ZEC, HYPE Rise",
-    "url": "https://bonuz.xyz/en/blog/altcoin-etf-flows-2026-xrp-sol-zec-hype",
-    "published_at": "2026-12-25T09:30:00Z",
-    "source": "bonuz.xyz",
-    "direction_score": 7,
-    "authenticity": 55,
-    "composite": 0.96,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test",
-    "url": "https://tradingview.com/news/newsbtc:db1ea013e094b:0-bitcoin-price-breaks-50-000-why-48-440-is-the-bigger-test",
-    "published_at": "2026-12-25T09:24:36Z",
-    "source": "tradingview.com",
-    "direction_score": -4,
-    "authenticity": 55,
-    "composite": -2.2,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Why Is Bitcoin Going Up? ETFs Draw $281.7M",
-    "url": "https://bitcoinfoundation.org/news/bitcoin/bitcoin-rises-4-8-as-spot-etfs-pull-in-281-7m-on-christmas-eve",
-    "published_at": "2026-12-25T09:18:49Z",
-    "source": "bitcoinfoundation.org",
-    "direction_score": -1,
-    "authenticity": 55,
-    "composite": -0.55,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -256,8 +256,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 15,
-    "composite": 0.45,
+    "authenticity": 25,
+    "composite": 0.75,
     "hard_event": false,
     "hard_event_relevance": null
    }

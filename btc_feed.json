@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T15:37:06.223177+00:00",
+ "generated_at_utc": "2026-12-25T15:52:05.894261+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49347.39,
+  "live_at_export": 49326.08,
   "last_closed_close": 49479.99,
   "snapshot_as_of_tpe": "2026-12-25T23:02:01+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T23:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T15:36:54.922437+00:00",
-  "news_raw": -2.93,
-  "news_smoothed": -3.21,
-  "news_raw_auth_sq": -3.64,
-  "news_smoothed_auth_sq": -3.8,
+  "generated_at_utc": "2026-12-25T15:51:55.376928+00:00",
+  "news_raw": -2.8,
+  "news_smoothed": -3.16,
+  "news_raw_auth_sq": -3.47,
+  "news_smoothed_auth_sq": -3.76,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -60,18 +60,18 @@
   "leading_composite_discontinued": "2026-12-24",
   "hard_events": [
    {
-    "title": "Coinbase Says Bug Let Attackers Withdraw $80M in Corporate Cash",
+    "title": "Coinbase Hack: Company Cash Stolen, Trackers Follow $86M",
     "reason": "被駭大額損失",
-    "source": "cryptotimes.io",
-    "url": "https://cryptotimes.io/2026/12/25/coinbase-says-bug-let-attackers-withdraw-80m-in-corporate-cash",
+    "source": "basecamp.markets",
+    "url": "https://basecamp.markets/coinbase-hack-corporate-cash",
     "hard_event_relevance": "high",
-    "published_at": "2026-12-25T13:30:36Z"
+    "published_at": "2026-12-25T13:41:24Z"
    }
   ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -3.21,
+    "favorable_score": -3.16,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -85,7 +85,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 3.21,
+    "favorable_score": 3.16,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
@@ -116,6 +116,18 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin Tops $50,000 on Thin Volume, Whale Buying Figures Under Scrutiny",
+    "url": "https://thecurrencyanalytics.com/bitcoin/bitcoin-50000-thin-volume-whale-accumulation-316522",
+    "published_at": "2026-12-25T15:07:31Z",
+    "source": "thecurrencyanalytics.com",
+    "direction_score": 3,
+    "authenticity": 55,
+    "composite": 1.65,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "21Shares and ProShares are closing 17 crypto ETFs – Because most don’t make money",
     "url": "https://ambcrypto.com/21shares-and-proshares-are-closing-17-crypto-etfs-because-most-dont-make-money",
     "published_at": "2026-12-25T15:00:25Z",
@@ -132,6 +144,18 @@
     "url": "https://bitcointreasuries.net/news/strc-approaches-par-with-bitcoin-still-at-dollar47000",
     "published_at": "2026-12-25T15:00:00Z",
     "source": "bitcointreasuries.net",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin ETFs Draw $281.7M, Narrowly Turning Christmas Week Positive",
+    "url": "https://spendnode.io/blog/bitcoin-etfs-draw-281-7m-narrowly-turning-christmas-week-positive",
+    "published_at": "2026-12-25T14:36:31Z",
+    "source": "spendnode.io",
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
@@ -158,7 +182,7 @@
     "source": "en.cryptonomist.ch",
     "direction_score": -10,
     "authenticity": 55,
-    "composite": -0.55,
+    "composite": -1.38,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -176,37 +200,13 @@
    },
    {
     "type": "news",
-    "title": "Spot bitcoin ETFs set for first annual outflow: about $7.5B",
-    "url": "https://coinlab.info/en/news/spot-btc-etfs-first-annual-outflow-dec-2026",
-    "published_at": "2026-12-25T13:37:00Z",
-    "source": "coinlab.info",
-    "direction_score": -3,
+    "title": "Coinbase Hack: Company Cash Stolen, Trackers Follow $86M",
+    "url": "https://basecamp.markets/coinbase-hack-corporate-cash",
+    "published_at": "2026-12-25T13:41:24Z",
+    "source": "basecamp.markets",
+    "direction_score": -10,
     "authenticity": 55,
-    "composite": -1.65,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-    "url": "https://tradingview.com/news/cointelegraph:67097f57a094b:0-coinbase-confirms-exploit-on-christmas-says-user-funds-safe",
-    "published_at": "2026-12-25T13:31:41Z",
-    "source": "tradingview.com",
-    "direction_score": -3,
-    "authenticity": 55,
-    "composite": -0.41,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Coinbase Says Bug Let Attackers Withdraw $80M in Corporate Cash",
-    "url": "https://cryptotimes.io/2026/12/25/coinbase-says-bug-let-attackers-withdraw-80m-in-corporate-cash",
-    "published_at": "2026-12-25T13:30:36Z",
-    "source": "cryptotimes.io",
-    "direction_score": -5,
-    "authenticity": 55,
-    "composite": -2.75,
+    "composite": -5.5,
     "hard_event": true,
     "hard_event_relevance": "high"
    },

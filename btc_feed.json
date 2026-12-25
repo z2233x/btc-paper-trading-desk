@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T22:21:48.737494+00:00",
+ "generated_at_utc": "2026-12-25T22:36:48.908294+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50079.58,
+  "live_at_export": 49906.73,
   "last_closed_close": 49823.55,
   "snapshot_as_of_tpe": "2026-12-26T06:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T06:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T22:21:35.682350+00:00",
-  "news_raw": -8.35,
-  "news_smoothed": -6.47,
-  "news_raw_auth_sq": -10.0,
-  "news_smoothed_auth_sq": -7.25,
+  "generated_at_utc": "2026-12-25T22:36:36.459954+00:00",
+  "news_raw": -5.6,
+  "news_smoothed": -6.37,
+  "news_raw_auth_sq": -9.66,
+  "news_smoothed_auth_sq": -7.54,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -77,7 +77,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -6.47,
+    "favorable_score": -6.37,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -91,7 +91,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 6.47,
+    "favorable_score": 6.37,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 10,
@@ -158,6 +158,18 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs",
+    "url": "https://gossipwirenews.com/bitcoin-etfs-pull-in-281-7-million-ethereum-etfs",
+    "published_at": "2026-12-25T21:24:14Z",
+    "source": "gossipwirenews.com",
+    "direction_score": 10,
+    "authenticity": 55,
+    "composite": 0.55,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Coinbase deposit bug drains corporate cash, with theft estimated at $85.6M - Cryptopolitan",
     "url": "https://cryptopolitan.com/coinbase-deposit-bug-drains-corporate-cash-with-theft-estimated-at-85-6m",
     "published_at": "2026-12-25T20:39:27Z",
@@ -201,18 +213,6 @@
     "direction_score": 10,
     "authenticity": 55,
     "composite": 5.5,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Fresh Cyberattacks Hit South Korean Financial Firms and Crypto Exchanges",
-    "url": "https://techtoday.techotd.in/news/8051/Cybersecurity/Hacking-and-Threats/December-26-2026/Fresh-Cyberattacks-Hit-South-Korean-Financial-Firms-and-Crypto-Exchanges",
-    "published_at": "2026-12-25T19:32:39Z",
-    "source": "techtoday.techotd.in",
-    "direction_score": -4,
-    "authenticity": 55,
-    "composite": -2.2,
     "hard_event": false,
     "hard_event_relevance": null
    },

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T14:37:06.272527+00:00",
+ "generated_at_utc": "2026-12-25T14:52:04.977405+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49413.78,
+  "live_at_export": 49474.9,
   "last_closed_close": 49769.33,
   "snapshot_as_of_tpe": "2026-12-25T22:02:01+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T22:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T14:36:54.458923+00:00",
+  "generated_at_utc": "2026-12-25T14:51:54.668007+00:00",
   "news_raw": -7.53,
-  "news_smoothed": -1.74,
+  "news_smoothed": -2.43,
   "news_raw_auth_sq": -8.23,
-  "news_smoothed_auth_sq": -2.28,
+  "news_smoothed_auth_sq": -3.0,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -82,20 +82,12 @@
     "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft",
     "hard_event_relevance": "high",
     "published_at": "2026-12-25T13:03:17Z"
-   },
-   {
-    "title": "Newsflash | PANews English",
-    "reason": "被駭大額損失",
-    "source": "panews.io",
-    "url": "https://panews.io/newsflash?fresh=202612151519",
-    "hard_event_relevance": "low",
-    "published_at": "2026-12-25T12:31:54Z"
    }
   ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -1.74,
+    "favorable_score": -2.43,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -109,10 +101,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.74,
+    "favorable_score": 2.43,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 3,
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1186.05,
     "hypothetical_trail_px": null,
@@ -135,6 +127,18 @@
     "direction_score": 4,
     "authenticity": 55,
     "composite": 0.55,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Coinbase Exploit Hit Corporate Funds, but Customer Assets Were Safe",
+    "url": "https://en.cryptonomist.ch/2026/12/25/coinbase-exploit",
+    "published_at": "2026-12-25T13:55:33Z",
+    "source": "en.cryptonomist.ch",
+    "direction_score": -10,
+    "authenticity": 55,
+    "composite": -0.55,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -182,7 +186,7 @@
     "source": "coinlaw.io",
     "direction_score": -10,
     "authenticity": 55,
-    "composite": -0.55,
+    "composite": -1.38,
     "hard_event": true,
     "hard_event_relevance": "high"
    },
@@ -206,7 +210,7 @@
     "source": "crypto.news",
     "direction_score": -10,
     "authenticity": 55,
-    "composite": -1.38,
+    "composite": -5.5,
     "hard_event": true,
     "hard_event_relevance": "high"
    },
@@ -221,18 +225,6 @@
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Newsflash | PANews English",
-    "url": "https://panews.io/newsflash?fresh=202612151519",
-    "published_at": "2026-12-25T12:31:54Z",
-    "source": "panews.io",
-    "direction_score": -10,
-    "authenticity": 55,
-    "composite": -5.5,
-    "hard_event": true,
-    "hard_event_relevance": "low"
    },
    {
     "type": "social",

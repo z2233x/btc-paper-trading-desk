@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T13:22:04.601455+00:00",
+ "generated_at_utc": "2026-12-25T13:37:02.210418+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,36 +10,26 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49570.61,
+  "live_at_export": 49649.12,
   "last_closed_close": 50273.54,
   "snapshot_as_of_tpe": "2026-12-25T21:02:02+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
-  "equity_usdt": 10071.04567733778,
-  "equity_cost2_usdt": 10047.669860310623,
+  "equity_usdt": 9962.229694779762,
+  "equity_cost2_usdt": 9931.566991159381,
   "peak_equity_usdt": 10071.04567733778,
-  "max_drawdown": -0.0007812473687062171,
+  "max_drawdown": -0.01080483457669923,
   "halted": false,
-  "position": {
-   "dir": 1,
-   "entry_open_ms": 1798192800000,
-   "entry_px": 50374.99,
-   "hard_stop": 49435.11907574729,
-   "extreme_close": 50419.23,
-   "trail_px": 49307.383908262025,
-   "notional_frac": 0.5359777465193218,
-   "atr_signal": 469.9354621263552,
-   "signal_open_ms": 1798189200000
-  },
+  "position": null,
   "pending_entry": null,
   "pending_exit": null,
   "stats": {
-   "trades": 3,
+   "trades": 4,
    "wins": 2,
-   "sum_net_ret": 0.011320027934197488,
-   "sum_net_ret_cost2": 0.007120027934197489,
-   "cur_losing_streak": 0,
+   "sum_net_ret": -0.008839082489447264,
+   "sum_net_ret_cost2": -0.014439082489447266,
+   "cur_losing_streak": 1,
    "longest_losing_streak": 1
   },
   "bollinger": {
@@ -49,14 +39,14 @@
    "atr14": 444.74,
    "position": "inside"
   },
-  "updated_at": "2026-12-25T21:02:02+08:00"
+  "updated_at": "2026-12-25T21:26:28+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T13:21:53.188506+00:00",
-  "news_raw": -0.4,
-  "news_smoothed": 1.62,
-  "news_raw_auth_sq": -0.8,
-  "news_smoothed_auth_sq": 1.43,
+  "generated_at_utc": "2026-12-25T13:36:52.404184+00:00",
+  "news_raw": -2.37,
+  "news_smoothed": 1.14,
+  "news_raw_auth_sq": -3.13,
+  "news_smoothed_auth_sq": 0.89,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -89,75 +79,49 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.62,
+    "favorable_score": 1.14,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
-    "pct_basis": "移動停利距離 |trail_px - extreme_close|",
+    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1111.85,
-    "hypothetical_trail_px": 49863.31,
-    "hypothetical_hard_stop_px": 49435.11907574729,
+    "hypothetical_trail_px": null,
+    "hypothetical_hard_stop_px": null,
     "hard_event": true,
     "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": true,
-    "cooldown": {
-     "active": false,
-     "last_direction": "tighten",
-     "last_at_utc": "2026-12-25T13:06:55.128092+00:00",
-     "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-25T17:06:55.128092+00:00"
-    },
-    "suggested_pct": 50,
-    "effective_pct": 50
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.62,
+    "favorable_score": -1.14,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 4,
-    "pct_basis": "移動停利距離 |trail_px - extreme_close|",
+    "pct": 3,
+    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1111.85,
     "hypothetical_trail_px": null,
-    "hypothetical_hard_stop_px": 49435.11907574729,
+    "hypothetical_hard_stop_px": null,
     "hard_event": true,
     "hard_event_adverse": false,
     "hard_event_favorable": true,
     "exit_evaluation": false
    },
-   "current_position": {
-    "dir": 1,
-    "entry_px": 50374.99,
-    "hard_stop": 49435.11907574729,
-    "trail_px": 49307.383908262025,
-    "extreme_close": 50419.23,
-    "state_updated_at": "2026-12-25T21:02:02+08:00"
-   },
-   "applies_to_current": {
-    "favorable_score": 1.62,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
-    "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1111.85,
-    "hypothetical_trail_px": 49863.31,
-    "hypothetical_hard_stop_px": 49435.11907574729,
-    "hard_event": true,
-    "hard_event_adverse": true,
-    "hard_event_favorable": false,
-    "exit_evaluation": true,
-    "cooldown": {
-     "active": false,
-     "last_direction": "tighten",
-     "last_at_utc": "2026-12-25T13:06:55.128092+00:00",
-     "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-25T17:06:55.128092+00:00"
-    },
-    "suggested_pct": 50,
-    "effective_pct": 50
-   }
+   "current_position": null,
+   "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin climbs above $50,000 as Christmas rally gathers pace",
+    "url": "https://anews.com.tr/economy/2026/12/25/bitcoin-climbs-above-50000-as-christmas-rally-gathers-pace",
+    "published_at": "2026-12-25T13:10:44Z",
+    "source": "anews.com.tr",
+    "direction_score": 2,
+    "authenticity": 45,
+    "composite": 0.9,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals",
@@ -202,7 +166,7 @@
     "source": "coingabbar.com",
     "direction_score": 7,
     "authenticity": 55,
-    "composite": 0.39,
+    "composite": 0.96,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -226,7 +190,7 @@
     "source": "bitcoininsider.org",
     "direction_score": 5,
     "authenticity": 55,
-    "composite": 0.69,
+    "composite": 2.75,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -251,18 +215,6 @@
     "direction_score": 4,
     "authenticity": 55,
     "composite": 2.2,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin’s $50,000 Bounce Masks a Drop in BTC Futures Exposure",
-    "url": "https://ethnews.com/bitcoins-50000-bounce-masks-a-drop-in-btc-futures-exposure",
-    "published_at": "2026-12-25T11:10:31Z",
-    "source": "ethnews.com",
-    "direction_score": 10,
-    "authenticity": 55,
-    "composite": 5.5,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -633,6 +585,27 @@
    "extreme_close": 50419.23,
    "trail_px": 49307.38,
    "hard_stop": 49435.12
+  },
+  {
+   "ts": "2026-12-25T21:26:28+08:00",
+   "event": "exit_fill",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-25T13:00:00+00:00",
+   "dir": 1,
+   "reason": "hard_stop_intraday_15m",
+   "entry_px": 50374.99,
+   "exit_px": 49430.0,
+   "entry_bar_utc": "2026-12-25T10:00:00+00:00",
+   "gross_ret": -0.018759,
+   "net_ret": -0.020159,
+   "net_ret_cost2": -0.021559,
+   "notional_frac": 0.535978,
+   "pnl_usdt": -108.82,
+   "pnl_usdt_cost2": -116.1,
+   "equity_after": 9962.23,
+   "equity_cost2_after": 9931.57,
+   "drawdown": -0.010805
   }
  ],
  "field_notes": {

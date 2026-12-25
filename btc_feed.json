@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T15:22:10.008093+00:00",
+ "generated_at_utc": "2026-12-25T15:37:06.223177+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49293.47,
+  "live_at_export": 49347.39,
   "last_closed_close": 49479.99,
   "snapshot_as_of_tpe": "2026-12-25T23:02:01+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T23:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T15:22:00.371769+00:00",
-  "news_raw": -5.18,
-  "news_smoothed": -3.25,
-  "news_raw_auth_sq": -5.75,
-  "news_smoothed_auth_sq": -3.82,
+  "generated_at_utc": "2026-12-25T15:36:54.922437+00:00",
+  "news_raw": -2.93,
+  "news_smoothed": -3.21,
+  "news_raw_auth_sq": -3.64,
+  "news_smoothed_auth_sq": -3.8,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -66,20 +66,12 @@
     "url": "https://cryptotimes.io/2026/12/25/coinbase-says-bug-let-attackers-withdraw-80m-in-corporate-cash",
     "hard_event_relevance": "high",
     "published_at": "2026-12-25T13:30:36Z"
-   },
-   {
-    "title": "Coinbase Hack: $80M Christmas Bug Mystery Explained | The CyberSec Guru",
-    "reason": "被駭大額損失",
-    "source": "thecybersecguru.com",
-    "url": "https://thecybersecguru.com/news/coinbase-hack-christmas-day-platform-bug",
-    "hard_event_relevance": "high",
-    "published_at": "2026-12-25T13:25:56Z"
    }
   ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -3.25,
+    "favorable_score": -3.21,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -93,7 +85,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 3.25,
+    "favorable_score": 3.21,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
@@ -110,6 +102,18 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Strategy Is Bleeding With Bitcoin While Bears Scream Collapse—I Can’t Stop Buying the Torque",
+    "url": "https://247wallst.com/investing/2026/12/25/strategy-is-bleeding-with-bitcoin-while-bears-scream-collapse-i-cant-stop-buying-the-torque",
+    "published_at": "2026-12-25T15:13:47Z",
+    "source": "247wallst.com",
+    "direction_score": 4,
+    "authenticity": 45,
+    "composite": 1.8,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "21Shares and ProShares are closing 17 crypto ETFs – Because most don’t make money",
@@ -190,7 +194,7 @@
     "source": "tradingview.com",
     "direction_score": -3,
     "authenticity": 55,
-    "composite": -0.17,
+    "composite": -0.41,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -200,18 +204,6 @@
     "url": "https://cryptotimes.io/2026/12/25/coinbase-says-bug-let-attackers-withdraw-80m-in-corporate-cash",
     "published_at": "2026-12-25T13:30:36Z",
     "source": "cryptotimes.io",
-    "direction_score": -5,
-    "authenticity": 55,
-    "composite": -0.69,
-    "hard_event": true,
-    "hard_event_relevance": "high"
-   },
-   {
-    "type": "news",
-    "title": "Coinbase Hack: $80M Christmas Bug Mystery Explained | The CyberSec Guru",
-    "url": "https://thecybersecguru.com/news/coinbase-hack-christmas-day-platform-bug",
-    "published_at": "2026-12-25T13:25:56Z",
-    "source": "thecybersecguru.com",
     "direction_score": -5,
     "authenticity": 55,
     "composite": -2.75,

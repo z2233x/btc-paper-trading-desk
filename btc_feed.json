@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T22:06:49.404910+00:00",
+ "generated_at_utc": "2026-12-25T22:21:48.737494+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50153.68,
+  "live_at_export": 50079.58,
   "last_closed_close": 49823.55,
   "snapshot_as_of_tpe": "2026-12-26T06:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T06:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T22:06:32.626146+00:00",
-  "news_raw": -10.0,
-  "news_smoothed": -6.21,
+  "generated_at_utc": "2026-12-25T22:21:35.682350+00:00",
+  "news_raw": -8.35,
+  "news_smoothed": -6.47,
   "news_raw_auth_sq": -10.0,
-  "news_smoothed_auth_sq": -6.88,
+  "news_smoothed_auth_sq": -7.25,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -77,7 +77,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -6.21,
+    "favorable_score": -6.47,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -91,10 +91,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 6.21,
+    "favorable_score": 6.47,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 9,
+    "pct": 10,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1041.98,
     "hypothetical_trail_px": null,
@@ -141,6 +141,18 @@
     "direction_score": -4,
     "authenticity": 55,
     "composite": -2.2,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Trump says will not veto US chip export control bill",
+    "url": "https://dailytimes.com.pk/1601920/trump-says-will-not-veto-us-chip-export-control-bill",
+    "published_at": "2026-12-25T21:32:32Z",
+    "source": "dailytimes.com.pk",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -201,18 +213,6 @@
     "direction_score": -4,
     "authenticity": 55,
     "composite": -2.2,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-    "url": "https://theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-    "published_at": "2026-12-25T19:01:02Z",
-    "source": "theblock.co",
-    "direction_score": -9,
-    "authenticity": 75,
-    "composite": -6.75,
     "hard_event": false,
     "hard_event_relevance": null
    },

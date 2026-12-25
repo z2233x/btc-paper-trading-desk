@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T00:52:09.710278+00:00",
+ "generated_at_utc": "2026-12-25T01:07:10.722998+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49395.06,
-  "last_closed_close": 49212.94,
-  "snapshot_as_of_tpe": "2026-12-25T08:02:01+08:00"
+  "live_at_export": 49350.92,
+  "last_closed_close": 49341.94,
+  "snapshot_as_of_tpe": "2026-12-25T09:02:00+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 49850.0,
-   "mid": 48534.27,
-   "lower": 47218.54,
-   "atr14": 503.14,
+   "upper": 49849.43,
+   "mid": 48641.39,
+   "lower": 47433.35,
+   "atr14": 489.96,
    "position": "inside"
   },
-  "updated_at": "2026-12-25T08:02:01+08:00"
+  "updated_at": "2026-12-25T09:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T00:51:55.838213+00:00",
-  "news_raw": -3.89,
-  "news_smoothed": 0.9,
-  "news_raw_auth_sq": -4.25,
-  "news_smoothed_auth_sq": 0.57,
+  "generated_at_utc": "2026-12-25T01:06:56.384534+00:00",
+  "news_raw": 5.06,
+  "news_smoothed": 1.4,
+  "news_raw_auth_sq": 5.23,
+  "news_smoothed_auth_sq": 1.13,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,12 +62,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 0.9,
+    "favorable_score": 1.4,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 1,
+    "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1257.85,
+    "basis_distance": 1224.9,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -76,12 +76,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -0.9,
+    "favorable_score": -1.4,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 2,
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1257.85,
+    "basis_distance": 1224.9,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -95,25 +95,61 @@
   "news_items": [
    {
     "type": "news",
+    "title": "Why Is Bitcoin Up Today? Dip Buyers and a Short Squeeze Push BTC Toward $50,000",
+    "url": "https://aroundprague.cz/en/news/us/why-is-bitcoin-up-today-dip-buyers-and-a-short-squeeze-push-btc-toward-50-000",
+    "published_at": "2026-12-25T00:53:12Z",
+    "source": "aroundprague.cz",
+    "direction_score": 5,
+    "authenticity": 55,
+    "composite": 2.75,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Historical Data - Investing.com",
+    "url": "http://investing.com/crypto/bitcoin/historical-data",
+    "published_at": "2026-12-25T00:51:51Z",
+    "source": "investing.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Swan CEO Cory Klippsten says he won’t support using Satoshi’s lost Bitcoin",
+    "url": "https://cryptobriefing.com/cory-klippsten-opposes-using-satoshi-bitcoin",
+    "published_at": "2026-12-25T00:28:43Z",
+    "source": "cryptobriefing.com",
+    "direction_score": 4,
+    "authenticity": 45,
+    "composite": 1.8,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "BlackRock IBIT Led $6 Billion Bitcoin ETF Outflows in Worst Month Since 2024",
     "url": "https://thecurrencyanalytics.com/bitcoin/blackrock-ibit-bitcoin-etf-outflows-2026-316418",
     "published_at": "2026-12-25T00:27:36Z",
     "source": "thecurrencyanalytics.com",
     "direction_score": -10,
     "authenticity": 55,
-    "composite": -5.5,
+    "composite": -0.55,
     "hard_event": false,
     "hard_event_relevance": null
    },
    {
     "type": "news",
-    "title": "深夜，全线拉升！比特币大涨6%，逼近50000美元",
-    "url": "https://finance.sina.cn/stock/jdts/2026-12-25/detail-inkfhiiz7398329.d.html?cid=76993&node_id=76993&oid=%E6%B2%88%E9%98%B3%E9%9D%A0%E8%B0%B1%E5%93%81%E8%8C%B6%E7%BB%8F%E7%BA%AA%E4%BA%BA%EF%BC%88%E7%A7%81%E4%BA%BA%E4%BC%B4%E6%B8%B8%EF%BC%89%E8%81%94%E7%B3%BB%E6%96%B9%E5%BC%8F%E5%BE%AE%E4%BF%A1%20%EF%BC%881177%E2%91%A7%E2%91%A4%E2%91%A83%EF%BC%89%E7%9C%9F%E5%AE%9E%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%9C%A8%E9%A3%9E%E7%A9%BA%E5%A7%90%E5%9C%A8%E8%81%8C%E4%BA%BA%E5%91%98L0By6tKaJQNdkFP5g9m4M0330&vt=4",
-    "published_at": "2026-12-25T00:14:08Z",
-    "source": "finance.sina.cn",
-    "direction_score": 0,
+    "title": "比特币涨4.56%逼近5万美元，零ETF流入的行情能走多远？",
+    "url": "https://invest-nav.com/market/daily/crypto/2026-12-25",
+    "published_at": "2026-12-25T00:10:36Z",
+    "source": "invest-nav.com",
+    "direction_score": 8,
     "authenticity": 55,
-    "composite": 0.0,
+    "composite": 1.1,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -131,58 +167,22 @@
    },
    {
     "type": "news",
+    "title": "XRP and Solana ETFs Lead Altcoin Inflows in 2026, Zcash and Hyperliquid Emerge as New Contenders | Gate News",
+    "url": "https://gate.com/news/detail/xrp-and-solana-etfs-lead-altcoin-inflows-in-2026-zcash-and-hyperliquid-26480275",
+    "published_at": "2026-12-25T00:00:52Z",
+    "source": "gate.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "BTC USD Binance Historical Data - Investing.com",
     "url": "https://investing.com/crypto/bitcoin/btc-usd-historical-data?cid=1035793&end_date=1577923200&st_date=1577836800",
     "published_at": "2026-12-25T00:00:35Z",
     "source": "investing.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "ビットコイン、現物買い主導で5万ドルに迫る メジャーSQの需給に注目｜仮想NISHI",
-    "url": "https://coinpost.jp/?p=753671",
-    "published_at": "2026-12-25T00:00:32Z",
-    "source": "coinpost.jp",
-    "direction_score": 3,
-    "authenticity": 55,
-    "composite": 1.65,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "深夜，全线拉升！比特币大涨6%，逼近50000美元 | 每经网",
-    "url": "https://nbd.com.cn/articles/2026-12-25/4686965.html",
-    "published_at": "2026-12-25T00:00:00Z",
-    "source": "nbd.com.cn",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "12月25日外盘头条：特朗普称将签署芯片管制法案 LME进一步下调铝合约关键价差上限 俄乌基本遵守停火协议",
-    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhtxe1002209.shtml?finpagefr=p_108",
-    "published_at": "2026-12-25T00:00:00Z",
-    "source": "finance.sina.com.cn",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Christmas options expiry framed as a volatility test, not a price signal",
-    "url": "https://tlt.ng/news/bitcoin-christmas-options-expiry-framed-as-a-volatility-test-not-a-pri-ju7xw0",
-    "published_at": "2026-12-24T23:50:54Z",
-    "source": "tlt.ng",
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,

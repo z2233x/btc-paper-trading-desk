@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T02:37:10.200508+00:00",
+ "generated_at_utc": "2026-12-25T02:52:06.684128+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49568.54,
+  "live_at_export": 49407.56,
   "last_closed_close": 49554.56,
   "snapshot_as_of_tpe": "2026-12-25T10:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T10:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T02:37:02.743707+00:00",
+  "generated_at_utc": "2026-12-25T02:51:55.077659+00:00",
   "news_raw": 2.56,
-  "news_smoothed": 2.88,
+  "news_smoothed": 2.85,
   "news_raw_auth_sq": 2.97,
-  "news_smoothed_auth_sq": 2.89,
+  "news_smoothed_auth_sq": 2.9,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.88,
+    "favorable_score": 2.85,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
@@ -76,7 +76,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.88,
+    "favorable_score": -2.85,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 7,

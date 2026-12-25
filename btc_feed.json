@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T13:37:02.210418+00:00",
+ "generated_at_utc": "2026-12-25T13:52:02.088366+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49649.12,
+  "live_at_export": 49745.73,
   "last_closed_close": 50273.54,
   "snapshot_as_of_tpe": "2026-12-25T21:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T21:26:28+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T13:36:52.404184+00:00",
-  "news_raw": -2.37,
-  "news_smoothed": 1.14,
-  "news_raw_auth_sq": -3.13,
-  "news_smoothed_auth_sq": 0.89,
+  "generated_at_utc": "2026-12-25T13:51:53.356118+00:00",
+  "news_raw": -1.76,
+  "news_smoothed": 0.79,
+  "news_raw_auth_sq": -2.83,
+  "news_smoothed_auth_sq": 0.44,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -79,7 +79,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.14,
+    "favorable_score": 0.79,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -93,10 +93,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.14,
+    "favorable_score": -0.79,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 3,
+    "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1111.85,
     "hypothetical_trail_px": null,
@@ -184,6 +184,18 @@
    },
    {
     "type": "news",
+    "title": "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here’s What’s Happening",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-stock-gets-113128463.html?.tsrc=rss",
+    "published_at": "2026-12-25T11:31:28Z",
+    "source": "finance.yahoo.com",
+    "direction_score": 7,
+    "authenticity": 45,
+    "composite": 3.15,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Spot Bitcoin ETFs Take In $281.7 Million on Christmas Eve and End a Holiday Week in the Black",
     "url": "https://bitcoininsider.org/article/spot-bitcoin-etfs-281-7-million-christmas-eve-week-net-inflow-7-6-million",
     "published_at": "2026-12-25T11:18:00Z",
@@ -207,18 +219,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Crypto market December 25, 2026: Bitcoin back above $50K",
-    "url": "https://cryptoticker.io/en/crypto-market-december-25-2026",
-    "published_at": "2026-12-25T11:14:35Z",
-    "source": "cryptoticker.io",
-    "direction_score": 4,
-    "authenticity": 55,
-    "composite": 2.2,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
@@ -226,7 +226,7 @@
     "source": "x.com",
     "direction_score": 6,
     "authenticity": 15,
-    "composite": 0.45,
+    "composite": 0.11,
     "hard_event": false,
     "hard_event_relevance": null
    }

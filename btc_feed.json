@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T04:37:31.002562+00:00",
+ "generated_at_utc": "2026-12-25T04:52:14.419986+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49328.99,
+  "live_at_export": 49321.06,
   "last_closed_close": 49372.75,
   "snapshot_as_of_tpe": "2026-12-25T12:02:04+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T12:02:04+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T04:37:10.744647+00:00",
-  "news_raw": 4.28,
-  "news_smoothed": 2.74,
-  "news_raw_auth_sq": 3.6,
-  "news_smoothed_auth_sq": 2.5,
+  "generated_at_utc": "2026-12-25T04:52:00.457511+00:00",
+  "news_raw": 2.93,
+  "news_smoothed": 2.76,
+  "news_raw_auth_sq": 2.38,
+  "news_smoothed_auth_sq": 2.49,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.74,
+    "favorable_score": 2.76,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
@@ -76,7 +76,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.74,
+    "favorable_score": -2.76,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 7,
@@ -102,6 +102,18 @@
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin nears $50,000 as combined USDT and USDC supply keeps shrinking - CryptoOnions",
+    "url": "https://cryptoonions.com/2026/12/25/bitcoin-nears-50000-as-combined-usdt-and-usdc-supply-keeps-shrinking",
+    "published_at": "2026-12-25T03:39:45Z",
+    "source": "cryptoonions.com",
+    "direction_score": -1,
+    "authenticity": 45,
+    "composite": -0.45,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -171,18 +183,6 @@
     "url": "https://thecurrencyanalytics.com/breaking-news/strk-surges-20-2-as-btw-drops-16-7-in-sharp-divergence-on-christmas-morn",
     "published_at": "2026-12-25T02:12:41Z",
     "source": "thecurrencyanalytics.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "加密市場持續回暖，比特幣反彈逼近5萬美元，ZEC漲超14%突破800美元",
-    "url": "https://news.cnyes.com/news/id/6704728",
-    "published_at": "2026-12-25T02:05:05Z",
-    "source": "news.cnyes.com",
     "direction_score": 2,
     "authenticity": 45,
     "composite": 0.9,

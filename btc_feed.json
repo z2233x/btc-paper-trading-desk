@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T11:52:05.596848+00:00",
+ "generated_at_utc": "2026-12-25T12:07:05.490035+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50329.51,
-  "last_closed_close": 50419.23,
-  "snapshot_as_of_tpe": "2026-12-25T19:02:05+08:00"
+  "live_at_export": 50372.08,
+  "last_closed_close": 50343.18,
+  "snapshot_as_of_tpe": "2026-12-25T20:02:01+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -27,7 +27,7 @@
    "entry_px": 50374.99,
    "hard_stop": 49435.11907574729,
    "extreme_close": 50419.23,
-   "trail_px": 49248.90124863525,
+   "trail_px": 49272.10151658987,
    "notional_frac": 0.5359777465193218,
    "atr_signal": 469.9354621263552,
    "signal_open_ms": 1798189200000
@@ -43,20 +43,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50522.37,
-   "mid": 49420.64,
-   "lower": 48318.9,
-   "atr14": 468.13,
+   "upper": 50641.49,
+   "mid": 49469.28,
+   "lower": 48297.07,
+   "atr14": 458.85,
    "position": "inside"
   },
-  "updated_at": "2026-12-25T19:02:05+08:00"
+  "updated_at": "2026-12-25T20:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T11:51:55.744924+00:00",
+  "generated_at_utc": "2026-12-25T12:06:54.708666+00:00",
   "news_raw": 2.31,
-  "news_smoothed": 2.82,
+  "news_smoothed": 2.76,
   "news_raw_auth_sq": 1.91,
-  "news_smoothed_auth_sq": 2.95,
+  "news_smoothed_auth_sq": 2.83,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -72,13 +72,13 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.82,
+    "favorable_score": 2.76,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1170.33,
-    "hypothetical_trail_px": 49202.09,
+    "basis_distance": 1147.13,
+    "hypothetical_trail_px": 49226.22,
     "hypothetical_hard_stop_px": 49435.11907574729,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -95,12 +95,12 @@
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -2.82,
+    "favorable_score": -2.76,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 7,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1170.33,
+    "basis_distance": 1147.13,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 49435.11907574729,
     "hard_event": false,
@@ -112,18 +112,18 @@
     "dir": 1,
     "entry_px": 50374.99,
     "hard_stop": 49435.11907574729,
-    "trail_px": 49248.90124863525,
+    "trail_px": 49272.10151658987,
     "extreme_close": 50419.23,
-    "state_updated_at": "2026-12-25T19:02:05+08:00"
+    "state_updated_at": "2026-12-25T20:02:01+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.82,
+    "favorable_score": 2.76,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1170.33,
-    "hypothetical_trail_px": 49202.09,
+    "basis_distance": 1147.13,
+    "hypothetical_trail_px": 49226.22,
     "hypothetical_hard_stop_px": 49435.11907574729,
     "hard_event": false,
     "hard_event_adverse": false,
@@ -287,7 +287,7 @@
      "entry_px": 49554.56,
      "entry_bar_utc": "2026-12-25T02:00:00Z",
      "hard_stop": 48598.42,
-     "trail_px": 49249.1
+     "trail_px": 49272.29
     },
     "pending_entry": null,
     "pending_exit": null
@@ -307,7 +307,7 @@
      "entry_px": 50374.99,
      "entry_bar_utc": "2026-12-25T10:00:00Z",
      "hard_stop": 49435.29,
-     "trail_px": 49249.1
+     "trail_px": 49272.29
     },
     "pending_entry": null,
     "pending_exit": null
@@ -341,7 +341,7 @@
      "entry_px": 50374.99,
      "entry_bar_utc": "2026-12-25T10:00:00Z",
      "hard_stop": 49435.29,
-     "trail_px": 49249.1
+     "trail_px": 49272.29
     },
     "pending_entry": null,
     "pending_exit": null
@@ -376,14 +376,14 @@
      "entry_px": 50374.99,
      "entry_bar_utc": "2026-12-25T10:00:00Z",
      "hard_stop": 49435.29,
-     "base_trail_px": 49249.1,
+     "base_trail_px": 49272.29,
      "lock_floor": null,
      "tighten_floor": null,
-     "effective_trail": 49249.1,
+     "effective_trail": 49272.29,
      "peak_profit_px": 44.24,
      "tighten_count": 0,
-     "capture_if_exit_at_trail": -25.4496,
-     "capture_if_exit_at_last_close": 1.0
+     "capture_if_exit_at_trail": -24.9255,
+     "capture_if_exit_at_last_close": -0.719
     },
     "pending_entry": null,
     "pending_exit": null
@@ -405,14 +405,14 @@
      "entry_px": 50374.99,
      "entry_bar_utc": "2026-12-25T10:00:00Z",
      "hard_stop": 49435.29,
-     "base_trail_px": 49249.1,
+     "base_trail_px": 49272.29,
      "lock_floor": null,
      "tighten_floor": null,
-     "effective_trail": 49249.1,
+     "effective_trail": 49272.29,
      "peak_profit_px": 44.24,
      "tighten_count": 0,
-     "capture_if_exit_at_trail": -25.4496,
-     "capture_if_exit_at_last_close": 1.0
+     "capture_if_exit_at_trail": -24.9255,
+     "capture_if_exit_at_last_close": -0.719
     },
     "pending_entry": null,
     "pending_exit": null
@@ -434,14 +434,14 @@
      "entry_px": 50374.99,
      "entry_bar_utc": "2026-12-25T10:00:00Z",
      "hard_stop": 49435.29,
-     "base_trail_px": 49249.1,
+     "base_trail_px": 49272.29,
      "lock_floor": null,
      "tighten_floor": null,
-     "effective_trail": 49249.1,
+     "effective_trail": 49272.29,
      "peak_profit_px": 44.24,
      "tighten_count": 0,
-     "capture_if_exit_at_trail": -25.4496,
-     "capture_if_exit_at_last_close": 1.0
+     "capture_if_exit_at_trail": -24.9255,
+     "capture_if_exit_at_last_close": -0.719
     },
     "pending_entry": null,
     "pending_exit": null
@@ -463,14 +463,14 @@
      "entry_px": 50374.99,
      "entry_bar_utc": "2026-12-25T10:00:00Z",
      "hard_stop": 49435.29,
-     "base_trail_px": 49249.1,
+     "base_trail_px": 49272.29,
      "lock_floor": null,
      "tighten_floor": null,
-     "effective_trail": 49249.1,
+     "effective_trail": 49272.29,
      "peak_profit_px": 44.24,
      "tighten_count": 0,
-     "capture_if_exit_at_trail": -25.4496,
-     "capture_if_exit_at_last_close": 1.0
+     "capture_if_exit_at_trail": -24.9255,
+     "capture_if_exit_at_last_close": -0.719
     },
     "pending_entry": null,
     "pending_exit": null
@@ -479,18 +479,6 @@
   "combo_discontinued": "2026-12-25"
  },
  "recent_events": [
-  {
-   "ts": "2026-12-25T01:02:04+08:00",
-   "event": "trail_update",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": "2026-12-24T16:00:00+00:00",
-   "dir": 1,
-   "close": 49793.51,
-   "extreme_close": 49793.51,
-   "trail_px": 48637.69,
-   "hard_stop": 46965.97
-  },
   {
    "ts": "2026-12-25T02:02:07+08:00",
    "event": "trail_update",
@@ -615,6 +603,18 @@
    "close": 50419.23,
    "extreme_close": 50419.23,
    "trail_px": 49248.9,
+   "hard_stop": 49435.12
+  },
+  {
+   "ts": "2026-12-25T20:02:01+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "1h",
+   "bar_open_utc": "2026-12-25T11:00:00+00:00",
+   "dir": 1,
+   "close": 50343.18,
+   "extreme_close": 50419.23,
+   "trail_px": 49272.1,
    "hard_stop": 49435.12
   }
  ],

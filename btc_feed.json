@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T06:52:21.119430+00:00",
+ "generated_at_utc": "2026-12-25T07:07:12.017809+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49691.17,
-  "last_closed_close": 49697.45,
-  "snapshot_as_of_tpe": "2026-12-25T14:02:02+08:00"
+  "live_at_export": 49804.87,
+  "last_closed_close": 49741.92,
+  "snapshot_as_of_tpe": "2026-12-25T15:02:14+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50010.94,
-   "mid": 49032.48,
-   "lower": 48054.02,
-   "atr14": 442.41,
+   "upper": 50059.2,
+   "mid": 49108.42,
+   "lower": 48157.63,
+   "atr14": 421.34,
    "position": "inside"
   },
-  "updated_at": "2026-12-25T14:02:02+08:00"
+  "updated_at": "2026-12-25T15:02:14+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T06:52:00.768160+00:00",
-  "news_raw": 8.14,
-  "news_smoothed": 3.11,
-  "news_raw_auth_sq": 8.32,
-  "news_smoothed_auth_sq": 2.94,
+  "generated_at_utc": "2026-12-25T07:06:57.296636+00:00",
+  "news_raw": 9.29,
+  "news_smoothed": 3.85,
+  "news_raw_auth_sq": 9.64,
+  "news_smoothed_auth_sq": 3.74,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,12 +62,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 3.11,
+    "favorable_score": 3.85,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1106.03,
+    "basis_distance": 1053.35,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -76,12 +76,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -3.11,
+    "favorable_score": -3.85,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 8,
+    "pct": 10,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1106.03,
+    "basis_distance": 1053.35,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -93,6 +93,42 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin Nears $50,000 on Christmas Bounce After Falling Below $41,000",
+    "url": "https://tafs.uz/en/2026/12/25/bitcoin-nears-50-000-on-christmas-bounce-after-falling-below-41-000",
+    "published_at": "2026-12-25T06:39:39Z",
+    "source": "tafs.uz",
+    "direction_score": 2,
+    "authenticity": 55,
+    "composite": 1.1,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Binance warns crypto theft victims towards faux asset restoration scams - Crypto Dunia",
+    "url": "https://cryptodunia.in/binance-warns-crypto-theft-victims-towards-faux-asset-restoration-scams",
+    "published_at": "2026-12-25T06:33:00Z",
+    "source": "cryptodunia.in",
+    "direction_score": -10,
+    "authenticity": 55,
+    "composite": -4.12,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "US Spot Ether ETF Inflows Snap Outflow Streak as Grayscale Adds $36.4M",
+    "url": "https://livebitcoinnews.com/us-spot-ether-etf-inflows-36-4m-grayscale-mini-eth",
+    "published_at": "2026-12-25T06:19:19Z",
+    "source": "livebitcoinnews.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Why is Bitcoin price up today?",
@@ -113,7 +149,7 @@
     "source": "newsbtc.com",
     "direction_score": 10,
     "authenticity": 55,
-    "composite": 0.55,
+    "composite": 1.38,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -124,8 +160,8 @@
     "published_at": "2026-12-25T06:10:27Z",
     "source": "en.cryptonomist.ch",
     "direction_score": 7,
-    "authenticity": 45,
-    "composite": 3.15,
+    "authenticity": 55,
+    "composite": 3.85,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -137,7 +173,7 @@
     "source": "dailystar.co.za",
     "direction_score": 10,
     "authenticity": 55,
-    "composite": 0.55,
+    "composite": 5.5,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -154,42 +190,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "2026 Crypto Data Review: ETF Outflows and Kalshi Records",
-    "url": "https://bonuz.xyz/en/blog/2026-crypto-data-review-etf-outflows-kalshi",
-    "published_at": "2026-12-25T06:00:00Z",
-    "source": "bonuz.xyz",
-    "direction_score": -7,
-    "authenticity": 55,
-    "composite": -0.39,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETFs Draw Strong Holiday Inflows As Fidelity Leads",
-    "url": "https://capwolf.com/bitcoin-etfs-draw-strong-holiday-inflows-as-fidelity-leads",
-    "published_at": "2026-12-25T05:58:21Z",
-    "source": "capwolf.com",
-    "direction_score": -2,
-    "authenticity": 55,
-    "composite": -0.28,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETFs draw $281.7m on Christmas Eve as Fidelity leads inflows",
-    "url": "https://crypto.news/bitcoin-etfs-281m-christmas-eve-inflows",
-    "published_at": "2026-12-25T05:54:03Z",
-    "source": "crypto.news",
-    "direction_score": 7,
-    "authenticity": 55,
-    "composite": 3.85,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Michael Saylor (@saylor)",
     "url": "https://x.com/Saylor",
@@ -197,7 +197,7 @@
     "source": "x.com",
     "direction_score": -4,
     "authenticity": 15,
-    "composite": -0.3,
+    "composite": -0.07,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -208,8 +208,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 15,
-    "composite": 0.11,
+    "authenticity": 25,
+    "composite": 0.75,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -239,7 +239,7 @@
      "entry_px": 49554.56,
      "entry_bar_utc": "2026-12-25T02:00:00Z",
      "hard_stop": 48598.42,
-     "trail_px": 48591.72
+     "trail_px": 48688.84
     },
     "pending_entry": null,
     "pending_exit": null

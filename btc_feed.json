@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T00:37:04.874028+00:00",
+ "generated_at_utc": "2026-12-25T00:52:09.710278+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49236.39,
+  "live_at_export": 49395.06,
   "last_closed_close": 49212.94,
   "snapshot_as_of_tpe": "2026-12-25T08:02:01+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T08:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T00:36:54.171983+00:00",
-  "news_raw": 1.23,
-  "news_smoothed": 1.55,
-  "news_raw_auth_sq": 1.16,
-  "news_smoothed_auth_sq": 1.23,
+  "generated_at_utc": "2026-12-25T00:51:55.838213+00:00",
+  "news_raw": -3.89,
+  "news_smoothed": 0.9,
+  "news_raw_auth_sq": -4.25,
+  "news_smoothed_auth_sq": 0.57,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,10 +62,10 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.55,
+    "favorable_score": 0.9,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 2,
+    "pct": 1,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1257.85,
     "hypothetical_trail_px": null,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.55,
+    "favorable_score": -0.9,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 4,
+    "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1257.85,
     "hypothetical_trail_px": null,
@@ -93,6 +93,18 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "BlackRock IBIT Led $6 Billion Bitcoin ETF Outflows in Worst Month Since 2024",
+    "url": "https://thecurrencyanalytics.com/bitcoin/blackrock-ibit-bitcoin-etf-outflows-2026-316418",
+    "published_at": "2026-12-25T00:27:36Z",
+    "source": "thecurrencyanalytics.com",
+    "direction_score": -10,
+    "authenticity": 55,
+    "composite": -5.5,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "深夜，全线拉升！比特币大涨6%，逼近50000美元",
@@ -126,6 +138,18 @@
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "ビットコイン、現物買い主導で5万ドルに迫る メジャーSQの需給に注目｜仮想NISHI",
+    "url": "https://coinpost.jp/?p=753671",
+    "published_at": "2026-12-25T00:00:32Z",
+    "source": "coinpost.jp",
+    "direction_score": 3,
+    "authenticity": 55,
+    "composite": 1.65,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -166,42 +190,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "XRP Spot ETFs Outpace Solana Funds by $360M",
-    "url": "https://coinalertnews.com/news/2026/12/24/xrp-etfs-outpace-solana-funds",
-    "published_at": "2026-12-24T23:41:18Z",
-    "source": "coinalertnews.com",
-    "direction_score": 4,
-    "authenticity": 55,
-    "composite": 0.55,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "U.S. Bitcoin ETFs Reverse Flow Trend With $19.82M in Daily Inflows",
-    "url": "https://tronweekly.com/u-s-bitcoin-etfs-reverse-flow-trend-with-19-82m",
-    "published_at": "2026-12-24T23:30:00Z",
-    "source": "tronweekly.com",
-    "direction_score": -1,
-    "authenticity": 55,
-    "composite": -0.55,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Analyst spots bullish Bitcoin signal after 2 months",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/analyst-spots-bullish-bitcoin-signal-230000565.html",
-    "published_at": "2026-12-24T23:00:00Z",
-    "source": "finance.yahoo.com",
-    "direction_score": 3,
-    "authenticity": 45,
-    "composite": 1.35,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Michael Saylor (@saylor)",
     "url": "https://x.com/Saylor",
@@ -210,6 +198,18 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": -0.12,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "social",
+    "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
+    "url": "https://x.com/btcnewsalerts",
+    "published_at": null,
+    "source": "x.com",
+    "direction_score": 6,
+    "authenticity": 25,
+    "composite": 0.08,
     "hard_event": false,
     "hard_event_relevance": null
    }

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T16:52:11.990249+00:00",
+ "generated_at_utc": "2026-12-25T17:07:17.230602+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49452.19,
-  "last_closed_close": 49463.01,
-  "snapshot_as_of_tpe": "2026-12-26T00:02:02+08:00"
+  "live_at_export": null,
+  "last_closed_close": 49538.29,
+  "snapshot_as_of_tpe": "2026-12-26T01:02:10+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50629.19,
-   "mid": 49595.93,
-   "lower": 48562.66,
-   "atr14": 473.11,
+   "upper": 50569.64,
+   "mid": 49643.17,
+   "lower": 48716.7,
+   "atr14": 457.78,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T00:02:02+08:00"
+  "updated_at": "2026-12-26T01:02:10+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T16:51:59.063788+00:00",
-  "news_raw": 8.06,
-  "news_smoothed": -0.18,
-  "news_raw_auth_sq": 8.82,
-  "news_smoothed_auth_sq": -0.54,
+  "generated_at_utc": "2026-12-25T17:07:06.527264+00:00",
+  "news_raw": 6.71,
+  "news_smoothed": 0.66,
+  "news_raw_auth_sq": 7.6,
+  "news_smoothed_auth_sq": 0.44,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -71,12 +71,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -0.18,
+    "favorable_score": 0.66,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1182.78,
+    "basis_distance": 1144.45,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -85,12 +85,12 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.18,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": -0.66,
+    "action": "收緊移動停利",
+    "direction": "tighten",
+    "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1182.78,
+    "basis_distance": 1144.45,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -102,6 +102,18 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin Regains $50,000 After Two Weeks, but Glassnode Says Fresh Low Risk Remains",
+    "url": "https://en.bloomingbit.io/feed/news/127371",
+    "published_at": "2026-12-25T16:27:26Z",
+    "source": "en.bloomingbit.io",
+    "direction_score": -3,
+    "authenticity": 45,
+    "composite": -1.35,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bitcoin Reaches $50,667 on Bitstamp After Options Expiry",
@@ -192,18 +204,6 @@
     "url": "https://bitcointreasuries.net/news/strc-approaches-par-with-bitcoin-still-at-dollar47000",
     "published_at": "2026-12-25T15:00:00Z",
     "source": "bitcointreasuries.net",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETFs Draw $281.7M, Narrowly Turning Christmas Week Positive",
-    "url": "https://spendnode.io/blog/bitcoin-etfs-draw-281-7m-narrowly-turning-christmas-week-positive",
-    "published_at": "2026-12-25T14:36:31Z",
-    "source": "spendnode.io",
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
@@ -370,18 +370,6 @@
   "combo_discontinued": "2026-12-25"
  },
  "recent_events": [
-  {
-   "ts": "2026-12-25T04:02:29+08:00",
-   "event": "trail_update",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": "2026-12-24T18:00:00+00:00",
-   "dir": 1,
-   "close": 48693.46,
-   "extreme_close": 49793.51,
-   "trail_px": 48637.69,
-   "hard_stop": 46965.97
-  },
   {
    "ts": "2026-12-25T04:02:29+08:00",
    "event": "exit_signal",

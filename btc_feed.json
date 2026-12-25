@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T08:37:13.966108+00:00",
+ "generated_at_utc": "2026-12-25T08:52:09.237132+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49823.03,
+  "live_at_export": 50061.9,
   "last_closed_close": 49836.98,
   "snapshot_as_of_tpe": "2026-12-25T16:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T16:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T08:36:55.762487+00:00",
-  "news_raw": 10.0,
-  "news_smoothed": 4.1,
-  "news_raw_auth_sq": 10.0,
-  "news_smoothed_auth_sq": 4.04,
+  "generated_at_utc": "2026-12-25T08:51:57.018432+00:00",
+  "news_raw": 8.35,
+  "news_smoothed": 4.61,
+  "news_raw_auth_sq": 9.33,
+  "news_smoothed_auth_sq": 4.68,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,10 +62,10 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.1,
+    "favorable_score": 4.61,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 6,
+    "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1131.55,
     "hypothetical_trail_px": null,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -4.1,
+    "favorable_score": -4.61,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 10,
+    "pct": 12,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1131.55,
     "hypothetical_trail_px": null,
@@ -119,6 +119,30 @@
    },
    {
     "type": "news",
+    "title": "Crypto Fear and Greed Index Remains at 15 as Bitcoin Climbs Nearly 5% Toward $50,000 - FinanceFeeds",
+    "url": "https://financefeeds.com/crypto-fear-and-greed-index-remains-at-15-as-bitcoin-climbs-nearly-5-toward-50000",
+    "published_at": "2026-12-25T08:12:22Z",
+    "source": "financefeeds.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "比特幣重返 5 萬美元，百億期權結算前創逾兩週新高",
+    "url": "https://blocktempo.com/bitcoin-reclaims-fifty-thousand-two-week-high-before-deribit-expiry",
+    "published_at": "2026-12-25T08:02:57Z",
+    "source": "blocktempo.com",
+    "direction_score": 10,
+    "authenticity": 75,
+    "composite": 0.75,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin Nears $49,700 as Oil Falls and Zcash Rallies",
     "url": "https://thedesk.market/article/bitcoin-reaches-two-week-high-near-49-700-as-oil-falls-816e20ea",
     "published_at": "2026-12-25T08:02:12Z",
@@ -149,7 +173,7 @@
     "source": "bitcoinfoundation.org",
     "direction_score": 9,
     "authenticity": 55,
-    "composite": 0.5,
+    "composite": 1.24,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -161,31 +185,7 @@
     "source": "en.bitcoinsistemi.com",
     "direction_score": 5,
     "authenticity": 55,
-    "composite": 0.69,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin and Ethereum ETFs Attract $318 Million on Christmas Eve as Fidelity Leads Bitcoin Inflows",
-    "url": "https://c.newsnow.com/A/1333194808?-31421:2476829439=",
-    "published_at": "2026-12-25T07:30:03Z",
-    "source": "c.newsnow.com",
-    "direction_score": 10,
-    "authenticity": 55,
-    "composite": 5.5,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETFs Pull In $281.7 Million on Christmas Eve — Fidelity and BlackRock Take 98.2%, but Ethereum Funds Still Win the Week",
-    "url": "https://coinsorbit.blogspot.com/2026/12/bitcoin-etfs-pull-in-2817-million-on.html",
-    "published_at": "2026-12-25T07:25:00Z",
-    "source": "coinsorbit.blogspot.com",
-    "direction_score": 3,
-    "authenticity": 55,
-    "composite": 1.65,
+    "composite": 2.75,
     "hard_event": false,
     "hard_event_relevance": null
    },

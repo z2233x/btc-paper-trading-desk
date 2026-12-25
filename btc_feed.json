@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T18:52:05.753988+00:00",
+ "generated_at_utc": "2026-12-25T19:07:10.103194+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49459.63,
-  "last_closed_close": 49400.0,
-  "snapshot_as_of_tpe": "2026-12-26T02:02:07+08:00"
+  "live_at_export": 49444.75,
+  "last_closed_close": 49490.85,
+  "snapshot_as_of_tpe": "2026-12-26T03:02:02+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50486.77,
-   "mid": 49683.22,
-   "lower": 48879.68,
-   "atr14": 445.41,
+   "upper": 50461.5,
+   "mid": 49705.01,
+   "lower": 48948.52,
+   "atr14": 427.51,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T02:02:07+08:00"
+  "updated_at": "2026-12-26T03:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T18:51:53.869757+00:00",
-  "news_raw": -2.28,
-  "news_smoothed": 1.22,
-  "news_raw_auth_sq": -2.36,
-  "news_smoothed_auth_sq": 1.21,
+  "generated_at_utc": "2026-12-25T19:06:55.079916+00:00",
+  "news_raw": 0.72,
+  "news_smoothed": 1.16,
+  "news_raw_auth_sq": 0.68,
+  "news_smoothed_auth_sq": 1.14,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,12 +62,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.22,
+    "favorable_score": 1.16,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1113.53,
+    "basis_distance": 1068.78,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -76,12 +76,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.22,
+    "favorable_score": -1.16,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1113.53,
+    "basis_distance": 1068.78,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -114,6 +114,18 @@
     "direction_score": 2,
     "authenticity": 45,
     "composite": 0.68,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "21Shares and ProShares to Close 17 Crypto ETFs by End of Year | KuCoin",
+    "url": "https://kucoin.com/news/flash/21shares-and-proshares-to-close-17-crypto-etfs-by-end-of-year",
+    "published_at": "2026-12-25T18:26:00Z",
+    "source": "kucoin.com",
+    "direction_score": 3,
+    "authenticity": 55,
+    "composite": 1.65,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -172,7 +184,7 @@
     "published_at": "2026-12-25T17:05:00Z",
     "source": "cointribune.com",
     "direction_score": 0,
-    "authenticity": 45,
+    "authenticity": 55,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
@@ -186,18 +198,6 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": -1.01,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Regains $50,000 After Two Weeks, but Glassnode Says Fresh Low Risk Remains",
-    "url": "https://en.bloomingbit.io/feed/news/127371",
-    "published_at": "2026-12-25T16:27:26Z",
-    "source": "en.bloomingbit.io",
-    "direction_score": -3,
-    "authenticity": 45,
-    "composite": -1.35,
     "hard_event": false,
     "hard_event_relevance": null
    },

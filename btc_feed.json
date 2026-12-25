@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T03:52:18.231871+00:00",
+ "generated_at_utc": "2026-12-25T04:07:07.705616+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49389.68,
-  "last_closed_close": 49372.12,
-  "snapshot_as_of_tpe": "2026-12-25T11:02:00+08:00"
+  "live_at_export": 49356.71,
+  "last_closed_close": 49372.75,
+  "snapshot_as_of_tpe": "2026-12-25T12:02:04+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 49932.09,
-   "mid": 48819.32,
-   "lower": 47706.56,
-   "atr14": 465.92,
+   "upper": 49934.2,
+   "mid": 48896.93,
+   "lower": 47859.66,
+   "atr14": 451.84,
    "position": "inside"
   },
-  "updated_at": "2026-12-25T11:02:00+08:00"
+  "updated_at": "2026-12-25T12:02:04+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T03:51:57.120973+00:00",
-  "news_raw": 1.13,
-  "news_smoothed": 2.14,
-  "news_raw_auth_sq": 0.76,
-  "news_smoothed_auth_sq": 2.1,
+  "generated_at_utc": "2026-12-25T04:06:55.623160+00:00",
+  "news_raw": 3.38,
+  "news_smoothed": 2.29,
+  "news_raw_auth_sq": 2.79,
+  "news_smoothed_auth_sq": 2.18,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,12 +62,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.14,
+    "favorable_score": 2.29,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1164.8,
+    "basis_distance": 1129.6,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -76,12 +76,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.14,
+    "favorable_score": -2.29,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1164.8,
+    "basis_distance": 1129.6,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -93,6 +93,42 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin Hits 49,945 on December 25, Falling Short of 50K by 55 USD | Gate News",
+    "url": "https://gate.com/news/detail/bitcoin-hits-49945-on-december-25-falling-short-of-50k-by-55-usd-26483409",
+    "published_at": "2026-12-25T03:53:15Z",
+    "source": "gate.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "What’s Behind Bitcoin’s Christmas Eve Rally",
+    "url": "https://asymmetry.news/whats-behind-bitcoin-christmas-eve-rally",
+    "published_at": "2026-12-25T03:25:48Z",
+    "source": "asymmetry.news",
+    "direction_score": 5,
+    "authenticity": 45,
+    "composite": 2.25,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+    "url": "https://foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms",
+    "published_at": "2026-12-25T03:10:26Z",
+    "source": "foxnews.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bittensor gains ground on Bitcoin as resistance holds near $190.50",
@@ -154,42 +190,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Bitcoin Rebounds to $49,400, Ethereum Breaks $1,600 on December 25 | Gate News",
-    "url": "https://gate.com/news/detail/bitcoin-rebounds-to-49400-ethereum-breaks-1600-on-december-25-26481563",
-    "published_at": "2026-12-25T01:45:33Z",
-    "source": "gate.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "PiSpace counts $9.48 billion in Bitcoin options expiring on Deribit",
-    "url": "https://thecurrencyanalytics.com/bitcoin/bitcoin-options-deribit-christmas-expiry-316425",
-    "published_at": "2026-12-25T01:32:36Z",
-    "source": "thecurrencyanalytics.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "瑞波幣、Solana 稱霸山寨幣 ETF，ZEC 吸金居冠",
-    "url": "https://blocktempo.com/xrp-sol-altcoin-etf-flows-2026-zec-hype-contend",
-    "published_at": "2026-12-25T01:21:25Z",
-    "source": "blocktempo.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Michael Saylor (@saylor)",
     "url": "https://x.com/Saylor",
@@ -239,7 +239,7 @@
      "entry_px": 49554.56,
      "entry_bar_utc": "2026-12-25T02:00:00Z",
      "hard_stop": 48598.42,
-     "trail_px": 48207.68
+     "trail_px": 48243.48
     },
     "pending_entry": null,
     "pending_exit": null
@@ -367,18 +367,6 @@
   "combo_discontinued": "2026-12-25"
  },
  "recent_events": [
-  {
-   "ts": "2026-12-24T19:02:03+08:00",
-   "event": "trail_update",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": "2026-12-24T10:00:00+00:00",
-   "dir": 1,
-   "close": 48223.17,
-   "extreme_close": 48248.32,
-   "trail_px": 47302.37,
-   "hard_stop": 46965.97
-  },
   {
    "ts": "2026-12-24T20:02:04+08:00",
    "event": "trail_update",

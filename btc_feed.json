@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T14:07:05.741023+00:00",
+ "generated_at_utc": "2026-12-25T14:22:06.753187+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49782.22,
+  "live_at_export": 49740.32,
   "last_closed_close": 49769.33,
   "snapshot_as_of_tpe": "2026-12-25T22:02:01+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T22:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T14:06:54.716751+00:00",
-  "news_raw": -5.94,
-  "news_smoothed": -0.02,
-  "news_raw_auth_sq": -7.47,
-  "news_smoothed_auth_sq": -0.51,
+  "generated_at_utc": "2026-12-25T14:21:55.188608+00:00",
+  "news_raw": -7.8,
+  "news_smoothed": -0.95,
+  "news_raw_auth_sq": -8.54,
+  "news_smoothed_auth_sq": -1.47,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -87,7 +87,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -0.02,
+    "favorable_score": -0.95,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -101,10 +101,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.02,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": 0.95,
+    "action": "放寬移動停利",
+    "direction": "loosen",
+    "pct": 1,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1186.05,
     "hypothetical_trail_px": null,
@@ -120,6 +120,18 @@
   "news_items": [
    {
     "type": "news",
+    "title": "Saylor's 2140 forecast sidesteps 2028 halving revenue cliff",
+    "url": "https://thecurrencyanalytics.com/bitcoin/saylor-bitcoin-security-prediction-2028-halving-cliff-316515",
+    "published_at": "2026-12-25T14:03:07Z",
+    "source": "thecurrencyanalytics.com",
+    "direction_score": 4,
+    "authenticity": 55,
+    "composite": 0.55,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Strategy Shares Close Up More Than 7% as Bitcoin Nears $50,000",
     "url": "https://econotimes.com/Strategy-Shares-Close-Up-More-Than-7-as-Bitcoin-Nears-50-000-1789797",
     "published_at": "2026-12-25T13:46:14Z",
@@ -127,6 +139,18 @@
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Spot bitcoin ETFs set for first annual outflow: about $7.5B",
+    "url": "https://coinlab.info/en/news/spot-btc-etfs-first-annual-outflow-dec-2026",
+    "published_at": "2026-12-25T13:37:00Z",
+    "source": "coinlab.info",
+    "direction_score": -3,
+    "authenticity": 45,
+    "composite": -1.35,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -168,6 +192,18 @@
    },
    {
     "type": "news",
+    "title": "UAE Investors Exit Trump Family Crypto Venture World Liberty Financial",
+    "url": "https://usnewstop.com/2026/12/uae-investors-exit-trump-family-crypto.html",
+    "published_at": "2026-12-25T12:35:00Z",
+    "source": "usnewstop.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Newsflash | PANews English",
     "url": "https://panews.io/newsflash?fresh=202612151519",
     "published_at": "2026-12-25T12:31:54Z",
@@ -191,42 +227,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Why Is the Crypto Market Up Today? BTC Reclaims $50K",
-    "url": "https://coingabbar.com/en/why-is-the-crypto-market-up-today-btc-reclaims-dollar50k",
-    "published_at": "2026-12-25T12:09:00Z",
-    "source": "coingabbar.com",
-    "direction_score": 7,
-    "authenticity": 45,
-    "composite": 3.15,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin’s Biggest Mystery: Could Satoshi Nakamoto’s $50 Billion Fortune Wake Up in 2027? Blockstream CEO Adam Back It Might",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-biggest-mystery-could-satoshi-114504418.html",
-    "published_at": "2026-12-25T11:45:04Z",
-    "source": "finance.yahoo.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Analysts suspect theft behind $80M Coinbase withdrawals",
-    "url": "https://onchainbeat.com/news/2026/12/analysts-suspect-theft-behind-80m-coinbase-withdrawals",
-    "published_at": "2026-12-25T11:40:12Z",
-    "source": "onchainbeat.com",
-    "direction_score": -4,
-    "authenticity": 55,
-    "composite": -2.2,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
     "url": "https://x.com/btcnewsalerts",
@@ -234,7 +234,7 @@
     "source": "x.com",
     "direction_score": 6,
     "authenticity": 25,
-    "composite": 0.19,
+    "composite": 0.08,
     "hard_event": false,
     "hard_event_relevance": null
    }

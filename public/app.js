@@ -349,7 +349,7 @@ function renderTopStatus() {
 
   const cadEl = document.getElementById("feedCadenceText");
   if (cadEl && state.feed?.cadence) {
-    cadEl.textContent = `訊號 ${state.feed.cadence.signal} · 接口 ${state.feed.cadence.scores} 更新 · 前端每 60s 重抓`;
+    cadEl.textContent = `訊號 ${state.feed.cadence.signal} · 新聞 ${state.feed.cadence.scores} 更新（${fmtTpeShort(state.feed.scores?.generated_at_utc)} TPE）· 前端每 60s 重抓`;
   }
 }
 
@@ -838,6 +838,18 @@ function renderShadowPanel() {
     `
     : "";
 
+  const hardExit = state.feed.hard_exit_shadow || {};
+  const heF = hardExit.summary?.formal || {};
+  const heB = hardExit.summary?.backfilled || {};
+  const hardExitCard = `
+    <div class="shadow-card">
+      <div class="flex items-center justify-between gap-2">
+        <span class="mono font-bold txt-amber">硬事件提前出場（影子未套用）</span>
+        <span class="mono font-bold ${(heF.delta_total_usdt||0)>=0?"txt-green":"txt-red"}">差額 ${fmtSignedUsd(heF.delta_total_usdt||0,2)}</span>
+      </div>
+      <div class="text-xs muted mono">正式樣本 ${heF.samples??0} 筆 · 已結算 ${heF.settled??0} · 假設 ${fmtSignedUsd(heF.hypo_total_pnl_usdt||0,2)} vs 實際 ${fmtSignedUsd(heF.actual_total_pnl_usdt||0,2)}</div>
+      <div class="text-xs muted mono">回填樣本 ${heB.samples??0} 筆 · 差額 ${fmtSignedUsd(heB.delta_total_usdt||0,2)}（不計正式）</div>
+    </div>`;
   box.innerHTML = `
     ${hypBanner}
 
@@ -855,6 +867,13 @@ function renderShadowPanel() {
         <span class="text-xs muted break-any">${esc(exitShadow.design?.peak_lock || "")}</span>
       </div>
       <div class="shadow-cards-grid">${exitCards || '<div class="muted text-xs">暫無資料</div>'}</div>
+    </div>
+    <div class="flex-col gap-2">
+      <div class="flex flex-wrap items-center justify-between gap-1">
+        <span class="font-bold text-xs txt-amber">C. 硬事件提前出場影子（Hard Exit Shadow）</span>
+        <span class="text-xs muted break-any">${esc(hardExit.design?.rule || "")}</span>
+      </div>
+      <div class="shadow-cards-grid">${hardExitCard}</div>
     </div>
   `;
 }

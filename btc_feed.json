@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T06:07:07.296871+00:00",
+ "generated_at_utc": "2026-12-25T06:22:09.599588+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49783.79,
+  "live_at_export": 49703.71,
   "last_closed_close": 49697.45,
   "snapshot_as_of_tpe": "2026-12-25T14:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T14:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T06:06:56.266395+00:00",
-  "news_raw": 0.83,
-  "news_smoothed": 1.01,
-  "news_raw_auth_sq": 0.56,
-  "news_smoothed_auth_sq": 0.77,
+  "generated_at_utc": "2026-12-25T06:21:57.506482+00:00",
+  "news_raw": 4.17,
+  "news_smoothed": 1.38,
+  "news_raw_auth_sq": 3.88,
+  "news_smoothed_auth_sq": 1.14,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.01,
+    "favorable_score": 1.38,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 2,
@@ -76,7 +76,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.01,
+    "favorable_score": -1.38,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -93,6 +93,30 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin ETFs Attract $281.7 Million on Christmas Eve, With Fidelity Driving Inflows",
+    "url": "https://dailystar.co.za/2026/12/25/bitcoin-etfs-attract-281-7-million-on-christmas-eve-with-fidelity-driving-inflows",
+    "published_at": "2026-12-25T06:02:39Z",
+    "source": "dailystar.co.za",
+    "direction_score": 10,
+    "authenticity": 55,
+    "composite": 0.55,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin ETFs Draw Strong Holiday Inflows As Fidelity Leads",
+    "url": "https://capwolf.com/bitcoin-etfs-draw-strong-holiday-inflows-as-fidelity-leads",
+    "published_at": "2026-12-25T05:58:21Z",
+    "source": "capwolf.com",
+    "direction_score": -2,
+    "authenticity": 55,
+    "composite": -0.11,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bitcoin ETFs draw $281.7m on Christmas Eve as Fidelity leads inflows",
@@ -143,48 +167,24 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin Jumps 5% on Christmas Day, Nears $50,000 as ‘Santa Rally’ Remains Uncertain",
+    "url": "https://finance.biggo.com/news/fef8e012-36dc-4a0e-8263-9b2f1d6bf029",
+    "published_at": "2026-12-25T05:25:17Z",
+    "source": "finance.biggo.com",
+    "direction_score": 2,
+    "authenticity": 55,
+    "composite": 1.1,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin Rises 4.92% as Crypto Market Value Reaches $1.82 Trillion",
     "url": "https://econotimes.com/Bitcoin-Rises-4-92-as-Crypto-Market-Value-Reaches-1-82-Trillion-1789734",
     "published_at": "2026-12-25T05:15:34Z",
     "source": "econotimes.com",
     "direction_score": 0,
     "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin price exceeds $49,000",
-    "url": "https://en.apa.az/cryptocurrency/bitcoin-price-exceeds-49000-544373",
-    "published_at": "2026-12-25T04:45:00Z",
-    "source": "en.apa.az",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
-    "url": "https://fool.com/investing/2026/12/24/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen",
-    "published_at": "2026-12-25T04:30:01Z",
-    "source": "fool.com",
-    "direction_score": -4,
-    "authenticity": 45,
-    "composite": -1.8,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "UAE Investors Exit Trump Family Crypto Venture Amid US Scrutiny",
-    "url": "https://internewscast.com/news/us/uae-investors-exit-trump-family-crypto-venture-amid-us-scrutiny",
-    "published_at": "2026-12-25T04:16:26Z",
-    "source": "internewscast.com",
-    "direction_score": 0,
-    "authenticity": 55,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null

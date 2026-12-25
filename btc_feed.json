@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T11:22:06.180079+00:00",
+ "generated_at_utc": "2026-12-25T11:37:09.932447+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50318.99,
+  "live_at_export": 50266.2,
   "last_closed_close": 50419.23,
   "snapshot_as_of_tpe": "2026-12-25T19:02:05+08:00"
  },
@@ -52,11 +52,11 @@
   "updated_at": "2026-12-25T19:02:05+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T11:21:54.979997+00:00",
-  "news_raw": 5.06,
-  "news_smoothed": 2.92,
-  "news_raw_auth_sq": 5.51,
-  "news_smoothed_auth_sq": 3.12,
+  "generated_at_utc": "2026-12-25T11:36:58.027950+00:00",
+  "news_raw": 2.67,
+  "news_smoothed": 2.89,
+  "news_raw_auth_sq": 2.87,
+  "news_smoothed_auth_sq": 3.09,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -72,7 +72,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.92,
+    "favorable_score": 2.89,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 4,
@@ -95,7 +95,7 @@
     "effective_pct": 0
    },
    "if_short": {
-    "favorable_score": -2.92,
+    "favorable_score": -2.89,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 7,
@@ -117,7 +117,7 @@
     "state_updated_at": "2026-12-25T19:02:05+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.92,
+    "favorable_score": 2.89,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 4,
@@ -141,6 +141,30 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Spot Bitcoin ETFs Take In $281.7 Million on Christmas Eve and End a Holiday Week in the Black",
+    "url": "https://bitcoininsider.org/article/spot-bitcoin-etfs-281-7-million-christmas-eve-week-net-inflow-7-6-million",
+    "published_at": "2026-12-25T11:18:00Z",
+    "source": "bitcoininsider.org",
+    "direction_score": 5,
+    "authenticity": 55,
+    "composite": 0.28,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Crypto Overnight: Bitcoin Retakes $50,000 as a $9.5 Billion Options Expiry Passes; Zcash Jumps 13.6%",
+    "url": "https://asymmetry.news/crypto-overnight-december-25-2026",
+    "published_at": "2026-12-25T11:15:04Z",
+    "source": "asymmetry.news",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Crypto market today: Bitcoin breaks above $50,000 amid nearly $400 million in liquidations",
@@ -197,7 +221,7 @@
     "source": "bonuz.xyz",
     "direction_score": 7,
     "authenticity": 55,
-    "composite": 0.39,
+    "composite": 0.96,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -221,31 +245,7 @@
     "source": "bitcoinfoundation.org",
     "direction_score": -1,
     "authenticity": 55,
-    "composite": -0.06,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "2026 Crypto ETF Shakeout: Nearly $10 Billion Exits BTC and ETH",
-    "url": "https://odaily.news/en/post/5214608",
-    "published_at": "2026-12-25T09:07:12Z",
-    "source": "odaily.news",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETFs Post $282 Million Christmas Eve Inflow",
-    "url": "https://thedesk.market/article/bitcoin-etfs-take-in-282-million-on-christmas-eve-nudging-week-into-positive-territory-d4cd36a2",
-    "published_at": "2026-12-25T09:01:23Z",
-    "source": "thedesk.market",
-    "direction_score": 5,
-    "authenticity": 55,
-    "composite": 2.75,
+    "composite": -0.55,
     "hard_event": false,
     "hard_event_relevance": null
    },

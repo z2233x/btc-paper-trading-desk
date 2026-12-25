@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T10:22:05.428039+00:00",
+ "generated_at_utc": "2026-12-25T10:37:06.811971+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50399.98,
+  "live_at_export": 50647.4,
   "last_closed_close": 50374.99,
   "snapshot_as_of_tpe": "2026-12-25T18:02:02+08:00"
  },
@@ -46,11 +46,11 @@
   "updated_at": "2026-12-25T18:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T10:21:56.048554+00:00",
-  "news_raw": -3.12,
-  "news_smoothed": 3.56,
-  "news_raw_auth_sq": -3.34,
-  "news_smoothed_auth_sq": 3.61,
+  "generated_at_utc": "2026-12-25T10:36:54.166051+00:00",
+  "news_raw": -2.73,
+  "news_smoothed": 2.81,
+  "news_raw_auth_sq": -2.92,
+  "news_smoothed_auth_sq": 2.83,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -75,7 +75,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 3.56,
+    "favorable_score": 2.81,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -89,10 +89,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -3.56,
+    "favorable_score": -2.81,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 9,
+    "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1174.85,
     "hypothetical_trail_px": null,
@@ -106,6 +106,18 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin ETFs Finish Holiday Week With $7.6 Million Net Inflows",
+    "url": "https://newscord.org/article/bitcoin-etfs-finish-holiday-week-with-76-million-net-inflows--Story_20261225_BitcoinETFsdraw282Moba59b3a4",
+    "published_at": "2026-12-25T10:20:54Z",
+    "source": "newscord.org",
+    "direction_score": 7,
+    "authenticity": 55,
+    "composite": 0.39,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Altcoin ETF Flows 2026: XRP, SOL Lead, ZEC, HYPE Rise",
@@ -199,18 +211,6 @@
     "direction_score": 2,
     "authenticity": 55,
     "composite": 1.1,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes",
-    "url": "https://tradingview.com/news/newsbtc:a51b3e1b6094b:0-crypto-liquidations-hit-375-million-bitcoin-loses-50-000-in-minutes",
-    "published_at": "2026-12-25T08:52:31Z",
-    "source": "tradingview.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-25T05:37:34.662226+00:00",
+ "generated_at_utc": "2026-12-25T05:52:20.251013+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49733.84,
+  "live_at_export": 49695.71,
   "last_closed_close": 49351.37,
   "snapshot_as_of_tpe": "2026-12-25T13:02:04+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-25T13:02:04+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-25T05:37:15.284706+00:00",
-  "news_raw": -3.77,
-  "news_smoothed": 1.04,
-  "news_raw_auth_sq": -4.09,
-  "news_smoothed_auth_sq": 0.76,
+  "generated_at_utc": "2026-12-25T05:52:02.170184+00:00",
+  "news_raw": 0.91,
+  "news_smoothed": 1.03,
+  "news_raw_auth_sq": 1.08,
+  "news_smoothed_auth_sq": 0.8,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,34 +58,25 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [
-   {
-    "title": "Crypto Theft Hits Record $9.6 Billion in 2026 as Exchanges and Wallets Both Come Under Fire",
-    "reason": "被駭大額損失",
-    "source": "finance.biggo.com",
-    "url": "https://finance.biggo.com/news/744de0b6-b7fd-4a02-bfe0-c3064d38824f",
-    "hard_event_relevance": "low",
-    "published_at": "2026-12-25T03:25:37Z"
-   }
-  ],
+  "hard_events": [],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.04,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
+    "favorable_score": 1.03,
+    "action": "放寬移動停利",
+    "direction": "loosen",
+    "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1085.47,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
-    "hard_event_adverse": true,
+    "hard_event": false,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.04,
+    "favorable_score": -1.03,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -93,15 +84,39 @@
     "basis_distance": 1085.47,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false
    },
    "current_position": null,
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Bitcoin Jumps to $49,500 After ETF Inflows Return",
+    "url": "https://pomegra.io/briefs/2026-12-25-bitcoin-rebounds-strategy-mstr",
+    "published_at": "2026-12-25T05:38:38Z",
+    "source": "pomegra.io",
+    "direction_score": 4,
+    "authenticity": 55,
+    "composite": 2.2,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Rises 4.92% as Crypto Market Value Reaches $1.82 Trillion",
+    "url": "https://econotimes.com/Bitcoin-Rises-4-92-as-Crypto-Market-Value-Reaches-1-82-Trillion-1789734",
+    "published_at": "2026-12-25T05:15:34Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "news",
     "title": "Bitcoin price exceeds $49,000",
@@ -140,6 +155,18 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin Jumps 5% on Christmas, Nears $50,000",
+    "url": "https://en.sedaily.com/finance/2026/12/25/bitcoin-jumps-5-percent-on-christmas-nears-50000",
+    "published_at": "2026-12-25T04:00:26Z",
+    "source": "en.sedaily.com",
+    "direction_score": 2,
+    "authenticity": 45,
+    "composite": 0.9,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin Hits 49,945 on December 25, Falling Short of 50K by 55 USD | Gate News",
     "url": "https://gate.com/news/detail/bitcoin-hits-49945-on-december-25-falling-short-of-50k-by-55-usd-26483409",
     "published_at": "2026-12-25T03:53:15Z",
@@ -157,44 +184,8 @@
     "published_at": "2026-12-25T03:39:45Z",
     "source": "cryptoonions.com",
     "direction_score": -1,
-    "authenticity": 45,
-    "composite": -0.45,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "What’s Behind Bitcoin’s Christmas Eve Rally",
-    "url": "https://asymmetry.news/whats-behind-bitcoin-christmas-eve-rally",
-    "published_at": "2026-12-25T03:25:48Z",
-    "source": "asymmetry.news",
-    "direction_score": 5,
-    "authenticity": 45,
-    "composite": 2.25,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto Theft Hits Record $9.6 Billion in 2026 as Exchanges and Wallets Both Come Under Fire",
-    "url": "https://finance.biggo.com/news/744de0b6-b7fd-4a02-bfe0-c3064d38824f",
-    "published_at": "2026-12-25T03:25:37Z",
-    "source": "finance.biggo.com",
-    "direction_score": -5,
-    "authenticity": 45,
-    "composite": -2.25,
-    "hard_event": true,
-    "hard_event_relevance": "low"
-   },
-   {
-    "type": "news",
-    "title": "UAE Investors Exit 49% Stake in Trump's Planned Crypto Bank",
-    "url": "https://spendnode.io/blog/uae-investors-exit-49-stake-in-trump-s-planned-crypto-bank",
-    "published_at": "2026-12-25T03:20:33Z",
-    "source": "spendnode.io",
-    "direction_score": -4,
     "authenticity": 55,
-    "composite": -2.2,
+    "composite": -0.55,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -206,7 +197,7 @@
     "source": "x.com",
     "direction_score": -4,
     "authenticity": 15,
-    "composite": -0.07,
+    "composite": -0.03,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -218,7 +209,7 @@
     "source": "x.com",
     "direction_score": 6,
     "authenticity": 25,
-    "composite": 0.75,
+    "composite": 0.19,
     "hard_event": false,
     "hard_event_relevance": null
    }

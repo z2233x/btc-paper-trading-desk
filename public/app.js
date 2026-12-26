@@ -102,6 +102,44 @@ function fmtTpeShort(isoOrMs) {
   });
 }
 
+// 與 BTC 空間新聞卡一致的格式（2026-12-27 對齊）：負號用 −、台北時間
+function fmtSignedSpace(v, digits = 2) {
+  const n = Number(v);
+  if (!Number.isFinite(n)) return "無資料";
+  return (n > 0 ? "+" : n < 0 ? "−" : "") + Math.abs(n).toFixed(digits);
+}
+function fmtTpeFull(iso) {
+  if (!iso) return "無資料";
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return "無資料";
+  const parts = new Intl.DateTimeFormat("zh-TW", { timeZone: "Asia/Taipei", year:"numeric", month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit", second:"2-digit", hour12:false }).formatToParts(d);
+  const g = (k) => parts.find((x) => x.type === k)?.value || "";
+  return `${g("year")}/${g("month")}/${g("day")} ${g("hour")}:${g("minute")}:${g("second")}`;
+}
+function fmtTpeMdHm(iso) {
+  if (!iso) return "無資料";
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return "無資料";
+  const parts = new Intl.DateTimeFormat("zh-TW", { timeZone: "Asia/Taipei", month:"numeric", day:"numeric", hour:"2-digit", minute:"2-digit", hour12:false }).formatToParts(d);
+  const g = (k) => parts.find((x) => x.type === k)?.value || "";
+  return `${g("month")}/${g("day")} ${g("hour")}:${g("minute")}`;
+}
+function fmtTpeGen(iso) {
+  if (!iso) return "無資料";
+  const d=new Date(iso); if(Number.isNaN(d.getTime())) return "無資料";
+  const parts=new Intl.DateTimeFormat("zh-TW",{timeZone:"Asia/Taipei",year:"numeric",month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(d);
+  const g=(k)=>parts.find((x)=>x.type===k)?.value||"";
+  return `${g("year")}/${g("month")}/${g("day")} ${g("hour")}:${g("minute")}`;
+}
+function fmtAgeSpace(iso) {
+  const ms = Date.now() - Date.parse(iso || "");
+  if (!Number.isFinite(ms) || ms < 60000) return "剛剛";
+  const m = Math.floor(ms / 60000);
+  return m < 60 ? `${m} 分鐘前` : `${Math.floor(m/60)} 小時 ${m%60} 分前`;
+}
+// 空間顏色慣例：紅漲綠跌（正分紅、負分綠）
+function spaceTone(v) { const n=Number(v); return n>0?"txt-red":n<0?"txt-green":"muted"; }
+
 function scoreTone(score) {
   const n = Number(score);
   if (!Number.isFinite(n)) return "muted";
@@ -413,26 +451,34 @@ function renderAgentCards() {
     }
     return kept;
   };
-  const hardEventsList = Array.isArray(sc.hard_events)
-    ? dedupHardEvents(sc.hard_events) : [];
-  const hardEventsTxt =
-    hardEventsList.length
-      ? hardEventsList
-          .map((e) => {
-            const pub = e.published_at_utc || e.published_at;
-            const det = e.detected_at_utc || e.detected_at;
-            const lagMin =
-              pub && det ? Math.round((Date.parse(det) - Date.parse(pub)) / 60000) : null;
-            const lagTxt = Number.isFinite(lagMin) ? `（發布→偵測 ${lagMin} 分）` : "";
-            const dupTxt = e.duplicate_count > 1
-              ? ` · 同事件 ${e.duplicate_count} 則合併顯示` : "";
-            return `${esc(e.title || e)}<br/><span class="mono">發布 ${fmtTpeShort(pub)} TPE · 偵測 ${fmtTpeShort(det)} TPE${lagTxt}${dupTxt}</span>`;
-          })
-          .join("<br/>")
-      : "無活躍硬事件";
-  const tn = state.feed.treenews_hard_events || state.feed.treenews_shadow || {};
-  const tnSum = tn.summary || {};
-  const tnTxt = `正式候選 ${tnSum.candidates_formal ?? "—"}（high ${tnSum.candidates_high ?? "—"}）· 領先中位 ${tnSum.lead_median_min ?? "—"} 分 · 未佐證率 ${tnSum.uncorroborated_rate ?? "—"}`;
+  // 活躍硬事件：偵測時間新→舊（與空間一致），同事件已合併
+  const hardEventsList = (Array.isArray(sc.hard_events)
+    ? dedupHardEvents(sc.hard_events) : [])
+    .sort((a,b)=>String(b.detected_at_utc||b.published_at_utc||"").localeCompare(String(a.detected_at_utc||a.published_at_utc||"")));
+  const hardEventsHtml = hardEventsList.length
+    ? hardEventsList.map((e) => {
+        const pub = e.published_at_utc || e.published_at;
+        const det = e.detected_at_utc || e.detected_at;
+        const lag = pub && det ? ((Date.parse(det)-Date.parse(pub))/60000) : null;
+        const dupTxt = e.duplicate_count > 1 ? ` · 同事件 ${e.duplicate_count} 則合併顯示` : "";
+        const title = e.url && String(e.url).startsWith("http")
+          ? `<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer" class="news-title">${esc(e.title || "（無標題）")}</a>`
+          : esc(e.title || "（無標題）");
+        return `<div style="margin-top:6px;">
+          <span class="pill pill-amber">硬事件${e.hard_event_relevance ? ` · ${esc(e.hard_event_relevance)}` : ""}</span>
+          <span>${esc(e.reason || "")}</span> <span class="muted">${esc(e.source || "")}</span>${dupTxt}<br/>
+          ${title}<br/>
+          <span class="mono muted">發布 ${fmtTpeFull(pub)}　偵測 ${fmtTpeFull(det)}　延遲 ${Number.isFinite(lag) ? lag.toFixed(1) : "無資料"} 分鐘</span>
+        </div>`;
+      }).join("")
+    : `<div style="margin-top:6px;">目前無活躍硬事件。</div>`;
+  const newsItemsArr = Array.isArray(sc.news_items) ? sc.news_items.slice(0,10) : [];
+  const totalComposite = newsItemsArr.length && newsItemsArr.every((i)=>Number.isFinite(Number(i.composite)))
+    ? newsItemsArr.reduce((a,i)=>a+Number(i.composite),0)
+    : Number(sc.news_raw_uncapped);
+  const adj = sc.news_adjustment || sc.hypothetical_adjustment || {};
+  const adjLine = (x) => x ? `${esc(x.action || "")} ${x.pct ?? "—"}%（有利分 ${fmtSignedSpace(x.favorable_score)}）` : "無資料";
+  const genAgeMin = sc.generated_at_utc ? (Date.now()-Date.parse(sc.generated_at_utc))/60000 : null;
 
   const newsDirPill = !Number.isFinite(newsVal)
     ? `<span class="pill pill-muted">分數待更新</span>`
@@ -465,24 +511,42 @@ function renderAgentCards() {
       </div>
     </div>
 
-    <!-- Card 2: 新聞評分 -->
+    <!-- Card 2: 新聞評分（與 BTC 空間一致） -->
     <div class="subcard flex-col gap-2">
       <div class="flex items-center justify-between gap-2">
-        <span class="font-bold">新聞評分</span>
-        <span class="flex items-center gap-2">${newsDirPill}<span class="pill pill-sky">已套用紙上移停</span></span>
+        <span class="font-bold">新聞評分（已套用紙上移動停利）</span>
+        <span class="pill pill-sky">已套用紙上移動停利 · 硬事件主源 TreeNews</span>
       </div>
-      <div class="flex items-baseline justify-between gap-2 mono">
-        <span class="font-bold ${scoreTone(newsVal)}" style="font-size:26px;">${fmtSignedNum(newsVal, 2)}</span>
-        <span class="text-xs muted">Raw ${fmtSignedNum(newsRawVal, 2)}</span>
-      </div>
-      <div>${scoreBarHtml(newsVal)}</div>
       <div class="text-xs muted break-any" style="line-height:1.55;">
-        來源：TreeNews主源+RSS/公告補漏（H段代表-only去重，閘門重新累積；新聞調整已套用紙上移動停利）<br/>
-        去重：10個不同事件代表 · 未封頂 ${fmtSignedNum(Number(sc.news_raw_uncapped), 2)} · 抑制轉載 ${sc.dedup_summary?.duplicates_suppressed_in_selected_clusters ?? "—"} 則<br/>
-        硬事件（TreeNews 主源）：<strong style="color:#f8fafc;">${hardEventsTxt}</strong> · 共 ${Array.isArray(sc.news_items) ? sc.news_items.length : 0} 則<br/>
-        TreeNews 硬事件：<strong style="color:#f8fafc;">${esc(tnTxt)}</strong>（已套用紙上移停）<br/>
-        新聞調整：<strong style="color:#fcd34d;">${esc(appCur?.action || "無持倉動作")}</strong>
-        · 調整 ${appCur?.suggested_pct ?? appCur?.pct ?? 0}%（已套用紙上移動停利，硬停損永不放寬）
+        最新 ${newsItemsArr.length} 則 BTC 新聞評分，已套用到紙上移動停利（非影子測試）；硬事件與評分主源為 TreeNews（WebSocket 秒級推送），交易所公告／RSS 補漏。<br/>
+        評分生成 ${fmtTpeGen(sc.generated_at_utc)}（${fmtAgeSpace(sc.generated_at_utc)}） · 台北時間${genAgeMin !== null && genAgeMin > 45 ? "。已超過 45 分鐘未更新，顯示的是上次評分。" : ""}
+      </div>
+      <div class="flex gap-2 mono">
+        <div style="flex:1;">
+          <div class="text-xs muted">總綜合分（10 則加總）</div>
+          <div class="font-bold ${spaceTone(totalComposite)}" style="font-size:24px;">${fmtSignedSpace(totalComposite)}</div>
+          <div class="text-xs muted">${totalComposite > 0 ? "整體偏多" : totalComposite < 0 ? "整體偏空" : "整體中性"}</div>
+        </div>
+        <div style="flex:1;">
+          <div class="text-xs muted">新聞調整（對目前持倉）</div>
+          ${appCur ? `<div class="font-bold" style="font-size:16px;">${esc(appCur.action || "")} ${appCur.pct ?? "—"}%</div>
+          <div class="text-xs muted">目前${dir === 1 ? "做多" : "做空"} · 有利分 ${fmtSignedSpace(appCur.favorable_score)} · 已套用紙上移動停利</div>`
+          : `<div class="font-bold" style="font-size:16px;">無對應調整</div>
+          <div class="text-xs muted">目前空倉或持倉資料未同步</div>`}
+        </div>
+      </div>
+      <div class="text-xs muted break-any mono" style="line-height:1.55;">
+        新聞平滑分（EMA，降低單批跳動） <strong class="${spaceTone(newsVal)}">${fmtSignedSpace(newsVal)} · ${newsVal > 0.5 ? "偏多" : newsVal < -0.5 ? "偏空" : "中性附近"}</strong><br/>
+        若做多 ${adjLine(adj.if_long)}<br/>
+        若做空 ${adjLine(adj.if_short)}
+      </div>
+      <div class="text-xs muted break-any" style="line-height:1.55;">
+        調整邏輯（已套用紙上交易）：以移動停利距離為基準，新聞對持倉有利時最多放寬 15%、不利時最多收緊 25%；活躍硬事件不利持倉時移動停利距離收緊 50%（砍半），永不放寬硬停損。峰值鎖定 1.5ATR／60% 亦已套用，與新聞調整後的移動停利取較有利者。
+      </div>
+      <div class="text-xs break-any" style="line-height:1.55;">
+        <span class="font-bold">活躍硬事件（${hardEventsList.length} 則）</span>
+        <span class="muted">發布／偵測時間為台北時間，延遲＝發布→偵測</span>
+        ${hardEventsHtml}
       </div>
     </div>
 
@@ -711,25 +775,31 @@ function renderNewsList() {
   box.innerHTML = items
     .map((n, idx) => {
       const dir = Number(n.direction_score);
-      const dirPill =
-        dir > 0 ? "pill-green" : dir < 0 ? "pill-red" : "pill-muted";
-      const hardTag = n.hard_event ? `<span class="pill pill-red">硬事件</span>` : "";
+      const typeLabel = n.type === "social" ? "社群" : n.type === "news" ? "新聞" : (n.type || "無資料");
+      const dec = n.decomposition || {};
+      const decParts = ["人","地","物"].filter((k)=>dec[k] && (Array.isArray(dec[k]) ? dec[k].length : true))
+        .map((k)=>`${k} ${esc(Array.isArray(dec[k]) ? dec[k].join("、") : dec[k])}`);
+      const kw = Array.isArray(n.keyword_hits) ? n.keyword_hits.slice(0,8) : [];
       return `
         <article class="news-card">
-          <div class="flex items-start justify-between gap-2">
-            <a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" class="news-title">
-              <span class="mono muted">${String(idx + 1).padStart(2, "0")}.</span> ${esc(n.title)}
-            </a>
-            <span class="pill ${dirPill} mono shrink-0">方向 ${dir > 0 ? "+" : ""}${dir}</span>
+          <div class="flex items-start gap-2">
+            <span class="mono muted">${idx + 1}</span>
+            <a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" class="news-title">${esc(n.title || "（無標題）")}</a>
           </div>
-          <div class="flex flex-wrap items-center justify-between gap-2 text-xs muted mono" style="margin-top:6px;">
-            <span class="break-any">${esc(n.source || "unknown")} · ${fmtTpeShort(n.published_at)} ${hardTag}</span>
-            <span>可信度 ${n.authenticity ?? "—"}</span>
+          <div class="text-xs muted mono" style="margin-top:6px;">
+            <span class="pill pill-muted">${esc(typeLabel)}</span> ${esc(n.source || "無資料")} · ${fmtTpeMdHm(n.published_at)}
           </div>
+          <div class="text-xs mono" style="margin-top:4px;">
+            <span class="${spaceTone(dir)}">方向 ${Number.isFinite(dir) ? (dir>0?"+":"")+dir : "無資料"} ${dir>0?"利多":dir<0?"利空":"中性"}</span>
+            · 真實性 ${n.authenticity == null ? "無資料" : Math.round(Number(n.authenticity))}
+            · <span class="${spaceTone(n.composite)}">綜合 ${fmtSignedSpace(n.composite)}</span>
+          </div>
+          ${decParts.length ? `<div class="text-xs muted break-any" style="margin-top:4px;">${decParts.join(" · ")}</div>` : ""}
+          ${kw.length ? `<div class="text-xs muted break-any" style="margin-top:4px;">關鍵字 ${esc(kw.join("、"))}</div>` : ""}
         </article>
       `;
     })
-    .join("");
+    .join("") + `<div class="text-xs muted break-any" style="margin-top:8px;line-height:1.55;">評分方式：關鍵字判方向分（−10 利空 ～ +10 利多，人＋事＋時＋地＋物拆解），真實性分 0–100（來源層級與新鮮度），綜合分 ＝ 方向分 × 真實性 ÷ 100。新聞可能落後價格或為假消息，分數已用於紙上移動停利調整，不構成投資建議。</div>`;
 }
 
 function recordScoreSnapshot(feed) {

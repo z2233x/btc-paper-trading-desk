@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T00:21:50.849521+00:00",
+ "generated_at_utc": "2026-12-26T00:36:46.668298+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49794.49,
+  "live_at_export": 49900.23,
   "last_closed_close": 49907.12,
   "snapshot_as_of_tpe": "2026-12-26T08:02:04+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T08:02:04+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T00:21:36.213929+00:00",
-  "news_raw": 0.82,
-  "news_smoothed": -1.38,
-  "news_raw_auth_sq": 1.04,
-  "news_smoothed_auth_sq": -1.68,
+  "generated_at_utc": "2026-12-26T00:36:34.589778+00:00",
+  "news_raw": 2.89,
+  "news_smoothed": -0.87,
+  "news_raw_auth_sq": 3.31,
+  "news_smoothed_auth_sq": -1.09,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,50 +58,35 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [
-   {
-    "title": "Crypto in 2026: A Month-by-Month Review of a Year of Bitcoin Bear Market, a Record $6.3 Billion Hack and the Quantum Scare",
-    "reason": "被駭大額損失",
-    "source": "bitcoininsider.org",
-    "url": "https://bitcoininsider.org/article/crypto-2026-year-in-review-month-by-month-bitcoin-bear-market-binance-hack-quantum-scare",
-    "snippet": "# Crypto in 2026: A Month-by-Month Review of a Year of Bitcoin Bear Market, a Record $6.3 Billion Hack and the Quantum Scare\nA month-by-month review of crypto in 2026: bitcoin from $97,861 to a December low near $41,000, the record $6.3 billion Binance hack, the failed Clarity Act, tokenized stocks and the quantum scare, with links to our reports.\n\nCrypto ended 2026 about where a skeptic would have predicted in January and nowhere near where its biggest fans hoped. Bitcoin began the year near $87,500, touched a high of about $97,861 on January 14 and fell below $50,000 on December 4. It traded",
-    "hard_event_relevance": "high",
-    "published_at": "2026-12-25T23:27:24Z",
-    "semantic_key": "semantic:binance:hack_loss:6300m",
-    "entity": "binance",
-    "event_type": "hack_loss",
-    "amount_usd": 6300000000.0,
-    "is_new": false
-   }
-  ],
+  "hard_events": [],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -1.38,
-    "action": "大幅收緊移動停利＋出場評估",
+    "favorable_score": -0.87,
+    "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 50,
-    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1046.42,
-    "hypothetical_trail_px": null,
-    "hypothetical_hard_stop_px": null,
-    "hard_event": true,
-    "hard_event_adverse": true,
-    "hard_event_favorable": false,
-    "exit_evaluation": true
-   },
-   "if_short": {
-    "favorable_score": 1.38,
-    "action": "放寬移動停利",
-    "direction": "loosen",
     "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1046.42,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
+    "exit_evaluation": false
+   },
+   "if_short": {
+    "favorable_score": 0.87,
+    "action": "放寬移動停利",
+    "direction": "loosen",
+    "pct": 1,
+    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
+    "basis_distance": 1046.42,
+    "hypothetical_trail_px": null,
+    "hypothetical_hard_stop_px": null,
+    "hard_event": false,
+    "hard_event_adverse": false,
+    "hard_event_favorable": false,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -110,13 +95,37 @@
   "news_items": [
    {
     "type": "news",
+    "title": "BTC price at 5 PM EST on Dec 26, 2026 Prediction Market",
+    "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/btc-price-at-5-pm-est-on-dec-26-2026-dec-26-2026",
+    "published_at": "2026-12-26T22:52:43Z",
+    "source": "robinhood.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "比特幣重登5萬美元大關 美現貨ETF單日湧入2.8億美元",
     "url": "https://ripple.yam.com/Article/20261226721650",
     "published_at": "2026-12-26T06:27:54Z",
     "source": "ripple.yam.com",
     "direction_score": 7,
     "authenticity": 55,
-    "composite": 0.96,
+    "composite": 3.85,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin's 400-Day Bear Market and 12 Events That Defined Crypto in",
+    "url": "https://thecurrencyanalytics.com/bitcoin/bitcoin-bear-market-crypto-stories-2026-316578",
+    "published_at": "2026-12-26T00:18:02Z",
+    "source": "thecurrencyanalytics.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -139,8 +148,8 @@
     "published_at": "2026-12-26T00:00:00Z",
     "source": "businessmirror.com.ph",
     "direction_score": 2,
-    "authenticity": 55,
-    "composite": 0.82,
+    "authenticity": 45,
+    "composite": 0.68,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -158,37 +167,13 @@
    },
    {
     "type": "news",
-    "title": "Bitcoin reclaims $50,000 but warning signs persist; Glassnode says not yet bottom",
-    "url": "https://digitaltoday.co.kr/en/view/144011/bitcoin-reclaims-50000-but-warning-signs-persist-glassnode-says-not-yet-bottom",
-    "published_at": "2026-12-25T23:30:48Z",
-    "source": "digitaltoday.co.kr",
-    "direction_score": 2,
+    "title": "Bitcoin Whale Alerts, December 26, 2026 - Bitcoin Block Bot",
+    "url": "https://blockbot.live/tl/2026/12/26",
+    "published_at": "2026-12-26T00:00:00Z",
+    "source": "blockbot.live",
+    "direction_score": 0,
     "authenticity": 45,
-    "composite": 0.68,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto in 2026: A Month-by-Month Review of a Year of Bitcoin Bear Market, a Record $6.3 Billion Hack and the Quantum Scare",
-    "url": "https://bitcoininsider.org/article/crypto-2026-year-in-review-month-by-month-bitcoin-bear-market-binance-hack-quantum-scare",
-    "published_at": "2026-12-25T23:27:24Z",
-    "source": "bitcoininsider.org",
-    "direction_score": -5,
-    "authenticity": 55,
-    "composite": -2.75,
-    "hard_event": true,
-    "hard_event_relevance": "high"
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETFs finish holiday week in the green after $282M inflow",
-    "url": "https://cryptopolitan.com/bitcoin-etfs-holiday-week-green-282m-inflow",
-    "published_at": "2026-12-25T23:08:19Z",
-    "source": "cryptopolitan.com",
-    "direction_score": 5,
-    "authenticity": 55,
-    "composite": 2.75,
+    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },

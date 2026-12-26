@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T04:36:54.431599+00:00",
+ "generated_at_utc": "2026-12-26T04:52:14.253191+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48954.06,
+  "live_at_export": 48985.34,
   "last_closed_close": 49024.12,
   "snapshot_as_of_tpe": "2026-12-26T12:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T12:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T04:36:37.049235+00:00",
-  "news_raw": -1.72,
-  "news_smoothed": 1.43,
-  "news_raw_auth_sq": -3.42,
-  "news_smoothed_auth_sq": 0.83,
+  "generated_at_utc": "2026-12-26T04:51:45.863520+00:00",
+  "news_raw": -6.22,
+  "news_smoothed": 0.5,
+  "news_raw_auth_sq": -7.47,
+  "news_smoothed_auth_sq": -0.17,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -77,7 +77,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.43,
+    "favorable_score": 0.5,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -91,10 +91,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.43,
+    "favorable_score": -0.5,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 4,
+    "pct": 1,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1123.9,
     "hypothetical_trail_px": null,
@@ -129,6 +129,18 @@
     "direction_score": 7,
     "authenticity": 45,
     "composite": 3.15,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Recovery Faces $49,800 Test, Schwab Network’s Green Says",
+    "url": "https://econotimes.com/Bitcoin-Recovery-Faces-49-800-Test-Schwab-Network-s-Green-Says-1789867",
+    "published_at": "2026-12-26T04:25:22Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -177,18 +189,6 @@
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto Prices on Dec. 26: BTC Rises 1.11%, CC Surges 8.21%",
-    "url": "https://ittimes.com/news/articleView.html?idxno=88693",
-    "published_at": "2026-12-26T02:51:51Z",
-    "source": "ittimes.com",
-    "direction_score": 10,
-    "authenticity": 45,
-    "composite": 4.5,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -505,7 +505,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T04:36:50Z"
+  "generated_at_utc": "2026-12-26T04:52:05Z"
  },
  "recent_events": [
   {

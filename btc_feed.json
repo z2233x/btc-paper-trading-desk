@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T15:07:03.905848+00:00",
+ "generated_at_utc": "2026-12-26T15:22:02.690659+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49335.8,
+  "live_at_export": 49435.61,
   "last_closed_close": 49333.4,
   "snapshot_as_of_tpe": "2026-12-26T23:02:03+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T23:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T15:06:44.706328+00:00",
-  "news_raw": 5.38,
-  "news_smoothed": 4.35,
-  "news_raw_auth_sq": 5.83,
-  "news_smoothed_auth_sq": 4.65,
+  "generated_at_utc": "2026-12-26T15:21:44.962355+00:00",
+  "news_raw": 9.23,
+  "news_smoothed": 4.94,
+  "news_raw_auth_sq": 10.0,
+  "news_smoothed_auth_sq": 5.29,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,50 +58,35 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [
-   {
-    "title": "North Korean Hackers Breached Five Binance Employees Before $6B Heist",
-    "reason": "被駭大額損失",
-    "source": "tronweekly.com",
-    "url": "https://tronweekly.com/north-korean-hackers-breached-five-binance",
-    "snippet": "# North Korean Hackers Breached Five Binance Employees Before $6B Heist\n- December 26, 2026\n- [Cryptocurrency News](https://www.tronweekly.com/category/news/)\nNorth Korean hackers compromised the computers of at least five Binance employees, including two executives, nearly a year before a separate group stole approximately $6 billion from the cryptocurrency exchange in October 2026. The Wall Street Journal (WSJ) [uncovered](https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology) the earlier intrusions through da",
-    "hard_event_relevance": "high",
-    "published_at": "2026-12-26T13:30:00Z",
-    "semantic_key": "semantic:binance:hack_loss:6000m",
-    "entity": "binance",
-    "event_type": "hack_loss",
-    "amount_usd": 6000000000.0,
-    "is_new": false
-   }
-  ],
+  "hard_events": [],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.35,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
+    "favorable_score": 4.94,
+    "action": "放寬移動停利",
+    "direction": "loosen",
+    "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 927.43,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
-    "hard_event_adverse": true,
+    "hard_event": false,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -4.35,
+    "favorable_score": -4.94,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 11,
+    "pct": 12,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 927.43,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -134,6 +119,18 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin Price Slips to $49,277 After Topping $50,000 on Christmas",
+    "url": "https://wallstreetobserver.com/articles/bitcoin-price-tops-50000-christmas",
+    "published_at": "2026-12-26T15:05:38Z",
+    "source": "wallstreetobserver.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Gate Cryptocurrency News and Market Analysis | Gate News",
     "url": "https://gate.com/news/detail/26494119",
     "published_at": "2026-12-26T14:24:20Z",
@@ -158,9 +155,9 @@
    },
    {
     "type": "news",
-    "title": "Bitcoin Holders Move 1.8M BTC to Hidden-Key Addresses Amid Quantum Concerns | Gate News",
-    "url": "https://gate.com/news/detail/BTC/bitcoin-holders-move-18m-btc-to-hidden-key-addresses-amid-quantum-concerns-26509172",
-    "published_at": "2026-12-26T14:12:51Z",
+    "title": "US Spot Bitcoin ETFs Record $281.7M Inflows on December 24 | Gate News",
+    "url": "https://gate.com/news/detail/BTC/us-spot-bitcoin-etfs-record-2817m-inflows-on-december-24-26509180",
+    "published_at": "2026-12-26T14:13:37Z",
     "source": "gate.com",
     "direction_score": 7,
     "authenticity": 55,
@@ -170,25 +167,13 @@
    },
    {
     "type": "news",
-    "title": "North Korean Hackers Breached Five Binance Employees Before $6B Heist",
-    "url": "https://tronweekly.com/north-korean-hackers-breached-five-binance",
-    "published_at": "2026-12-26T13:30:00Z",
-    "source": "tronweekly.com",
-    "direction_score": -9,
+    "title": "Bitcoin Holders Move 1.8M BTC to Hidden-Key Addresses Amid Quantum Concerns | Gate News",
+    "url": "https://gate.com/news/detail/BTC/bitcoin-holders-move-18m-btc-to-hidden-key-addresses-amid-quantum-concerns-26509172",
+    "published_at": "2026-12-26T14:12:51Z",
+    "source": "gate.com",
+    "direction_score": 7,
     "authenticity": 55,
-    "composite": -4.95,
-    "hard_event": true,
-    "hard_event_relevance": "high"
-   },
-   {
-    "type": "news",
-    "title": "Crypto News Terminal, Real-Time Bitcoin & Market Headlines | CryptoSlate",
-    "url": "https://cryptoslate.com/news-terminal",
-    "published_at": "2026-12-26T13:06:15Z",
-    "source": "cryptoslate.com",
-    "direction_score": 9,
-    "authenticity": 55,
-    "composite": 4.95,
+    "composite": 3.85,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -505,7 +490,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T15:06:58Z"
+  "generated_at_utc": "2026-12-26T15:22:02Z"
  },
  "treenews_shadow": {
   "design": {
@@ -733,7 +718,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T15:06:31Z"
+  "generated_at_utc": "2026-12-26T15:21:37Z"
  },
  "recent_events": [
   {

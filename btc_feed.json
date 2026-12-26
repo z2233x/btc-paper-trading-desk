@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T01:51:59.640656+00:00",
+ "generated_at_utc": "2026-12-26T02:06:57.556237+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50020.07,
-  "last_closed_close": 49913.4,
-  "snapshot_as_of_tpe": "2026-12-26T09:02:13+08:00"
+  "live_at_export": 50015.79,
+  "last_closed_close": 50013.41,
+  "snapshot_as_of_tpe": "2026-12-26T10:02:02+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50480.01,
-   "mid": 49817.51,
-   "lower": 49155.01,
-   "atr14": 419.21,
+   "upper": 50495.11,
+   "mid": 49832.91,
+   "lower": 49170.71,
+   "atr14": 405.87,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T09:02:13+08:00"
+  "updated_at": "2026-12-26T10:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T01:51:37.051224+00:00",
+  "generated_at_utc": "2026-12-26T02:06:37.030095+00:00",
   "news_raw": 4.93,
-  "news_smoothed": 1.66,
+  "news_smoothed": 2.05,
   "news_raw_auth_sq": 4.44,
-  "news_smoothed_auth_sq": 1.44,
+  "news_smoothed_auth_sq": 1.8,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,12 +62,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.66,
+    "favorable_score": 2.05,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 2,
+    "pct": 3,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1048.02,
+    "basis_distance": 1014.67,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -76,12 +76,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.66,
+    "favorable_score": -2.05,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 4,
+    "pct": 5,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1048.02,
+    "basis_distance": 1014.67,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -484,7 +484,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T01:51:56Z"
+  "generated_at_utc": "2026-12-26T02:06:51Z"
  },
  "recent_events": [
   {

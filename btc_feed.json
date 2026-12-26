@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T21:36:53.655135+00:00",
+ "generated_at_utc": "2026-12-26T21:51:46.400967+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49188.92,
+  "live_at_export": 49242.42,
   "last_closed_close": 49445.82,
   "snapshot_as_of_tpe": "2026-12-27T05:02:10+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-27T05:02:10+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T21:36:39.211269+00:00",
-  "news_raw": 8.51,
-  "news_smoothed": 5.51,
-  "news_raw_auth_sq": 8.42,
-  "news_smoothed_auth_sq": 5.23,
+  "generated_at_utc": "2026-12-26T21:51:35.248263+00:00",
+  "news_raw": 10.0,
+  "news_smoothed": 6.04,
+  "news_raw_auth_sq": 10.0,
+  "news_smoothed_auth_sq": 5.8,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,10 +62,10 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 5.51,
+    "favorable_score": 6.04,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 8,
+    "pct": 9,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 776.85,
     "hypothetical_trail_px": null,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -5.51,
+    "favorable_score": -6.04,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 14,
+    "pct": 15,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 776.85,
     "hypothetical_trail_px": null,
@@ -102,6 +102,18 @@
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Crypto treasury stocks drop below net asset value in 2026 shakeout as Strategy sells 6,947 BTC",
+    "url": "https://crypto-reporter.com/news/crypto-treasury-stocks-drop-below-net-asset-value-in-2026-shakeout-as-strategy-sells-6947-btc-134811",
+    "published_at": "2026-12-26T21:36:00Z",
+    "source": "crypto-reporter.com",
+    "direction_score": -10,
+    "authenticity": 55,
+    "composite": -1.38,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -149,7 +161,7 @@
     "source": "financefeeds.com",
     "direction_score": 3,
     "authenticity": 45,
-    "composite": 0.34,
+    "composite": 1.35,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -162,18 +174,6 @@
     "direction_score": 7,
     "authenticity": 55,
     "composite": 3.85,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit",
-    "url": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026",
-    "published_at": "2026-12-26T16:29:50Z",
-    "source": "cryptonews.com",
-    "direction_score": -3,
-    "authenticity": 75,
-    "composite": -2.25,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -191,18 +191,6 @@
    },
    {
     "type": "social",
-    "title": "Michael Saylor (@saylor) on X",
-    "url": "https://x.com/saylor/status/2136577695211303376",
-    "published_at": "2026-12-25T21:39:52Z",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "social",
     "title": "Michael Saylor (@saylor)",
     "url": "https://x.com/saylor",
     "published_at": null,
@@ -210,6 +198,18 @@
     "direction_score": -4,
     "authenticity": 15,
     "composite": -0.03,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "social",
+    "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
+    "url": "https://x.com/btcnewsalerts",
+    "published_at": null,
+    "source": "x.com",
+    "direction_score": 6,
+    "authenticity": 15,
+    "composite": 0.05,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -484,7 +484,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T21:36:53Z"
+  "generated_at_utc": "2026-12-26T21:51:46Z"
  },
  "treenews_shadow": {
   "design": {
@@ -764,7 +764,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T21:36:34Z"
+  "generated_at_utc": "2026-12-26T21:51:29Z"
  },
  "recent_events": [],
  "field_notes": {

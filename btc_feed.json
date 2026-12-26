@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T02:36:54.902145+00:00",
+ "generated_at_utc": "2026-12-26T02:51:50.709012+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50062.74,
+  "live_at_export": 49610.14,
   "last_closed_close": 50013.41,
   "snapshot_as_of_tpe": "2026-12-26T10:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T10:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T02:36:36.106692+00:00",
-  "news_raw": 5.13,
-  "news_smoothed": 2.75,
-  "news_raw_auth_sq": 4.84,
-  "news_smoothed_auth_sq": 2.49,
+  "generated_at_utc": "2026-12-26T02:51:33.476966+00:00",
+  "news_raw": 3.33,
+  "news_smoothed": 2.81,
+  "news_raw_auth_sq": 3.22,
+  "news_smoothed_auth_sq": 2.57,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.75,
+    "favorable_score": 2.81,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
@@ -76,7 +76,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.75,
+    "favorable_score": -2.81,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 7,
@@ -167,13 +167,13 @@
    },
    {
     "type": "news",
-    "title": "Bitcoin Taproot Outputs Featured in Earlier EconoTimes Coverage",
-    "url": "https://econotimes.com/Bitcoin-Taproot-Outputs-Featured-in-Earlier-EconoTimes-Coverage-1789847",
-    "published_at": "2026-12-26T00:25:23Z",
-    "source": "econotimes.com",
-    "direction_score": 0,
+    "title": "ETH price on Dec 26, 2026 at 5pm EST?",
+    "url": "https://octagonai.co/markets/crypto/hourly/eth-price-on-dec-26-2026-at-5pm-est",
+    "published_at": "2026-12-26T00:34:29Z",
+    "source": "octagonai.co",
+    "direction_score": -4,
     "authenticity": 45,
-    "composite": 0.0,
+    "composite": -1.8,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -484,7 +484,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T02:36:50Z"
+  "generated_at_utc": "2026-12-26T02:51:45Z"
  },
  "recent_events": [
   {

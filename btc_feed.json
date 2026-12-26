@@ -1,17 +1,18 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T22:51:57.004428+00:00",
+ "generated_at_utc": "2026-12-26T22:54:00.788281+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
   "signal": "1h",
   "scores": "持倉5m/空手15m",
-  "hard_events": "TreeNews主源每5m（2026-12-27切換，Keenable硬事件判定退役）",
+  "scores_source": "TreeNews主源+交易所公告/RSS補漏（2026-12-27 G段，Keenable完整移除）",
+  "hard_events": "TreeNews主源每5m（2026-12-27切換）",
   "price": "frontend_direct_binance_recommended"
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49227.16,
+  "live_at_export": 49254.31,
   "last_closed_close": 49222.98,
   "snapshot_as_of_tpe": "2026-12-27T06:02:03+08:00"
  },
@@ -43,14 +44,14 @@
   "updated_at": "2026-12-27T06:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T22:51:41.573370+00:00",
-  "news_raw": -1.89,
-  "news_smoothed": 4.36,
-  "news_raw_auth_sq": -1.58,
-  "news_smoothed_auth_sq": 4.33,
+  "generated_at_utc": "2026-12-26T22:52:48.972486+00:00",
+  "news_raw": -10.0,
+  "news_smoothed": -10.0,
+  "news_raw_auth_sq": -10.0,
+  "news_smoothed_auth_sq": -10.0,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
-   "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
+   "started_at_utc": "2026-12-26T22:52:33.079324+00:00",
    "note": "shadow variant only; does not affect smoothed_score or hypothetical adjustment"
   },
   "leading_raw": null,
@@ -136,11 +137,23 @@
    }
   ],
   "hard_event_source": "treenews_primary",
+  "segment": "G",
+  "segment_start_utc": "2026-12-26T22:51:00+00:00",
+  "news_source": "treenews_primary+rss_exchange_gapfill",
+  "fetch_status": {
+   "treenews": "ok:50",
+   "binance_announce": "ok:10",
+   "rss:cointelegraph.com": "ok:15",
+   "rss:theblock.co": "ok:15",
+   "rss:decrypt.co": "ok:15"
+  },
+  "gate_note": "G段（2026-12-27起TreeNews主源）閘門樣本重新累積：672筆+7天、+4h命中>55%、corr>0.15；F段不計入",
+  "keenable_discontinued": "2026-12-27",
   "keenable_hard_event_discontinued": "2026-12-27",
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源活躍high）不利持倉時 50% 大幅收緊＋出場評估（影子未套用）",
    "if_long": {
-    "favorable_score": 4.36,
+    "favorable_score": -10.0,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -154,10 +167,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -4.36,
-    "action": "收緊移動停利",
-    "direction": "tighten",
-    "pct": 11,
+    "favorable_score": 10.0,
+    "action": "放寬移動停利",
+    "direction": "loosen",
+    "pct": 15,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 777.93,
     "hypothetical_trail_px": null,
@@ -172,122 +185,122 @@
   },
   "news_items": [
    {
-    "type": "news",
-    "title": "BTC price at 5 PM EST on Dec 26, 2026 Prediction Market",
-    "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/btc-price-at-5-pm-est-on-dec-26-2026-dec-26-2026",
-    "published_at": "2026-12-26T22:52:43Z",
-    "source": "robinhood.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Coinbase hit by Christmas Day hack via deposit bug",
-    "url": "https://investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
-    "published_at": "2026-12-26T22:21:26Z",
-    "source": "investing.com",
-    "direction_score": -10,
-    "authenticity": 45,
-    "composite": -4.5,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin market value surpasses $1tr amid holiday rally",
-    "url": "https://dailytimes.com.pk/1602276/bitcoin-market-value-surpasses-1tr-amid-holiday-rally",
-    "published_at": "2026-12-26T22:12:34Z",
-    "source": "dailytimes.com.pk",
-    "direction_score": -1,
-    "authenticity": 45,
-    "composite": -0.45,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin hovers near $50,000 after brief holiday push above the mark",
-    "url": "https://cryptobriefing.com/bitcoin-hovers-near-50000-holiday-etf-inflows",
-    "published_at": "2026-12-26T22:00:42Z",
-    "source": "cryptobriefing.com",
-    "direction_score": 10,
-    "authenticity": 55,
-    "composite": 1.38,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
-    "url": "https://fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027?.tsrc=rss",
-    "published_at": "2026-12-26T21:56:03Z",
-    "source": "fool.com",
-    "direction_score": 9,
-    "authenticity": 55,
-    "composite": 3.71,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto treasury stocks drop below net asset value in 2026 shakeout as Strategy sells 6,947 BTC",
-    "url": "https://crypto-reporter.com/news/crypto-treasury-stocks-drop-below-net-asset-value-in-2026-shakeout-as-strategy-sells-6947-btc-134811",
-    "published_at": "2026-12-26T21:36:00Z",
-    "source": "crypto-reporter.com",
-    "direction_score": -10,
-    "authenticity": 55,
-    "composite": -5.5,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Newsflash | PANews English",
-    "url": "https://panews.io/newsflash?fresh=202612210620",
-    "published_at": "2026-12-26T21:33:16Z",
-    "source": "panews.io",
-    "direction_score": 9,
-    "authenticity": 45,
-    "composite": 4.05,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
-    "title": "BATMAN ⚡ (@CryptosBatman) on X",
-    "url": "https://x.com/CryptosBatman/status/2136829789587574965",
-    "published_at": "2026-12-26T14:21:36Z",
+    "title": "Arbitrum (@arbitrum): Grow your app at Arbitrum's Open House in collaboration with Robinhood Chain Join our 3-week online Buildathon starting February 8th for dedicated mentorship + $100K in prizes and grants Teams building on Arbitrum One or Robinhood Chain can register today: https://openhouse.arb",
+    "url": "https://x.com/arbitrum/status/2136951670974116270",
+    "published_at": "2026-12-26T22:25:56.226000+00:00",
     "source": "x.com",
-    "direction_score": -4,
+    "direction_score": 0,
     "authenticity": 25,
-    "composite": -0.69,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "social",
-    "title": "Sui Insiders💧 (@SuiInsiders) on X",
-    "url": "https://x.com/SuiInsiders/status/2136775475414564974",
-    "published_at": "2026-12-26T10:45:47Z",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 35,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
    {
     "type": "social",
-    "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
-    "url": "https://x.com/btcnewsalerts",
-    "published_at": null,
+    "title": "Coinbase Markets 🛡️ (@CoinbaseMarkets): On 46% of trading days this year, $BTC was less volatile than semiconductor stocks. Even after the December selloff, BTC's 90-day realized vol was 56%. Chips were at 63%. Hard to imagine such a comparison in earlier cycles.",
+    "url": "https://x.com/CoinbaseMarkets/status/2136945160642515144",
+    "published_at": "2026-12-26T22:00:03.823000+00:00",
     "source": "x.com",
-    "direction_score": 6,
-    "authenticity": 15,
-    "composite": 0.11,
+    "direction_score": -3,
+    "authenticity": 35,
+    "composite": -1.05,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "BLOOMBERG: Coinbase Hit as Hackers Take 'Small Amount' of Corporate Cash",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/coinbase-hit-as-hackers-take-small-amount-of-corporate-cash",
+    "published_at": "2026-12-26T21:59:42.559000+00:00",
+    "source": "bloomberg.com",
+    "direction_score": -5,
+    "authenticity": 95,
+    "composite": -1.19,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "social",
+    "title": "Litecoin Foundation ⚡️ (@LTCFoundation): 'HyperScale signs $1.5M deal to acquire 1,000 Dogecoin and Litecoin mining rigs' - @cryptodotnews https://crypto.news/hyperscale-1-5-million-dogecoin-mining-rigs-deal/",
+    "url": "https://x.com/LTCFoundation/status/2136942751069671496",
+    "published_at": "2026-12-26T21:50:29.275000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "TECHCRUNCH: North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+    "published_at": "2026-12-26T21:30:32.811000+00:00",
+    "source": "techcrunch.com",
+    "direction_score": -5,
+    "authenticity": 55,
+    "composite": -2.75,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "THE BLOCK: UAE 'spy sheikh' gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
+    "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+    "published_at": "2026-12-26T21:22:15.283000+00:00",
+    "source": "theblock.co",
+    "direction_score": -4,
+    "authenticity": 65,
+    "composite": -2.6,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
+    "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+    "published_at": "2026-12-26T19:09:09.311000+00:00",
+    "source": "theblock.co",
+    "direction_score": -9,
+    "authenticity": 75,
+    "composite": -6.75,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "CROWDFUNDINSIDER: Ondo Finance and Mizuho-Backed Asset Management One Focus on Japanese ETF Tokenization",
+    "url": "https://www.crowdfundinsider.com/2026/12/332421-ondo-finance-and-mizuho-backed-asset-management-one-focus-on-japanese-etf-tokenization",
+    "published_at": "2026-12-26T18:56:59.801000+00:00",
+    "source": "crowdfundinsider.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+    "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+    "published_at": "2026-12-26T18:11:46.183000+00:00",
+    "source": "theblock.co",
+    "direction_score": -5,
+    "authenticity": 75,
+    "composite": -3.75,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: US crypto regulation: The year in review and what's at stake in 2027",
+    "url": "https://cointelegraph.com/news/us-crypto-regulation-2026-review-whats-stake-2027",
+    "published_at": "2026-12-26T18:00:00.125000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -481,24 +494,25 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T22:51:56Z"
+  "generated_at_utc": "2026-12-26T22:52:56Z"
  },
  "treenews_shadow": {
   "design": {
    "source": "https://news.treeofalpha.com/api/news?limit=50",
    "poll": "隨新聞排程每5分鐘輪詢一次（12次/小時 << 30req/min上限）",
-   "rule": "kind hack/outage 或硬事件關鍵字候選；mainStock COIN/MSTR、symbols BTC/ETH、主流主體判 high；語意去重與 Keenable 共用（主體+類型+金額，24h）",
+   "rule": "kind hack/outage 或硬事件關鍵字候選；mainStock COIN/MSTR、symbols BTC/ETH、主流主體判 high；語意去重（主體+類型+金額，24h）",
    "formal_start_utc": "2026-12-26T13:31:00+00:00",
    "reference_case": "2026-12-25 Coinbase $80M：TreeNews 20:36/20:42 CST 推送 vs Keenable 21:21 偵測（外部查證，不計正式樣本）",
    "primary_since_utc": "2026-12-26T22:40:00+00:00",
-   "primary_rule": "2026-12-27起TreeNews為硬事件主源，取代Keenable硬事件判定（Keenable評分保留、僅作佐證對照）；首次high正式候選通知一次，24h內high為活躍清單驅動假設調整（影子未套用），low只記錄；切換前候選不回溯通知",
-   "uncorroborated_note": "24h內未被Keenable新聞池提及佐證為誤報率代理指標，不等於假新聞",
+   "primary_rule": "2026-12-27起TreeNews為硬事件與新聞評分主源，交易所公告/RSS補漏，Keenable完整移除（不耗額度）；首次high正式候選通知一次，24h內high為活躍清單驅動假設調整（影子未套用），low只記錄；切換前候選不回溯通知",
+   "uncorroborated_note": "24h內未被RSS/交易所公告提及佐證為誤報率代理指標，不等於假新聞",
    "gate_note": "累積至12/29閘門與25筆檢討判讀；未驗證前不套用到硬停損"
   },
   "summary": {
    "candidates_formal": 4,
    "candidates_high": 4,
    "corroborated": 0,
+   "corroboration_source": "rss+exchange_announcement (G段)",
    "lead_samples": 0,
    "lead_median_min": null,
    "lead_mean_min": null,
@@ -844,7 +858,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T22:51:29Z"
+  "generated_at_utc": "2026-12-26T22:52:32Z"
  },
  "recent_events": [],
  "field_notes": {
@@ -856,7 +870,8 @@
   "exit_shadow.summaries.*.avg_capture_rate": "出場獲利/峰值獲利",
   "hard_exit_shadow": "硬事件提前出場影子已於 2026-12-27 取消，固定 null（歷史保留）",
   "lock4h_shadow.summary": "4h BB突破+峰值鎖定1.5ATR/60%影子（2026-12-26起，獨立10000權益，equity_cost2為雙倍成本對照；靜默未套用）",
-  "scores.hard_events": "TreeNews主源活躍high硬事件（偵測24h內，2026-12-27切換；Keenable硬事件判定退役、評分保留）",
-  "treenews_shadow.summary": "TreeNews硬事件主源（2026-12-27切換；lead_vs_keenable領先分鐘、uncorroborated_rate未佐證率代理；首次high通知一次，假設調整影子未套用、不動硬停損）"
+  "scores.hard_events": "TreeNews主源活躍high硬事件（偵測24h內，2026-12-27切換；Keenable完整移除）",
+  "scores.news_source": "新聞評分來源：TreeNews主源+Binance公告/RSS補漏（G段2026-12-27起，閘門重新累積）",
+  "treenews_shadow.summary": "TreeNews硬事件主源（2026-12-27切換；lead_vs_corroboration領先分鐘（vs RSS/公告補漏）、uncorroborated_rate未佐證率代理；首次high通知一次，假設調整影子未套用、不動硬停損）"
  }
 }

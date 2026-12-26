@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T07:21:46.310450+00:00",
+ "generated_at_utc": "2026-12-26T07:37:01.988034+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49028.63,
+  "live_at_export": 49012.92,
   "last_closed_close": 48976.05,
   "snapshot_as_of_tpe": "2026-12-26T15:02:01+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T15:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T07:21:31.529466+00:00",
-  "news_raw": 3.95,
-  "news_smoothed": 0.86,
-  "news_raw_auth_sq": 3.73,
-  "news_smoothed_auth_sq": 0.79,
+  "generated_at_utc": "2026-12-26T07:36:42.744506+00:00",
+  "news_raw": 2.92,
+  "news_smoothed": 1.11,
+  "news_raw_auth_sq": 2.06,
+  "news_smoothed_auth_sq": 0.94,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -91,7 +91,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 0.86,
+    "favorable_score": 1.11,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -105,10 +105,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.86,
+    "favorable_score": -1.11,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 2,
+    "pct": 3,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1019.18,
     "hypothetical_trail_px": null,
@@ -131,6 +131,30 @@
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "策略增持至85.5万枚比特币 斥资147亿美元 持股却减持",
+    "url": "https://news.bitcoin.com/zh/featured/celue-zengchi-zhi-85-5-wan-mei-bitebi-chizi-147-yi-meiyuan-chiguque-jianchi",
+    "published_at": "2026-12-26T07:16:34Z",
+    "source": "news.bitcoin.com",
+    "direction_score": 9,
+    "authenticity": 55,
+    "composite": 1.24,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Strategy Hits 855K BTC After $14.7B Buying Spree, Yet Shares Carry Less Bitcoin",
+    "url": "https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin",
+    "published_at": "2026-12-26T07:00:00Z",
+    "source": "news.bitcoin.com",
+    "direction_score": 6,
+    "authenticity": 45,
+    "composite": 2.7,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -183,37 +207,13 @@
     "hard_event_relevance": "high"
    },
    {
-    "type": "news",
-    "title": "Bitcoin hits $50K, BitMine halts ETH buys | Weekly recap",
-    "url": "https://crypto.news/bitcoin-50k-bitmine-ethereum-coinbase-theft-weekly-recap",
-    "published_at": "2026-12-26T06:24:42Z",
-    "source": "crypto.news",
-    "direction_score": 9,
-    "authenticity": 55,
-    "composite": 4.95,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "安全机构：已协调Bybit冻结约60万美元Coinbase被盗资金",
-    "url": "https://panewslab.com/zh/articles/01a2b102-5645-729d-802a-337ae9abcfc6",
-    "published_at": "2026-12-26T06:20:50Z",
-    "source": "panewslab.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Michael Saylor (@saylor) on X",
     "url": "https://x.com/saylor/status/2136577695211303376",
     "published_at": "2026-12-25T21:39:52Z",
     "source": "x.com",
     "direction_score": 0,
-    "authenticity": 25,
+    "authenticity": 35,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
@@ -225,8 +225,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": -4,
-    "authenticity": 15,
-    "composite": -0.07,
+    "authenticity": 25,
+    "composite": -0.12,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -237,8 +237,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 15,
-    "composite": 0.05,
+    "authenticity": 25,
+    "composite": 0.08,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -519,7 +519,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T07:21:42Z"
+  "generated_at_utc": "2026-12-26T07:36:54Z"
  },
  "recent_events": [
   {

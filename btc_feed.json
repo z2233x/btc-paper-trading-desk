@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T04:21:59.284704+00:00",
+ "generated_at_utc": "2026-12-26T04:36:54.431599+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48815.84,
+  "live_at_export": 48954.06,
   "last_closed_close": 49024.12,
   "snapshot_as_of_tpe": "2026-12-26T12:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T12:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T04:21:39.735426+00:00",
-  "news_raw": -2.27,
-  "news_smoothed": 1.86,
-  "news_raw_auth_sq": -4.02,
-  "news_smoothed_auth_sq": 1.41,
+  "generated_at_utc": "2026-12-26T04:36:37.049235+00:00",
+  "news_raw": -1.72,
+  "news_smoothed": 1.43,
+  "news_raw_auth_sq": -3.42,
+  "news_smoothed_auth_sq": 0.83,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -60,24 +60,24 @@
   "leading_composite_discontinued": "2026-12-24",
   "hard_events": [
    {
-    "title": "Coinbase Suffers $80M Hack, BTC Retreats to $49,000 | KuCoin",
+    "title": "Coinbase corporate funds exploited for $85 million in deposit processing attack",
     "reason": "被駭大額損失",
-    "source": "kucoin.com",
-    "url": "https://kucoin.com/news/flash/coinbase-suffers-80m-hack-btc-retreats-to-49-000",
-    "snippet": "# Coinbase Suffers $80M Hack, BTC Retreats to $49,000\n![icon](https://assets.staticimg.com/kc-v2-seo-content-eco/202610/6acd9afbb671b2000153c690_images%20%282%29.png?w=20&q=auto&format=auto)ZHITONGCAIJING\nShare\n![AI summary icon](https://assets.staticimg.com/news-web-kudos/0.6.0/ssr/_next/static/media/si-ummary-icon.5125a3ad4f811d7e.svg)Summary\n\nBTC price dipped to $49,430.90 on December 26, 2026, after Coinbase reported an $80 million hack. The breach exploited a platform vulnerability, causing a short-term correction from $50,259. Despite the drop, BTC remains in an uptrend with a market cap",
+    "source": "quivercrypto.com",
+    "url": "https://quivercrypto.com/blog/coinbase-corporate-funds-exploited-for-85-million-in-deposit-processing-attack",
+    "snippet": "# Coinbase corporate funds exploited for $85 million in deposit processing attack\nCoinbase said a deposit system exploit led to an $85 million loss from corporate funds, with customer assets reportedly unaffected.\n\nOn December 25, US [cryptocurrency exchange](https://quivercrypto.com/blog/thailand-blocks-bitget-what-users-need-to-know-before-december-5/) [Coinbase](https://quivercrypto.com/blog/coinbase-s-national-trust-bank-charter-enables-expansion-of-crypto-services/) disclosed a corporate fund exploit estimated at $85.6 million, following an attack on its deposit-processing system. The inc",
     "hard_event_relevance": "high",
-    "published_at": "2026-12-26T02:49:15Z",
-    "semantic_key": "semantic:coinbase:hack_loss:80m",
+    "published_at": "2026-12-26T03:30:20Z",
+    "semantic_key": "semantic:coinbase:hack_loss:85m",
     "entity": "coinbase",
     "event_type": "hack_loss",
-    "amount_usd": 80000000.0,
+    "amount_usd": 85000000.0,
     "is_new": false
    }
   ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.86,
+    "favorable_score": 1.43,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -91,10 +91,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.86,
+    "favorable_score": -1.43,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1123.9,
     "hypothetical_trail_px": null,
@@ -146,6 +146,18 @@
    },
    {
     "type": "news",
+    "title": "Coinbase corporate funds exploited for $85 million in deposit processing attack",
+    "url": "https://quivercrypto.com/blog/coinbase-corporate-funds-exploited-for-85-million-in-deposit-processing-attack",
+    "published_at": "2026-12-26T03:30:20Z",
+    "source": "quivercrypto.com",
+    "direction_score": -9,
+    "authenticity": 55,
+    "composite": -4.95,
+    "hard_event": true,
+    "hard_event_relevance": "high"
+   },
+   {
+    "type": "news",
     "title": "What Is the Market Not Telling Traders?",
     "url": "https://coingabbar.com/en/crypto-news-dec-26-hidden-signals-traders-are-watching-now",
     "published_at": "2026-12-26T03:30:00Z",
@@ -163,7 +175,7 @@
     "published_at": "2026-12-26T03:25:21Z",
     "source": "econotimes.com",
     "direction_score": 0,
-    "authenticity": 45,
+    "authenticity": 55,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
@@ -179,18 +191,6 @@
     "composite": 4.5,
     "hard_event": false,
     "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Coinbase Suffers $80M Hack, BTC Retreats to $49,000 | KuCoin",
-    "url": "https://kucoin.com/news/flash/coinbase-suffers-80m-hack-btc-retreats-to-49-000",
-    "published_at": "2026-12-26T02:49:15Z",
-    "source": "kucoin.com",
-    "direction_score": -10,
-    "authenticity": 55,
-    "composite": -5.5,
-    "hard_event": true,
-    "hard_event_relevance": "high"
    },
    {
     "type": "social",
@@ -505,7 +505,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T04:21:53Z"
+  "generated_at_utc": "2026-12-26T04:36:50Z"
  },
  "recent_events": [
   {

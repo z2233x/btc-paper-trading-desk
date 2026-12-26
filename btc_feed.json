@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T17:36:53.370346+00:00",
+ "generated_at_utc": "2026-12-26T17:52:08.461281+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49400.0,
+  "live_at_export": 49366.5,
   "last_closed_close": 49363.49,
   "snapshot_as_of_tpe": "2026-12-27T01:02:04+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-27T01:02:04+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T17:36:39.671862+00:00",
-  "news_raw": 1.37,
-  "news_smoothed": 2.6,
-  "news_raw_auth_sq": 0.67,
-  "news_smoothed_auth_sq": 2.7,
+  "generated_at_utc": "2026-12-26T17:51:45.397203+00:00",
+  "news_raw": 1.51,
+  "news_smoothed": 2.47,
+  "news_raw_auth_sq": 0.79,
+  "news_smoothed_auth_sq": 2.47,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.6,
+    "favorable_score": 2.47,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.6,
+    "favorable_score": -2.47,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 855.02,
     "hypothetical_trail_px": null,
@@ -114,6 +114,18 @@
     "direction_score": 7,
     "authenticity": 55,
     "composite": 3.85,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "MSTR Stock Before Monday's 8-K: Strategy's 855,000 Bitcoin Cost $64.4 Billion and Are Worth About $42 Billion - FinanceFeeds",
+    "url": "https://financefeeds.com/mstr-stock-before-mondays-8-k-strategys-855000-bitcoin-cost-64-4-billion-and-are-worth-about-42-billion",
+    "published_at": "2026-12-26T17:09:12Z",
+    "source": "financefeeds.com",
+    "direction_score": 3,
+    "authenticity": 45,
+    "composite": 0.14,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -159,18 +171,6 @@
     "url": "https://m.ph.investing.com/indices/investing.com-btc-usd-historical-data",
     "published_at": "2026-12-26T15:44:51Z",
     "source": "m.ph.investing.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Mid Sized Bitcoin Whales Down 2% After BTC Tests $50,000",
-    "url": "https://newsbtc.com/bitcoin-news/bitcoin-whales-paper-losses-50000",
-    "published_at": "2026-12-26T15:36:52Z",
-    "source": "newsbtc.com",
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
@@ -490,7 +490,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T17:36:53Z"
+  "generated_at_utc": "2026-12-26T17:52:03Z"
  },
  "treenews_shadow": {
   "design": {
@@ -768,7 +768,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T17:36:35Z"
+  "generated_at_utc": "2026-12-26T17:51:34Z"
  },
  "recent_events": [
   {

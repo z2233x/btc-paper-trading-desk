@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T12:51:47.327061+00:00",
+ "generated_at_utc": "2026-12-26T13:06:57.766316+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49243.71,
-  "last_closed_close": 49282.84,
-  "snapshot_as_of_tpe": "2026-12-26T20:02:08+08:00"
+  "live_at_export": 49281.25,
+  "last_closed_close": 49260.01,
+  "snapshot_as_of_tpe": "2026-12-26T21:02:02+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50112.91,
-   "mid": 49420.26,
-   "lower": 48727.61,
-   "atr14": 405.89,
+   "upper": 50100.13,
+   "mid": 49406.35,
+   "lower": 48712.56,
+   "atr14": 389.14,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T20:02:08+08:00"
+  "updated_at": "2026-12-26T21:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T12:51:30.020257+00:00",
-  "news_raw": 3.87,
-  "news_smoothed": 4.25,
-  "news_raw_auth_sq": 4.24,
-  "news_smoothed_auth_sq": 4.42,
+  "generated_at_utc": "2026-12-26T13:06:39.251095+00:00",
+  "news_raw": 4.63,
+  "news_smoothed": 4.3,
+  "news_raw_auth_sq": 4.9,
+  "news_smoothed_auth_sq": 4.48,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,50 +58,35 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [
-   {
-    "title": "Bitcoin's Brief Run Above $50,000 Fades as ETF Flows and a Coinbase Disclosure Pull in Opposite Directions",
-    "reason": "被駭大額損失",
-    "source": "ad-hoc-news.de",
-    "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/bitcoin-s-brief-run-above-50-000-fades-as-etf-flows-and-a-coinbase-disclosure-pull-in-opposite/70702124",
-    "snippet": "# Bitcoin's Brief Run Above $50,000 Fades as ETF Flows and a Coinbase Disclosure Pull in Opposite Directions\nBitcoin fell 1.9% to \\$48,901 after briefly clearing \\$50,000; Coinbase reported a patched exploit, and spot BTC ETFs saw a \\$7.6 million weekly net inflow.\nPublished on 12/26/2026 at 12:00 | Editorial boerse-global.de\n\nBitcoin's holiday push past the $50,000 mark proved short-lived. The token has surrendered that breakout, trading at $48,901.00, down 1.9% on the day and back beneath the round-number threshold it had briefly cleared.\nThe retreat followed Coinbase's disclosure that unkno",
-    "hard_event_relevance": "high",
-    "published_at": "2026-12-26T11:00:50Z",
-    "semantic_key": "semantic:coinbase:hack_loss:na",
-    "entity": "coinbase",
-    "event_type": "hack_loss",
-    "amount_usd": null,
-    "is_new": false
-   }
-  ],
+  "hard_events": [],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.25,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
+    "favorable_score": 4.3,
+    "action": "放寬移動停利",
+    "direction": "loosen",
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1014.72,
+    "basis_distance": 972.85,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
-    "hard_event_adverse": true,
+    "hard_event": false,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -4.25,
+    "favorable_score": -4.3,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 11,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1014.72,
+    "basis_distance": 972.85,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -139,8 +124,20 @@
     "published_at": "2026-12-26T12:39:12Z",
     "source": "asymmetry.news",
     "direction_score": 2,
+    "authenticity": 45,
+    "composite": 0.9,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+    "url": "https://cryptoversenews.eu/bitcoin/bitcoin-etf-inflows-return-with-record-short-interest-hangin",
+    "published_at": "2026-12-26T12:35:22Z",
+    "source": "cryptoversenews.eu",
+    "direction_score": -1,
     "authenticity": 55,
-    "composite": 1.1,
+    "composite": -0.14,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -179,18 +176,6 @@
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin's Brief Run Above $50,000 Fades as ETF Flows and a Coinbase Disclosure Pull in Opposite Directions",
-    "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/bitcoin-s-brief-run-above-50-000-fades-as-etf-flows-and-a-coinbase-disclosure-pull-in-opposite/70702124",
-    "published_at": "2026-12-26T11:00:50Z",
-    "source": "ad-hoc-news.de",
-    "direction_score": -2,
-    "authenticity": 55,
-    "composite": -1.1,
-    "hard_event": true,
-    "hard_event_relevance": "high"
    },
    {
     "type": "social",
@@ -254,7 +239,7 @@
      "entry_px": 49529.8,
      "entry_bar_utc": "2026-12-26T03:00:00Z",
      "hard_stop": 48668.76,
-     "trail_px": 48367.49
+     "trail_px": 48409.89
     },
     "pending_entry": null,
     "pending_exit": null
@@ -505,21 +490,9 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T12:51:42Z"
+  "generated_at_utc": "2026-12-26T13:06:53Z"
  },
  "recent_events": [
-  {
-   "ts": "2026-12-25T19:02:05+08:00",
-   "event": "trail_update",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": "2026-12-25T10:00:00+00:00",
-   "dir": 1,
-   "close": 50419.23,
-   "extreme_close": 50419.23,
-   "trail_px": 49248.9,
-   "hard_stop": 49435.12
-  },
   {
    "ts": "2026-12-25T20:02:01+08:00",
    "event": "trail_update",

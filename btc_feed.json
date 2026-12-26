@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T23:33:36.896456+00:00",
+ "generated_at_utc": "2026-12-26T23:36:58.391646+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整與峰值鎖定1.5ATR/60%已於2026-12-27套用到紙上出場（新聞閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49301.58,
+  "live_at_export": 49311.7,
   "last_closed_close": 49263.19,
   "snapshot_as_of_tpe": "2026-12-27T07:08:50+08:00"
  },
@@ -54,12 +54,12 @@
   "updated_at": "2026-12-27T07:08:50+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T23:22:00.546714+00:00",
+  "generated_at_utc": "2026-12-26T23:36:45.333406+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -18.67,
+  "news_raw_uncapped": -18.66,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only (H segment)",
-   "pool_items": 35,
+   "pool_items": 36,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 4,
@@ -242,6 +242,23 @@
   },
   "news_items": [
    {
+    "type": "social",
+    "title": "Dash (@Dashpay): Two types of shielded pools on Dash Platform 🛡️ High-volume tokens (think stablecoins) get their own dedicated pool for a strong anonymity set from real usage. Low-volume tokens join a shared common pool so even rare transactions stay private. Dedicated pools today. Shared pools com",
+    "url": "https://x.com/Dashpay/status/2136968886817833458",
+    "published_at": "2026-12-26T23:34:20.655000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-26T23:34:20.655000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
     "type": "news",
     "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
@@ -287,23 +304,6 @@
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T22:00:03.823000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "social",
-    "title": "Litecoin Foundation ⚡️ (@LTCFoundation): 'HyperScale signs $1.5M deal to acquire 1,000 Dogecoin and Litecoin mining rigs' - @cryptodotnews https://crypto.news/hyperscale-1-5-million-dogecoin-mining-rigs-deal/",
-    "url": "https://x.com/LTCFoundation/status/2136942751069671496",
-    "published_at": "2026-12-26T21:50:29.275000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-26T21:50:29.275000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -402,7 +402,7 @@
     "source": "decrypt.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.57,
+    "composite": -2.56,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T17:01:09.335000+00:00",
@@ -429,9 +429,9 @@
   },
   "meta": {
    "score_field": "smoothed_score",
-   "score_samples": 465,
+   "score_samples": 467,
    "score_first_utc": "2026-12-22T04:24:33Z",
-   "score_last_utc": "2026-12-26T23:16:49Z",
+   "score_last_utc": "2026-12-26T23:36:45Z",
    "sim_first_bar_utc": "2026-12-22T04:00:00Z",
    "sim_last_bar_utc": "2026-12-26T22:00:00Z",
    "last_close": 49263.19,
@@ -591,7 +591,7 @@
     }
    ]
   },
-  "generated_at_utc": "2026-12-26T23:17:00Z"
+  "generated_at_utc": "2026-12-26T23:36:58Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "hard_exit_shadow": null,
@@ -711,10 +711,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-26T23:19:35.035144+00:00",
-   "last_msg_at_utc": "2026-12-26T23:14:38.758347+00:00",
-   "last_item_at_utc": "2026-12-26T23:14:38.776807+00:00",
-   "msgs_total": 1,
-   "items_total": 1,
+   "last_msg_at_utc": "2026-12-26T23:34:19.674034+00:00",
+   "last_item_at_utc": "2026-12-26T23:34:19.725532+00:00",
+   "msgs_total": 2,
+   "items_total": 2,
    "reconnects": 4,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -975,7 +975,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T23:31:36Z"
+  "generated_at_utc": "2026-12-26T23:36:35Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

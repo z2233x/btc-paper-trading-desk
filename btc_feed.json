@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T03:06:56.083126+00:00",
+ "generated_at_utc": "2026-12-26T03:22:05.043421+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49581.22,
+  "live_at_export": 49494.34,
   "last_closed_close": 49530.91,
   "snapshot_as_of_tpe": "2026-12-26T11:02:00+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T11:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T03:06:37.995066+00:00",
-  "news_raw": 3.89,
-  "news_smoothed": 2.94,
-  "news_raw_auth_sq": 4.48,
-  "news_smoothed_auth_sq": 2.8,
+  "generated_at_utc": "2026-12-26T03:21:49.646874+00:00",
+  "news_raw": -3.12,
+  "news_smoothed": 2.21,
+  "news_raw_auth_sq": -4.24,
+  "news_smoothed_auth_sq": 1.95,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,35 +58,50 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "Coinbase Suffers $80M Hack, BTC Retreats to $49,000 | KuCoin",
+    "reason": "被駭大額損失",
+    "source": "kucoin.com",
+    "url": "https://kucoin.com/news/flash/coinbase-suffers-80m-hack-btc-retreats-to-49-000",
+    "snippet": "# Coinbase Suffers $80M Hack, BTC Retreats to $49,000\n![icon](https://assets.staticimg.com/kc-v2-seo-content-eco/202610/6acd9afbb671b2000153c690_images%20%282%29.png?w=20&q=auto&format=auto)ZHITONGCAIJING\nShare\n![AI summary icon](https://assets.staticimg.com/news-web-kudos/0.6.0/ssr/_next/static/media/si-ummary-icon.5125a3ad4f811d7e.svg)Summary\n\nBTC price dipped to $49,430.90 on December 26, 2026, after Coinbase reported an $80 million hack. The breach exploited a platform vulnerability, causing a short-term correction from $50,259. Despite the drop, BTC remains in an uptrend with a market cap",
+    "hard_event_relevance": "high",
+    "published_at": "2026-12-26T02:49:15Z",
+    "semantic_key": "semantic:coinbase:hack_loss:80m",
+    "entity": "coinbase",
+    "event_type": "hack_loss",
+    "amount_usd": 80000000.0,
+    "is_new": false
+   }
+  ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.94,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 4,
+    "favorable_score": 2.21,
+    "action": "大幅收緊移動停利＋出場評估",
+    "direction": "tighten",
+    "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1065.45,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
-    "hard_event_adverse": false,
+    "hard_event": true,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -2.94,
+    "favorable_score": -2.21,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1065.45,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -112,8 +127,32 @@
     "published_at": "2026-12-26T06:27:54Z",
     "source": "ripple.yam.com",
     "direction_score": 7,
+    "authenticity": 45,
+    "composite": 3.15,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Coinbase Suffers $80M Hack, BTC Retreats to $49,000 | KuCoin",
+    "url": "https://kucoin.com/news/flash/coinbase-suffers-80m-hack-btc-retreats-to-49-000",
+    "published_at": "2026-12-26T02:49:15Z",
+    "source": "kucoin.com",
+    "direction_score": -10,
     "authenticity": 55,
-    "composite": 0.96,
+    "composite": -5.5,
+    "hard_event": true,
+    "hard_event_relevance": "high"
+   },
+   {
+    "type": "news",
+    "title": "WSJ调查：朝鲜黑客利用美国AI工具窃取约4亿美元加密货币",
+    "url": "https://panewslab.com/zh/articles/01a2b029-267a-71c5-9468-5858766c7e2b",
+    "published_at": "2026-12-26T02:23:36Z",
+    "source": "panewslab.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -143,37 +182,13 @@
    },
    {
     "type": "news",
-    "title": "Could Rogue AI Agents Threaten Life Savings and Bank Accounts? – Archyde",
-    "url": "https://archyde.com/rogue-agents-threaten-life-savings-bank-accounts",
-    "published_at": "2026-12-26T01:35:52Z",
-    "source": "archyde.com",
-    "direction_score": -8,
-    "authenticity": 45,
-    "composite": -1.8,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin holds near $49,800 as ETF inflows and Lido breach draw focus",
-    "url": "https://cryptoclick.io/articles/bitcoin-holds-near-49800-etf-inflows-lido-breach",
-    "published_at": "2026-12-26T01:08:37Z",
-    "source": "cryptoclick.io",
-    "direction_score": 5,
+    "title": "Coinbase(COIN.US) 遭窃 8000 万美元，BTC 回撤至 4.9 万美元",
+    "url": "https://cn.investing.com/news/stock-market-news/article-3728454",
+    "published_at": "2026-12-26T01:57:18Z",
+    "source": "cn.investing.com",
+    "direction_score": -3,
     "authenticity": 55,
-    "composite": 2.75,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Coinbase was robbed of an estimated $85.6 million on Christmas Day - MACCUS",
-    "url": "https://maccus.fr/en/coinbase-deposit-bug",
-    "published_at": "2026-12-26T00:39:58Z",
-    "source": "maccus.fr",
-    "direction_score": 2,
-    "authenticity": 55,
-    "composite": 1.1,
+    "composite": -1.65,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -486,7 +501,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T03:06:51Z"
+  "generated_at_utc": "2026-12-26T03:22:04Z"
  },
  "recent_events": [
   {

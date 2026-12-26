@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T07:52:02.249188+00:00",
+ "generated_at_utc": "2026-12-26T08:07:05.700924+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49206.15,
-  "last_closed_close": 48976.05,
-  "snapshot_as_of_tpe": "2026-12-26T15:02:01+08:00"
+  "live_at_export": 49212.23,
+  "last_closed_close": 49230.27,
+  "snapshot_as_of_tpe": "2026-12-26T16:02:05+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50373.83,
-   "mid": 49592.04,
-   "lower": 48810.26,
-   "atr14": 407.67,
+   "upper": 50252.03,
+   "mid": 49536.4,
+   "lower": 48820.76,
+   "atr14": 403.52,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T15:02:01+08:00"
+  "updated_at": "2026-12-26T16:02:05+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T07:51:38.293614+00:00",
-  "news_raw": 2.92,
-  "news_smoothed": 1.32,
-  "news_raw_auth_sq": 2.06,
-  "news_smoothed_auth_sq": 1.07,
+  "generated_at_utc": "2026-12-26T08:06:43.203828+00:00",
+  "news_raw": 2.65,
+  "news_smoothed": 1.48,
+  "news_raw_auth_sq": 1.76,
+  "news_smoothed_auth_sq": 1.16,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -72,31 +72,17 @@
     "event_type": "hack_loss",
     "amount_usd": 86000000.0,
     "is_new": false
-   },
-   {
-    "title": "Coinbase suffers $86 million crypto theft through deposit processing bug",
-    "reason": "被駭大額損失",
-    "source": "english.punjabkesari.com",
-    "url": "https://english.punjabkesari.com/business/coinbase-suffers-86-million-crypto-theft-through-deposit-processing-bug-report",
-    "snippet": "# Coinbase suffers $86 million crypto theft through deposit processing bug\n![](https://secure.gravatar.com/avatar/e6293f02d11f0701b6b57b07ed3d56321bf133fbb101da2f90b13a3f86001e1e?s=40&d=mm&r=g)\nBy: [IANS](https://english.punjabkesari.com/author/ians/)\nOn: Saturday, December 26, 2026 11:55 AM\n![](https://englishpunjabkesari.imagibyte.sortdcdn.net/wp-content/uploads/2026/12/202612264061758.jpg)\nGoogle News\nFollow Us\nNew Delhi, Dec 26 (IANS) Cryptocurrency exchange Coinbase has suffered a cyberattack in which attackers exploited a deposit-processing bug to steal corporate funds.\nHowever, the comp",
-    "hard_event_relevance": "high",
-    "published_at": "2026-12-26T06:25:42Z",
-    "semantic_key": "semantic:coinbase:hack_loss:86m",
-    "entity": "coinbase",
-    "event_type": "hack_loss",
-    "amount_usd": 86000000.0,
-    "is_new": false
    }
   ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.32,
+    "favorable_score": 1.48,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1019.18,
+    "basis_distance": 1008.8,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -105,12 +91,12 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.32,
+    "favorable_score": -1.48,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 3,
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1019.18,
+    "basis_distance": 1008.8,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -148,6 +134,18 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin Christmas Rally Fades as Gold Heads for Worst Year Since 2013",
+    "url": "https://coinalertnews.com/news/2026/12/26/bitcoin-rally-fades-gold-slides",
+    "published_at": "2026-12-26T07:10:52Z",
+    "source": "coinalertnews.com",
+    "direction_score": 2,
+    "authenticity": 55,
+    "composite": 1.1,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Strategy Hits 855K BTC After $14.7B Buying Spree, Yet Shares Carry Less Bitcoin",
     "url": "https://news.bitcoin.com/featured/strategy-hits-855k-btc-after-14-7b-buying-spree-yet-shares-carry-less-bitcoin",
     "published_at": "2026-12-26T07:00:00Z",
@@ -178,7 +176,7 @@
     "source": "freepressjournal.in",
     "direction_score": -10,
     "authenticity": 55,
-    "composite": -1.38,
+    "composite": -5.5,
     "hard_event": true,
     "hard_event_relevance": "high"
    },
@@ -193,18 +191,6 @@
     "composite": 3.15,
     "hard_event": false,
     "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Coinbase suffers $86 million crypto theft through deposit processing bug",
-    "url": "https://english.punjabkesari.com/business/coinbase-suffers-86-million-crypto-theft-through-deposit-processing-bug-report",
-    "published_at": "2026-12-26T06:25:42Z",
-    "source": "english.punjabkesari.com",
-    "direction_score": -5,
-    "authenticity": 55,
-    "composite": -2.75,
-    "hard_event": true,
-    "hard_event_relevance": "high"
    },
    {
     "type": "social",
@@ -268,7 +254,7 @@
      "entry_px": 49529.8,
      "entry_bar_utc": "2026-12-26T03:00:00Z",
      "hard_stop": 48668.76,
-     "trail_px": 48058.03
+     "trail_px": 48211.64
     },
     "pending_entry": null,
     "pending_exit": null
@@ -482,15 +468,15 @@
    "price_source": "binance_vision",
    "bars_fetched": 1000,
    "sim_first_bar_utc": "2026-12-26T00:00:00Z",
-   "sim_last_bar_utc": "2026-12-26T00:00:00Z",
-   "last_close": 49024.12,
+   "sim_last_bar_utc": "2026-12-26T04:00:00Z",
+   "last_close": 49230.27,
    "snapshot": {
-    "last_closed_bar_utc": "2026-12-26T00:00:00Z",
-    "last_closed_close": 49024.12,
-    "bb_upper": 50687.79,
-    "bb_mid": 48412.22,
-    "bb_lower": 46136.64,
-    "atr14": 1017.77,
+    "last_closed_bar_utc": "2026-12-26T04:00:00Z",
+    "last_closed_close": 49230.27,
+    "bb_upper": 50767.5,
+    "bb_mid": 48472.04,
+    "bb_lower": 46176.58,
+    "atr14": 983.92,
     "bb_position": "inside"
    },
    "note": "正式累積自 2026-12-26 09:18:18 CST 起，不回填歷史交易；歷史回測未證明 edge，待 25 筆檢討/驗收判讀"
@@ -519,7 +505,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T07:51:53Z"
+  "generated_at_utc": "2026-12-26T08:07:00Z"
  },
  "recent_events": [
   {

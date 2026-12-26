@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BTC 紙上交易台 · 影子驗證</title>
+  <title>BTC 紙上交易台</title>
   <style>
     *, *::before, *::after { box-sizing: border-box; }
     html, body {
@@ -439,7 +439,7 @@
           <div class="min-w-0">
             <div class="flex flex-wrap items-center gap-2">
               <h1 style="margin:0;font-size:18px;font-weight:800;color:#f8fafc;">BTC 紙上交易</h1>
-              <span class="pill pill-amber">紙上交易 · 影子驗證未套用</span>
+              <span class="pill pill-amber">紙上交易 · 新聞調整已套用移停</span>
             </div>
             <div class="flex flex-wrap items-center gap-2 text-xs muted mono" style="margin-top:4px;">
               <span>台北時間 <strong id="tpeClock" style="color:#e2e8f0;">—</strong></span>
@@ -487,7 +487,7 @@
 
       <!-- Disclaimer -->
       <div class="disclaimer-strip">
-        <span id="disclaimerText" class="break-any">紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。</span>
+        <span id="disclaimerText" class="break-any">紙上交易數據，非投資建議、不保證獲利；新聞調整已套用到紙上移動停利，未套用到真實資金。</span>
         <span id="feedUpdatedAt" class="mono shrink-0" style="color:#fcd34d;">資料時間：—</span>
       </div>
     </header>
@@ -538,17 +538,6 @@
       </div>
     </section>
 
-    <!-- 7. 影子測試面板：進場過濾與出場鎖定的捕捉率、假設損益 -->
-    <section class="panel">
-      <div class="sec-head">
-        <div class="sec-title">
-          <span>影子測試面板</span>
-          <span class="pill pill-amber">影子驗證未套用</span>
-        </div>
-        <span class="text-xs muted">所有影子模式僅作對照驗證，不影響紙上引擎實時停損停利</span>
-      </div>
-      <div id="shadowPanel" class="flex-col gap-3"></div>
-    </section>
   </div>
 
   <script type="module" src="/app.js"></script>

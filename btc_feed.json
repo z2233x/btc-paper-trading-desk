@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T11:51:54.695159+00:00",
+ "generated_at_utc": "2026-12-26T12:07:05.771218+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49287.09,
-  "last_closed_close": 49389.52,
-  "snapshot_as_of_tpe": "2026-12-26T19:02:01+08:00"
+  "live_at_export": 49352.63,
+  "last_closed_close": 49282.84,
+  "snapshot_as_of_tpe": "2026-12-26T20:02:08+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50119.22,
-   "mid": 49429.27,
-   "lower": 48739.32,
-   "atr14": 419.69,
+   "upper": 50112.91,
+   "mid": 49420.26,
+   "lower": 48727.61,
+   "atr14": 405.89,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T19:02:01+08:00"
+  "updated_at": "2026-12-26T20:02:08+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T11:51:38.017529+00:00",
+  "generated_at_utc": "2026-12-26T12:06:52.231850+00:00",
   "news_raw": 6.24,
-  "news_smoothed": 4.71,
+  "news_smoothed": 4.9,
   "news_raw_auth_sq": 6.71,
-  "news_smoothed_auth_sq": 4.8,
+  "news_smoothed_auth_sq": 5.03,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -77,12 +77,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.71,
+    "favorable_score": 4.9,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1049.22,
+    "basis_distance": 1014.72,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -91,12 +91,12 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -4.71,
+    "favorable_score": -4.9,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 12,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1049.22,
+    "basis_distance": 1014.72,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -129,6 +129,18 @@
     "direction_score": 7,
     "authenticity": 55,
     "composite": 3.85,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "U.S. Spot Bitcoin ETFs Face First Annual Outflows in 2026",
+    "url": "https://gncrypto.news/news/us-spot-bitcoin-etfs-first-annual-outflows-2026",
+    "published_at": "2026-12-26T11:25:07Z",
+    "source": "gncrypto.news",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -177,18 +189,6 @@
     "direction_score": 5,
     "authenticity": 55,
     "composite": 2.75,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin’s Holiday Tug-of-War: $50K Rebound Battles $400B Paper Losses",
-    "url": "https://fxleaders.com/news/2026/12/26/bitcoins-holiday-tug-of-war-50k-rebound-battles-400b-paper-losses",
-    "published_at": "2026-12-26T09:34:35Z",
-    "source": "fxleaders.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -254,7 +254,7 @@
      "entry_px": 49529.8,
      "entry_bar_utc": "2026-12-26T03:00:00Z",
      "hard_stop": 48668.76,
-     "trail_px": 48332.44
+     "trail_px": 48367.49
     },
     "pending_entry": null,
     "pending_exit": null
@@ -468,15 +468,15 @@
    "price_source": "binance_vision",
    "bars_fetched": 1000,
    "sim_first_bar_utc": "2026-12-26T00:00:00Z",
-   "sim_last_bar_utc": "2026-12-26T04:00:00Z",
-   "last_close": 49230.27,
+   "sim_last_bar_utc": "2026-12-26T08:00:00Z",
+   "last_close": 49282.84,
    "snapshot": {
-    "last_closed_bar_utc": "2026-12-26T04:00:00Z",
-    "last_closed_close": 49230.27,
-    "bb_upper": 50767.5,
-    "bb_mid": 48472.04,
-    "bb_lower": 46176.58,
-    "atr14": 983.92,
+    "last_closed_bar_utc": "2026-12-26T08:00:00Z",
+    "last_closed_close": 49282.84,
+    "bb_upper": 50807.17,
+    "bb_mid": 48583.99,
+    "bb_lower": 46360.81,
+    "atr14": 969.36,
     "bb_position": "inside"
    },
    "note": "正式累積自 2026-12-26 09:18:18 CST 起，不回填歷史交易；歷史回測未證明 edge，待 25 筆檢討/驗收判讀"
@@ -505,22 +505,9 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T11:51:54Z"
+  "generated_at_utc": "2026-12-26T12:07:05Z"
  },
  "recent_events": [
-  {
-   "ts": "2026-12-25T19:02:05+08:00",
-   "event": "entry_fill",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": "2026-12-25T10:00:00+00:00",
-   "dir": 1,
-   "fill_px": 50374.99,
-   "hard_stop": 49435.12,
-   "notional_frac": 0.535978,
-   "notional_usdt": 5397.86,
-   "equity": 10071.05
-  },
   {
    "ts": "2026-12-25T19:02:05+08:00",
    "event": "trail_update",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T15:36:49.258576+00:00",
+ "generated_at_utc": "2026-12-26T15:51:44.640985+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49380.0,
+  "live_at_export": 49366.73,
   "last_closed_close": 49333.4,
   "snapshot_as_of_tpe": "2026-12-26T23:02:03+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T23:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T15:36:36.717044+00:00",
-  "news_raw": 9.23,
-  "news_smoothed": 5.45,
-  "news_raw_auth_sq": 10.0,
-  "news_smoothed_auth_sq": 5.85,
+  "generated_at_utc": "2026-12-26T15:51:36.571684+00:00",
+  "news_raw": 2.63,
+  "news_smoothed": 5.11,
+  "news_raw_auth_sq": 2.8,
+  "news_smoothed_auth_sq": 5.49,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 5.45,
+    "favorable_score": 5.11,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 8,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -5.45,
+    "favorable_score": -5.11,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 14,
+    "pct": 13,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 927.43,
     "hypothetical_trail_px": null,
@@ -114,6 +114,18 @@
     "direction_score": 7,
     "authenticity": 55,
     "composite": 0.96,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027?",
+    "url": "https://247wallst.com/investing/cryptocurrency/2026/12/26/crypto-hacks-and-quantum-computing-fears-are-growing-will-your-crypto-holdings-be-safe-in-2027",
+    "published_at": "2026-12-26T15:16:40Z",
+    "source": "247wallst.com",
+    "direction_score": -5,
+    "authenticity": 55,
+    "composite": -2.75,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -158,18 +170,6 @@
     "title": "US Spot Bitcoin ETFs Record $281.7M Inflows on December 24 | Gate News",
     "url": "https://gate.com/news/detail/BTC/us-spot-bitcoin-etfs-record-2817m-inflows-on-december-24-26509180",
     "published_at": "2026-12-26T14:13:37Z",
-    "source": "gate.com",
-    "direction_score": 7,
-    "authenticity": 55,
-    "composite": 3.85,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Holders Move 1.8M BTC to Hidden-Key Addresses Amid Quantum Concerns | Gate News",
-    "url": "https://gate.com/news/detail/BTC/bitcoin-holders-move-18m-btc-to-hidden-key-addresses-amid-quantum-concerns-26509172",
-    "published_at": "2026-12-26T14:12:51Z",
     "source": "gate.com",
     "direction_score": 7,
     "authenticity": 55,
@@ -490,7 +490,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T15:36:49Z"
+  "generated_at_utc": "2026-12-26T15:51:44Z"
  },
  "treenews_shadow": {
   "design": {
@@ -503,8 +503,8 @@
    "gate_note": "累積至12/29閘門與25筆檢討判讀；未驗證前不套用到硬停損"
   },
   "summary": {
-   "candidates_formal": 1,
-   "candidates_high": 1,
+   "candidates_formal": 2,
+   "candidates_high": 2,
    "corroborated": 0,
    "lead_samples": 0,
    "lead_median_min": null,
@@ -716,9 +716,34 @@
     "backfilled": false,
     "keenable_first_seen_utc": null,
     "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:2136850512896995725",
+    "detected_at_utc": "2026-12-26T15:46:29.178888+00:00",
+    "published_at_utc": "2026-12-26T15:43:58.550000+00:00",
+    "publish_lag_sec": 151,
+    "title": "Curve Finance (@CurveFinance): Few issues have been identified/reported and addressed:\n\n- It was believed that CRV/ETH pool (which was affected by old Vyper compiler bug and drained in 2023) was completely borked (so affected LPs were compensated back in the days). Apparently, the remaining few ETH were extractable - and they were extracted to DAO treasury (33 ETH ~= $52k today);\n\n- Few legacy cryptopools (pre-2023 code) have an issue which could be protected by quick pool interactions in case an attack is attempted. The protections were deployed, but FPI/FRAX pool got ~$55k drained just before that.\nRemaining pools and funds are protected, further attack attempts which do continue have been unsuccessful for the attackers.",
+    "url": "https://x.com/CurveFinance/status/2136850512896995725#",
+    "source": "Twitter",
+    "kind": "hack",
+    "importance": 3.8,
+    "main_stock": null,
+    "symbols": null,
+    "reason": "被駭大額損失",
+    "relevance": "high",
+    "semantic": {
+     "entity": "unknown",
+     "event_type": "hack_loss",
+     "amount_usd": null,
+     "key": "semantic:unknown:hack_loss:na"
+    },
+    "semantic_key": "semantic:unknown:hack_loss:na",
+    "backfilled": false,
+    "keenable_first_seen_utc": null,
+    "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T15:36:29Z"
+  "generated_at_utc": "2026-12-26T15:51:30Z"
  },
  "recent_events": [
   {

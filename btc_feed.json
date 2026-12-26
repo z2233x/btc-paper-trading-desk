@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T23:08:27.329027+00:00",
+ "generated_at_utc": "2026-12-26T23:09:13.384396+00:00",
  "mode": "paper_trading",
- "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整已於2026-12-27套用到紙上移動停利（閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
+ "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整與峰值鎖定1.5ATR/60%已於2026-12-27套用到紙上出場（新聞閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
  "cadence": {
   "signal": "1h",
   "scores": "持倉5m/空手15m",
@@ -12,12 +12,12 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49336.22,
+  "live_at_export": 49339.36,
   "last_closed_close": 49263.19,
-  "snapshot_as_of_tpe": "2026-12-27T07:05:07+08:00"
+  "snapshot_as_of_tpe": "2026-12-27T07:08:50+08:00"
  },
  "engine": {
-  "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5 + news-adjusted trail (2026-12-27)",
+  "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5 + news-adjusted trail + peak lock 1.5ATR/60% (2026-12-27)",
   "equity_usdt": 9962.229694779762,
   "equity_cost2_usdt": 9931.566991159381,
   "peak_equity_usdt": 10071.04567733778,
@@ -45,7 +45,13 @@
    "applied_since_tpe": "2026-12-27T07:04:00+08:00",
    "note": "使用者明確同意套用（閘門未過已提醒）；收緊上限25%、放寬上限15%只限移動停利、硬事件50%、永不放寬硬停損；分數過期>2h不調整；對照帳 trail_px_base/news_adj_log.jsonl"
   },
-  "updated_at": "2026-12-27T07:05:07+08:00"
+  "peak_lock": {
+   "applied_since_tpe": "2026-12-27T07:08:00+08:00",
+   "activate_atr": 1.5,
+   "ratio": 0.6,
+   "note": "使用者指示套用；峰值浮盈達1.5xATR（訊號根）啟動，下限=進場+峰值浮盈x60%只進不退；有效出場線=新聞調整移停與鎖定下限取較有利者；硬停損不動；對照帳 trail_px_base/trail_px_news"
+  },
+  "updated_at": "2026-12-27T07:08:50+08:00"
  },
  "scores": {
   "generated_at_utc": "2026-12-26T22:58:47.551455+00:00",
@@ -910,7 +916,11 @@
   "scores.news_smoothed_auth_sq": "可信度平方變體已於2026-12-27停止，固定 null（歷史保留）",
   "scores.leading_raw/leading_smoothed/composite/agreement/leading_detail": "領先指標與合成分數已於 2026-12-24 停止測試，固定 null（schema 相容保留）",
   "scores.hypothetical_adjustment": "新聞調整（2026-12-27已套用到紙上移動停利：收緊≤25%/放寬≤15%/硬事件50%，永不放寬硬停損；欄位名保留相容）",
-  "engine.position.trail_px": "新聞調整後有效移動停利",
+  "engine.position.trail_px": "有效出場線：新聞調整移停與峰值鎖定下限取較有利者（2026-12-27套用）",
+  "engine.position.trail_px_news": "新聞調整後移動停利（未含峰值鎖定）對照帳",
+  "engine.position.lock_floor": "峰值鎖定下限（峰值浮盈達1.5xATR訊號根啟動，下限=進場+峰值浮盈x60%，只進不退；null=未啟動）",
+  "engine.position.peak_profit_px": "峰值浮盈（極值收盤vs進場，價格單位）",
+  "engine.peak_lock": "峰值鎖定1.5ATR/60%套用時點與規則（2026-12-27使用者指示，硬停損不動）",
   "engine.position.trail_px_base": "未調整2.5xATR移動停利對照帳",
   "engine.news_adjustment": "套用時點與規則（2026-12-27使用者同意，閘門未過）",
   "entry_shadow/lock4h_shadow": "已於2026-12-27停止，固定 null（歷史保留）",

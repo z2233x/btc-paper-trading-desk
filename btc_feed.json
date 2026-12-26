@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T16:06:51.342398+00:00",
+ "generated_at_utc": "2026-12-26T16:21:55.131643+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49414.79,
+  "live_at_export": 49407.87,
   "last_closed_close": 49379.53,
   "snapshot_as_of_tpe": "2026-12-27T00:02:00+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-27T00:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T16:06:38.731114+00:00",
-  "news_raw": -0.21,
-  "news_smoothed": 4.47,
-  "news_raw_auth_sq": -0.17,
-  "news_smoothed_auth_sq": 4.81,
+  "generated_at_utc": "2026-12-26T16:21:36.181492+00:00",
+  "news_raw": -1.31,
+  "news_smoothed": 3.78,
+  "news_raw_auth_sq": -1.38,
+  "news_smoothed_auth_sq": 4.07,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,10 +62,10 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.47,
+    "favorable_score": 3.78,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 7,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 889.35,
     "hypothetical_trail_px": null,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -4.47,
+    "favorable_score": -3.78,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 11,
+    "pct": 9,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 889.35,
     "hypothetical_trail_px": null,
@@ -143,6 +143,18 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It?",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-support-near-50-000-152002824.html",
+    "published_at": "2026-12-26T15:20:02Z",
+    "source": "finance.yahoo.com",
+    "direction_score": 2,
+    "authenticity": 55,
+    "composite": 0.55,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027?",
     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/26/crypto-hacks-and-quantum-computing-fears-are-growing-will-your-crypto-holdings-be-safe-in-2027",
     "published_at": "2026-12-26T15:16:40Z",
@@ -162,18 +174,6 @@
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Gate Cryptocurrency News and Market Analysis | Gate News",
-    "url": "https://gate.com/news/detail/26494119",
-    "published_at": "2026-12-26T14:24:20Z",
-    "source": "gate.com",
-    "direction_score": 3,
-    "authenticity": 55,
-    "composite": 1.65,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -490,7 +490,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T16:06:51Z"
+  "generated_at_utc": "2026-12-26T16:21:48Z"
  },
  "treenews_shadow": {
   "design": {
@@ -503,8 +503,8 @@
    "gate_note": "累積至12/29閘門與25筆檢討判讀；未驗證前不套用到硬停損"
   },
   "summary": {
-   "candidates_formal": 2,
-   "candidates_high": 2,
+   "candidates_formal": 3,
+   "candidates_high": 3,
    "corroborated": 0,
    "lead_samples": 0,
    "lead_median_min": null,
@@ -741,9 +741,34 @@
     "backfilled": false,
     "keenable_first_seen_utc": null,
     "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:2136859614469911009",
+    "detected_at_utc": "2026-12-26T16:21:28.992618+00:00",
+    "published_at_utc": "2026-12-26T16:20:08.044000+00:00",
+    "publish_lag_sec": 81,
+    "title": "Lido (@LidoFinance): Following yesterday's disclosure, Lido contributors are assisting Launchnodes with the orderly exit of its validators from the Lido protocol, a precaution following an investigation into an infrastructure compromise at Launchnodes. The Lido protocol and its smart contracts are not affected. \n\nThere continues to be no indication that validator keys were accessed or indication that there is an elevated risk of slashing. Withdrawal credentials for Lido validators point to protocol contracts, so no Node Operator can redirect staked ETH.\n\nOn Dec 23, within minutes of its investigation beginning, Launchnodes took the potentially impacted validator infrastructure offline, where it remains as a precaution. Public disclosure followed on Dec 25, once the affected infrastructure was isolated and the exit plan was in place. Since Dec 23, missed rewards and penalties have been reflected as normal in daily stETH rebases via the Lido oracle.\n\nAs with previous Node Operator rotations, the exit is proceeding in an orderly way, demonstrating the operational security that keeps the protocol resilient. Stake is migrating via the consolidation flow to efficiently distribute ETH across the diverse validator set of the Lido protocol. \n\nWhile these validators are offline, a minor decrease of ~ 9bps in stETH APR is expected below a pre-offline reference of 2.30%. This may be partially offset by other factors including higher execution layer rewards and withdrawal finalization (e.g. the 12/26 rebase of 2.27%).\n\nBy the numbers:\n• ~2.75% of Lido stake is operated by Launchnodes\n• 1,144 validators holding 259,596 ETH are being exited, with 182,897 ETH currently offline\n• Most of that stake moves to other Curated Module operators over ~17 days\n• If the validators stay offline until migration completes, the estimated impact is ~421 ETH, about 0.17% of one year's staking rewards, or less than one day of protocol rewards. Launchnodes will be asked to reimburse stakers once the final figure is known, as in past incidents \n\nNo action is required from stETH holders or integrators. Lido's diverse Node Operator set and reserve fund of over 6,800 stETH are designed to contain and mitigate disruptions.\n\nThe Curated Module Committee will share updates on the forum: https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
+    "url": "https://x.com/LidoFinance/status/2136859614469911009#",
+    "source": "Twitter",
+    "kind": "hack",
+    "importance": 3.3,
+    "main_stock": null,
+    "symbols": null,
+    "reason": "被駭大額損失",
+    "relevance": "high",
+    "semantic": {
+     "entity": "unknown",
+     "event_type": "hack_loss",
+     "amount_usd": null,
+     "key": "semantic:unknown:hack_loss:na"
+    },
+    "semantic_key": "semantic:unknown:hack_loss:na",
+    "backfilled": false,
+    "keenable_first_seen_utc": null,
+    "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T16:06:30Z"
+  "generated_at_utc": "2026-12-26T16:21:28Z"
  },
  "recent_events": [
   {

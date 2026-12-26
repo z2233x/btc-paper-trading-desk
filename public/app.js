@@ -439,7 +439,7 @@ function renderAgentCards() {
     <div class="subcard flex-col gap-2">
       <div class="flex items-center justify-between gap-2">
         <span class="font-bold">新聞評分</span>
-        ${newsDirPill}
+        <span class="flex items-center gap-2">${newsDirPill}<span class="pill pill-sky">已套用紙上移停</span></span>
       </div>
       <div class="flex items-baseline justify-between gap-2 mono">
         <span class="font-bold ${scoreTone(newsVal)}" style="font-size:26px;">${fmtSignedNum(newsVal, 2)}</span>
@@ -447,7 +447,7 @@ function renderAgentCards() {
       </div>
       <div>${scoreBarHtml(newsVal)}</div>
       <div class="text-xs muted break-any" style="line-height:1.55;">
-        來源：TreeNews主源+RSS/公告補漏（G段，閘門重新累積）<br/>
+        來源：TreeNews主源+RSS/公告補漏（G段，閘門重新累積；新聞調整已套用紙上移動停利）<br/>
         硬事件（TreeNews 主源）：<strong style="color:#f8fafc;">${hardEventsTxt}</strong> · 共 ${Array.isArray(sc.news_items) ? sc.news_items.length : 0} 則<br/>
         TreeNews 硬事件：<strong style="color:#f8fafc;">${esc(tnTxt)}</strong>（已套用紙上移停）<br/>
         新聞調整：<strong style="color:#fcd34d;">${esc(appCur?.action || "無持倉動作")}</strong>
@@ -710,7 +710,7 @@ function recordScoreSnapshot(feed) {
       ts: sc.generated_at_utc,
       event: "score_update",
       news_smoothed: sc.news_smoothed,
-      action: sc.hypothetical_adjustment?.applies_to_current?.action || null,
+      action: (sc.news_adjustment || sc.hypothetical_adjustment)?.applies_to_current?.action || null,
     });
     if (state.scoreHistory.length > 20) state.scoreHistory.shift();
   }

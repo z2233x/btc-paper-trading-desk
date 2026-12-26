@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T22:54:00.788281+00:00",
+ "generated_at_utc": "2026-12-26T22:58:51.840445+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49254.31,
+  "live_at_export": 49254.05,
   "last_closed_close": 49222.98,
   "snapshot_as_of_tpe": "2026-12-27T06:02:03+08:00"
  },
@@ -44,7 +44,7 @@
   "updated_at": "2026-12-27T06:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T22:52:48.972486+00:00",
+  "generated_at_utc": "2026-12-26T22:58:47.551455+00:00",
   "news_raw": -10.0,
   "news_smoothed": -10.0,
   "news_raw_auth_sq": -10.0,
@@ -499,7 +499,7 @@
  "treenews_shadow": {
   "design": {
    "source": "https://news.treeofalpha.com/api/news?limit=50",
-   "poll": "隨新聞排程每5分鐘輪詢一次（12次/小時 << 30req/min上限）",
+   "poll": "WebSocket wss://news.treeofalpha.com/ws 常駐秒級推送為主通道（2026-12-27 使用者同意，自癒重連）；REST 隨新聞排程每5分鐘輪詢保留備援（12次/小時 << 30req/min上限）",
    "rule": "kind hack/outage 或硬事件關鍵字候選；mainStock COIN/MSTR、symbols BTC/ETH、主流主體判 high；語意去重（主體+類型+金額，24h）",
    "formal_start_utc": "2026-12-26T13:31:00+00:00",
    "reference_case": "2026-12-25 Coinbase $80M：TreeNews 20:36/20:42 CST 推送 vs Keenable 21:21 偵測（外部查證，不計正式樣本）",
@@ -520,7 +520,8 @@
    "uncorroborated_24h": 0,
    "uncorroborated_rate": null,
    "active_high_24h": 4,
-   "new_notify_this_run": 0
+   "new_notify_this_run": 0,
+   "pending_notify": 0
   },
   "hard_event_source": "treenews_primary",
   "primary_since_utc": "2026-12-26T22:40:00+00:00",
@@ -601,6 +602,17 @@
    }
   ],
   "hard_events_new": [],
+  "hard_events_new_pending": [],
+  "ws_status": {
+   "connected": true,
+   "connected_at_utc": "2026-12-26T22:57:48.289981+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
+   "reconnects": 0,
+   "channel": "wss://news.treeofalpha.com/ws"
+  },
   "hypo_exit_samples": [],
   "recent_candidates": [
    {
@@ -858,7 +870,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T22:52:32Z"
+  "generated_at_utc": "2026-12-26T22:58:47Z"
  },
  "recent_events": [],
  "field_notes": {

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T11:22:06.716261+00:00",
+ "generated_at_utc": "2026-12-26T11:37:03.551844+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49317.49,
+  "live_at_export": 49246.15,
   "last_closed_close": 49389.52,
   "snapshot_as_of_tpe": "2026-12-26T19:02:01+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T19:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T11:21:38.652501+00:00",
+  "generated_at_utc": "2026-12-26T11:36:45.271753+00:00",
   "news_raw": 6.24,
-  "news_smoothed": 4.26,
+  "news_smoothed": 4.5,
   "news_raw_auth_sq": 6.71,
-  "news_smoothed_auth_sq": 4.24,
+  "news_smoothed_auth_sq": 4.54,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -71,13 +71,13 @@
     "entity": "coinbase",
     "event_type": "hack_loss",
     "amount_usd": 7600000.0,
-    "is_new": true
+    "is_new": false
    }
   ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.26,
+    "favorable_score": 4.5,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -91,7 +91,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -4.26,
+    "favorable_score": -4.5,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 11,
@@ -505,7 +505,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T11:22:02Z"
+  "generated_at_utc": "2026-12-26T11:37:03Z"
  },
  "recent_events": [
   {

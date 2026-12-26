@@ -26,7 +26,7 @@
 - 新鮮度以 JSON 內 `generated_at_utc` 為準（raw 有短暫快取延遲）；分數 >20 分鐘未更新亮黃燈、抓取失敗紅燈，價格新鮮度分開追蹤。
 - 主要欄位（schema_version 1）：
   - `engine.equity_usdt` / `engine.position`（dir 1多/-1空、entry_px、hard_stop、trail_px、notional_frac；null=空手）/ `engine.bollinger`（上中下軌、ATR14）/ `engine.stats`
-  - `scores.news_smoothed`（-10~+10）、`scores.news_smoothed_auth_sq`（可信度平方影子變體）、`scores.hypothetical_adjustment`（影子假設，未套用）、`scores.news_items`（最新 10 則）
+  - `scores.news_smoothed`（-10~+10）、`scores.news_smoothed_auth_sq`（可信度平方影子變體）、`scores.hypothetical_adjustment`（新聞調整，2026-12-27 已套用到紙上移動停利）、`scores.news_items`（最新 10 則）
   - `entry_shadow.summaries`、`exit_shadow.summaries`（含 avg_capture_rate 捕捉率）、`lock4h_shadow.summary`
   - `recent_events`（進出場/訊號，非心跳）
 - 已停用欄位（2026-12-24 使用者決定）：`scores.leading_raw` / `leading_smoothed` / `composite` / `agreement` / `leading_detail` 固定 `null`，前端勿顯示；`scores.leading_composite_discontinued: "2026-12-24"`。
@@ -41,7 +41,7 @@
 - 網站顯示原則：乾淨淺色、每點標文字（進場/移動停利/硬停損/現價/布林軌，附價格與圖例）、不重疊不截斷、狀態文字單一正確。
 - 憑證走安全輸入，永不寫進 repo、筆記或聊天。
 
-## 4. 影子清單與邊界（全部影子 only，不改引擎、不下單）
+## 4. 影子清單與邊界（影子 only 不下單；例外：新聞調整 2026-12-27 使用者同意套用到紙上移動停利，閘門未過，收緊≤25%/放寬≤15%/硬事件50%，永不放寬硬停損，對照帳 trail_px_base）
 
 | 影子 | 內容 | 狀態 |
 |---|---|---|
@@ -49,7 +49,7 @@
 | 可信度平方變體 | 與現行分數並行比 corr | 2026-12-25 起 |
 | 進場影子 | A 純分數進場 vs B 突破+分數過濾 | 累積中 |
 | 出場影子 | 峰值鎖定 1.5×ATR/60%、1%/60% vs 現行 | 累積中（組合版、新聞收緊已停） |
-| TreeNews 硬事件主源 | 每 5 分鐘輪詢、kind/importance/mainStock 判定、語意去重 24h；首次 high 通知一次、活躍 high（24h）驅動假設調整 | 2026-12-27 切換主源；同日新聞評分主源亦換 TreeNews+交易所公告/RSS補漏，Keenable完整移除（G段閘門重新累積）；領先/未佐證率驗證中，影子未套用、不動硬停損 |
+| TreeNews 硬事件主源 | 每 5 分鐘輪詢、kind/importance/mainStock 判定、語意去重 24h；首次 high 通知一次、活躍 high（24h）驅動假設調整 | 2026-12-27 切換主源；同日新聞評分主源亦換 TreeNews+交易所公告/RSS補漏，Keenable完整移除（G段閘門重新累積）；領先/未佐證率驗證中；新聞調整已套用紙上移停、不動硬停損 |
 | 硬事件提前出場 | 已取消 | 2026-12-27 使用者取消，歷史保留，勿復活 |
 | 4h+lock 影子 | 4h BB20,2 穿越、2×ATR 盤中硬停損、2.5×ATR 移動＋1.5×ATR/60% 鎖定、獨立 10,000 權益 | 2026-12-26 起，靜默記錄 |
 | 串流守護 | 秒級硬停損假設觸發記錄 | 只記錄不結算；修復成功靜默 |

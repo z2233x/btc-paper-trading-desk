@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T02:51:50.709012+00:00",
+ "generated_at_utc": "2026-12-26T03:06:56.083126+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49610.14,
-  "last_closed_close": 50013.41,
-  "snapshot_as_of_tpe": "2026-12-26T10:02:02+08:00"
+  "live_at_export": 49581.22,
+  "last_closed_close": 49530.91,
+  "snapshot_as_of_tpe": "2026-12-26T11:02:00+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50495.11,
-   "mid": 49832.91,
-   "lower": 49170.71,
-   "atr14": 405.87,
+   "upper": 50496.63,
+   "mid": 49822.36,
+   "lower": 49148.08,
+   "atr14": 426.18,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T10:02:02+08:00"
+  "updated_at": "2026-12-26T11:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T02:51:33.476966+00:00",
-  "news_raw": 3.33,
-  "news_smoothed": 2.81,
-  "news_raw_auth_sq": 3.22,
-  "news_smoothed_auth_sq": 2.57,
+  "generated_at_utc": "2026-12-26T03:06:37.995066+00:00",
+  "news_raw": 3.89,
+  "news_smoothed": 2.94,
+  "news_raw_auth_sq": 4.48,
+  "news_smoothed_auth_sq": 2.8,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,12 +62,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.81,
+    "favorable_score": 2.94,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1014.67,
+    "basis_distance": 1065.45,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -76,12 +76,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.81,
+    "favorable_score": -2.94,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1014.67,
+    "basis_distance": 1065.45,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -112,8 +112,8 @@
     "published_at": "2026-12-26T06:27:54Z",
     "source": "ripple.yam.com",
     "direction_score": 7,
-    "authenticity": 45,
-    "composite": 3.15,
+    "authenticity": 55,
+    "composite": 0.96,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -143,6 +143,30 @@
    },
    {
     "type": "news",
+    "title": "Could Rogue AI Agents Threaten Life Savings and Bank Accounts? – Archyde",
+    "url": "https://archyde.com/rogue-agents-threaten-life-savings-bank-accounts",
+    "published_at": "2026-12-26T01:35:52Z",
+    "source": "archyde.com",
+    "direction_score": -8,
+    "authenticity": 45,
+    "composite": -1.8,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin holds near $49,800 as ETF inflows and Lido breach draw focus",
+    "url": "https://cryptoclick.io/articles/bitcoin-holds-near-49800-etf-inflows-lido-breach",
+    "published_at": "2026-12-26T01:08:37Z",
+    "source": "cryptoclick.io",
+    "direction_score": 5,
+    "authenticity": 55,
+    "composite": 2.75,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Coinbase was robbed of an estimated $85.6 million on Christmas Day - MACCUS",
     "url": "https://maccus.fr/en/coinbase-deposit-bug",
     "published_at": "2026-12-26T00:39:58Z",
@@ -150,30 +174,6 @@
     "direction_score": 2,
     "authenticity": 55,
     "composite": 1.1,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "民主黨重掌美參院關鍵委員會 加密貨幣監管法案闖關受挫",
-    "url": "https://n.yam.com/Article/20261226611387",
-    "published_at": "2026-12-26T00:34:57Z",
-    "source": "n.yam.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "ETH price on Dec 26, 2026 at 5pm EST?",
-    "url": "https://octagonai.co/markets/crypto/hourly/eth-price-on-dec-26-2026-at-5pm-est",
-    "published_at": "2026-12-26T00:34:29Z",
-    "source": "octagonai.co",
-    "direction_score": -4,
-    "authenticity": 45,
-    "composite": -1.8,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -235,7 +235,9 @@
     "max_drawdown": -0.012304,
     "halted": false,
     "open_position": null,
-    "pending_entry": null,
+    "pending_entry": {
+     "dir": 1
+    },
     "pending_exit": null
    },
    "breakout_filter": {
@@ -484,7 +486,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T02:51:45Z"
+  "generated_at_utc": "2026-12-26T03:06:51Z"
  },
  "recent_events": [
   {

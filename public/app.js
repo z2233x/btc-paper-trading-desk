@@ -396,16 +396,37 @@ function renderAgentCards() {
 
   // TreeNews 主源（2026-12-27 切換，Keenable 完整移除；H段
   // 代表-only去重重新累積）：sc.hard_events 為 TreeNews 活躍 high 清單
+  // 硬事件同事件多來源只顯示一則（2026-12-27）：feed 已去重，
+  // 此為防禦層（同主體+類型、金額相容合併，unknown 不合併）
+  const dedupHardEvents = (list) => {
+    const kept = [];
+    for (const e of [...list].sort((a, b) =>
+      String(a.detected_at_utc || "").localeCompare(String(b.detected_at_utc || "")))) {
+      const hit = kept.find((k) =>
+        e.entity && e.entity !== "unknown" &&
+        e.entity === k.entity && e.event_type === k.event_type &&
+        !(e.amount_usd && k.amount_usd &&
+          Math.max(e.amount_usd, k.amount_usd) /
+            Math.min(e.amount_usd, k.amount_usd) > 1.5));
+      if (hit) hit.duplicate_count = (hit.duplicate_count || 1) + (e.duplicate_count || 1);
+      else kept.push({ ...e });
+    }
+    return kept;
+  };
+  const hardEventsList = Array.isArray(sc.hard_events)
+    ? dedupHardEvents(sc.hard_events) : [];
   const hardEventsTxt =
-    Array.isArray(sc.hard_events) && sc.hard_events.length
-      ? sc.hard_events
+    hardEventsList.length
+      ? hardEventsList
           .map((e) => {
             const pub = e.published_at_utc || e.published_at;
             const det = e.detected_at_utc || e.detected_at;
             const lagMin =
               pub && det ? Math.round((Date.parse(det) - Date.parse(pub)) / 60000) : null;
             const lagTxt = Number.isFinite(lagMin) ? `（發布→偵測 ${lagMin} 分）` : "";
-            return `${esc(e.title || e)}<br/><span class="mono">發布 ${fmtTpeShort(pub)} TPE · 偵測 ${fmtTpeShort(det)} TPE${lagTxt}</span>`;
+            const dupTxt = e.duplicate_count > 1
+              ? ` · 同事件 ${e.duplicate_count} 則合併顯示` : "";
+            return `${esc(e.title || e)}<br/><span class="mono">發布 ${fmtTpeShort(pub)} TPE · 偵測 ${fmtTpeShort(det)} TPE${lagTxt}${dupTxt}</span>`;
           })
           .join("<br/>")
       : "無活躍硬事件";

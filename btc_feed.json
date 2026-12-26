@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T05:51:56.796233+00:00",
+ "generated_at_utc": "2026-12-26T06:06:52.503641+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49006.01,
-  "last_closed_close": 49087.78,
-  "snapshot_as_of_tpe": "2026-12-26T13:02:06+08:00"
+  "live_at_export": 48986.99,
+  "last_closed_close": 49002.79,
+  "snapshot_as_of_tpe": "2026-12-26T14:02:03+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50536.58,
-   "mid": 49732.81,
-   "lower": 48929.05,
-   "atr14": 443.77,
+   "upper": 50471.24,
+   "mid": 49664.2,
+   "lower": 48857.16,
+   "atr14": 427.68,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T13:02:06+08:00"
+  "updated_at": "2026-12-26T14:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T05:51:42.612259+00:00",
-  "news_raw": 2.41,
-  "news_smoothed": 0.15,
-  "news_raw_auth_sq": 2.1,
-  "news_smoothed_auth_sq": 0.04,
+  "generated_at_utc": "2026-12-26T06:06:35.933496+00:00",
+  "news_raw": -4.52,
+  "news_smoothed": -0.41,
+  "news_raw_auth_sq": -4.07,
+  "news_smoothed_auth_sq": -0.45,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,35 +58,50 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "Who Struck Before the Heist?",
+    "reason": "被駭大額損失",
+    "source": "coingabbar.com",
+    "url": "https://coingabbar.com/en/binance-employees-hacked-second-north-korean-team",
+    "snippet": "# Binance Employees Hacked Before the Big Heist, But by Which Team?\n![Binance Employees Hacked Banner](https://d3iuzwoiyg9qa8.cloudfront.net/webadmin/storage/public/crypto-news/December2026/binance-employees-hacked-second-north-korean-team-6076.webp)\nOne North Korean team took about $6 billion. It turns out another had already reached staff machines. In [Binance news](https://www.coingabbar.com/en/bnb-chain-post-quantum-security-bsc-testnet-speed) today, the Wall Street Journal reports Binance employees hacked by the group behind FaceStealer: at least five, including two executives.\nThe intrus",
+    "hard_event_relevance": "high",
+    "published_at": "2026-12-26T05:05:00Z",
+    "semantic_key": "semantic:binance:hack_loss:6000m",
+    "entity": "binance",
+    "event_type": "hack_loss",
+    "amount_usd": 6000000000.0,
+    "is_new": false
+   }
+  ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 0.15,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": -0.41,
+    "action": "大幅收緊移動停利＋出場評估",
+    "direction": "tighten",
+    "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1109.42,
+    "basis_distance": 1069.2,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
-    "hard_event_adverse": false,
+    "hard_event": true,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.15,
+    "favorable_score": 0.41,
     "action": "不調整",
     "direction": null,
     "pct": 0,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1109.42,
+    "basis_distance": 1069.2,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -119,6 +134,18 @@
    },
    {
     "type": "news",
+    "title": "Coinbase Deposit Bug Exploit: Corporate Funds Taken, Customers Safe",
+    "url": "https://asumetech.com/2026/12/26/coinbase-deposit-bug-exploit-corporate-funds",
+    "published_at": "2026-12-26T05:48:18Z",
+    "source": "asumetech.com",
+    "direction_score": -5,
+    "authenticity": 45,
+    "composite": -2.25,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin Terpuruk Sepanjang 2026, Bisakah Bangkit Lagi pada 2027?",
     "url": "https://money.kompas.com/read/2026/12/26/122557526/bitcoin-terpuruk-sepanjang-2026-bisakah-bangkit-lagi-pada-2027",
     "published_at": "2026-12-26T05:25:57Z",
@@ -143,6 +170,18 @@
    },
    {
     "type": "news",
+    "title": "Who Struck Before the Heist?",
+    "url": "https://coingabbar.com/en/binance-employees-hacked-second-north-korean-team",
+    "published_at": "2026-12-26T05:05:00Z",
+    "source": "coingabbar.com",
+    "direction_score": -10,
+    "authenticity": 45,
+    "composite": -4.5,
+    "hard_event": true,
+    "hard_event_relevance": "high"
+   },
+   {
+    "type": "news",
     "title": "Bitcoin Price Prediction: BTC Below $50K, Is Christmas Rally Over?",
     "url": "https://coingabbar.com/en/bitcoin-price-prediction-btc-below-50k-is-christmas-rally-over",
     "published_at": "2026-12-26T04:50:00Z",
@@ -150,30 +189,6 @@
     "direction_score": 2,
     "authenticity": 45,
     "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Follow GateUser-8bfcbe88's Crypto Perspectives: Latest Posts & Discussions | Gate Square",
-    "url": "https://gate.com/profile/g1J8PR_Wl0C5JV3-J8",
-    "published_at": "2026-12-26T04:46:24Z",
-    "source": "gate.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Galaxy Digital Gains 8.5% as Bitcoin Rises Above $49,000; Crypto Stocks Lift – Archyde",
-    "url": "https://archyde.com/galaxy-digital-gains-8-5-bitcoin-rises-above-49",
-    "published_at": "2026-12-26T04:38:22Z",
-    "source": "archyde.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -197,7 +212,7 @@
     "source": "x.com",
     "direction_score": -4,
     "authenticity": 15,
-    "composite": -0.03,
+    "composite": -0.07,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -208,8 +223,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 25,
-    "composite": 0.19,
+    "authenticity": 15,
+    "composite": 0.05,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -239,7 +254,7 @@
      "entry_px": 49529.8,
      "entry_bar_utc": "2026-12-26T03:00:00Z",
      "hard_stop": 48668.76,
-     "trail_px": 47966.09
+     "trail_px": 48007.19
     },
     "pending_entry": null,
     "pending_exit": null
@@ -490,7 +505,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T05:51:56Z"
+  "generated_at_utc": "2026-12-26T06:06:49Z"
  },
  "recent_events": [
   {

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T19:07:17.687233+00:00",
+ "generated_at_utc": "2026-12-26T19:22:43.313259+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49436.18,
+  "live_at_export": null,
   "last_closed_close": 49633.21,
   "snapshot_as_of_tpe": "2026-12-27T03:02:12+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-27T03:02:12+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T19:06:45.831811+00:00",
+  "generated_at_utc": "2026-12-26T19:22:09.247581+00:00",
   "news_raw": 1.51,
-  "news_smoothed": 2.01,
+  "news_smoothed": 1.95,
   "news_raw_auth_sq": 0.79,
-  "news_smoothed_auth_sq": 1.68,
+  "news_smoothed_auth_sq": 1.57,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.01,
+    "favorable_score": 1.95,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
@@ -76,7 +76,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.01,
+    "favorable_score": -1.95,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 5,
@@ -484,7 +484,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T19:07:13Z"
+  "generated_at_utc": "2026-12-26T19:22:32Z"
  },
  "treenews_shadow": {
   "design": {
@@ -497,8 +497,8 @@
    "gate_note": "累積至12/29閘門與25筆檢討判讀；未驗證前不套用到硬停損"
   },
   "summary": {
-   "candidates_formal": 3,
-   "candidates_high": 3,
+   "candidates_formal": 4,
+   "candidates_high": 4,
    "corroborated": 0,
    "lead_samples": 0,
    "lead_median_min": null,
@@ -509,31 +509,6 @@
   },
   "hypo_exit_samples": [],
   "recent_candidates": [
-   {
-    "id": "treenews:2136749251279692063",
-    "detected_at_utc": "2026-12-26T13:32:09.489659+00:00",
-    "published_at_utc": "2026-12-26T09:01:35.491000+00:00",
-    "publish_lag_sec": 16234,
-    "title": "ChainGPT (@Chain_GPT): Binance Wallet users hit by a hack on one of the wallet's built-in bridges may now have a second place to ask for help.\n\nBinance Wallet announced a $1 million Cross-Chain Bridge Protection Program on December 25, a day after warning users about a Butter Network contract exploit. Blockaid estimates that exploit took about $3.2 million across five blockchains.\n\nOnly third-party bridges integrated into Binance Wallet and announced on its official channels count. Users who connect straight to a decentralized app are excluded, even if they use the same wallet.\n\nBinance Wallet hasn't said which bridges qualify or how it will split the fund.\n\nhttps://app.chaingpt.org/ai-web3-news/54311/binance-wallet-launches-1-million-bridge-protection-program",
-    "url": "https://x.com/Chain_GPT/status/2136749251279692063#",
-    "source": "Twitter",
-    "kind": "hack",
-    "importance": 3,
-    "main_stock": null,
-    "symbols": null,
-    "reason": "被駭大額損失",
-    "relevance": "high",
-    "semantic": {
-     "entity": "binance",
-     "event_type": "hack_loss",
-     "amount_usd": 3200000.0,
-     "key": "semantic:binance:hack_loss:3m"
-    },
-    "semantic_key": "semantic:binance:hack_loss:3m",
-    "backfilled": true,
-    "keenable_first_seen_utc": null,
-    "lead_vs_keenable_min": null
-   },
    {
     "id": "treenews:2136705913700614408",
     "detected_at_utc": "2026-12-26T13:32:09.489659+00:00",
@@ -760,9 +735,36 @@
     "backfilled": false,
     "keenable_first_seen_utc": null,
     "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:1798312149311TBNKhbtBecbsgs6b",
+    "detected_at_utc": "2026-12-26T19:11:37.993905+00:00",
+    "published_at_utc": "2026-12-26T19:09:09.311000+00:00",
+    "publish_lag_sec": 149,
+    "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
+    "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+    "source": "Blogs",
+    "kind": "hack",
+    "importance": 3,
+    "main_stock": null,
+    "symbols": [
+     "THE_USDT"
+    ],
+    "reason": "被駭大額損失",
+    "relevance": "high",
+    "semantic": {
+     "entity": "binance",
+     "event_type": "hack_loss",
+     "amount_usd": 6300000000.0,
+     "key": "semantic:binance:hack_loss:6300m"
+    },
+    "semantic_key": "semantic:binance:hack_loss:6300m",
+    "backfilled": false,
+    "keenable_first_seen_utc": null,
+    "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T19:06:34Z"
+  "generated_at_utc": "2026-12-26T19:21:47Z"
  },
  "recent_events": [],
  "field_notes": {

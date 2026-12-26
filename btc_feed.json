@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T23:14:20.148298+00:00",
+ "generated_at_utc": "2026-12-26T23:17:00.959443+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整與峰值鎖定1.5ATR/60%已於2026-12-27套用到紙上出場（新聞閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49243.25,
+  "live_at_export": 49301.18,
   "last_closed_close": 49263.19,
   "snapshot_as_of_tpe": "2026-12-27T07:08:50+08:00"
  },
@@ -54,7 +54,7 @@
   "updated_at": "2026-12-27T07:08:50+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T22:58:47.551455+00:00",
+  "generated_at_utc": "2026-12-26T23:16:49.876214+00:00",
   "news_raw": -10.0,
   "news_smoothed": -10.0,
   "news_raw_auth_sq": null,
@@ -160,14 +160,16 @@
   "keenable_discontinued": "2026-12-27",
   "keenable_hard_event_discontinued": "2026-12-27",
   "news_adjustment": {
+   "applied": true,
+   "applied_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源活躍high）不利持倉時 50% 大幅收緊＋出場評估（2026-12-27 使用者同意套用到紙上移動停利，閘門未過；引擎每根K依平滑分調整距離，對照帳 trail_px_base）",
    "if_long": {
     "favorable_score": -10.0,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
-    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 777.93,
+    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
+    "basis_distance": 804.67,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -180,8 +182,8 @@
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 15,
-    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 777.93,
+    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
+    "basis_distance": 804.67,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -190,19 +192,19 @@
     "exit_evaluation": false
    },
    "current_position": null,
-   "applies_to_current": null,
-   "applied": true,
-   "applied_since": "2026-12-27"
+   "applies_to_current": null
   },
   "hypothetical_adjustment": {
+   "applied": true,
+   "applied_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源活躍high）不利持倉時 50% 大幅收緊＋出場評估（2026-12-27 使用者同意套用到紙上移動停利，閘門未過；引擎每根K依平滑分調整距離，對照帳 trail_px_base）",
    "if_long": {
     "favorable_score": -10.0,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
-    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 777.93,
+    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
+    "basis_distance": 804.67,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -215,8 +217,8 @@
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 15,
-    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 777.93,
+    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
+    "basis_distance": 804.67,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -225,11 +227,45 @@
     "exit_evaluation": false
    },
    "current_position": null,
-   "applies_to_current": null,
-   "applied": true,
-   "applied_since": "2026-12-27"
+   "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "KFGO: Coinbase says hackers exploited bug to steal corporate cash",
+    "url": "https://kfgo.com/2026/12/26/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+    "published_at": "2026-12-26T23:14:34.761000+00:00",
+    "source": "kfgo.com",
+    "direction_score": -10,
+    "authenticity": 55,
+    "composite": -0.55,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "CNA: Coinbase says hackers exploited bug to steal corporate cash",
+    "url": "https://www.channelnewsasia.com/business/coinbase-says-hackers-exploited-bug-steal-corporate-cash-6737926",
+    "published_at": "2026-12-26T23:09:41.662000+00:00",
+    "source": "channelnewsasia.com",
+    "direction_score": -10,
+    "authenticity": 55,
+    "composite": -0.55,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "REUTERS: Coinbase says hackers exploited bug to steal corporate cash",
+    "url": "https://www.reuters.com/legal/government/coinbase-says-hackers-exploited-bug-steal-corporate-cash-2026-12-26",
+    "published_at": "2026-12-26T23:05:40.539000+00:00",
+    "source": "reuters.com",
+    "direction_score": -10,
+    "authenticity": 95,
+    "composite": -0.95,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
    {
     "type": "social",
     "title": "Arbitrum (@arbitrum): Grow your app at Arbitrum's Open House in collaboration with Robinhood Chain Join our 3-week online Buildathon starting February 8th for dedicated mentorship + $100K in prizes and grants Teams building on Arbitrum One or Robinhood Chain can register today: https://openhouse.arb",
@@ -313,42 +349,6 @@
     "composite": -6.75,
     "hard_event": false,
     "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "CROWDFUNDINSIDER: Ondo Finance and Mizuho-Backed Asset Management One Focus on Japanese ETF Tokenization",
-    "url": "https://www.crowdfundinsider.com/2026/12/332421-ondo-finance-and-mizuho-backed-asset-management-one-focus-on-japanese-etf-tokenization",
-    "published_at": "2026-12-26T18:56:59.801000+00:00",
-    "source": "crowdfundinsider.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
-    "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-    "published_at": "2026-12-26T18:11:46.183000+00:00",
-    "source": "theblock.co",
-    "direction_score": -5,
-    "authenticity": 75,
-    "composite": -3.75,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: US crypto regulation: The year in review and what's at stake in 2027",
-    "url": "https://cointelegraph.com/news/us-crypto-regulation-2026-review-whats-stake-2027",
-    "published_at": "2026-12-26T18:00:00.125000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
    }
   ]
  },
@@ -368,9 +368,9 @@
   },
   "meta": {
    "score_field": "smoothed_score",
-   "score_samples": 464,
+   "score_samples": 465,
    "score_first_utc": "2026-12-22T04:24:33Z",
-   "score_last_utc": "2026-12-26T22:58:47Z",
+   "score_last_utc": "2026-12-26T23:16:49Z",
    "sim_first_bar_utc": "2026-12-22T04:00:00Z",
    "sim_last_bar_utc": "2026-12-26T22:00:00Z",
    "last_close": 49263.19,
@@ -530,7 +530,7 @@
     }
    ]
   },
-  "generated_at_utc": "2026-12-26T23:07:56Z"
+  "generated_at_utc": "2026-12-26T23:17:00Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "hard_exit_shadow": null,
@@ -649,11 +649,11 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-26T22:57:48.289981+00:00",
-   "last_msg_at_utc": "2026-12-26T23:09:45.663063+00:00",
-   "last_item_at_utc": "2026-12-26T23:09:45.681609+00:00",
-   "msgs_total": 2,
-   "items_total": 2,
+   "connected_at_utc": "2026-12-26T23:14:24.913988+00:00",
+   "last_msg_at_utc": "2026-12-26T23:14:38.758347+00:00",
+   "last_item_at_utc": null,
+   "msgs_total": 1,
+   "items_total": 0,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -914,7 +914,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T23:11:33Z"
+  "generated_at_utc": "2026-12-26T23:16:38Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

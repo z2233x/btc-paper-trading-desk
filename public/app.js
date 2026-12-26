@@ -362,7 +362,7 @@ function renderAgentCards() {
   const sc = state.feed.scores || {};
   const pos = eng.position;
   const bb = eng.bollinger || {};
-  const appCur = sc.hypothetical_adjustment?.applies_to_current;
+  const appCur = (sc.news_adjustment || sc.hypothetical_adjustment)?.applies_to_current;
 
   if (tsEl) {
     tsEl.textContent = `分數產出 ${fmtTpeShort(sc.generated_at_utc)} TPE`;
@@ -372,7 +372,6 @@ function renderAgentCards() {
   const dir = pos?.dir ?? null;
   const newsVal = sc.news_smoothed == null ? NaN : Number(sc.news_smoothed);
   const newsRawVal = sc.news_raw == null ? NaN : Number(sc.news_raw);
-  const newsAuthSqVal = sc.news_smoothed_auth_sq == null ? NaN : Number(sc.news_smoothed_auth_sq);
   let stratAlignPill = `<span class="pill pill-muted">空手待確認</span>`;
   if (!Number.isFinite(newsVal)) {
     stratAlignPill = `<span class="pill pill-muted">新聞分數待更新</span>`;
@@ -401,7 +400,7 @@ function renderAgentCards() {
     Array.isArray(sc.hard_events) && sc.hard_events.length
       ? sc.hard_events.map((e) => esc(e.title || e)).join("、")
       : "無活躍硬事件";
-  const tn = state.feed.treenews_shadow || {};
+  const tn = state.feed.treenews_hard_events || state.feed.treenews_shadow || {};
   const tnSum = tn.summary || {};
   const tnTxt = `正式候選 ${tnSum.candidates_formal ?? "—"}（high ${tnSum.candidates_high ?? "—"}）· 領先中位 ${tnSum.lead_median_min ?? "—"} 分 · 未佐證率 ${tnSum.uncorroborated_rate ?? "—"}`;
 
@@ -442,9 +441,8 @@ function renderAgentCards() {
       <div>${scoreBarHtml(newsVal)}</div>
       <div class="text-xs muted break-any" style="line-height:1.55;">
         來源：TreeNews主源+RSS/公告補漏（G段，閘門重新累積）<br/>
-        可信度平方變體（影子）：<strong style="color:#f8fafc;">${fmtSignedNum(newsAuthSqVal, 2)}</strong><br/>
         硬事件（TreeNews 主源）：<strong style="color:#f8fafc;">${hardEventsTxt}</strong> · 共 ${Array.isArray(sc.news_items) ? sc.news_items.length : 0} 則<br/>
-        TreeNews 驗證：<strong style="color:#f8fafc;">${esc(tnTxt)}</strong>（已套用紙上移停）<br/>
+        TreeNews 硬事件：<strong style="color:#f8fafc;">${esc(tnTxt)}</strong>（已套用紙上移停）<br/>
         新聞調整：<strong style="color:#fcd34d;">${esc(appCur?.action || "無持倉動作")}</strong>
         · 調整 ${appCur?.suggested_pct ?? appCur?.pct ?? 0}%（已套用紙上移動停利，硬停損永不放寬）
       </div>
@@ -731,7 +729,7 @@ function renderEventTerminal() {
       const parts = [];
       if (name === "score_update") {
         parts.push(`新聞 ${fmtSignedNum(ev.news_smoothed, 2)}`);
-        if (ev.action) parts.push(`影子:${ev.action}`);
+        if (ev.action) parts.push(`新聞調整:${ev.action}`);
       } else {
         if (ev.dir != null) parts.push(ev.dir === 1 ? "LONG" : "SHORT");
         if (ev.fill_px != null) parts.push(`成交 ${fmtUsd(ev.fill_px, 2)}`);
@@ -758,114 +756,6 @@ function renderEventTerminal() {
     .join("");
 }
 
-function renderShadowPanel() {
-  const box = document.getElementById("shadowPanel");
-  if (!box || !state.feed) return;
-
-  const entryShadow = state.feed.entry_shadow || {};
-  const exitShadow = state.feed.exit_shadow || {};
-  const hyp = state.feed.scores?.hypothetical_adjustment;
-  const appCur = hyp?.applies_to_current;
-
-  const entrySummaries = Object.values(entryShadow.summaries || {});
-  const exitSummaries = Object.values(exitShadow.summaries || {});
-
-  const entryCards = entrySummaries
-    .map((m) => {
-      const wr = m.win_rate != null ? `${(m.win_rate * 100).toFixed(0)}%` : "—";
-      const pnlCls = (m.total_pnl_usdt || 0) >= 0 ? "txt-green" : "txt-red";
-      const openTxt = m.open_position
-        ? `影子持倉 ${m.open_position.dir === 1 ? "LONG" : "SHORT"} @ ${fmtUsd(m.open_position.entry_px, 2)} · 移停 ${fmtUsd(m.open_position.trail_px, 2)}`
-        : "影子空手";
-      return `
-        <div class="shadow-card">
-          <div class="flex items-center justify-between gap-2">
-            <span class="mono font-bold txt-sky">${esc(m.mode)}</span>
-            <span class="mono font-bold ${pnlCls}">假設損益 ${fmtSignedUsd(m.total_pnl_usdt, 2)}</span>
-          </div>
-          <div class="flex flex-wrap justify-between gap-2 text-xs mono muted">
-            <span>權益 <strong style="color:#f8fafc;">${fmtUsd(m.equity, 2)}</strong></span>
-            <span>交易 ${m.trades ?? 0} 筆 · 勝率 ${wr}</span>
-            <span>回撤 ${fmtPct(m.max_drawdown, 3, true)}</span>
-          </div>
-          <div class="text-xs muted mono break-any">${openTxt}</div>
-        </div>
-      `;
-    })
-    .join("");
-
-  const exitLabels={baseline:"現行出場",lock_only:"峰值鎖定 1.5ATR/60%",lock_pct1:"峰值鎖定 1%/60%"};
-  const exitCards = exitSummaries
-    .map((m) => {
-      const wr = m.win_rate != null ? `${(m.win_rate * 100).toFixed(0)}%` : "—";
-      const pnlCls = (m.total_pnl_usdt || 0) >= 0 ? "txt-green" : "txt-red";
-      const capVal = m.avg_capture_rate != null ? `${(m.avg_capture_rate * 100).toFixed(1)}%` : "—";
-      const capCls =
-        m.avg_capture_rate != null && m.avg_capture_rate > 0
-          ? "txt-green"
-          : m.avg_capture_rate != null && m.avg_capture_rate < 0
-          ? "txt-red"
-          : "muted";
-      const op = m.open_position;
-      const opTxt = op
-        ? `有效移停 ${fmtUsd(op.effective_trail, 2)} · 峰值浮盈 ${fmtUsd(op.peak_profit_px, 2)}`
-        : "影子空手";
-      return `
-        <div class="shadow-card">
-          <div class="flex items-center justify-between gap-2">
-            <span class="mono font-bold txt-purple">${esc(exitLabels[m.mode]||m.mode)}</span>
-            <span class="mono font-bold ${pnlCls}">假設損益 ${fmtSignedUsd(m.total_pnl_usdt, 2)}</span>
-          </div>
-          <div class="flex flex-wrap justify-between gap-2 text-xs mono">
-            <span class="muted">捕捉率 <strong class="${capCls}">${capVal}</strong> (${m.capture_samples ?? 0} 樣本)</span>
-            <span class="muted">權益 <strong style="color:#f8fafc;">${fmtUsd(m.equity, 2)}</strong></span>
-            <span class="muted">${m.trades ?? 0} 筆 · 勝率 ${wr}</span>
-          </div>
-          <div class="text-xs muted mono break-any">${opTxt}</div>
-        </div>
-      `;
-    })
-    .join("");
-
-  const hypBanner = appCur
-    ? `
-      <div class="subcard" style="border-color:rgba(245,158,11,0.4);background:rgba(245,158,11,0.06);">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <span class="text-xs font-bold txt-amber">現行持倉新聞停利調整（已套用）</span>
-          <span class="pill pill-amber">${esc(appCur.direction || "—")} · 建議 ${appCur.suggested_pct ?? appCur.pct ?? 0}% ／ 實際 ${appCur.effective_pct ?? 0}%</span>
-        </div>
-        <div class="text-xs break-any" style="margin-top:6px;color:#f8fafc;">
-          動作：<strong>${esc(appCur.action || "—")}</strong>
-          ${appCur.cooldown?.active ? ` · 冷卻至 ${fmtTpeShort(appCur.cooldown.next_allowed_at_utc)} TPE` : ""}
-        </div>
-        <div class="text-xs muted mono break-any" style="margin-top:4px;">
-          調整後移停 ${fmtUsd(appCur.hypothetical_trail_px, 2)} · 硬停損（永不放寬）${fmtUsd(appCur.hypothetical_hard_stop_px, 2)} · 基準距離 ${fmtUsd(appCur.basis_distance, 2)}
-        </div>
-      </div>
-    `
-    : "";
-
-  box.innerHTML = `
-    ${hypBanner}
-
-    <div class="flex-col gap-2">
-      <div class="flex flex-wrap items-center justify-between gap-1">
-        <span class="font-bold text-xs txt-sky">A. 進場過濾影子測試（Entry Shadow）</span>
-        <span class="text-xs muted break-any">${esc(entryShadow.design?.breakout_filter || "")}</span>
-      </div>
-      <div class="shadow-cards-grid">${entryCards || '<div class="muted text-xs">暫無資料</div>'}</div>
-    </div>
-
-    <div class="flex-col gap-2">
-      <div class="flex flex-wrap items-center justify-between gap-1">
-        <span class="font-bold text-xs txt-purple">B. 出場鎖定影子測試（Exit Shadow · 含捕捉率）</span>
-        <span class="text-xs muted break-any">${esc(exitShadow.design?.peak_lock || "")}</span>
-      </div>
-      <div class="shadow-cards-grid">${exitCards || '<div class="muted text-xs">暫無資料</div>'}</div>
-    </div>
-  `;
-}
-
 function renderAll() {
   renderTopStatus();
   renderLivePrice();
@@ -874,7 +764,6 @@ function renderAll() {
   renderBollingerBar();
   renderNewsList();
   renderEventTerminal();
-  renderShadowPanel();
 }
 
 // =========================================================================

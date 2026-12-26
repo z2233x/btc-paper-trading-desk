@@ -412,6 +412,13 @@ function renderAgentCards() {
     ? `<span class="pill pill-red">新聞偏空</span>`
     : `<span class="pill pill-amber">新聞中性</span>`;
 
+  // 峰值鎖定影子（2026-12-27 恢復，只留 1.5ATR/60%；1%/60% 已刪除）
+  const xs = state.feed.exit_shadow || {};
+  const xsBase = xs.summaries?.baseline || {};
+  const xsLock = xs.summaries?.lock_only || {};
+  const xsLine = (label, sm) =>
+    `${label}：${sm.trades ?? "—"} 筆 · 勝率 ${sm.win_rate == null ? "—" : (sm.win_rate * 100).toFixed(1) + "%"} · 累計 ${fmtSignedUsd(sm.total_pnl_usdt, 2)} · 捕捉率 ${sm.avg_capture_rate == null ? "—" : (sm.avg_capture_rate * 100).toFixed(1) + "%"}`;
+
   grid.innerHTML = `
     <!-- Card 1: 策略引擎 -->
     <div class="subcard flex-col gap-2">
@@ -445,6 +452,20 @@ function renderAgentCards() {
         TreeNews 硬事件：<strong style="color:#f8fafc;">${esc(tnTxt)}</strong>（已套用紙上移停）<br/>
         新聞調整：<strong style="color:#fcd34d;">${esc(appCur?.action || "無持倉動作")}</strong>
         · 調整 ${appCur?.suggested_pct ?? appCur?.pct ?? 0}%（已套用紙上移動停利，硬停損永不放寬）
+      </div>
+    </div>
+
+    <!-- Card 3: 峰值鎖定影子 1.5ATR/60% -->
+    <div class="subcard flex-col gap-2">
+      <div class="flex items-center justify-between gap-2">
+        <span class="font-bold">峰值鎖定影子</span>
+        <span class="pill pill-amber">1.5ATR/60%</span>
+      </div>
+      <div class="mono font-bold" style="font-size:22px;">${fmtSignedUsd(xsLock.total_pnl_usdt, 2)}</div>
+      <div class="text-xs muted mono break-any" style="line-height:1.55;">
+        ${esc(xsLine("鎖定版", xsLock))}<br/>
+        ${esc(xsLine("現行出場", xsBase))}<br/>
+        影子對照帳（1%/60% 版已刪除）；1.5ATR/60% 已於 2026-12-27 套用紙上引擎出場，硬停損不動
       </div>
     </div>
   `;
@@ -499,9 +520,9 @@ function renderPositionPanel() {
       </div>
 
       <div class="kv-box">
-        <div class="kv-label">移動停利 Trail Stop</div>
+        <div class="kv-label">有效出場線 Trail / 峰值鎖定</div>
         <div class="kv-val txt-amber">${hasPos ? fmtUsd(pos.trail_px, 2) : "—"}</div>
-        <div class="text-xs muted">${trailDist !== null ? `距現價 ${fmtPct(trailDist, 2)}` : "2.5xATR 追蹤"}</div>
+        <div class="text-xs muted">${hasPos ? `${pos.exit_binding === "peak_lock" ? "峰值鎖定綁定" : "移動停利綁定"} · 鎖定下限 ${Number.isFinite(pos.lock_floor) ? fmtUsd(pos.lock_floor, 2) : "未啟動（峰值<1.5ATR）"}${trailDist !== null ? ` · 距現價 ${fmtPct(trailDist, 2)}` : ""}` : "新聞調整移停＋峰值鎖定1.5ATR/60%取較有利者"}</div>
       </div>
 
       <div class="kv-box">
@@ -556,7 +577,7 @@ function renderBollingerBar() {
   const pctB = livePx != null ? ((livePx - lower) / width) * 100 : 50;
   // Domain includes bands, stops, entry and live price, with padding at both
   // ends so edge labels (lower band / hard stop) are never cut off.
-  const domainPts = [lower, mid, upper, livePx, pos?.hard_stop, pos?.trail_px, pos?.entry_px]
+  const domainPts = [lower, mid, upper, livePx, pos?.hard_stop, pos?.trail_px, pos?.lock_floor, pos?.entry_px]
     .filter((v) => Number.isFinite(v));
   const domPad = width * 0.08;
   const domMin = Math.min(...domainPts) - domPad;
@@ -579,7 +600,8 @@ function renderBollingerBar() {
   ];
   if (pos?.dir) {
     if (Number.isFinite(pos.hard_stop)) points.push({ name: "硬停損", px: pos.hard_stop, color: "#f43f5e" });
-    if (Number.isFinite(pos.trail_px)) points.push({ name: "移動停利", px: pos.trail_px, color: "#f59e0b" });
+    if (Number.isFinite(pos.trail_px)) points.push({ name: pos.exit_binding === "peak_lock" ? "有效出場線（峰值鎖定）" : "有效出場線（移動停利）", px: pos.trail_px, color: "#f59e0b" });
+    if (Number.isFinite(pos.lock_floor) && pos.lock_floor !== pos.trail_px) points.push({ name: "峰值鎖定下限", px: pos.lock_floor, color: "#facc15" });
     if (Number.isFinite(pos.entry_px)) points.push({ name: "進場點", px: pos.entry_px, color: "#a78bfa" });
   }
   if (livePx != null) points.push({ name: "現價", px: livePx, color: "#ffffff", live: true });

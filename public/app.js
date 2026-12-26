@@ -444,9 +444,9 @@ function renderAgentCards() {
         來源：TreeNews主源+RSS/公告補漏（G段，閘門重新累積）<br/>
         可信度平方變體（影子）：<strong style="color:#f8fafc;">${fmtSignedNum(newsAuthSqVal, 2)}</strong><br/>
         硬事件（TreeNews 主源）：<strong style="color:#f8fafc;">${hardEventsTxt}</strong> · 共 ${Array.isArray(sc.news_items) ? sc.news_items.length : 0} 則<br/>
-        TreeNews 驗證：<strong style="color:#f8fafc;">${esc(tnTxt)}</strong>（影子未套用）<br/>
-        影子建議：<strong style="color:#fcd34d;">${esc(appCur?.action || "無持倉動作")}</strong>
-        · 建議 ${appCur?.suggested_pct ?? appCur?.pct ?? 0}% ／ 實際套用 <strong>${appCur?.effective_pct ?? 0}%</strong>（未套用）
+        TreeNews 驗證：<strong style="color:#f8fafc;">${esc(tnTxt)}</strong>（已套用紙上移停）<br/>
+        新聞調整：<strong style="color:#fcd34d;">${esc(appCur?.action || "無持倉動作")}</strong>
+        · 調整 ${appCur?.suggested_pct ?? appCur?.pct ?? 0}%（已套用紙上移動停利，硬停損永不放寬）
       </div>
     </div>
   `;
@@ -831,7 +831,7 @@ function renderShadowPanel() {
     ? `
       <div class="subcard" style="border-color:rgba(245,158,11,0.4);background:rgba(245,158,11,0.06);">
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <span class="text-xs font-bold txt-amber">現行持倉假設停利調整（未套用）</span>
+          <span class="text-xs font-bold txt-amber">現行持倉新聞停利調整（已套用）</span>
           <span class="pill pill-amber">${esc(appCur.direction || "—")} · 建議 ${appCur.suggested_pct ?? appCur.pct ?? 0}% ／ 實際 ${appCur.effective_pct ?? 0}%</span>
         </div>
         <div class="text-xs break-any" style="margin-top:6px;color:#f8fafc;">
@@ -839,7 +839,7 @@ function renderShadowPanel() {
           ${appCur.cooldown?.active ? ` · 冷卻至 ${fmtTpeShort(appCur.cooldown.next_allowed_at_utc)} TPE` : ""}
         </div>
         <div class="text-xs muted mono break-any" style="margin-top:4px;">
-          假設移停 ${fmtUsd(appCur.hypothetical_trail_px, 2)} · 假設硬停損（永不放寬）${fmtUsd(appCur.hypothetical_hard_stop_px, 2)} · 基準距離 ${fmtUsd(appCur.basis_distance, 2)}
+          調整後移停 ${fmtUsd(appCur.hypothetical_trail_px, 2)} · 硬停損（永不放寬）${fmtUsd(appCur.hypothetical_hard_stop_px, 2)} · 基準距離 ${fmtUsd(appCur.basis_distance, 2)}
         </div>
       </div>
     `

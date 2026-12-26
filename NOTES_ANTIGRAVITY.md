@@ -27,7 +27,7 @@
 - 主要欄位（schema_version 1）：
   - `engine.equity_usdt` / `engine.position`（dir 1多/-1空、entry_px、hard_stop、trail_px、notional_frac；null=空手）/ `engine.bollinger`（上中下軌、ATR14）/ `engine.stats`
   - `scores.news_smoothed`（-10~+10）、`scores.news_smoothed_auth_sq`（可信度平方影子變體）、`scores.hypothetical_adjustment`（影子假設，未套用）、`scores.news_items`（最新 10 則）
-  - `entry_shadow.summaries`、`exit_shadow.summaries`（含 avg_capture_rate 捕捉率）、`hard_exit_shadow.summary`、`lock4h_shadow.summary`
+  - `entry_shadow.summaries`、`exit_shadow.summaries`（含 avg_capture_rate 捕捉率）、`lock4h_shadow.summary`
   - `recent_events`（進出場/訊號，非心跳）
 - 已停用欄位（2026-12-24 使用者決定）：`scores.leading_raw` / `leading_smoothed` / `composite` / `agreement` / `leading_detail` 固定 `null`，前端勿顯示；`scores.leading_composite_discontinued: "2026-12-24"`。
 - 出場影子組合版已於 2026-12-25 停止（`exit_shadow.combo_discontinued` 標記），前端勿顯示 combo。
@@ -48,8 +48,8 @@
 | 新聞評分 | 最新 10 則方向/真實度、EMA 平滑、假設移動停利調整（收緊上限 25%、放寬上限 15% 僅移動停利、硬事件 50%+出場評估、永不放寬硬停損） | 累積中；閘門 ≥672 樣本且跨度 ≥7 天、+4h 命中 >55%、corr >0.15；2026-12-29 檢查只報告不自動套用 |
 | 可信度平方變體 | 與現行分數並行比 corr | 2026-12-25 起 |
 | 進場影子 | A 純分數進場 vs B 突破+分數過濾 | 累積中 |
-| 出場影子 | 峰值鎖定 1.5×ATR/60%、1%/60%、新聞收緊 vs 現行 | 累積中（組合版已停） |
-| 硬事件提前出場 | 持倉中首次不利高相關硬事件，假設次根 1m 開盤出場 vs 實際 | 2026-12-26 起正式累積（此前回填不計） |
+| 出場影子 | 峰值鎖定 1.5×ATR/60%、1%/60% vs 現行 | 累積中（組合版、新聞收緊已停） |
+| 硬事件提前出場 | 已取消 | 2026-12-27 使用者取消，歷史保留，勿復活 |
 | 4h+lock 影子 | 4h BB20,2 穿越、2×ATR 盤中硬停損、2.5×ATR 移動＋1.5×ATR/60% 鎖定、獨立 10,000 權益 | 2026-12-26 起，靜默記錄 |
 | 串流守護 | 秒級硬停損假設觸發記錄 | 只記錄不結算；修復成功靜默 |
 

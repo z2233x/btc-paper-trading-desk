@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T06:06:52.503641+00:00",
+ "generated_at_utc": "2026-12-26T06:21:48.486368+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48986.99,
+  "live_at_export": 48980.5,
   "last_closed_close": 49002.79,
   "snapshot_as_of_tpe": "2026-12-26T14:02:03+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T14:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T06:06:35.933496+00:00",
-  "news_raw": -4.52,
-  "news_smoothed": -0.41,
-  "news_raw_auth_sq": -4.07,
-  "news_smoothed_auth_sq": -0.45,
+  "generated_at_utc": "2026-12-26T06:21:36.012770+00:00",
+  "news_raw": -0.17,
+  "news_smoothed": -0.38,
+  "news_raw_auth_sq": 0.19,
+  "news_smoothed_auth_sq": -0.37,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,40 +58,11 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [
-   {
-    "title": "Who Struck Before the Heist?",
-    "reason": "被駭大額損失",
-    "source": "coingabbar.com",
-    "url": "https://coingabbar.com/en/binance-employees-hacked-second-north-korean-team",
-    "snippet": "# Binance Employees Hacked Before the Big Heist, But by Which Team?\n![Binance Employees Hacked Banner](https://d3iuzwoiyg9qa8.cloudfront.net/webadmin/storage/public/crypto-news/December2026/binance-employees-hacked-second-north-korean-team-6076.webp)\nOne North Korean team took about $6 billion. It turns out another had already reached staff machines. In [Binance news](https://www.coingabbar.com/en/bnb-chain-post-quantum-security-bsc-testnet-speed) today, the Wall Street Journal reports Binance employees hacked by the group behind FaceStealer: at least five, including two executives.\nThe intrus",
-    "hard_event_relevance": "high",
-    "published_at": "2026-12-26T05:05:00Z",
-    "semantic_key": "semantic:binance:hack_loss:6000m",
-    "entity": "binance",
-    "event_type": "hack_loss",
-    "amount_usd": 6000000000.0,
-    "is_new": false
-   }
-  ],
+  "hard_events": [],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -0.41,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
-    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1069.2,
-    "hypothetical_trail_px": null,
-    "hypothetical_hard_stop_px": null,
-    "hard_event": true,
-    "hard_event_adverse": true,
-    "hard_event_favorable": false,
-    "exit_evaluation": true
-   },
-   "if_short": {
-    "favorable_score": 0.41,
+    "favorable_score": -0.38,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -99,9 +70,23 @@
     "basis_distance": 1069.2,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
+    "exit_evaluation": false
+   },
+   "if_short": {
+    "favorable_score": 0.38,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
+    "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
+    "basis_distance": 1069.2,
+    "hypothetical_trail_px": null,
+    "hypothetical_hard_stop_px": null,
+    "hard_event": false,
+    "hard_event_adverse": false,
+    "hard_event_favorable": false,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -127,8 +112,20 @@
     "published_at": "2026-12-26T06:27:54Z",
     "source": "ripple.yam.com",
     "direction_score": 7,
-    "authenticity": 45,
-    "composite": 3.15,
+    "authenticity": 55,
+    "composite": 3.85,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "2 Levels Shape the Next Move",
+    "url": "https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026",
+    "published_at": "2026-12-26T06:05:51Z",
+    "source": "en.cryptonomist.ch",
+    "direction_score": 1,
+    "authenticity": 55,
+    "composite": 0.55,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -139,8 +136,8 @@
     "published_at": "2026-12-26T05:48:18Z",
     "source": "asumetech.com",
     "direction_score": -5,
-    "authenticity": 45,
-    "composite": -2.25,
+    "authenticity": 55,
+    "composite": -2.75,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -158,6 +155,18 @@
    },
    {
     "type": "news",
+    "title": "Crypto Market Value Falls 3.27% to $1.81 Trillion as Bitcoin Slips",
+    "url": "https://econotimes.com/Crypto-Market-Value-Falls-3-27-to-1-81-Trillion-as-Bitcoin-Slips-1789869",
+    "published_at": "2026-12-26T05:19:43Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin vượt 50.000 USD, thị trường tiền số phục hồi nhưng nhà đầu tư vẫn thận trọng",
     "url": "https://baomoi.com/bitcoin-vuot-50-000-usd-thi-truong-tien-so-phuc-hoi-nhung-nha-dau-tu-van-than-trong-c56853301.epi",
     "published_at": "2026-12-26T05:19:00Z",
@@ -165,30 +174,6 @@
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Who Struck Before the Heist?",
-    "url": "https://coingabbar.com/en/binance-employees-hacked-second-north-korean-team",
-    "published_at": "2026-12-26T05:05:00Z",
-    "source": "coingabbar.com",
-    "direction_score": -10,
-    "authenticity": 45,
-    "composite": -4.5,
-    "hard_event": true,
-    "hard_event_relevance": "high"
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Price Prediction: BTC Below $50K, Is Christmas Rally Over?",
-    "url": "https://coingabbar.com/en/bitcoin-price-prediction-btc-below-50k-is-christmas-rally-over",
-    "published_at": "2026-12-26T04:50:00Z",
-    "source": "coingabbar.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -505,7 +490,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T06:06:49Z"
+  "generated_at_utc": "2026-12-26T06:21:48Z"
  },
  "recent_events": [
   {

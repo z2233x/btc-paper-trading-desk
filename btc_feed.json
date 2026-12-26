@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T04:06:57.387043+00:00",
+ "generated_at_utc": "2026-12-26T04:21:59.284704+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48939.34,
+  "live_at_export": 48815.84,
   "last_closed_close": 49024.12,
   "snapshot_as_of_tpe": "2026-12-26T12:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T12:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T04:06:35.461321+00:00",
-  "news_raw": 3.31,
-  "news_smoothed": 2.42,
-  "news_raw_auth_sq": 2.91,
-  "news_smoothed_auth_sq": 2.15,
+  "generated_at_utc": "2026-12-26T04:21:39.735426+00:00",
+  "news_raw": -2.27,
+  "news_smoothed": 1.86,
+  "news_raw_auth_sq": -4.02,
+  "news_smoothed_auth_sq": 1.41,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -77,7 +77,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.42,
+    "favorable_score": 1.86,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -91,10 +91,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -2.42,
+    "favorable_score": -1.86,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 6,
+    "pct": 5,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1123.9,
     "hypothetical_trail_px": null,
@@ -134,6 +134,30 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin Trades Below $49,000 After 0.84% 24-Hour Decline",
+    "url": "https://econotimes.com/Bitcoin-Trades-Below-49-000-After-0-84-24-Hour-Decline-1789863",
+    "published_at": "2026-12-26T04:05:11Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "What Is the Market Not Telling Traders?",
+    "url": "https://coingabbar.com/en/crypto-news-dec-26-hidden-signals-traders-are-watching-now",
+    "published_at": "2026-12-26T03:30:00Z",
+    "source": "coingabbar.com",
+    "direction_score": -8,
+    "authenticity": 55,
+    "composite": -4.4,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin Falls to $49,445 as Long Liquidations Reach $5.16 Million",
     "url": "https://econotimes.com/Bitcoin-Falls-to-49-445-as-Long-Liquidations-Reach-5-16-Million-1789861",
     "published_at": "2026-12-26T03:25:21Z",
@@ -163,34 +187,10 @@
     "published_at": "2026-12-26T02:49:15Z",
     "source": "kucoin.com",
     "direction_score": -10,
-    "authenticity": 45,
-    "composite": -4.5,
+    "authenticity": 55,
+    "composite": -5.5,
     "hard_event": true,
     "hard_event_relevance": "high"
-   },
-   {
-    "type": "news",
-    "title": "WSJ调查：朝鲜黑客利用美国AI工具窃取约4亿美元加密货币",
-    "url": "https://panewslab.com/zh/articles/01a2b029-267a-71c5-9468-5858766c7e2b",
-    "published_at": "2026-12-26T02:23:36Z",
-    "source": "panewslab.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Trump-Linked Crypto Ventures Lose $8.5 Billion in 2026, FT Says",
-    "url": "https://financialwatchngr.com/2026/12/26/trump-linked-crypto-ventures-lose-8-5-billion-market-value-2026-financial-times-wlfi-trump-memecoin",
-    "published_at": "2026-12-26T02:11:07Z",
-    "source": "financialwatchngr.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
    },
    {
     "type": "social",
@@ -212,7 +212,7 @@
     "source": "x.com",
     "direction_score": -4,
     "authenticity": 15,
-    "composite": -0.03,
+    "composite": -0.07,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -223,8 +223,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 25,
-    "composite": 0.19,
+    "authenticity": 15,
+    "composite": 0.05,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -251,10 +251,10 @@
     "halted": false,
     "open_position": {
      "dir": 1,
-     "entry_px": 49530.9,
+     "entry_px": 49529.8,
      "entry_bar_utc": "2026-12-26T03:00:00Z",
-     "hard_stop": 48676.48,
-     "trail_px": 47897.83
+     "hard_stop": 48668.76,
+     "trail_px": 47888.9
     },
     "pending_entry": null,
     "pending_exit": null
@@ -505,7 +505,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T04:06:57Z"
+  "generated_at_utc": "2026-12-26T04:21:53Z"
  },
  "recent_events": [
   {

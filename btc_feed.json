@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T22:21:52.651769+00:00",
+ "generated_at_utc": "2026-12-26T22:34:06.927739+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49204.91,
+  "live_at_export": 49092.47,
   "last_closed_close": 49222.98,
   "snapshot_as_of_tpe": "2026-12-27T06:02:03+08:00"
  },
@@ -285,7 +285,7 @@
  "exit_shadow": {
   "design": {
    "peak_lock": "峰值浮盈達 +1.5xATR 啟動，停利下限=進場+峰值獲利x60%，只進不退",
-   "news_tighten": "新聞平滑分同向轉不利、有利分數<=-2.0 連續2次讀數確認，停利距離收緊50%，冷卻4h 且須回同向重新武裝",
+   "news_tighten_discontinued": "新聞轉向收緊已於 2026-12-27 停止（使用者決定），歷史紀錄保留於 exit_shadow_log.jsonl，不再累積",
    "lock_pct1": "峰值浮盈達 +1% 進場價啟動，停利下限=進場+峰值獲利x60%（2026-12-24 新增並行）",
    "combo_discontinued": "組合版已於 2026-12-25 停止（使用者決定），歷史紀錄保留於 exit_shadow_log.jsonl，不再累積",
    "entry": "BB 突破鏡像現行引擎，硬停損 2xATR",
@@ -340,94 +340,13 @@
     "open_position": null,
     "pending_entry": null,
     "pending_exit": null
-   },
-   "tighten_only": {
-    "mode": "tighten_only",
-    "trades": 3,
-    "wins": 1,
-    "win_rate": 0.3333,
-    "expectancy_net_ret": -0.003441,
-    "total_pnl_usdt": -45.53,
-    "equity": 9954.47,
-    "max_drawdown": -0.010746,
-    "avg_capture_rate": -8.7259,
-    "capture_samples": 3,
-    "halted": false,
-    "open_position": null,
-    "pending_entry": null,
-    "pending_exit": null
    }
   },
-  "combo_discontinued": "2026-12-25"
+  "combo_discontinued": "2026-12-25",
+  "news_tighten_discontinued": "2026-12-27"
  },
- "hard_exit_shadow": {
-  "design": {
-   "rule": "持倉中首次不利方向高相關硬事件 -> 假設立即出場（偵測後第一根1m開盤）vs 實際出場對照；每筆交易只取首個觸發事件",
-   "formal_start_utc": "2026-12-25T19:46:00+00:00",
-   "backfilled_note": "正式起算前樣本標 backfilled，不計入正式樣本數",
-   "cost_per_side": 0.0007,
-   "gate_note": "累積至 12/29 閘門檢查與 25 筆檢討一併判讀；未驗證前不套用到硬停損"
-  },
-  "summary": {
-   "formal": {
-    "samples": 0,
-    "settled": 0,
-    "hypo_total_pnl_usdt": 0,
-    "actual_total_pnl_usdt": 0,
-    "delta_total_usdt": 0,
-    "delta_positive": 0
-   },
-   "backfilled": {
-    "samples": 1,
-    "settled": 1,
-    "hypo_total_pnl_usdt": -95.2,
-    "actual_total_pnl_usdt": -108.82,
-    "delta_total_usdt": 13.62,
-    "delta_positive": 1
-   },
-   "all": {
-    "samples": 1,
-    "settled": 1,
-    "hypo_total_pnl_usdt": -95.2,
-    "actual_total_pnl_usdt": -108.82,
-    "delta_total_usdt": 13.62,
-    "delta_positive": 1
-   },
-   "diagnostics": {
-    "events_total": 3,
-    "retrospective_excluded": 2,
-    "low_relevance_in_position": 1,
-    "favorable_in_position": 0,
-    "ignored_after_first": 0
-   }
-  },
-  "samples": [
-   {
-    "id": "trade4:semantic:coinbase:hack_loss:80m",
-    "trade_no": 4,
-    "dir": 1,
-    "entry_px": 50374.99,
-    "entry_ts_utc": "2026-12-25T11:02:05+00:00",
-    "event_ts_utc": "2026-12-25T13:21:53.188506+00:00",
-    "event_title": "Coinbase confirms corporate funds stolen amid reports of $80M in crypto withdrawals",
-    "event_reason": "被駭大額損失",
-    "event_source": "crypto.news",
-    "relevance": "high",
-    "semantic_key": "semantic:coinbase:hack_loss:80m",
-    "entity": "coinbase",
-    "amount_usd": 80000000.0,
-    "backfilled": true,
-    "hypo_exit_px": 49557.1,
-    "hypo_price_source": "cache",
-    "hypo_pnl_usdt": -95.2,
-    "actual_exit_px": 49430.0,
-    "actual_exit_reason": "hard_stop_intraday_15m",
-    "actual_pnl_usdt": -108.82,
-    "delta_usdt": 13.62,
-    "settled": true
-   }
-  ]
- },
+ "hard_exit_shadow": null,
+ "hard_exit_shadow_discontinued": "2026-12-27",
  "lock4h_shadow": {
   "design": {
    "strategy": "4h BB20,2 穿越進場 + 硬停損2xATR + 移動停利2.5xATR + 峰值鎖定1.5xATR/60%",
@@ -764,7 +683,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T22:21:32Z"
+  "generated_at_utc": "2026-12-26T22:34:00Z"
  },
  "recent_events": [],
  "field_notes": {
@@ -774,7 +693,7 @@
   "scores.leading_raw/leading_smoothed/composite/agreement/leading_detail": "領先指標與合成分數已於 2026-12-24 停止測試，固定 null（schema 相容保留）",
   "scores.hypothetical_adjustment": "影子假設調整，未套用",
   "exit_shadow.summaries.*.avg_capture_rate": "出場獲利/峰值獲利",
-  "hard_exit_shadow.summary.*.delta_total_usdt": "假設提前出場-實際出場總損益差，正=提前出場較好（影子未套用）",
+  "hard_exit_shadow": "硬事件提前出場影子已於 2026-12-27 取消，固定 null（歷史保留）",
   "lock4h_shadow.summary": "4h BB突破+峰值鎖定1.5ATR/60%影子（2026-12-26起，獨立10000權益，equity_cost2為雙倍成本對照；靜默未套用）",
   "treenews_shadow.summary": "TreeNews硬事件影子（2026-12-26起，lead_vs_keenable領先分鐘、uncorroborated_rate未佐證率代理；靜默未套用）"
  }

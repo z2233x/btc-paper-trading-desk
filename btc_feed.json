@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T12:07:05.771218+00:00",
+ "generated_at_utc": "2026-12-26T12:21:52.213629+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49352.63,
+  "live_at_export": 49249.25,
   "last_closed_close": 49282.84,
   "snapshot_as_of_tpe": "2026-12-26T20:02:08+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T20:02:08+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T12:06:52.231850+00:00",
-  "news_raw": 6.24,
-  "news_smoothed": 4.9,
-  "news_raw_auth_sq": 6.71,
-  "news_smoothed_auth_sq": 5.03,
+  "generated_at_utc": "2026-12-26T12:21:36.702635+00:00",
+  "news_raw": 2.25,
+  "news_smoothed": 4.58,
+  "news_raw_auth_sq": 2.45,
+  "news_smoothed_auth_sq": 4.72,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -77,7 +77,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.9,
+    "favorable_score": 4.58,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -91,10 +91,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -4.9,
+    "favorable_score": -4.58,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 12,
+    "pct": 11,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1014.72,
     "hypothetical_trail_px": null,
@@ -134,6 +134,18 @@
    },
    {
     "type": "news",
+    "title": "JPMorgan's Strategy Stake Grows, but 50% Claim Uses March Baseline",
+    "url": "https://spendnode.io/blog/jpmorgan-s-strategy-stake-grows-but-50-claim-uses-march-baseline",
+    "published_at": "2026-12-26T11:26:12Z",
+    "source": "spendnode.io",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "U.S. Spot Bitcoin ETFs Face First Annual Outflows in 2026",
     "url": "https://gncrypto.news/news/us-spot-bitcoin-etfs-first-annual-outflows-2026",
     "published_at": "2026-12-26T11:25:07Z",
@@ -164,31 +176,19 @@
     "source": "news.bitcoin.com",
     "direction_score": -1,
     "authenticity": 55,
-    "composite": -0.14,
+    "composite": -0.55,
     "hard_event": false,
     "hard_event_relevance": null
    },
    {
     "type": "news",
-    "title": "Bitcoin Slips Back Toward $49,000 as the Christmas Rally Fades, With Sentiment at 15 and Ether Near $1,560",
-    "url": "https://bitcoininsider.org/article/bitcoin-near-49000-as-christmas-rally-fades-extreme-fear-15-ether-1560-saturday-december-26-market-update",
-    "published_at": "2026-12-26T10:07:44Z",
-    "source": "bitcoininsider.org",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto ETFs Attract $51M as Bitcoin Surges on Christmas Eve",
-    "url": "https://dailystar.co.za/2026/12/26/crypto-etfs-attract-51m-as-bitcoin-surges-on-christmas-eve",
-    "published_at": "2026-12-26T10:02:39Z",
-    "source": "dailystar.co.za",
-    "direction_score": 5,
+    "title": "Follow the Money. It’s Moving Again.",
+    "url": "https://open.substack.com/pub/theunredactedbastard/p/follow-the-money-its-moving-again?r=1pcx31",
+    "published_at": "2026-12-26T10:15:34Z",
+    "source": "open.substack.com",
+    "direction_score": 0,
     "authenticity": 55,
-    "composite": 2.75,
+    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -212,7 +212,7 @@
     "source": "x.com",
     "direction_score": -4,
     "authenticity": 15,
-    "composite": -0.07,
+    "composite": -0.03,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -223,8 +223,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 15,
-    "composite": 0.05,
+    "authenticity": 25,
+    "composite": 0.08,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -505,7 +505,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T12:07:05Z"
+  "generated_at_utc": "2026-12-26T12:21:52Z"
  },
  "recent_events": [
   {

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T15:51:44.640985+00:00",
+ "generated_at_utc": "2026-12-26T16:06:51.342398+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49366.73,
-  "last_closed_close": 49333.4,
-  "snapshot_as_of_tpe": "2026-12-26T23:02:03+08:00"
+  "live_at_export": 49414.79,
+  "last_closed_close": 49379.53,
+  "snapshot_as_of_tpe": "2026-12-27T00:02:00+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50095.09,
-   "mid": 49401.29,
-   "lower": 48707.48,
-   "atr14": 370.97,
+   "upper": 50090.46,
+   "mid": 49397.16,
+   "lower": 48703.87,
+   "atr14": 355.74,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T23:02:03+08:00"
+  "updated_at": "2026-12-27T00:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T15:51:36.571684+00:00",
-  "news_raw": 2.63,
-  "news_smoothed": 5.11,
-  "news_raw_auth_sq": 2.8,
-  "news_smoothed_auth_sq": 5.49,
+  "generated_at_utc": "2026-12-26T16:06:38.731114+00:00",
+  "news_raw": -0.21,
+  "news_smoothed": 4.47,
+  "news_raw_auth_sq": -0.17,
+  "news_smoothed_auth_sq": 4.81,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,12 +62,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 5.11,
+    "favorable_score": 4.47,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 8,
+    "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 927.43,
+    "basis_distance": 889.35,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -76,12 +76,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -5.11,
+    "favorable_score": -4.47,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 13,
+    "pct": 11,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 927.43,
+    "basis_distance": 889.35,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -119,6 +119,30 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin Historical Data - Investing.com PH",
+    "url": "https://m.ph.investing.com/indices/investing.com-btc-usd-historical-data",
+    "published_at": "2026-12-26T15:44:51Z",
+    "source": "m.ph.investing.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Mid Sized Bitcoin Whales Down 2% After BTC Tests $50,000",
+    "url": "https://newsbtc.com/bitcoin-news/bitcoin-whales-paper-losses-50000",
+    "published_at": "2026-12-26T15:36:52Z",
+    "source": "newsbtc.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027?",
     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/26/crypto-hacks-and-quantum-computing-fears-are-growing-will-your-crypto-holdings-be-safe-in-2027",
     "published_at": "2026-12-26T15:16:40Z",
@@ -149,31 +173,19 @@
     "source": "gate.com",
     "direction_score": 3,
     "authenticity": 55,
-    "composite": 0.41,
+    "composite": 1.65,
     "hard_event": false,
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Trump Media (NASDAQ: DJT) Has Moved Nearly 2,800 BTC To Exchanges Amid Mounting Debt Pressures",
-    "url": "https://foreignpolicyjournal.com/2026/12/26/trump-media-nasdaq-djt-has-moved-nearly-2800-btc-to-exchanges-amid-mounting-debt-pressures",
-    "published_at": "2026-12-26T14:22:00Z",
-    "source": "foreignpolicyjournal.com",
+    "type": "social",
+    "title": "Sui Insiders💧 (@SuiInsiders) on X",
+    "url": "https://x.com/SuiInsiders/status/2136775475414564974",
+    "published_at": "2026-12-26T10:45:47Z",
+    "source": "x.com",
     "direction_score": 0,
-    "authenticity": 55,
+    "authenticity": 25,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "US Spot Bitcoin ETFs Record $281.7M Inflows on December 24 | Gate News",
-    "url": "https://gate.com/news/detail/BTC/us-spot-bitcoin-etfs-record-2817m-inflows-on-december-24-26509180",
-    "published_at": "2026-12-26T14:13:37Z",
-    "source": "gate.com",
-    "direction_score": 7,
-    "authenticity": 55,
-    "composite": 3.85,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -197,19 +209,7 @@
     "source": "x.com",
     "direction_score": -4,
     "authenticity": 15,
-    "composite": -0.03,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "social",
-    "title": "Bitcoin News Alerts 🔥🎙️ (@btcnewsalerts)",
-    "url": "https://x.com/btcnewsalerts",
-    "published_at": null,
-    "source": "x.com",
-    "direction_score": 6,
-    "authenticity": 25,
-    "composite": 0.19,
+    "composite": -0.07,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -239,7 +239,7 @@
      "entry_px": 49529.8,
      "entry_bar_utc": "2026-12-26T03:00:00Z",
      "hard_stop": 48668.76,
-     "trail_px": 48523.01
+     "trail_px": 48561.5
     },
     "pending_entry": null,
     "pending_exit": null
@@ -453,15 +453,15 @@
    "price_source": "binance_vision",
    "bars_fetched": 1000,
    "sim_first_bar_utc": "2026-12-26T00:00:00Z",
-   "sim_last_bar_utc": "2026-12-26T08:00:00Z",
-   "last_close": 49282.84,
+   "sim_last_bar_utc": "2026-12-26T12:00:00Z",
+   "last_close": 49379.53,
    "snapshot": {
-    "last_closed_bar_utc": "2026-12-26T08:00:00Z",
-    "last_closed_close": 49282.84,
-    "bb_upper": 50807.17,
-    "bb_mid": 48583.99,
-    "bb_lower": 46360.81,
-    "atr14": 969.36,
+    "last_closed_bar_utc": "2026-12-26T12:00:00Z",
+    "last_closed_close": 49379.53,
+    "bb_upper": 50864.81,
+    "bb_mid": 48681.07,
+    "bb_lower": 46497.33,
+    "atr14": 926.02,
     "bb_position": "inside"
    },
    "note": "正式累積自 2026-12-26 09:18:18 CST 起，不回填歷史交易；歷史回測未證明 edge，待 25 筆檢討/驗收判讀"
@@ -490,7 +490,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T15:51:44Z"
+  "generated_at_utc": "2026-12-26T16:06:51Z"
  },
  "treenews_shadow": {
   "design": {
@@ -743,7 +743,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T15:51:30Z"
+  "generated_at_utc": "2026-12-26T16:06:30Z"
  },
  "recent_events": [
   {

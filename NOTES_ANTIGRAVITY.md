@@ -25,7 +25,7 @@
 - 節奏：新聞評分持倉/pending 中每 5 分鐘、空手每 15 分鐘；feed 隨評分推送。網站本身**不抓新聞**，只讀 feed；即時價格前端直連 Binance WebSocket（`wss://data-stream.binance.vision/ws/btcusdt@aggTrade`），`price.live_at_export` 只是匯出快照。
 - 新鮮度以 JSON 內 `generated_at_utc` 為準（raw 有短暫快取延遲）；分數 >20 分鐘未更新亮黃燈、抓取失敗紅燈，價格新鮮度分開追蹤。
 - 主要欄位（schema_version 1）：
-  - `engine.equity_usdt` / `engine.position`（dir 1多/-1空、entry_px、hard_stop、trail_px、notional_frac；null=空手）/ `engine.bollinger`（上中下軌、ATR14）/ `engine.stats`
+  - `engine.equity_usdt` / `engine.position`（dir 1多/-1空、entry_px、hard_stop、trail_px=有效出場線、trail_px_base/trail_px_news 對照帳、lock_floor 峰值鎖定下限、peak_profit_px、exit_binding、notional_frac；null=空手）/`engine.peak_lock`（峰值鎖定 1.5ATR/60% 已於 2026-12-27 套用紙上引擎：峰值浮盈達 1.5×ATR 訊號根啟動，下限=進場+峰值浮盈×60% 只進不退，有效出場線=新聞調整移停與鎖定下限取較有利者，硬停損不動）/ `engine.bollinger`（上中下軌、ATR14）/ `engine.stats`
   - `scores.news_smoothed`（-10~+10）、`scores.news_adjustment`（新聞調整，2026-12-27 已套用到紙上移動停利；`hypothetical_adjustment` 相容舊名）、`scores.news_items`（最新 10 則）、`treenews_hard_events`
   - 影子欄位：`exit_shadow` 為峰值鎖定影子（2026-12-27 恢復，只留 baseline + lock_only 1.5ATR/60%，前端顯示卡片）；`entry_shadow`/`lock4h_shadow`/`scores.news_smoothed_auth_sq` 已於 2026-12-27 停止，固定 `null` + `*_discontinued`，前端勿顯示
   - `recent_events`（進出場/訊號，非心跳）
@@ -41,7 +41,7 @@
 - 網站顯示原則：乾淨淺色、每點標文字（進場/移動停利/硬停損/現價/布林軌，附價格與圖例）、不重疊不截斷、狀態文字單一正確。
 - 憑證走安全輸入，永不寫進 repo、筆記或聊天。
 
-## 4. 影子清單與邊界（僅峰值鎖定 1.5ATR/60% 於 2026-12-27 恢復、其餘影子已停止；新聞評分、TreeNews 硬事件與已套用紙上移動停利調整保留，收緊≤25%/放寬≤15%/硬事件50%，永不放寬硬停損，對照帳 trail_px_base）
+## 4. 影子清單與邊界（僅峰值鎖定 1.5ATR/60% 於 2026-12-27 恢復、其餘影子已停止；新聞評分、TreeNews 硬事件與已套用紙上移動停利調整（收緊≤25%/放寬≤15%/硬事件50%）與已套用峰值鎖定 1.5ATR/60% 保留，永不放寬硬停損，對照帳 trail_px_base/trail_px_news）
 
 | 影子 | 內容 | 狀態 |
 |---|---|---|

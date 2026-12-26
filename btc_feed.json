@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T11:06:57.271350+00:00",
+ "generated_at_utc": "2026-12-26T11:22:06.716261+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49428.58,
+  "live_at_export": 49317.49,
   "last_closed_close": 49389.52,
   "snapshot_as_of_tpe": "2026-12-26T19:02:01+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T19:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T11:06:38.310096+00:00",
-  "news_raw": 5.66,
-  "news_smoothed": 4.0,
-  "news_raw_auth_sq": 5.96,
-  "news_smoothed_auth_sq": 3.9,
+  "generated_at_utc": "2026-12-26T11:21:38.652501+00:00",
+  "news_raw": 6.24,
+  "news_smoothed": 4.26,
+  "news_raw_auth_sq": 6.71,
+  "news_smoothed_auth_sq": 4.24,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -58,35 +58,50 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "Bitcoin's Brief Run Above $50,000 Fades as ETF Flows and a Coinbase Disclosure Pull in Opposite Directions",
+    "reason": "被駭大額損失",
+    "source": "ad-hoc-news.de",
+    "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/bitcoin-s-brief-run-above-50-000-fades-as-etf-flows-and-a-coinbase-disclosure-pull-in-opposite/70702124",
+    "snippet": "# Bitcoin's Brief Run Above $50,000 Fades as ETF Flows and a Coinbase Disclosure Pull in Opposite Directions\nBitcoin fell 1.9% to \\$48,901 after briefly clearing \\$50,000; Coinbase reported a patched exploit, and spot BTC ETFs saw a \\$7.6 million weekly net inflow.\nPublished on 12/26/2026 at 12:00 | Editorial boerse-global.de\n\nBitcoin's holiday push past the $50,000 mark proved short-lived. The token has surrendered that breakout, trading at $48,901.00, down 1.9% on the day and back beneath the round-number threshold it had briefly cleared.\nThe retreat followed Coinbase's disclosure that unkno",
+    "hard_event_relevance": "high",
+    "published_at": "2026-12-26T11:00:50Z",
+    "semantic_key": "semantic:coinbase:hack_loss:8m",
+    "entity": "coinbase",
+    "event_type": "hack_loss",
+    "amount_usd": 7600000.0,
+    "is_new": true
+   }
+  ],
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.0,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 6,
+    "favorable_score": 4.26,
+    "action": "大幅收緊移動停利＋出場評估",
+    "direction": "tighten",
+    "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1049.22,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
-    "hard_event_adverse": false,
+    "hard_event": true,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -4.0,
+    "favorable_score": -4.26,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 10,
+    "pct": 11,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1049.22,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -114,6 +129,30 @@
     "direction_score": 7,
     "authenticity": 55,
     "composite": 3.85,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin's Brief Run Above $50,000 Fades as ETF Flows and a Coinbase Disclosure Pull in Opposite Directions",
+    "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/bitcoin-s-brief-run-above-50-000-fades-as-etf-flows-and-a-coinbase-disclosure-pull-in-opposite/70702124",
+    "published_at": "2026-12-26T11:00:50Z",
+    "source": "ad-hoc-news.de",
+    "direction_score": -2,
+    "authenticity": 55,
+    "composite": -1.1,
+    "hard_event": true,
+    "hard_event_relevance": "high"
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin ETFs in 2026: Record Outflows and the First Losing Year",
+    "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-2026-record-outflows-first-losing-year",
+    "published_at": "2026-12-26T11:00:00Z",
+    "source": "news.bitcoin.com",
+    "direction_score": -1,
+    "authenticity": 55,
+    "composite": -0.14,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -154,30 +193,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Strategy BTC-per-share falls 8.7% despite 182,500 BTC haul; Strive calls dip historic",
-    "url": "https://coinalertnews.com/news/2026/12/26/strategy-btc-per-share-falls",
-    "published_at": "2026-12-26T09:23:30Z",
-    "source": "coinalertnews.com",
-    "direction_score": 3,
-    "authenticity": 45,
-    "composite": 0.34,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin slips below $50,000 as ether leads December's crypto recovery",
-    "url": "https://techi.com/bitcoin-below-50000-ether-leads-crypto-recovery",
-    "published_at": "2026-12-26T09:14:46Z",
-    "source": "techi.com",
-    "direction_score": -4,
-    "authenticity": 55,
-    "composite": -2.2,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Michael Saylor (@saylor) on X",
     "url": "https://x.com/saylor/status/2136577695211303376",
@@ -197,7 +212,7 @@
     "source": "x.com",
     "direction_score": -4,
     "authenticity": 15,
-    "composite": -0.03,
+    "composite": -0.07,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -400,7 +415,7 @@
     "delta_positive": 1
    },
    "diagnostics": {
-    "events_total": 3,
+    "events_total": 4,
     "retrospective_excluded": 2,
     "low_relevance_in_position": 1,
     "favorable_in_position": 0,
@@ -490,7 +505,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T11:06:53Z"
+  "generated_at_utc": "2026-12-26T11:22:02Z"
  },
  "recent_events": [
   {

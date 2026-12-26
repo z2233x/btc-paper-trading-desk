@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T03:37:31.304024+00:00",
+ "generated_at_utc": "2026-12-26T03:51:54.598913+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T11:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T03:36:57.220445+00:00",
-  "news_raw": 1.84,
-  "news_smoothed": 2.16,
-  "news_raw_auth_sq": 1.86,
-  "news_smoothed_auth_sq": 1.94,
+  "generated_at_utc": "2026-12-26T03:51:37.115044+00:00",
+  "news_raw": 3.31,
+  "news_smoothed": 2.3,
+  "news_raw_auth_sq": 2.91,
+  "news_smoothed_auth_sq": 2.05,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -77,7 +77,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.16,
+    "favorable_score": 2.3,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -91,10 +91,10 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -2.16,
+    "favorable_score": -2.3,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1065.45,
     "hypothetical_trail_px": null,
@@ -127,8 +127,32 @@
     "published_at": "2026-12-26T06:27:54Z",
     "source": "ripple.yam.com",
     "direction_score": 7,
-    "authenticity": 55,
-    "composite": 0.96,
+    "authenticity": 45,
+    "composite": 3.15,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin Falls to $49,445 as Long Liquidations Reach $5.16 Million",
+    "url": "https://econotimes.com/Bitcoin-Falls-to-49-445-as-Long-Liquidations-Reach-5-16-Million-1789861",
+    "published_at": "2026-12-26T03:25:21Z",
+    "source": "econotimes.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Crypto Prices on Dec. 26: BTC Rises 1.11%, CC Surges 8.21%",
+    "url": "https://ittimes.com/news/articleView.html?idxno=88693",
+    "published_at": "2026-12-26T02:51:51Z",
+    "source": "ittimes.com",
+    "direction_score": 10,
+    "authenticity": 45,
+    "composite": 4.5,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -139,8 +163,8 @@
     "published_at": "2026-12-26T02:49:15Z",
     "source": "kucoin.com",
     "direction_score": -10,
-    "authenticity": 55,
-    "composite": -5.5,
+    "authenticity": 45,
+    "composite": -4.5,
     "hard_event": true,
     "hard_event_relevance": "high"
    },
@@ -158,37 +182,13 @@
    },
    {
     "type": "news",
-    "title": "Bitcoin Tops $50,000 as US Spot ETFs Take In $281.7 Million",
-    "url": "https://financialwatchngr.com/2026/12/26/bitcoin-tops-50000-us-spot-bitcoin-etfs-281-7-million-inflow-december-25-2026",
-    "published_at": "2026-12-26T02:10:30Z",
+    "title": "Trump-Linked Crypto Ventures Lose $8.5 Billion in 2026, FT Says",
+    "url": "https://financialwatchngr.com/2026/12/26/trump-linked-crypto-ventures-lose-8-5-billion-market-value-2026-financial-times-wlfi-trump-memecoin",
+    "published_at": "2026-12-26T02:11:07Z",
     "source": "financialwatchngr.com",
-    "direction_score": 10,
-    "authenticity": 55,
-    "composite": 5.5,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Ends Christmas Near $50,000, Its Best Close Since Dec. 9",
-    "url": "https://jbiznews.com/bitcoin-christmas-close-near-50000-best-since-dec-9",
-    "published_at": "2026-12-26T02:03:04Z",
-    "source": "jbiznews.com",
     "direction_score": 0,
     "authenticity": 55,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "CC Surges +8.5% as BTW Craters -9.3% in a Market Frozen by Extreme",
-    "url": "https://thecurrencyanalytics.com/breaking-news/cc-surges-8-5-as-btw-craters-9-3-in-a-market-frozen-by-extreme-fear",
-    "published_at": "2026-12-26T02:02:31Z",
-    "source": "thecurrencyanalytics.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -212,7 +212,7 @@
     "source": "x.com",
     "direction_score": -4,
     "authenticity": 15,
-    "composite": -0.07,
+    "composite": -0.03,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -223,8 +223,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 15,
-    "composite": 0.05,
+    "authenticity": 25,
+    "composite": 0.19,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -501,7 +501,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T03:37:21Z"
+  "generated_at_utc": "2026-12-26T03:51:51Z"
  },
  "recent_events": [
   {

@@ -398,7 +398,16 @@ function renderAgentCards() {
   // 代表-only去重重新累積）：sc.hard_events 為 TreeNews 活躍 high 清單
   const hardEventsTxt =
     Array.isArray(sc.hard_events) && sc.hard_events.length
-      ? sc.hard_events.map((e) => esc(e.title || e)).join("、")
+      ? sc.hard_events
+          .map((e) => {
+            const pub = e.published_at_utc || e.published_at;
+            const det = e.detected_at_utc || e.detected_at;
+            const lagMin =
+              pub && det ? Math.round((Date.parse(det) - Date.parse(pub)) / 60000) : null;
+            const lagTxt = Number.isFinite(lagMin) ? `（發布→偵測 ${lagMin} 分）` : "";
+            return `${esc(e.title || e)}<br/><span class="mono">發布 ${fmtTpeShort(pub)} TPE · 偵測 ${fmtTpeShort(det)} TPE${lagTxt}</span>`;
+          })
+          .join("<br/>")
       : "無活躍硬事件";
   const tn = state.feed.treenews_hard_events || state.feed.treenews_shadow || {};
   const tnSum = tn.summary || {};

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T23:22:06.013416+00:00",
+ "generated_at_utc": "2026-12-26T23:33:36.896456+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整與峰值鎖定1.5ATR/60%已於2026-12-27套用到紙上出場（新聞閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49274.4,
+  "live_at_export": 49301.58,
   "last_closed_close": 49263.19,
   "snapshot_as_of_tpe": "2026-12-27T07:08:50+08:00"
  },
@@ -975,7 +975,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T23:21:48Z"
+  "generated_at_utc": "2026-12-26T23:31:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

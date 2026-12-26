@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T22:06:46.443508+00:00",
+ "generated_at_utc": "2026-12-26T22:21:52.651769+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49389.46,
+  "live_at_export": 49204.91,
   "last_closed_close": 49222.98,
   "snapshot_as_of_tpe": "2026-12-27T06:02:03+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-27T06:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T22:06:37.405203+00:00",
-  "news_raw": 5.12,
-  "news_smoothed": 5.93,
-  "news_raw_auth_sq": 5.2,
-  "news_smoothed_auth_sq": 5.73,
+  "generated_at_utc": "2026-12-26T22:21:39.675051+00:00",
+  "news_raw": 3.07,
+  "news_smoothed": 5.59,
+  "news_raw_auth_sq": 3.87,
+  "news_smoothed_auth_sq": 5.5,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,10 +62,10 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 5.93,
+    "favorable_score": 5.59,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 9,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 777.93,
     "hypothetical_trail_px": null,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -5.93,
+    "favorable_score": -5.59,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 15,
+    "pct": 14,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 777.93,
     "hypothetical_trail_px": null,
@@ -107,13 +107,25 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin hovers near $50,000 after brief holiday push above the mark",
+    "url": "https://cryptobriefing.com/bitcoin-hovers-near-50000-holiday-etf-inflows",
+    "published_at": "2026-12-26T22:00:42Z",
+    "source": "cryptobriefing.com",
+    "direction_score": 10,
+    "authenticity": 55,
+    "composite": 5.5,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Crypto treasury stocks drop below net asset value in 2026 shakeout as Strategy sells 6,947 BTC",
     "url": "https://crypto-reporter.com/news/crypto-treasury-stocks-drop-below-net-asset-value-in-2026-shakeout-as-strategy-sells-6947-btc-134811",
     "published_at": "2026-12-26T21:36:00Z",
     "source": "crypto-reporter.com",
     "direction_score": -10,
     "authenticity": 55,
-    "composite": -1.38,
+    "composite": -5.5,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -131,13 +143,25 @@
    },
    {
     "type": "news",
+    "title": "Gate Crypto Flash News and Market Updates (Page 1) | Gate US",
+    "url": "https://gate.com/en-us/news/insight/cryptocurrency/regulationandpolicy/58",
+    "published_at": "2026-12-26T21:03:55Z",
+    "source": "gate.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Stock Market Recap, Dec 26, 2026: Bitcoin Pulls Back From $50K Breakout",
     "url": "https://usmarketstoday.com/archive/2026-12-26",
     "published_at": "2026-12-26T21:00:00Z",
     "source": "usmarketstoday.com",
     "direction_score": 7,
-    "authenticity": 45,
-    "composite": 3.15,
+    "authenticity": 55,
+    "composite": 3.85,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -154,30 +178,6 @@
     "hard_event_relevance": null
    },
    {
-    "type": "news",
-    "title": "Ethereum above ___ on December 27?",
-    "url": "https://octagonai.co/markets/crypto/ethereum/ethereum-above-on-december-27",
-    "published_at": "2026-12-26T17:20:44Z",
-    "source": "octagonai.co",
-    "direction_score": 5,
-    "authenticity": 55,
-    "composite": 2.75,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "MSTR Stock Before Monday's 8-K: Strategy's 855,000 Bitcoin Cost $64.4 Billion and Are Worth About $42 Billion - FinanceFeeds",
-    "url": "https://financefeeds.com/mstr-stock-before-mondays-8-k-strategys-855000-bitcoin-cost-64-4-billion-and-are-worth-about-42-billion",
-    "published_at": "2026-12-26T17:09:12Z",
-    "source": "financefeeds.com",
-    "direction_score": 3,
-    "authenticity": 45,
-    "composite": 1.35,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "BATMAN ⚡ (@CryptosBatman) on X",
     "url": "https://x.com/CryptosBatman/status/2136829789587574965",
@@ -185,7 +185,7 @@
     "source": "x.com",
     "direction_score": -4,
     "authenticity": 25,
-    "composite": -0.72,
+    "composite": -0.71,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -209,7 +209,7 @@
     "source": "x.com",
     "direction_score": -4,
     "authenticity": 15,
-    "composite": -0.03,
+    "composite": -0.07,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -484,7 +484,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T22:06:46Z"
+  "generated_at_utc": "2026-12-26T22:21:52Z"
  },
  "treenews_shadow": {
   "design": {
@@ -764,7 +764,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T22:06:30Z"
+  "generated_at_utc": "2026-12-26T22:21:32Z"
  },
  "recent_events": [],
  "field_notes": {

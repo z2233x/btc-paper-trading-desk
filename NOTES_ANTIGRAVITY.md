@@ -27,10 +27,10 @@
 - 主要欄位（schema_version 1）：
   - `engine.equity_usdt` / `engine.position`（dir 1多/-1空、entry_px、hard_stop、trail_px、notional_frac；null=空手）/ `engine.bollinger`（上中下軌、ATR14）/ `engine.stats`
   - `scores.news_smoothed`（-10~+10）、`scores.news_adjustment`（新聞調整，2026-12-27 已套用到紙上移動停利；`hypothetical_adjustment` 相容舊名）、`scores.news_items`（最新 10 則）、`treenews_hard_events`
-  - 所有影子測試欄位（`entry_shadow`/`exit_shadow`/`lock4h_shadow`/`scores.news_smoothed_auth_sq`）已於 2026-12-27 停止，固定 `null` + `*_discontinued`，前端勿顯示
+  - 影子欄位：`exit_shadow` 為峰值鎖定影子（2026-12-27 恢復，只留 baseline + lock_only 1.5ATR/60%，前端顯示卡片）；`entry_shadow`/`lock4h_shadow`/`scores.news_smoothed_auth_sq` 已於 2026-12-27 停止，固定 `null` + `*_discontinued`，前端勿顯示
   - `recent_events`（進出場/訊號，非心跳）
 - 已停用欄位（2026-12-24 使用者決定）：`scores.leading_raw` / `leading_smoothed` / `composite` / `agreement` / `leading_detail` 固定 `null`，前端勿顯示；`scores.leading_composite_discontinued: "2026-12-24"`。
-- 所有影子測試已於 2026-12-27 停止（使用者指示），前端勿顯示影子面板/變體。
+- 影子測試僅保留峰值鎖定 1.5ATR/60%（2026-12-27 使用者恢復，1%/60% 刪除）；其餘影子已停止，前端勿顯示其面板/變體。
 - 完整欄位表以 Muse 端 `FEED_API.md` 為準，欄位增減會先同步本筆記。
 
 ## 3. 部署規則
@@ -41,14 +41,14 @@
 - 網站顯示原則：乾淨淺色、每點標文字（進場/移動停利/硬停損/現價/布林軌，附價格與圖例）、不重疊不截斷、狀態文字單一正確。
 - 憑證走安全輸入，永不寫進 repo、筆記或聊天。
 
-## 4. 影子清單與邊界（所有影子測試已於 2026-12-27 停止；新聞評分、TreeNews 硬事件與已套用紙上移動停利調整保留，收緊≤25%/放寬≤15%/硬事件50%，永不放寬硬停損，對照帳 trail_px_base）
+## 4. 影子清單與邊界（僅峰值鎖定 1.5ATR/60% 於 2026-12-27 恢復、其餘影子已停止；新聞評分、TreeNews 硬事件與已套用紙上移動停利調整保留，收緊≤25%/放寬≤15%/硬事件50%，永不放寬硬停損，對照帳 trail_px_base）
 
 | 影子 | 內容 | 狀態 |
 |---|---|---|
 | 新聞評分 | 最新 10 則方向/真實度、EMA 平滑、假設移動停利調整（收緊上限 25%、放寬上限 15% 僅移動停利、硬事件 50%+出場評估、永不放寬硬停損） | 累積中；閘門 ≥672 樣本且跨度 ≥7 天、+4h 命中 >55%、corr >0.15；2026-12-29 檢查只報告不自動套用 |
 | 可信度平方變體 | 與現行分數並行比 corr | 2026-12-27 已停止，歷史保留 |
 | 進場影子 | A 純分數進場 vs B 突破+分數過濾 | 2026-12-27 已停止，歷史保留 |
-| 出場影子 | 峰值鎖定 1.5×ATR/60%、1%/60% vs 現行 | 2026-12-27 已停止，歷史保留 |
+| 出場影子 | 峰值鎖定 1.5×ATR/60% vs 現行（baseline） | 2026-12-27 恢復（唯一保留影子）；1%/60% 已刪除，歷史保留 |
 | TreeNews 硬事件主源 | 每 5 分鐘輪詢、kind/importance/mainStock 判定、語意去重 24h；首次 high 通知一次、活躍 high（24h）驅動假設調整 | 2026-12-27 切換主源；同日新聞評分主源亦換 TreeNews+交易所公告/RSS補漏，Keenable完整移除（G段閘門重新累積）；領先/未佐證率驗證中；新聞調整已套用紙上移停、不動硬停損 |
 | 硬事件提前出場 | 已取消 | 2026-12-27 使用者取消，歷史保留，勿復活 |
 | 4h+lock 影子 | 4h BB20,2 穿越、2×ATR 盤中硬停損、2.5×ATR 移動＋1.5×ATR/60% 鎖定、獨立 10,000 權益 | 2026-12-27 已停止，歷史保留 |

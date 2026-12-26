@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T12:21:52.213629+00:00",
+ "generated_at_utc": "2026-12-26T12:36:47.939976+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49249.25,
+  "live_at_export": 49236.58,
   "last_closed_close": 49282.84,
   "snapshot_as_of_tpe": "2026-12-26T20:02:08+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T20:02:08+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T12:21:36.702635+00:00",
-  "news_raw": 2.25,
-  "news_smoothed": 4.58,
-  "news_raw_auth_sq": 2.45,
-  "news_smoothed_auth_sq": 4.72,
+  "generated_at_utc": "2026-12-26T12:36:34.260231+00:00",
+  "news_raw": 2.22,
+  "news_smoothed": 4.3,
+  "news_raw_auth_sq": 2.42,
+  "news_smoothed_auth_sq": 4.45,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -77,7 +77,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.58,
+    "favorable_score": 4.3,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -91,7 +91,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -4.58,
+    "favorable_score": -4.3,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 11,
@@ -158,6 +158,18 @@
    },
    {
     "type": "news",
+    "title": "BlackRock took 87.8% of overnight Bitcoin ETF volume",
+    "url": "https://blockport.io/latest-news/blackrock-took-87-8-percent-of-overnight-bitcoin-etf-volume",
+    "published_at": "2026-12-26T11:20:54Z",
+    "source": "blockport.io",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin's Brief Run Above $50,000 Fades as ETF Flows and a Coinbase Disclosure Pull in Opposite Directions",
     "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/bitcoin-s-brief-run-above-50-000-fades-as-etf-flows-and-a-coinbase-disclosure-pull-in-opposite/70702124",
     "published_at": "2026-12-26T11:00:50Z",
@@ -177,18 +189,6 @@
     "direction_score": -1,
     "authenticity": 55,
     "composite": -0.55,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Follow the Money. It’s Moving Again.",
-    "url": "https://open.substack.com/pub/theunredactedbastard/p/follow-the-money-its-moving-again?r=1pcx31",
-    "published_at": "2026-12-26T10:15:34Z",
-    "source": "open.substack.com",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -223,8 +223,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 25,
-    "composite": 0.08,
+    "authenticity": 15,
+    "composite": 0.05,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -505,7 +505,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T12:21:52Z"
+  "generated_at_utc": "2026-12-26T12:36:47Z"
  },
  "recent_events": [
   {

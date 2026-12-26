@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T16:51:56.077189+00:00",
+ "generated_at_utc": "2026-12-26T17:06:59.034812+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49324.26,
-  "last_closed_close": 49379.53,
-  "snapshot_as_of_tpe": "2026-12-27T00:02:00+08:00"
+  "live_at_export": 49413.13,
+  "last_closed_close": 49363.49,
+  "snapshot_as_of_tpe": "2026-12-27T01:02:04+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50090.46,
-   "mid": 49397.16,
-   "lower": 48703.87,
-   "atr14": 355.74,
+   "upper": 50088.78,
+   "mid": 49395.33,
+   "lower": 48701.89,
+   "atr14": 342.01,
    "position": "inside"
   },
-  "updated_at": "2026-12-27T00:02:00+08:00"
+  "updated_at": "2026-12-27T01:02:04+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T16:51:42.168559+00:00",
-  "news_raw": -1.61,
-  "news_smoothed": 2.56,
-  "news_raw_auth_sq": -1.67,
-  "news_smoothed_auth_sq": 2.77,
+  "generated_at_utc": "2026-12-26T17:06:43.667231+00:00",
+  "news_raw": 3.47,
+  "news_smoothed": 2.67,
+  "news_raw_auth_sq": 3.7,
+  "news_smoothed_auth_sq": 2.88,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,12 +62,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.56,
+    "favorable_score": 2.67,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 889.35,
+    "basis_distance": 855.02,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -76,12 +76,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.56,
+    "favorable_score": -2.67,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 6,
+    "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 889.35,
+    "basis_distance": 855.02,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -113,7 +113,19 @@
     "source": "usmarketstoday.com",
     "direction_score": 7,
     "authenticity": 55,
-    "composite": 0.96,
+    "composite": 3.85,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "US spot bitcoin ETFs head for first year of net outflows after $7.45 billion exit",
+    "url": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026",
+    "published_at": "2026-12-26T16:29:50Z",
+    "source": "cryptonews.com",
+    "direction_score": -3,
+    "authenticity": 75,
+    "composite": -0.56,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -162,18 +174,6 @@
     "direction_score": 2,
     "authenticity": 55,
     "composite": 0.55,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Crypto Hacks and Quantum Computing Fears Are Growing. Will Your Crypto Holdings Be Safe in 2027?",
-    "url": "https://247wallst.com/investing/cryptocurrency/2026/12/26/crypto-hacks-and-quantum-computing-fears-are-growing-will-your-crypto-holdings-be-safe-in-2027",
-    "published_at": "2026-12-26T15:16:40Z",
-    "source": "247wallst.com",
-    "direction_score": -5,
-    "authenticity": 55,
-    "composite": -2.75,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -239,7 +239,7 @@
      "entry_px": 49529.8,
      "entry_bar_utc": "2026-12-26T03:00:00Z",
      "hard_stop": 48668.76,
-     "trail_px": 48561.5
+     "trail_px": 48596.21
     },
     "pending_entry": null,
     "pending_exit": null
@@ -490,7 +490,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T16:51:55Z"
+  "generated_at_utc": "2026-12-26T17:06:58Z"
  },
  "treenews_shadow": {
   "design": {
@@ -768,21 +768,9 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T16:51:34Z"
+  "generated_at_utc": "2026-12-26T17:06:36Z"
  },
  "recent_events": [
-  {
-   "ts": "2026-12-25T21:02:02+08:00",
-   "event": "trail_update",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": "2026-12-25T12:00:00+00:00",
-   "dir": 1,
-   "close": 50273.54,
-   "extreme_close": 50419.23,
-   "trail_px": 49307.38,
-   "hard_stop": 49435.12
-  },
   {
    "ts": "2026-12-25T21:26:28+08:00",
    "event": "exit_fill",

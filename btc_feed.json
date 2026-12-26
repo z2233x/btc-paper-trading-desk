@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T13:22:10.795041+00:00",
+ "generated_at_utc": "2026-12-26T13:32:30.425644+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49413.77,
+  "live_at_export": 49430.5,
   "last_closed_close": 49260.01,
   "snapshot_as_of_tpe": "2026-12-26T21:02:02+08:00"
  },
@@ -492,6 +492,209 @@
   "trades": [],
   "generated_at_utc": "2026-12-26T13:22:01Z"
  },
+ "treenews_shadow": {
+  "design": {
+   "source": "https://news.treeofalpha.com/api/news?limit=50",
+   "poll": "隨新聞排程每5分鐘輪詢一次（12次/小時 << 30req/min上限）",
+   "rule": "kind hack/outage 或硬事件關鍵字候選；mainStock COIN/MSTR、symbols BTC/ETH、主流主體判 high；語意去重與 Keenable 共用（主體+類型+金額，24h）",
+   "formal_start_utc": "2026-12-26T13:31:00+00:00",
+   "reference_case": "2026-12-25 Coinbase $80M：TreeNews 20:36/20:42 CST 推送 vs Keenable 21:21 偵測（外部查證，不計正式樣本）",
+   "uncorroborated_note": "24h內未被Keenable佐證為誤報率代理指標，不等於假新聞",
+   "gate_note": "累積至12/29閘門與25筆檢討判讀；未驗證前不套用到硬停損"
+  },
+  "summary": {
+   "candidates_formal": 0,
+   "candidates_high": 0,
+   "corroborated": 0,
+   "lead_samples": 0,
+   "lead_median_min": null,
+   "lead_mean_min": null,
+   "matured_24h": 0,
+   "uncorroborated_24h": 0,
+   "uncorroborated_rate": null
+  },
+  "hypo_exit_samples": [],
+  "recent_candidates": [
+   {
+    "id": "treenews:2136749251279692063",
+    "detected_at_utc": "2026-12-26T13:32:09.489659+00:00",
+    "published_at_utc": "2026-12-26T09:01:35.491000+00:00",
+    "publish_lag_sec": 16234,
+    "title": "ChainGPT (@Chain_GPT): Binance Wallet users hit by a hack on one of the wallet's built-in bridges may now have a second place to ask for help.\n\nBinance Wallet announced a $1 million Cross-Chain Bridge Protection Program on December 25, a day after warning users about a Butter Network contract exploit. Blockaid estimates that exploit took about $3.2 million across five blockchains.\n\nOnly third-party bridges integrated into Binance Wallet and announced on its official channels count. Users who connect straight to a decentralized app are excluded, even if they use the same wallet.\n\nBinance Wallet hasn't said which bridges qualify or how it will split the fund.\n\nhttps://app.chaingpt.org/ai-web3-news/54311/binance-wallet-launches-1-million-bridge-protection-program",
+    "url": "https://x.com/Chain_GPT/status/2136749251279692063#",
+    "source": "Twitter",
+    "kind": "hack",
+    "importance": 3,
+    "main_stock": null,
+    "symbols": null,
+    "reason": "被駭大額損失",
+    "relevance": "high",
+    "semantic": {
+     "entity": "binance",
+     "event_type": "hack_loss",
+     "amount_usd": 3200000.0,
+     "key": "semantic:binance:hack_loss:3m"
+    },
+    "semantic_key": "semantic:binance:hack_loss:3m",
+    "backfilled": true,
+    "keenable_first_seen_utc": null,
+    "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:2136705913700614408",
+    "detected_at_utc": "2026-12-26T13:32:09.489659+00:00",
+    "published_at_utc": "2026-12-26T06:09:23.043000+00:00",
+    "publish_lag_sec": 26566,
+    "title": "Wu Blockchain (@WuBlockchain): On-Chain Investigator Says Bybit Helped Freeze About 604,000 USDC Linked to Coinbase Exploit\n\nOn-chain investigator Darcy said addresses linked to the Coinbase attacker transferred approximately 604,095 USDC to six Bybit deposit addresses across 17 transactions on Ethereum, Base, Arbitrum, and Optimism. Darcy said the team coordinated with Bybit to freeze the funds and found indications that preparations for the attack may have begun more than two months before the incident.",
+    "url": "https://x.com/WuBlockchain/status/2136705913700614408#",
+    "source": "Twitter",
+    "kind": "hack",
+    "importance": 3,
+    "main_stock": null,
+    "symbols": null,
+    "reason": "被駭大額損失",
+    "relevance": "high",
+    "semantic": {
+     "entity": "coinbase",
+     "event_type": "hack_loss",
+     "amount_usd": null,
+     "key": "semantic:coinbase:hack_loss:na"
+    },
+    "semantic_key": "semantic:coinbase:hack_loss:na",
+    "backfilled": true,
+    "keenable_first_seen_utc": null,
+    "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:2136700399944122551",
+    "detected_at_utc": "2026-12-26T13:32:09.489659+00:00",
+    "published_at_utc": "2026-12-26T05:47:28.554000+00:00",
+    "publish_lag_sec": 27881,
+    "title": "Manta Network (🔱,🔱) (@MantaNetwork): Our team is actively working to restore block production on Manta Pacific. So far, there are no signs of an exploit affecting user funds.\nWe’ll keep you updated as we work toward a resolution. \nhttps://x.com/victorone111/status/2136660702593241399?I9=Gidisozybs9pOwsaukc&s=20",
+    "url": "https://x.com/MantaNetwork/status/2136700399944122551#",
+    "source": "Twitter",
+    "kind": "outage",
+    "importance": 5.1,
+    "main_stock": null,
+    "symbols": null,
+    "reason": "交易所暫停提領/倒閉/擠兌",
+    "relevance": "low",
+    "semantic": {
+     "entity": "unknown",
+     "event_type": "exchange_halt",
+     "amount_usd": null,
+     "key": "semantic:unknown:exchange_halt:na"
+    },
+    "semantic_key": "semantic:unknown:exchange_halt:na",
+    "backfilled": true,
+    "keenable_first_seen_utc": null,
+    "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:1798251862903M",
+    "detected_at_utc": "2026-12-26T13:32:09.489659+00:00",
+    "published_at_utc": "2026-12-26T02:24:22.903000+00:00",
+    "publish_lag_sec": 40067,
+    "title": "만타 네트워크(MANTA) 입출금 일시 중지 안내",
+    "url": "https://feed.bithumb.com/notice/1656405",
+    "source": "Bithumb",
+    "kind": "outage",
+    "importance": 3.7,
+    "main_stock": null,
+    "symbols": [
+     "MANTA_USDT"
+    ],
+    "reason": "交易所暫停提領/倒閉/擠兌",
+    "relevance": "low",
+    "semantic": {
+     "entity": "unknown",
+     "event_type": "exchange_halt",
+     "amount_usd": null,
+     "key": "semantic:unknown:exchange_halt:na"
+    },
+    "semantic_key": "semantic:unknown:exchange_halt:na",
+    "backfilled": true,
+    "keenable_first_seen_utc": null,
+    "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:2136649120664485994",
+    "detected_at_utc": "2026-12-26T13:32:09.489659+00:00",
+    "published_at_utc": "2026-12-26T02:23:42.473000+00:00",
+    "publish_lag_sec": 40107,
+    "title": "Wu Blockchain (@WuBlockchain): WSJ: Separate North Korean Group Hacked Computers of at Least 5 Binance Employees, Including 2 Executives, Before $6B Heist\n\nAccording to The Wall Street Journal, the North Korean hackers behind the FaceStealer campaign compromised the computers of at least five Binance employees, including two executives, before a separate North Korean team stole about $6 billion from the exchange in October 2026. The previously undisclosed intrusions dated back nearly a year. The Journal uncovered the intrusions in data from servers linked to FaceStealer. The data included files stolen from more than 1,400 victims. The FBI says the broader campaign led to the theft of more than $400 million in cryptocurrency. The Journal reported that there was no evidence the earlier intrusions helped enable the October heist.\n\nA Binance spokesman said the company was aware of the intrusions identified by the Journal and had remediated them \"at the time.\" Binance found no evidence that the hacks caused any loss of funds to the company, its users or its employees, the spokesman said. It also found \"no evidence that institutional client assets were put at risk.\"",
+    "url": "https://x.com/WuBlockchain/status/2136649120664485994#",
+    "source": "Twitter",
+    "kind": "hack",
+    "importance": 3,
+    "main_stock": null,
+    "symbols": null,
+    "reason": "被駭大額損失",
+    "relevance": "high",
+    "semantic": {
+     "entity": "binance",
+     "event_type": "hack_loss",
+     "amount_usd": 400000000.0,
+     "key": "semantic:binance:hack_loss:400m"
+    },
+    "semantic_key": "semantic:binance:hack_loss:400m",
+    "backfilled": true,
+    "keenable_first_seen_utc": null,
+    "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:1798235549836CLoLteEvfsb",
+    "detected_at_utc": "2026-12-26T13:32:09.489659+00:00",
+    "published_at_utc": "2026-12-25T21:52:29.836000+00:00",
+    "publish_lag_sec": 56380,
+    "title": "COINTELEGRAPH: Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+    "source": "Blogs",
+    "kind": "hack",
+    "importance": 3,
+    "main_stock": null,
+    "symbols": [],
+    "reason": "被駭大額損失",
+    "relevance": "high",
+    "semantic": {
+     "entity": "unknown",
+     "event_type": "hack_loss",
+     "amount_usd": null,
+     "key": "semantic:unknown:hack_loss:na"
+    },
+    "semantic_key": "semantic:unknown:hack_loss:na",
+    "backfilled": true,
+    "keenable_first_seen_utc": null,
+    "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:1798231631398CBNSCED3MAFBUUtROTA",
+    "detected_at_utc": "2026-12-26T13:32:09.489659+00:00",
+    "published_at_utc": "2026-12-25T20:47:11.398000+00:00",
+    "publish_lag_sec": 60298,
+    "title": "CROWDFUNDINSIDER: Butter Network Smart Contract Exploit Drains $3.2 Million Across Five Blockchains, Users Urged to Revoke Old Token Approvals",
+    "url": "https://www.crowdfundinsider.com/2026/12/332296-butter-network-smart-contract-exploit-drains-3-2-million-across-five-blockchains-users-urged-to-revoke-old-token-approvals",
+    "source": "Blogs",
+    "kind": null,
+    "importance": 3,
+    "main_stock": null,
+    "symbols": [],
+    "reason": "被駭大額損失",
+    "relevance": "low",
+    "semantic": {
+     "entity": "unknown",
+     "event_type": "hack_loss",
+     "amount_usd": 3200000.0,
+     "key": "semantic:unknown:hack_loss:3m"
+    },
+    "semantic_key": "semantic:unknown:hack_loss:3m",
+    "backfilled": true,
+    "keenable_first_seen_utc": null,
+    "lead_vs_keenable_min": null
+   }
+  ],
+  "generated_at_utc": "2026-12-26T13:32:10Z"
+ },
  "recent_events": [
   {
    "ts": "2026-12-25T20:02:01+08:00",
@@ -547,6 +750,7 @@
   "scores.hypothetical_adjustment": "影子假設調整，未套用",
   "exit_shadow.summaries.*.avg_capture_rate": "出場獲利/峰值獲利",
   "hard_exit_shadow.summary.*.delta_total_usdt": "假設提前出場-實際出場總損益差，正=提前出場較好（影子未套用）",
-  "lock4h_shadow.summary": "4h BB突破+峰值鎖定1.5ATR/60%影子（2026-12-26起，獨立10000權益，equity_cost2為雙倍成本對照；靜默未套用）"
+  "lock4h_shadow.summary": "4h BB突破+峰值鎖定1.5ATR/60%影子（2026-12-26起，獨立10000權益，equity_cost2為雙倍成本對照；靜默未套用）",
+  "treenews_shadow.summary": "TreeNews硬事件影子（2026-12-26起，lead_vs_keenable領先分鐘、uncorroborated_rate未佐證率代理；靜默未套用）"
  }
 }

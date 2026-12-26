@@ -432,8 +432,10 @@ function renderAgentCards() {
   const dirTitle = dir === 1 ? "做多 LONG (+1)" : dir === -1 ? "做空 SHORT (-1)" : "空手 FLAT (0)";
   const dirClass = dir === 1 ? "txt-green" : dir === -1 ? "txt-red" : "muted";
 
-  // TreeNews 主源（2026-12-27 切換，Keenable 完整移除；H段
-  // 代表-only去重重新累積）：sc.hard_events 為 TreeNews 活躍 high 清單
+  // TreeNews 主源（2026-12-27 切換，Keenable 完整移除；I段
+  // 硬事件只計一次）：sc.hard_events 為 TreeNews 活躍 high 清單，
+  // 同一事件不進 top10 評分（counted_in_score=false），只由
+  // 硬事件 50% 規則計一次，避免與普通新聞重複計分
   // 硬事件同事件多來源只顯示一則（2026-12-27）：feed 已去重，
   // 此為防禦層（同主體+類型、金額相容合併，unknown 不合併）
   const dedupHardEvents = (list) => {
@@ -465,13 +467,21 @@ function renderAgentCards() {
           ? `<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer" class="news-title">${esc(e.title || "（無標題）")}</a>`
           : esc(e.title || "（無標題）");
         return `<div style="margin-top:6px;">
-          <span class="pill pill-amber">硬事件${e.hard_event_relevance ? ` · ${esc(e.hard_event_relevance)}` : ""}</span>
+          <span class="pill pill-amber">硬事件${e.hard_event_relevance ? ` · ${esc(e.hard_event_relevance)}` : ""} · 不進評分·只計一次</span>
           <span>${esc(e.reason || "")}</span> <span class="muted">${esc(e.source || "")}</span>${dupTxt}<br/>
           ${title}<br/>
           <span class="mono muted">發布 ${fmtTpeFull(pub)}　偵測 ${fmtTpeFull(det)}　延遲 ${Number.isFinite(lag) ? lag.toFixed(1) : "無資料"} 分鐘</span>
         </div>`;
       }).join("")
     : `<div style="margin-top:6px;">目前無活躍硬事件。</div>`;
+  const hardExcludedArr = Array.isArray(sc.hard_event_excluded_items)
+    ? sc.hard_event_excluded_items : [];
+  const hardExcludedHtml = hardExcludedArr.length
+    ? `<div class="muted" style="margin-top:4px;">同事件已排除 top10 評分 ${hardExcludedArr.length} 則（不重複計分）：` +
+      hardExcludedArr.map((i) =>
+        `${esc(String(i.title || "").slice(0, 60))}…（若計分 ${fmtSignedSpace(i.composite_if_scored)}）`
+      ).join("；") + `</div>`
+    : "";
   const newsItemsArr = Array.isArray(sc.news_items) ? sc.news_items.slice(0,10) : [];
   const totalComposite = newsItemsArr.length && newsItemsArr.every((i)=>Number.isFinite(Number(i.composite)))
     ? newsItemsArr.reduce((a,i)=>a+Number(i.composite),0)
@@ -541,12 +551,13 @@ function renderAgentCards() {
         若做空 ${adjLine(adj.if_short)}
       </div>
       <div class="text-xs muted break-any" style="line-height:1.55;">
-        調整邏輯（已套用紙上交易）：以移動停利距離為基準，新聞對持倉有利時最多放寬 15%、不利時最多收緊 25%；活躍硬事件不利持倉時移動停利距離收緊 50%（砍半），永不放寬硬停損。峰值鎖定 1.5ATR／60% 亦已套用，與新聞調整後的移動停利取較有利者。
+        調整邏輯（已套用紙上交易）：以移動停利距離為基準，新聞對持倉有利時最多放寬 15%、不利時最多收緊 25%；活躍硬事件不利持倉時移動停利距離收緊 50%（砍半），同一事件不進 top10 評分、只計一次避免重複計分，永不放寬硬停損。峰值鎖定 1.5ATR／60% 亦已套用，與新聞調整後的移動停利取較有利者。
       </div>
       <div class="text-xs break-any" style="line-height:1.55;">
         <span class="font-bold">活躍硬事件（${hardEventsList.length} 則）</span>
         <span class="muted">發布／偵測時間為台北時間，延遲＝發布→偵測</span>
         ${hardEventsHtml}
+        ${hardExcludedHtml}
       </div>
     </div>
 

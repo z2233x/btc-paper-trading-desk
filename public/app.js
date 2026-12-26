@@ -1,5 +1,5 @@
 /**
- * BTC Paper Trading & Shadow Validation Trading Desk
+ * BTC Paper Trading Desk — news adjustment applied to paper trailing stop; peak-lock shadow comparison retained
  * - Real-time price via direct browser Binance WebSocket:
  *   wss://data-stream.binance.vision/ws/btcusdt@aggTrade
  * - Real feed data from /api/btc-feed (backend proxy to BTC_FEED_URL / GitHub feed branch),

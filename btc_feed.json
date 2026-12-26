@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T23:17:00.959443+00:00",
+ "generated_at_utc": "2026-12-26T23:22:06.013416+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整與峰值鎖定1.5ATR/60%已於2026-12-27套用到紙上出場（新聞閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
  "cadence": {
   "signal": "1h",
   "scores": "持倉5m/空手15m",
-  "scores_source": "TreeNews主源+交易所公告/RSS補漏（2026-12-27 G段，Keenable完整移除）",
+  "scores_source": "TreeNews主源+交易所公告/RSS補漏（2026-12-27 H段同事件代表-only去重，Keenable完整移除）",
   "hard_events": "TreeNews主源每5m（2026-12-27切換）",
   "price": "frontend_direct_binance_recommended"
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49301.18,
+  "live_at_export": 49274.4,
   "last_closed_close": 49263.19,
   "snapshot_as_of_tpe": "2026-12-27T07:08:50+08:00"
  },
@@ -54,8 +54,19 @@
   "updated_at": "2026-12-27T07:08:50+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T23:16:49.876214+00:00",
+  "generated_at_utc": "2026-12-26T23:22:00.546714+00:00",
   "news_raw": -10.0,
+  "news_raw_uncapped": -18.67,
+  "dedup_summary": {
+   "basis": "semantic event cluster representative-only (H segment)",
+   "pool_items": 35,
+   "selected_events": 10,
+   "selected_cluster_sizes": {
+    "event:coinbase:hack_loss": 4,
+    "event:binance:hack_loss": 2
+   },
+   "duplicates_suppressed_in_selected_clusters": 4
+  },
   "news_smoothed": -10.0,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
@@ -144,8 +155,8 @@
    }
   ],
   "hard_event_source": "treenews_primary",
-  "segment": "G",
-  "segment_start_utc": "2026-12-26T22:51:00+00:00",
+  "segment": "H",
+  "segment_start_utc": "2026-12-26T23:20:00+00:00",
   "news_source": "treenews_primary+rss_exchange_gapfill",
   "fetch_status": {
    "treenews": "ok:50",
@@ -154,7 +165,7 @@
    "rss:theblock.co": "ok:15",
    "rss:decrypt.co": "ok:15"
   },
-  "gate_note": "G段（2026-12-27起TreeNews主源）閘門樣本重新累積：672筆+7天、+4h命中>55%、corr>0.15；F段不計入；新聞調整已依使用者決定套用紙上移停（閘門未過）",
+  "gate_note": "H段（2026-12-27 07:20 CST起同事件代表-only去重）閘門樣本重新累積：672筆+7天、+4h命中>55%、corr>0.15；F/G段不計入；新聞調整已依使用者決定套用紙上移停（閘門未過）",
   "news_adjustment_applied": true,
   "news_adjustment_applied_since": "2026-12-27",
   "keenable_discontinued": "2026-12-27",
@@ -232,37 +243,18 @@
   "news_items": [
    {
     "type": "news",
-    "title": "KFGO: Coinbase says hackers exploited bug to steal corporate cash",
-    "url": "https://kfgo.com/2026/12/26/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
-    "published_at": "2026-12-26T23:14:34.761000+00:00",
-    "source": "kfgo.com",
-    "direction_score": -10,
-    "authenticity": 55,
-    "composite": -0.55,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "CNA: Coinbase says hackers exploited bug to steal corporate cash",
-    "url": "https://www.channelnewsasia.com/business/coinbase-says-hackers-exploited-bug-steal-corporate-cash-6737926",
-    "published_at": "2026-12-26T23:09:41.662000+00:00",
-    "source": "channelnewsasia.com",
-    "direction_score": -10,
-    "authenticity": 55,
-    "composite": -0.55,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "REUTERS: Coinbase says hackers exploited bug to steal corporate cash",
-    "url": "https://www.reuters.com/legal/government/coinbase-says-hackers-exploited-bug-steal-corporate-cash-2026-12-26",
-    "published_at": "2026-12-26T23:05:40.539000+00:00",
-    "source": "reuters.com",
-    "direction_score": -10,
-    "authenticity": 95,
-    "composite": -0.95,
+    "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+    "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+    "published_at": "2026-12-26T18:11:46.183000+00:00",
+    "source": "theblock.co",
+    "direction_score": -5,
+    "authenticity": 75,
+    "composite": -3.75,
+    "cluster": "event:coinbase:hack_loss",
+    "cluster_size": 4,
+    "cluster_latest_at": "2026-12-26T23:05:40.539000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -275,6 +267,11 @@
     "direction_score": 0,
     "authenticity": 25,
     "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-26T22:25:56.226000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -285,20 +282,13 @@
     "published_at": "2026-12-26T22:00:03.823000+00:00",
     "source": "x.com",
     "direction_score": -3,
-    "authenticity": 35,
-    "composite": -1.05,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "BLOOMBERG: Coinbase Hit as Hackers Take 'Small Amount' of Corporate Cash",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-26/coinbase-hit-as-hackers-take-small-amount-of-corporate-cash",
-    "published_at": "2026-12-26T21:59:42.559000+00:00",
-    "source": "bloomberg.com",
-    "direction_score": -5,
-    "authenticity": 95,
-    "composite": -1.19,
+    "authenticity": 25,
+    "composite": -0.75,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-26T22:00:03.823000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -311,6 +301,11 @@
     "direction_score": 0,
     "authenticity": 25,
     "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-26T21:50:29.275000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -321,8 +316,13 @@
     "published_at": "2026-12-26T21:30:32.811000+00:00",
     "source": "techcrunch.com",
     "direction_score": -5,
-    "authenticity": 55,
-    "composite": -2.75,
+    "authenticity": 45,
+    "composite": -2.25,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-26T21:30:32.811000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -335,6 +335,11 @@
     "direction_score": -4,
     "authenticity": 65,
     "composite": -2.6,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-26T21:22:15.283000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -347,6 +352,62 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": -6.75,
+    "cluster": "event:binance:hack_loss",
+    "cluster_size": 2,
+    "cluster_latest_at": "2026-12-26T21:21:12.450000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "CROWDFUNDINSIDER: Ondo Finance and Mizuho-Backed Asset Management One Focus on Japanese ETF Tokenization",
+    "url": "https://www.crowdfundinsider.com/2026/12/332421-ondo-finance-and-mizuho-backed-asset-management-one-focus-on-japanese-etf-tokenization",
+    "published_at": "2026-12-26T18:56:59.801000+00:00",
+    "source": "crowdfundinsider.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-26T18:56:59.801000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+    "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-26T18:00:00+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-26T18:00:00+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "DECRYPT: The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+    "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+    "published_at": "2026-12-26T17:01:09.335000+00:00",
+    "source": "decrypt.co",
+    "direction_score": -4,
+    "authenticity": 65,
+    "composite": -2.57,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-26T17:01:09.335000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -649,12 +710,12 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-26T23:14:24.913988+00:00",
+   "connected_at_utc": "2026-12-26T23:19:35.035144+00:00",
    "last_msg_at_utc": "2026-12-26T23:14:38.758347+00:00",
-   "last_item_at_utc": null,
+   "last_item_at_utc": "2026-12-26T23:14:38.776807+00:00",
    "msgs_total": 1,
-   "items_total": 0,
-   "reconnects": 0,
+   "items_total": 1,
+   "reconnects": 4,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
@@ -914,14 +975,16 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T23:16:38Z"
+  "generated_at_utc": "2026-12-26T23:21:48Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
  "recent_events": [],
  "field_notes": {
   "engine.position.dir": "1=做多 -1=做空 null=空手",
-  "scores.news_smoothed": "新聞 EMA 平滑分，-10~+10，正偏多負偏空",
+  "scores.news_smoothed": "新聞 EMA 平滑分，-10~+10，正偏多負偏空（H段代表-only去重）",
+  "scores.news_raw_uncapped": "10個不同事件代表 composite 未封頂總和；news_raw 為封頂[-10,10]後總分",
+  "scores.dedup_summary": "同事件語意cluster去重摘要（代表only，轉載權重0且不佔top10）",
   "scores.news_smoothed_auth_sq": "可信度平方變體已於2026-12-27停止，固定 null（歷史保留）",
   "scores.leading_raw/leading_smoothed/composite/agreement/leading_detail": "領先指標與合成分數已於 2026-12-24 停止測試，固定 null（schema 相容保留）",
   "scores.news_adjustment": "新聞調整（2026-12-27已套用到紙上移動停利：收緊≤25%/放寬≤15%/硬事件50%，永不放寬硬停損）",
@@ -938,7 +1001,7 @@
   "exit_shadow": "峰值鎖定影子2026-12-27恢復，只留 baseline + lock_only（1.5ATR/60%）；1%/60%已刪除，歷史log保留",
   "hard_exit_shadow": "硬事件提前出場影子已於 2026-12-27 取消，固定 null（歷史保留）",
   "scores.hard_events": "TreeNews主源活躍high硬事件（偵測24h內，2026-12-27切換；Keenable完整移除）",
-  "scores.news_source": "新聞評分來源：TreeNews主源+Binance公告/RSS補漏（G段2026-12-27起，閘門重新累積）",
+  "scores.news_source": "新聞評分來源：TreeNews主源+Binance公告/RSS補漏（H段2026-12-27 07:20起代表-only去重，閘門重新累積）",
   "treenews_hard_events.summary": "TreeNews硬事件主源（2026-12-27切換；lead_vs_corroboration領先分鐘（vs RSS/公告補漏）、uncorroborated_rate未佐證率代理；首次high通知一次，新聞調整已套用紙上移停、不動硬停損）"
  }
 }

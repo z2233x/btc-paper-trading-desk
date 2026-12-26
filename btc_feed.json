@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T09:51:41.536226+00:00",
+ "generated_at_utc": "2026-12-26T10:06:44.271246+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48846.41,
-  "last_closed_close": 49141.78,
-  "snapshot_as_of_tpe": "2026-12-26T17:02:01+08:00"
+  "live_at_export": 48775.88,
+  "last_closed_close": 48848.98,
+  "snapshot_as_of_tpe": "2026-12-26T18:02:00+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50129.27,
-   "mid": 49479.81,
-   "lower": 48830.35,
-   "atr14": 391.23,
+   "upper": 50123.83,
+   "mid": 49433.79,
+   "lower": 48743.76,
+   "atr14": 391.97,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T17:02:01+08:00"
+  "updated_at": "2026-12-26T18:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T09:51:29.488606+00:00",
-  "news_raw": 6.28,
-  "news_smoothed": 5.43,
-  "news_raw_auth_sq": 6.83,
-  "news_smoothed_auth_sq": 5.25,
+  "generated_at_utc": "2026-12-26T10:06:29.493227+00:00",
+  "news_raw": 0.88,
+  "news_smoothed": 4.88,
+  "news_raw_auth_sq": 0.89,
+  "news_smoothed_auth_sq": 4.73,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -77,12 +77,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 5.43,
+    "favorable_score": 4.88,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 978.08,
+    "basis_distance": 979.93,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -91,12 +91,12 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -5.43,
+    "favorable_score": -4.88,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 14,
+    "pct": 12,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 978.08,
+    "basis_distance": 979.93,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -146,6 +146,18 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin, Ethereum recover from early-week selloff but struggle to break resistance despite ETF outflows",
+    "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-ethereum-recover-from-early-week-selloff-but-struggle-to-break-resistance-despite-etf-outflows/articleshow/137057941.cms",
+    "published_at": "2026-12-26T09:06:45Z",
+    "source": "economictimes.indiatimes.com",
+    "direction_score": -8,
+    "authenticity": 55,
+    "composite": -0.44,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "XRP ETFs Draw $1.76 Billion as Zcash and Hyperliquid Rise",
     "url": "https://thecurrencyanalytics.com/breaking-news/xrp-eth-funds-zcash-hyperliquid-altcoin-etf-inflows",
     "published_at": "2026-12-26T08:48:21Z",
@@ -181,25 +193,13 @@
     "hard_event_relevance": "high"
    },
    {
-    "type": "news",
-    "title": "Bitcoin per share drops 8.7% despite Strategy’s BTC buys",
-    "url": "https://crypto.news/bitcoin-per-share-strategy-drops-8-7",
-    "published_at": "2026-12-26T08:35:58Z",
-    "source": "crypto.news",
-    "direction_score": 9,
-    "authenticity": 55,
-    "composite": 4.95,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
     "type": "social",
     "title": "Michael Saylor (@saylor) on X",
     "url": "https://x.com/saylor/status/2136577695211303376",
     "published_at": "2026-12-25T21:39:52Z",
     "source": "x.com",
     "direction_score": 0,
-    "authenticity": 35,
+    "authenticity": 25,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
@@ -211,8 +211,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": -4,
-    "authenticity": 25,
-    "composite": -0.05,
+    "authenticity": 15,
+    "composite": -0.03,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -223,8 +223,8 @@
     "published_at": null,
     "source": "x.com",
     "direction_score": 6,
-    "authenticity": 25,
-    "composite": 0.08,
+    "authenticity": 15,
+    "composite": 0.05,
     "hard_event": false,
     "hard_event_relevance": null
    }
@@ -505,25 +505,9 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T09:51:39Z"
+  "generated_at_utc": "2026-12-26T10:06:41Z"
  },
  "recent_events": [
-  {
-   "ts": "2026-12-25T18:02:02+08:00",
-   "event": "entry_signal",
-   "symbol": "BTCUSDT",
-   "tf": "1h",
-   "bar_open_utc": "2026-12-25T09:00:00+00:00",
-   "dir": 1,
-   "signal_close": 50374.99,
-   "bb_upper": 50363.67,
-   "bb_mid": 49352.14,
-   "bb_lower": 48340.61,
-   "atr14": 469.94,
-   "planned_entry": "next_open",
-   "planned_hard_stop_dist": 939.87,
-   "equity": 10071.05
-  },
   {
    "ts": "2026-12-25T19:02:05+08:00",
    "event": "entry_fill",

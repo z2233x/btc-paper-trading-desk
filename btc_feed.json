@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T05:37:04.071332+00:00",
+ "generated_at_utc": "2026-12-26T05:51:56.796233+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49005.63,
+  "live_at_export": 49006.01,
   "last_closed_close": 49087.78,
   "snapshot_as_of_tpe": "2026-12-26T13:02:06+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T13:02:06+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T05:36:38.873884+00:00",
-  "news_raw": 1.21,
-  "news_smoothed": -0.16,
-  "news_raw_auth_sq": 1.92,
-  "news_smoothed_auth_sq": -0.24,
+  "generated_at_utc": "2026-12-26T05:51:42.612259+00:00",
+  "news_raw": 2.41,
+  "news_smoothed": 0.15,
+  "news_raw_auth_sq": 2.1,
+  "news_smoothed_auth_sq": 0.04,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -0.16,
+    "favorable_score": 0.15,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -76,7 +76,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 0.16,
+    "favorable_score": -0.15,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -119,6 +119,30 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin Terpuruk Sepanjang 2026, Bisakah Bangkit Lagi pada 2027?",
+    "url": "https://money.kompas.com/read/2026/12/26/122557526/bitcoin-terpuruk-sepanjang-2026-bisakah-bangkit-lagi-pada-2027",
+    "published_at": "2026-12-26T05:25:57Z",
+    "source": "money.kompas.com",
+    "direction_score": -4,
+    "authenticity": 45,
+    "composite": -1.8,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Bitcoin vượt 50.000 USD, thị trường tiền số phục hồi nhưng nhà đầu tư vẫn thận trọng",
+    "url": "https://baomoi.com/bitcoin-vuot-50-000-usd-thi-truong-tien-so-phuc-hoi-nhung-nha-dau-tu-van-than-trong-c56853301.epi",
+    "published_at": "2026-12-26T05:19:00Z",
+    "source": "baomoi.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Bitcoin Price Prediction: BTC Below $50K, Is Christmas Rally Over?",
     "url": "https://coingabbar.com/en/bitcoin-price-prediction-btc-below-50k-is-christmas-rally-over",
     "published_at": "2026-12-26T04:50:00Z",
@@ -147,30 +171,6 @@
     "url": "https://archyde.com/galaxy-digital-gains-8-5-bitcoin-rises-above-49",
     "published_at": "2026-12-26T04:38:22Z",
     "source": "archyde.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "North Korean hackers weaponize American AI | Aju Press",
-    "url": "https://ajupress.com/view/20261226132859930",
-    "published_at": "2026-12-26T04:30:27Z",
-    "source": "ajupress.com",
-    "direction_score": -10,
-    "authenticity": 30,
-    "composite": -3.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Recovery Faces $49,800 Test, Schwab Network’s Green Says",
-    "url": "https://econotimes.com/Bitcoin-Recovery-Faces-49-800-Test-Schwab-Network-s-Green-Says-1789867",
-    "published_at": "2026-12-26T04:25:22Z",
-    "source": "econotimes.com",
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
@@ -490,7 +490,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T05:36:53Z"
+  "generated_at_utc": "2026-12-26T05:51:56Z"
  },
  "recent_events": [
   {

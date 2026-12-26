@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T19:37:05.502795+00:00",
+ "generated_at_utc": "2026-12-26T19:52:02.186487+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49466.15,
+  "live_at_export": 49501.85,
   "last_closed_close": 49633.21,
   "snapshot_as_of_tpe": "2026-12-27T03:02:12+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-27T03:02:12+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T19:36:47.093808+00:00",
-  "news_raw": 1.51,
-  "news_smoothed": 1.9,
-  "news_raw_auth_sq": 0.79,
-  "news_smoothed_auth_sq": 1.48,
+  "generated_at_utc": "2026-12-26T19:51:43.553236+00:00",
+  "news_raw": 4.8,
+  "news_smoothed": 2.25,
+  "news_raw_auth_sq": 4.3,
+  "news_smoothed_auth_sq": 1.82,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 1.9,
+    "favorable_score": 2.25,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.9,
+    "favorable_score": -2.25,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 816.18,
     "hypothetical_trail_px": null,
@@ -119,6 +119,30 @@
    },
    {
     "type": "news",
+    "title": "数据：Deribit比特币圣诞期权交割价49697美元，5万美元以上看涨期权归零",
+    "url": "https://panewslab.com/zh/articles/01a2b3b8-dbf9-730b-82f3-88d672adfb55",
+    "published_at": "2026-12-26T18:59:21Z",
+    "source": "panewslab.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Ethereum above ___ on December 27?",
+    "url": "https://octagonai.co/markets/crypto/ethereum/ethereum-above-on-december-27",
+    "published_at": "2026-12-26T17:20:44Z",
+    "source": "octagonai.co",
+    "direction_score": 5,
+    "authenticity": 55,
+    "composite": 2.75,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "MSTR Stock Before Monday's 8-K: Strategy's 855,000 Bitcoin Cost $64.4 Billion and Are Worth About $42 Billion - FinanceFeeds",
     "url": "https://financefeeds.com/mstr-stock-before-mondays-8-k-strategys-855000-bitcoin-cost-64-4-billion-and-are-worth-about-42-billion",
     "published_at": "2026-12-26T17:09:12Z",
@@ -149,31 +173,7 @@
     "source": "gate.com",
     "direction_score": 3,
     "authenticity": 45,
-    "composite": 0.14,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Strategy’s Bitcoin per share fell 8.7% despite growing its holdings",
-    "url": "https://en.cryptonomist.ch/2026/12/26/bitcoin-per-share",
-    "published_at": "2026-12-26T15:57:38Z",
-    "source": "en.cryptonomist.ch",
-    "direction_score": -3,
-    "authenticity": 45,
-    "composite": -0.34,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin Historical Data - Investing.com PH",
-    "url": "https://m.ph.investing.com/indices/investing.com-btc-usd-historical-data",
-    "published_at": "2026-12-26T15:44:51Z",
-    "source": "m.ph.investing.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
+    "composite": 0.34,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -184,7 +184,7 @@
     "published_at": "2026-12-26T10:45:47Z",
     "source": "x.com",
     "direction_score": 0,
-    "authenticity": 25,
+    "authenticity": 35,
     "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
@@ -484,7 +484,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T19:37:05Z"
+  "generated_at_utc": "2026-12-26T19:51:57Z"
  },
  "treenews_shadow": {
   "design": {
@@ -764,7 +764,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T19:36:35Z"
+  "generated_at_utc": "2026-12-26T19:51:34Z"
  },
  "recent_events": [],
  "field_notes": {

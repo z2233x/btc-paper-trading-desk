@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T17:21:56.617847+00:00",
+ "generated_at_utc": "2026-12-26T17:36:53.370346+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49412.76,
+  "live_at_export": 49400.0,
   "last_closed_close": 49363.49,
   "snapshot_as_of_tpe": "2026-12-27T01:02:04+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-27T01:02:04+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T17:21:42.213623+00:00",
-  "news_raw": 3.47,
-  "news_smoothed": 2.76,
-  "news_raw_auth_sq": 3.7,
-  "news_smoothed_auth_sq": 2.98,
+  "generated_at_utc": "2026-12-26T17:36:39.671862+00:00",
+  "news_raw": 1.37,
+  "news_smoothed": 2.6,
+  "news_raw_auth_sq": 0.67,
+  "news_smoothed_auth_sq": 2.7,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,7 +62,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.76,
+    "favorable_score": 2.6,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
@@ -76,7 +76,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.76,
+    "favorable_score": -2.6,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 7,
@@ -125,7 +125,19 @@
     "source": "cryptonews.com",
     "direction_score": -3,
     "authenticity": 75,
-    "composite": -0.56,
+    "composite": -2.25,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Strategy Bitcoin Per Share Falls 8.7% as Diluted Shares Hit 480.3M | Gate News",
+    "url": "https://gate.com/news/detail/BTC/strategy-bitcoin-per-share-falls-87-as-diluted-shares-hit-4803m-26510814",
+    "published_at": "2026-12-26T16:24:08Z",
+    "source": "gate.com",
+    "direction_score": 3,
+    "authenticity": 45,
+    "composite": 0.14,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -162,18 +174,6 @@
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin’s Support Near $50,000: What Could Break It and What Could Sustain It?",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-support-near-50-000-152002824.html",
-    "published_at": "2026-12-26T15:20:02Z",
-    "source": "finance.yahoo.com",
-    "direction_score": 2,
-    "authenticity": 55,
-    "composite": 0.55,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -490,7 +490,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T17:21:56Z"
+  "generated_at_utc": "2026-12-26T17:36:53Z"
  },
  "treenews_shadow": {
   "design": {
@@ -768,7 +768,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-26T17:21:36Z"
+  "generated_at_utc": "2026-12-26T17:36:35Z"
  },
  "recent_events": [
   {

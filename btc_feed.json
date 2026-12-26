@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T06:52:17.766377+00:00",
+ "generated_at_utc": "2026-12-26T07:06:50.168073+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,9 +10,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48951.39,
-  "last_closed_close": 49002.79,
-  "snapshot_as_of_tpe": "2026-12-26T14:02:03+08:00"
+  "live_at_export": 48935.82,
+  "last_closed_close": 48976.05,
+  "snapshot_as_of_tpe": "2026-12-26T15:02:01+08:00"
  },
  "engine": {
   "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5",
@@ -33,20 +33,20 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 50471.24,
-   "mid": 49664.2,
-   "lower": 48857.16,
-   "atr14": 427.68,
+   "upper": 50373.83,
+   "mid": 49592.04,
+   "lower": 48810.26,
+   "atr14": 407.67,
    "position": "inside"
   },
-  "updated_at": "2026-12-26T14:02:03+08:00"
+  "updated_at": "2026-12-26T15:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T06:51:40.463270+00:00",
-  "news_raw": -1.91,
-  "news_smoothed": -0.1,
-  "news_raw_auth_sq": -2.17,
-  "news_smoothed_auth_sq": -0.12,
+  "generated_at_utc": "2026-12-26T07:06:36.598252+00:00",
+  "news_raw": 4.4,
+  "news_smoothed": 0.44,
+  "news_raw_auth_sq": 4.14,
+  "news_smoothed_auth_sq": 0.39,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -59,6 +59,20 @@
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
   "hard_events": [
+   {
+    "title": "Coinbase Suffers Suspected $86 Million Crypto Heist, Software Glitch Opens Door To Hackers",
+    "reason": "被駭大額損失",
+    "source": "freepressjournal.in",
+    "url": "https://freepressjournal.in/business/coinbase-suffers-suspected-86-million-crypto-heist-software-glitch-opens-door-to-hackers",
+    "snippet": "# Coinbase Suffers Suspected $86 Million Crypto Heist, Software Glitch Opens Door To Hackers\n## Coinbase suffered a crypto theft estimated at $86 million after attackers exploited a deposit processing bug. The exchange confirmed customer funds remain safe and patched the flaw.\n**Updated:** Saturday, December 26, 2026, 12:19 PM IST\n\n**Mumbai:** [Cryptocurrency ](https://www.freepressjournal.in/mumbai/navi-mumbai-cyber-fraud-seawoods-engineer-duped-of-113-crore-in-fake-cryptocurrency-investment-scam-case-registered)exchange Coinbase has suffered a major cybersecurity breach after attackers explo",
+    "hard_event_relevance": "high",
+    "published_at": "2026-12-26T06:50:00Z",
+    "semantic_key": "semantic:coinbase:hack_loss:86m",
+    "entity": "coinbase",
+    "event_type": "hack_loss",
+    "amount_usd": 86000000.0,
+    "is_new": false
+   },
    {
     "title": "Coinbase suffers $86 million crypto theft through deposit processing bug",
     "reason": "被駭大額損失",
@@ -77,12 +91,12 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": -0.1,
+    "favorable_score": 0.44,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1069.2,
+    "basis_distance": 1019.18,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -91,12 +105,12 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.1,
+    "favorable_score": -0.44,
     "action": "不調整",
     "direction": null,
     "pct": 0,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
-    "basis_distance": 1069.2,
+    "basis_distance": 1019.18,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -122,13 +136,25 @@
    },
    {
     "type": "news",
+    "title": "Coinbase Suffers Suspected $86 Million Crypto Heist, Software Glitch Opens Door To Hackers",
+    "url": "https://freepressjournal.in/business/coinbase-suffers-suspected-86-million-crypto-heist-software-glitch-opens-door-to-hackers",
+    "published_at": "2026-12-26T06:50:00Z",
+    "source": "freepressjournal.in",
+    "direction_score": -10,
+    "authenticity": 55,
+    "composite": -1.38,
+    "hard_event": true,
+    "hard_event_relevance": "high"
+   },
+   {
+    "type": "news",
     "title": "比特幣重登5萬美元大關 美現貨ETF單日湧入2.8億美元",
     "url": "https://ripple.yam.com/Article/20261226721650",
     "published_at": "2026-12-26T06:27:54Z",
     "source": "ripple.yam.com",
     "direction_score": 7,
-    "authenticity": 55,
-    "composite": 0.96,
+    "authenticity": 45,
+    "composite": 3.15,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -177,18 +203,6 @@
     "direction_score": 0,
     "authenticity": 45,
     "composite": 0.0,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Wall Street Banks Cut Their Bitcoin Price Targets for Next Year – Archyde",
-    "url": "https://archyde.com/wall-street-banks-cut-bitcoin-price-targets-next-year",
-    "published_at": "2026-12-26T05:51:55Z",
-    "source": "archyde.com",
-    "direction_score": -10,
-    "authenticity": 55,
-    "composite": -5.5,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -254,7 +268,7 @@
      "entry_px": 49529.8,
      "entry_bar_utc": "2026-12-26T03:00:00Z",
      "hard_stop": 48668.76,
-     "trail_px": 48007.19
+     "trail_px": 48058.03
     },
     "pending_entry": null,
     "pending_exit": null
@@ -505,7 +519,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T06:52:00Z"
+  "generated_at_utc": "2026-12-26T07:06:50Z"
  },
  "recent_events": [
   {

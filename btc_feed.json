@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T12:36:47.939976+00:00",
+ "generated_at_utc": "2026-12-26T12:51:47.327061+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49236.58,
+  "live_at_export": 49243.71,
   "last_closed_close": 49282.84,
   "snapshot_as_of_tpe": "2026-12-26T20:02:08+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T20:02:08+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T12:36:34.260231+00:00",
-  "news_raw": 2.22,
-  "news_smoothed": 4.3,
-  "news_raw_auth_sq": 2.42,
-  "news_smoothed_auth_sq": 4.45,
+  "generated_at_utc": "2026-12-26T12:51:30.020257+00:00",
+  "news_raw": 3.87,
+  "news_smoothed": 4.25,
+  "news_raw_auth_sq": 4.24,
+  "news_smoothed_auth_sq": 4.42,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -77,7 +77,7 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 4.3,
+    "favorable_score": 4.25,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -91,7 +91,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -4.3,
+    "favorable_score": -4.25,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 11,
@@ -129,6 +129,18 @@
     "direction_score": 7,
     "authenticity": 55,
     "composite": 3.85,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
+    "title": "Crypto Overnight: Bitcoin Slips 2.3% to $49,230 as Its Christmas Rally Fades; Coinbase Confirms a Theft of Company Cash",
+    "url": "https://asymmetry.news/crypto-overnight-december-26-2026",
+    "published_at": "2026-12-26T12:39:12Z",
+    "source": "asymmetry.news",
+    "direction_score": 2,
+    "authenticity": 55,
+    "composite": 1.1,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -179,18 +191,6 @@
     "composite": -1.1,
     "hard_event": true,
     "hard_event_relevance": "high"
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin ETFs in 2026: Record Outflows and the First Losing Year",
-    "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-2026-record-outflows-first-losing-year",
-    "published_at": "2026-12-26T11:00:00Z",
-    "source": "news.bitcoin.com",
-    "direction_score": -1,
-    "authenticity": 55,
-    "composite": -0.55,
-    "hard_event": false,
-    "hard_event_relevance": null
    },
    {
     "type": "social",
@@ -505,7 +505,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T12:36:47Z"
+  "generated_at_utc": "2026-12-26T12:51:42Z"
  },
  "recent_events": [
   {

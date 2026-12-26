@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-26T02:06:57.556237+00:00",
+ "generated_at_utc": "2026-12-26T02:21:51.609946+00:00",
  "mode": "paper_trading_shadow_validation",
  "disclaimer": "紙上交易與影子驗證數據，非投資建議、不保證獲利；分數未套用到真實停損停利。",
  "cadence": {
@@ -10,7 +10,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50015.79,
+  "live_at_export": 50043.76,
   "last_closed_close": 50013.41,
   "snapshot_as_of_tpe": "2026-12-26T10:02:02+08:00"
  },
@@ -42,11 +42,11 @@
   "updated_at": "2026-12-26T10:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-26T02:06:37.030095+00:00",
-  "news_raw": 4.93,
-  "news_smoothed": 2.05,
-  "news_raw_auth_sq": 4.44,
-  "news_smoothed_auth_sq": 1.8,
+  "generated_at_utc": "2026-12-26T02:21:37.907620+00:00",
+  "news_raw": 5.13,
+  "news_smoothed": 2.42,
+  "news_raw_auth_sq": 4.84,
+  "news_smoothed_auth_sq": 2.17,
   "auth_sq_variant": {
    "formula": "2*(authenticity/100)^2 replaces authenticity/100; same EMA alpha 0.4/h",
    "started_at_utc": "2026-12-24T23:43:00.152668+00:00",
@@ -62,10 +62,10 @@
   "hypothetical_adjustment": {
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件不利持倉時 50% 大幅收緊＋出場評估",
    "if_long": {
-    "favorable_score": 2.05,
+    "favorable_score": 2.42,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 3,
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1014.67,
     "hypothetical_trail_px": null,
@@ -76,10 +76,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.05,
+    "favorable_score": -2.42,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無假設價格）",
     "basis_distance": 1014.67,
     "hypothetical_trail_px": null,
@@ -119,13 +119,25 @@
    },
    {
     "type": "news",
+    "title": "Bitcoin Ends Christmas Near $50,000, Its Best Close Since Dec. 9",
+    "url": "https://jbiznews.com/bitcoin-christmas-close-near-50000-best-since-dec-9",
+    "published_at": "2026-12-26T02:03:04Z",
+    "source": "jbiznews.com",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "hard_event": false,
+    "hard_event_relevance": null
+   },
+   {
+    "type": "news",
     "title": "Coinbase was robbed of an estimated $85.6 million on Christmas Day - MACCUS",
     "url": "https://maccus.fr/en/coinbase-deposit-bug",
     "published_at": "2026-12-26T00:39:58Z",
     "source": "maccus.fr",
     "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
+    "authenticity": 55,
+    "composite": 1.1,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -162,18 +174,6 @@
     "direction_score": 2,
     "authenticity": 45,
     "composite": 0.9,
-    "hard_event": false,
-    "hard_event_relevance": null
-   },
-   {
-    "type": "news",
-    "title": "Bitcoin's 400-Day Bear Market and 12 Events That Defined Crypto in",
-    "url": "https://thecurrencyanalytics.com/bitcoin/bitcoin-bear-market-crypto-stories-2026-316578",
-    "published_at": "2026-12-26T00:18:02Z",
-    "source": "thecurrencyanalytics.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
     "hard_event": false,
     "hard_event_relevance": null
    },
@@ -484,7 +484,7 @@
    "pending_exit": null
   },
   "trades": [],
-  "generated_at_utc": "2026-12-26T02:06:51Z"
+  "generated_at_utc": "2026-12-26T02:21:51Z"
  },
  "recent_events": [
   {

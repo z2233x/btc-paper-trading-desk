@@ -395,8 +395,8 @@ function renderAgentCards() {
   const dirTitle = dir === 1 ? "做多 LONG (+1)" : dir === -1 ? "做空 SHORT (-1)" : "空手 FLAT (0)";
   const dirClass = dir === 1 ? "txt-green" : dir === -1 ? "txt-red" : "muted";
 
-  // 硬事件主源 TreeNews（2026-12-27 切換，Keenable 硬事件判定
-  // 退役、評分保留）：sc.hard_events 為 TreeNews 活躍 high 清單
+  // TreeNews 主源（2026-12-27 切換，Keenable 完整移除，G段重新
+  // 累積）：sc.hard_events 為 TreeNews 活躍 high 清單
   const hardEventsTxt =
     Array.isArray(sc.hard_events) && sc.hard_events.length
       ? sc.hard_events.map((e) => esc(e.title || e)).join("、")
@@ -441,6 +441,7 @@ function renderAgentCards() {
       </div>
       <div>${scoreBarHtml(newsVal)}</div>
       <div class="text-xs muted break-any" style="line-height:1.55;">
+        來源：TreeNews主源+RSS/公告補漏（G段，閘門重新累積）<br/>
         可信度平方變體（影子）：<strong style="color:#f8fafc;">${fmtSignedNum(newsAuthSqVal, 2)}</strong><br/>
         硬事件（TreeNews 主源）：<strong style="color:#f8fafc;">${hardEventsTxt}</strong> · 共 ${Array.isArray(sc.news_items) ? sc.news_items.length : 0} 則<br/>
         TreeNews 驗證：<strong style="color:#f8fafc;">${esc(tnTxt)}</strong>（影子未套用）<br/>

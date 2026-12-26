@@ -1,7 +1,7 @@
 # Antigravity 口徑筆記（Muse 維護，2026-12-26）
 
 > 用途：讓 Antigravity 每次開工先讀這份，對齊引擎口徑、feed 格式、部署規則與邊界。
-> 主紀錄在 Muse（裴雷丘）這邊：引擎、排程、影子累積、記憶。Antigravity 做網站與獨立回測。
+> 主紀錄在 Muse（裴雷丘）這邊：引擎、排程、新聞評分、記憶。Antigravity 做網站與獨立回測。
 > 兩邊用 GitHub 交接：Muse 推 feed 與程式碼，使用者 redeploy；Antigravity 的回測報告/程式推回 repo，Muse 複驗，差異回饋成筆記（本檔）。
 
 ## 1. 引擎規格（現行 1h 紙上引擎，精確口徑）
@@ -26,11 +26,11 @@
 - 新鮮度以 JSON 內 `generated_at_utc` 為準（raw 有短暫快取延遲）；分數 >20 分鐘未更新亮黃燈、抓取失敗紅燈，價格新鮮度分開追蹤。
 - 主要欄位（schema_version 1）：
   - `engine.equity_usdt` / `engine.position`（dir 1多/-1空、entry_px、hard_stop、trail_px、notional_frac；null=空手）/ `engine.bollinger`（上中下軌、ATR14）/ `engine.stats`
-  - `scores.news_smoothed`（-10~+10）、`scores.news_smoothed_auth_sq`（可信度平方影子變體）、`scores.hypothetical_adjustment`（新聞調整，2026-12-27 已套用到紙上移動停利）、`scores.news_items`（最新 10 則）
-  - `entry_shadow.summaries`、`exit_shadow.summaries`（含 avg_capture_rate 捕捉率）、`lock4h_shadow.summary`
+  - `scores.news_smoothed`（-10~+10）、`scores.news_adjustment`（新聞調整，2026-12-27 已套用到紙上移動停利；`hypothetical_adjustment` 相容舊名）、`scores.news_items`（最新 10 則）、`treenews_hard_events`
+  - 所有影子測試欄位（`entry_shadow`/`exit_shadow`/`lock4h_shadow`/`scores.news_smoothed_auth_sq`）已於 2026-12-27 停止，固定 `null` + `*_discontinued`，前端勿顯示
   - `recent_events`（進出場/訊號，非心跳）
 - 已停用欄位（2026-12-24 使用者決定）：`scores.leading_raw` / `leading_smoothed` / `composite` / `agreement` / `leading_detail` 固定 `null`，前端勿顯示；`scores.leading_composite_discontinued: "2026-12-24"`。
-- 出場影子組合版已於 2026-12-25 停止（`exit_shadow.combo_discontinued` 標記），前端勿顯示 combo。
+- 所有影子測試已於 2026-12-27 停止（使用者指示），前端勿顯示影子面板/變體。
 - 完整欄位表以 Muse 端 `FEED_API.md` 為準，欄位增減會先同步本筆記。
 
 ## 3. 部署規則
@@ -41,17 +41,17 @@
 - 網站顯示原則：乾淨淺色、每點標文字（進場/移動停利/硬停損/現價/布林軌，附價格與圖例）、不重疊不截斷、狀態文字單一正確。
 - 憑證走安全輸入，永不寫進 repo、筆記或聊天。
 
-## 4. 影子清單與邊界（影子 only 不下單；例外：新聞調整 2026-12-27 使用者同意套用到紙上移動停利，閘門未過，收緊≤25%/放寬≤15%/硬事件50%，永不放寬硬停損，對照帳 trail_px_base）
+## 4. 影子清單與邊界（所有影子測試已於 2026-12-27 停止；新聞評分、TreeNews 硬事件與已套用紙上移動停利調整保留，收緊≤25%/放寬≤15%/硬事件50%，永不放寬硬停損，對照帳 trail_px_base）
 
 | 影子 | 內容 | 狀態 |
 |---|---|---|
 | 新聞評分 | 最新 10 則方向/真實度、EMA 平滑、假設移動停利調整（收緊上限 25%、放寬上限 15% 僅移動停利、硬事件 50%+出場評估、永不放寬硬停損） | 累積中；閘門 ≥672 樣本且跨度 ≥7 天、+4h 命中 >55%、corr >0.15；2026-12-29 檢查只報告不自動套用 |
-| 可信度平方變體 | 與現行分數並行比 corr | 2026-12-25 起 |
-| 進場影子 | A 純分數進場 vs B 突破+分數過濾 | 累積中 |
-| 出場影子 | 峰值鎖定 1.5×ATR/60%、1%/60% vs 現行 | 累積中（組合版、新聞收緊已停） |
+| 可信度平方變體 | 與現行分數並行比 corr | 2026-12-27 已停止，歷史保留 |
+| 進場影子 | A 純分數進場 vs B 突破+分數過濾 | 2026-12-27 已停止，歷史保留 |
+| 出場影子 | 峰值鎖定 1.5×ATR/60%、1%/60% vs 現行 | 2026-12-27 已停止，歷史保留 |
 | TreeNews 硬事件主源 | 每 5 分鐘輪詢、kind/importance/mainStock 判定、語意去重 24h；首次 high 通知一次、活躍 high（24h）驅動假設調整 | 2026-12-27 切換主源；同日新聞評分主源亦換 TreeNews+交易所公告/RSS補漏，Keenable完整移除（G段閘門重新累積）；領先/未佐證率驗證中；新聞調整已套用紙上移停、不動硬停損 |
 | 硬事件提前出場 | 已取消 | 2026-12-27 使用者取消，歷史保留，勿復活 |
-| 4h+lock 影子 | 4h BB20,2 穿越、2×ATR 盤中硬停損、2.5×ATR 移動＋1.5×ATR/60% 鎖定、獨立 10,000 權益 | 2026-12-26 起，靜默記錄 |
+| 4h+lock 影子 | 4h BB20,2 穿越、2×ATR 盤中硬停損、2.5×ATR 移動＋1.5×ATR/60% 鎖定、獨立 10,000 權益 | 2026-12-27 已停止，歷史保留 |
 | 串流守護 | 秒級硬停損假設觸發記錄 | 只記錄不結算；修復成功靜默 |
 
 已停止封存（勿復活，除非使用者要求）：預測型子分數（2026-12-23）、領先指標與合成分數（2026-12-24）、出場組合版（2026-12-25）、分段鎖定（沙盒未採用，維持固定 60%）。

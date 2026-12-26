@@ -395,10 +395,15 @@ function renderAgentCards() {
   const dirTitle = dir === 1 ? "做多 LONG (+1)" : dir === -1 ? "做空 SHORT (-1)" : "空手 FLAT (0)";
   const dirClass = dir === 1 ? "txt-green" : dir === -1 ? "txt-red" : "muted";
 
+  // 硬事件主源 TreeNews（2026-12-27 切換，Keenable 硬事件判定
+  // 退役、評分保留）：sc.hard_events 為 TreeNews 活躍 high 清單
   const hardEventsTxt =
     Array.isArray(sc.hard_events) && sc.hard_events.length
       ? sc.hard_events.map((e) => esc(e.title || e)).join("、")
-      : "無硬事件";
+      : "無活躍硬事件";
+  const tn = state.feed.treenews_shadow || {};
+  const tnSum = tn.summary || {};
+  const tnTxt = `正式候選 ${tnSum.candidates_formal ?? "—"}（high ${tnSum.candidates_high ?? "—"}）· 領先中位 ${tnSum.lead_median_min ?? "—"} 分 · 未佐證率 ${tnSum.uncorroborated_rate ?? "—"}`;
 
   const newsDirPill = !Number.isFinite(newsVal)
     ? `<span class="pill pill-muted">分數待更新</span>`
@@ -437,7 +442,8 @@ function renderAgentCards() {
       <div>${scoreBarHtml(newsVal)}</div>
       <div class="text-xs muted break-any" style="line-height:1.55;">
         可信度平方變體（影子）：<strong style="color:#f8fafc;">${fmtSignedNum(newsAuthSqVal, 2)}</strong><br/>
-        硬事件：<strong style="color:#f8fafc;">${hardEventsTxt}</strong> · 共 ${Array.isArray(sc.news_items) ? sc.news_items.length : 0} 則<br/>
+        硬事件（TreeNews 主源）：<strong style="color:#f8fafc;">${hardEventsTxt}</strong> · 共 ${Array.isArray(sc.news_items) ? sc.news_items.length : 0} 則<br/>
+        TreeNews 驗證：<strong style="color:#f8fafc;">${esc(tnTxt)}</strong>（影子未套用）<br/>
         影子建議：<strong style="color:#fcd34d;">${esc(appCur?.action || "無持倉動作")}</strong>
         · 建議 ${appCur?.suggested_pct ?? appCur?.pct ?? 0}% ／ 實際套用 <strong>${appCur?.effective_pct ?? 0}%</strong>（未套用）
       </div>

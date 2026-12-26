@@ -787,7 +787,7 @@ function renderShadowPanel() {
     })
     .join("");
 
-  const exitLabels={baseline:"現行出場",lock_only:"峰值鎖定 1.5ATR/60%",lock_pct1:"峰值鎖定 1%/60%",tighten_only:"新聞收緊"};
+  const exitLabels={baseline:"現行出場",lock_only:"峰值鎖定 1.5ATR/60%",lock_pct1:"峰值鎖定 1%/60%"};
   const exitCards = exitSummaries
     .map((m) => {
       const wr = m.win_rate != null ? `${(m.win_rate * 100).toFixed(0)}%` : "—";
@@ -801,7 +801,7 @@ function renderShadowPanel() {
           : "muted";
       const op = m.open_position;
       const opTxt = op
-        ? `有效移停 ${fmtUsd(op.effective_trail, 2)} · 峰值浮盈 ${fmtUsd(op.peak_profit_px, 2)} · 收緊次數 ${op.tighten_count ?? 0}`
+        ? `有效移停 ${fmtUsd(op.effective_trail, 2)} · 峰值浮盈 ${fmtUsd(op.peak_profit_px, 2)}`
         : "影子空手";
       return `
         <div class="shadow-card">
@@ -838,18 +838,6 @@ function renderShadowPanel() {
     `
     : "";
 
-  const hardExit = state.feed.hard_exit_shadow || {};
-  const heF = hardExit.summary?.formal || {};
-  const heB = hardExit.summary?.backfilled || {};
-  const hardExitCard = `
-    <div class="shadow-card">
-      <div class="flex items-center justify-between gap-2">
-        <span class="mono font-bold txt-amber">硬事件提前出場（影子未套用）</span>
-        <span class="mono font-bold ${(heF.delta_total_usdt||0)>=0?"txt-green":"txt-red"}">差額 ${fmtSignedUsd(heF.delta_total_usdt||0,2)}</span>
-      </div>
-      <div class="text-xs muted mono">正式樣本 ${heF.samples??0} 筆 · 已結算 ${heF.settled??0} · 假設 ${fmtSignedUsd(heF.hypo_total_pnl_usdt||0,2)} vs 實際 ${fmtSignedUsd(heF.actual_total_pnl_usdt||0,2)}</div>
-      <div class="text-xs muted mono">回填樣本 ${heB.samples??0} 筆 · 差額 ${fmtSignedUsd(heB.delta_total_usdt||0,2)}（不計正式）</div>
-    </div>`;
   box.innerHTML = `
     ${hypBanner}
 
@@ -867,13 +855,6 @@ function renderShadowPanel() {
         <span class="text-xs muted break-any">${esc(exitShadow.design?.peak_lock || "")}</span>
       </div>
       <div class="shadow-cards-grid">${exitCards || '<div class="muted text-xs">暫無資料</div>'}</div>
-    </div>
-    <div class="flex-col gap-2">
-      <div class="flex flex-wrap items-center justify-between gap-1">
-        <span class="font-bold text-xs txt-amber">C. 硬事件提前出場影子（Hard Exit Shadow）</span>
-        <span class="text-xs muted break-any">${esc(hardExit.design?.rule || "")}</span>
-      </div>
-      <div class="shadow-cards-grid">${hardExitCard}</div>
     </div>
   `;
 }

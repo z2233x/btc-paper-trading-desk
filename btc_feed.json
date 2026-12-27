@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T19:37:14.660257+00:00",
+ "generated_at_utc": "2026-12-27T19:52:34.891855+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50174.76,
+  "live_at_export": 50209.59,
   "last_closed_close": 50017.82,
   "snapshot_as_of_tpe": "2026-12-27T20:01:56+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2026-12-27T20:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T19:36:55.811664+00:00",
+  "generated_at_utc": "2026-12-27T19:52:11.704963+00:00",
   "news_raw": -0.15,
   "news_raw_uncapped": -0.15,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 79,
+   "pool_items": 81,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "etf-flow": 1
@@ -78,19 +78,19 @@
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
      "cluster": null,
-     "composite_if_scored": -0.39,
+     "composite_if_scored": -0.38,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
      "cluster": null,
-     "composite_if_scored": -0.98,
+     "composite_if_scored": -0.97,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
      "cluster": null,
-     "composite_if_scored": -0.81,
+     "composite_if_scored": -0.8,
      "hard_event_match": null
     },
     {
@@ -104,17 +104,17 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
-     "composite_if_scored": -0.39,
+     "composite_if_scored": -0.38,
      "excluded_reason": "retrospective_old_case:\\bbefore (its|the|a) \\$?[\\d.,]+ ?(billion|million|b|m)? ?(hack|breach|theft)\\b"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
-     "composite_if_scored": -0.98,
+     "composite_if_scored": -0.97,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-22"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
-     "composite_if_scored": -0.81,
+     "composite_if_scored": -0.8,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -125,7 +125,7 @@
    ],
    "retrospective_old_case_excluded_count": 4
   },
-  "news_smoothed": 3.49,
+  "news_smoothed": 3.05,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -162,7 +162,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.49,
+    "favorable_score": 3.05,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
@@ -178,10 +178,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -3.49,
+    "favorable_score": -3.05,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 9,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
@@ -202,7 +202,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.49,
+    "favorable_score": 3.05,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
@@ -218,10 +218,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -3.49,
+    "favorable_score": -3.05,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 9,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
@@ -237,6 +237,66 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/859/999/652/302/092/original/34ca94be2b0c1238.jpg",
+    "url": "https://truthsocial.com/@realDonaldTrump/117859999775928727",
+    "published_at": "2026-12-27T19:47:56.265000+00:00",
+    "source": "truthsocial.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T19:47:56.265000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "Donald J",
+     "時": "2026-12-27T19:47:56.265000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/859/999/264/065/393/original/d95a89e316287f3c.jpg",
+    "url": "https://truthsocial.com/@realDonaldTrump/117859999398720037",
+    "published_at": "2026-12-27T19:47:50.899000+00:00",
+    "source": "truthsocial.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T19:47:50.899000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "Donald J",
+     "時": "2026-12-27T19:47:50.899000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "COINDESK: How to talk to journalists: State of Crypto",
@@ -358,37 +418,6 @@
       "bitcoin",
       "btc",
       "etf"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Celo (@Celo): To accelerate onchain FX, we launched the Celo FX Alliance at #BinanceBlockchainWeek, bringing together issuers, ramp providers, infrastructure builders & wallets to grow trading directly between local currencies Teams building in onchain FX can apply to join the alliance ↓ https://cel",
-    "url": "https://x.com/Celo/status/2137262268907975128",
-    "published_at": "2026-12-27T19:00:08.382000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T19:00:08.382000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Celo (@Celo): To accelerate onchain FX, we launched the Celo FX Alliance at #BinanceBlockchainWeek, bringing together is",
-     "時": "2026-12-27T19:00:08.382000+00:00",
-     "地": null,
-     "物": [
-      "wallet",
-      "binance"
      ]
     }
    },
@@ -518,36 +547,6 @@
       "bitcoin"
      ]
     }
-   },
-   {
-    "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): Iran says that their Nuclear Activity is \"stronger than before.\" What is that all about? President DJT",
-    "url": "https://truthsocial.com/@realDonaldTrump/117859658060474633",
-    "published_at": "2026-12-27T18:21:02.084000+00:00",
-    "source": "truthsocial.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T18:21:02.084000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Donald J",
-     "時": "2026-12-27T18:21:02.084000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -560,7 +559,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.39,
+    "composite_if_scored": -0.38,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -575,7 +574,7 @@
     "direction_score": -10,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.98,
+    "composite_if_scored": -0.97,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -590,7 +589,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.81,
+    "composite_if_scored": -0.8,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -674,7 +673,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T19:37:14Z"
+  "generated_at_utc": "2026-12-27T19:52:24Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1301,12 +1300,12 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-27T14:41:25.099205+00:00",
-   "last_msg_at_utc": "2026-12-27T19:30:19.953178+00:00",
-   "last_item_at_utc": "2026-12-27T19:30:19.995976+00:00",
-   "msgs_total": 47,
-   "items_total": 47,
-   "reconnects": 4,
+   "connected_at_utc": "2026-12-27T19:51:44.682097+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
+   "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
@@ -1414,7 +1413,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T19:36:46Z"
+  "generated_at_utc": "2026-12-27T19:51:55Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

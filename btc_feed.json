@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T03:57:14.224192+00:00",
+ "generated_at_utc": "2026-12-27T04:12:12.499825+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49303.75,
-  "last_closed_close": 49345.75,
-  "snapshot_as_of_tpe": "2026-12-27T10:55:39+08:00"
+  "live_at_export": 49342.87,
+  "last_closed_close": 49297.83,
+  "snapshot_as_of_tpe": "2026-12-27T12:01:57+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -35,10 +35,10 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 50805.99,
-   "mid": 48928.03,
-   "lower": 47050.06,
-   "atr14": 867.33,
+   "upper": 50720.05,
+   "mid": 49038.56,
+   "lower": 47357.07,
+   "atr14": 828.91,
    "position": "inside"
   },
   "news_adjustment": {
@@ -60,15 +60,15 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2026-12-27T10:55:39+08:00"
+  "updated_at": "2026-12-27T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T03:57:02.824246+00:00",
+  "generated_at_utc": "2026-12-27T04:11:55.688775+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -13.86,
+  "news_raw_uncapped": -12.59,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (L segment, bullish+bearish)",
-   "pool_items": 43,
+   "pool_items": 44,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 5
@@ -78,7 +78,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -6.22,
+     "composite_if_scored": -6.18,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -157,7 +157,7 @@
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2168.33,
+    "basis_distance": 2072.28,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -173,7 +173,7 @@
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2168.33,
+    "basis_distance": 2072.28,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -197,7 +197,7 @@
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2168.33,
+    "basis_distance": 2072.28,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -213,7 +213,7 @@
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2168.33,
+    "basis_distance": 2072.28,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -228,6 +228,39 @@
   },
   "news_items": [
    {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): CZ Recalls His First Bear Market: Even He Had Doubts When Bitcoin Fell to $150 Binance founder Changpeng Zhao (CZ) @cz_binance recalled in a November 28 interview with New Era Finance Podcast that Bitcoin fell from around $1,000 to $150 in 2015, when many believed the ",
+    "url": "https://x.com/WuBlockchain/status/2137035746498490603",
+    "published_at": "2026-12-27T04:00:01.241000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T04:00:01.241000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "binance-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): CZ Recalls His First Bear Market: Even He Had Doubts When Bitcoin Fell to $150 Binance fo",
+     "時": "2026-12-27T04:00:01.241000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "binance"
+     ]
+    }
+   },
+   {
     "type": "news",
     "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
@@ -235,7 +268,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.36,
+    "composite": -3.34,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 5,
     "cluster_latest_at": "2026-12-27T03:56:52.429000+00:00",
@@ -388,38 +421,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): Dragonfly Partner Reviews 2026 Predictions, Admits He Was Wrong About Bitcoin Reaching $150K Dragonfly Managing Partner Haseeb Qureshi reviewed his 2026 crypto predictions, rating 21 as correct, seven as incorrect and four as inconclusive, for a self-assessed hit rate ",
-    "url": "https://x.com/WuBlockchain/status/2136998990726201354",
-    "published_at": "2026-12-27T01:33:58.043000+00:00",
-    "source": "x.com",
-    "direction_score": -5,
-    "authenticity": 25,
-    "composite": -1.22,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T01:33:58.043000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-hack"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Wu Blockchain (@WuBlockchain): Dragonfly Partner Reviews 2026 Predictions, Admits He Was Wrong About Bitcoin Reaching $1",
-     "時": "2026-12-27T01:33:58.043000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "TECHCRUNCH: North Korean crypto hacks are reportedly powered by AI and social engineering",
     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
@@ -427,7 +428,7 @@
     "source": "techcrunch.com",
     "direction_score": -5,
     "authenticity": 45,
-    "composite": -2.22,
+    "composite": -2.21,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:30:32.811000+00:00",
@@ -459,7 +460,7 @@
     "source": "theblock.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.56,
+    "composite": -2.54,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:22:15.283000+00:00",
@@ -554,7 +555,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -6.22,
+    "composite_if_scored": -6.18,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -588,8 +589,8 @@
   },
   "meta": {
    "price_source": "binance_vision",
-   "sim_last_bar_utc": "2026-12-26T20:00:00Z",
-   "last_close": 49345.75,
+   "sim_last_bar_utc": "2026-12-27T00:00:00Z",
+   "last_close": 49297.83,
    "bars": 999
   },
   "summaries": {
@@ -629,7 +630,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T03:57:14Z"
+  "generated_at_utc": "2026-12-27T04:12:08Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",
@@ -638,7 +639,7 @@
  "lock4h_shadow": null,
  "lock4h_shadow_discontinued": "2026-12-27",
  "treenews_hard_events": {
-  "mode": "primary hard-event source; active high events drive news adjustment APPLIED to paper trailing stop since 2026-12-27; hard stop never loosened; first high event notifies once via schedule",
+  "mode": "primary hard-event source; news adjustment SHADOW ONLY since 2026-12-27 4h upgrade (not applied, engine does not read scores); hard stop untouched; first high event notifies once via schedule",
   "news_adjustment_applied": false,
   "news_adjustment_mode": "shadow_only",
   "news_adjustment_shadow_since": "2026-12-27",
@@ -649,9 +650,9 @@
    "formal_start_utc": "2026-12-26T13:31:00+00:00",
    "reference_case": "2026-12-25 Coinbase $80M：TreeNews 20:36/20:42 CST 推送 vs Keenable 21:21 偵測（外部查證，不計正式樣本）",
    "primary_since_utc": "2026-12-26T22:40:00+00:00",
-   "primary_rule": "2026-12-27起TreeNews為硬事件與新聞評分主源，交易所公告/RSS補漏，Keenable完整移除（不耗額度）；首次high正式候選通知一次，當日（台北日期、發布時間為準）high為活躍清單驅動新聞調整（2026-12-27已套用到紙上移動停利，硬停損永不放寬；非當日不入帳/不通知/不進活躍，舊的移除），low只記錄；切換前候選不回溯通知",
+   "primary_rule": "2026-12-27起TreeNews為硬事件與新聞評分主源，交易所公告/RSS補漏，Keenable完整移除（不耗額度）；首次high正式候選通知一次，當日（台北日期、發布時間為準）high為活躍清單供影子假設調整（2026-12-27退回影子未套用，不干擾4h主帳、硬停損不動；非當日不入帳/不通知/不進活躍，舊的移除），low只記錄；切換前候選不回溯通知",
    "uncorroborated_note": "24h內未被RSS/交易所公告提及佐證為誤報率代理指標，不等於假新聞",
-   "gate_note": "新聞調整已依使用者決定於2026-12-27套用紙上移停（閘門未過）；驗證照常累積至12/29閘門與25筆檢討判讀，永不套用到/放寬硬停損"
+   "gate_note": "新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock）；驗證照常累積至12/29閘門判讀，永不自動套用、硬停損不動"
   },
   "summary": {
    "candidates_formal": 2,
@@ -704,10 +705,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T02:26:35.423653+00:00",
-   "last_msg_at_utc": "2026-12-27T03:56:56.824492+00:00",
-   "last_item_at_utc": "2026-12-27T03:56:56.840480+00:00",
-   "msgs_total": 3,
-   "items_total": 3,
+   "last_msg_at_utc": "2026-12-27T04:00:00.676112+00:00",
+   "last_item_at_utc": "2026-12-27T04:00:00.714656+00:00",
+   "msgs_total": 4,
+   "items_total": 4,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -843,7 +844,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T03:56:56Z"
+  "generated_at_utc": "2026-12-27T04:11:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

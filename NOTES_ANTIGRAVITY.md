@@ -4,19 +4,19 @@
 > 主紀錄在 Muse（裴雷丘）這邊：引擎、排程、新聞評分、記憶。Antigravity 做網站與獨立回測。
 > 兩邊用 GitHub 交接：Muse 推 feed 與程式碼，使用者 redeploy；Antigravity 的回測報告/程式推回 repo，Muse 複驗，差異回饋成筆記（本檔）。
 
-## 1. 引擎規格（現行 1h 紙上引擎，精確口徑）
+## 1. 引擎規格（現行 4h+lock1.5/60 紙上主引擎，2026-12-27 升級，精確口徑）
 
 - 標的：Binance BTCUSDT（vision 行情優先，418/失敗切 OKX 備援，輸出標 `price_source`）。
-- 週期：1h K 線。
+- 週期：4h K 線（Binance vision 優先、失敗切 OKX 4H；`cadence.signal="4h"`）。舊 1h 帳 4 筆權益 9962.23 封存不混帳，新 4h 主帳 10,000 USDT 乾淨起算（2026-12-27 10:52 CST 切換，空手無掛單）。不加 ER48 或 4hEMA 濾網。
 - 進場：BB20,2（**母體標準差**）收盤**嚴格穿越**軌道才進場（前一根在軌內、這根收盤在軌外），**次根開盤**成交。不是「收盤在軌道外即進場」（outside）。
 - 冷卻：出場後**完整冷卻 1 根**，即訊號根 ≥ 出場根 + 2。冷卻定義差一根會讓筆數差 3–4 筆、數字略樂觀（2026-12-25 複驗踩坑）。
 - 硬停損：2×ATR14（訊號根 ATR），**盤中觸價 intrabar**（bar 高低點觸及即成交，跳空用開盤價），不是等收盤（bar-close）。另有 5 分鐘即時檢查；串流守護為影子只記錄、不結算。
-- 移動停利：2.5×ATR，從極值收盤起算，**小時收盤確認**（觸及不算，收盤跌破才次根開盤出場）。所以移動停利常在進場價下方（距離約 950 點 > 早期峰值獲利），尚未鎖保本——顯示時要標明。
+- 移動停利：2.5×ATR（當根 ATR），從極值收盤起算，**4h 收盤確認**（觸及不算，收盤穿越才次根開盤出場）；峰值鎖定 1.5×ATR（訊號根）/60%：峰值浮盈達門檻啟動，下限=進場+峰值浮盈×60% 只進不退，有效出場線取移停與鎖定較有利者。新聞調整退回影子未套用，引擎不讀新聞分數、不干擾出場。
 - 倉位：risk_frac = 1%（以硬停損距離反推 notional_frac），**notional_frac 上限 1.0**：`min(1.0, 1% / 停損距離%)`。
 - 成本：1x = 0.07%/邊，另平行記雙倍成本 2x = 0.14%/邊權益。
-- 風控：單一持倉、單日停機 3%、回撤熔斷 20%。
+- 風控：單一持倉；不含單日停機/回撤熔斷 gating（同 6 年 OOS 複驗主口徑）。
 - 紙上資金假設 10,000 USDT。**永不下真單、不連交易所帳戶、不要求金鑰。**
-- 策略維持不變到 25 筆完成交易檢討；50 筆或自 2026-12-20 起 4 週做驗收，由使用者決定是否接真單。改善原則上沙盒/影子先行；新聞調整與峰值鎖定已於 2026-12-27 依使用者決定套用紙上出場（新聞閘門未過）；持倉中不改出場規則；永不放寬硬停損。
+- 策略維持不變到 25 筆完成交易檢討；50 筆或 4 週做驗收，由使用者決定是否接真單。改善原則上沙盒/影子先行；持倉中不改出場規則；硬停損不動。
 
 ## 2. Feed 格式與欄位
 
@@ -25,12 +25,12 @@
 - 節奏：新聞評分持倉/pending 中每 5 分鐘、空手每 15 分鐘；feed 隨評分推送。網站本身**不抓新聞**，只讀 feed；即時價格前端直連 Binance WebSocket（`wss://data-stream.binance.vision/ws/btcusdt@aggTrade`），`price.live_at_export` 只是匯出快照。
 - 新鮮度以 JSON 內 `generated_at_utc` 為準（raw 有短暫快取延遲）；分數 >20 分鐘未更新亮黃燈、抓取失敗紅燈，價格新鮮度分開追蹤。
 - 主要欄位（schema_version 1）：
-  - `engine.equity_usdt` / `engine.position`（dir 1多/-1空、entry_px、hard_stop、trail_px=有效出場線、trail_px_base/trail_px_news 對照帳、lock_floor 峰值鎖定下限、peak_profit_px、exit_binding、notional_frac；null=空手）/`engine.peak_lock`（峰值鎖定 1.5ATR/60% 已於 2026-12-27 套用紙上引擎：峰值浮盈達 1.5×ATR 訊號根啟動，下限=進場+峰值浮盈×60% 只進不退，有效出場線=新聞調整移停與鎖定下限取較有利者，硬停損不動）/ `engine.bollinger`（上中下軌、ATR14）/ `engine.stats`
-  - `scores.news_smoothed`（-10~+10）、`scores.news_adjustment`（新聞調整，2026-12-27 已套用到紙上移動停利；`hypothetical_adjustment` 相容舊名）、`scores.news_items`（最新 10 則）、`treenews_hard_events`
-  - 影子欄位：`exit_shadow` 為峰值鎖定影子（2026-12-27 恢復，只留 baseline + lock_only 1.5ATR/60%，前端顯示卡片）；`entry_shadow`/`lock4h_shadow`/`scores.news_smoothed_auth_sq` 已於 2026-12-27 停止，固定 `null` + `*_discontinued`，前端勿顯示
+  - `engine.equity_usdt` / `engine.position`（dir 1多/-1空、entry_px、hard_stop、trail_px=有效出場線、trail_px_base 對照帳、trail_px_news 固定 null（新聞影子）、lock_floor 峰值鎖定下限、peak_profit_px、exit_binding、notional_frac；null=空手）/`engine.peak_lock`（4h 主帳峰值鎖定 1.5ATR/60%：下限=進場+峰值浮盈×60% 只進不退，有效出場線=2.5ATR 移停與鎖定下限取較有利者，硬停損不動）/`engine.archived_1h`（舊 1h 封存摘要）/`engine.interval="4h"`/ `engine.bollinger`（上中下軌、ATR14）/ `engine.stats`
+  - `scores.news_smoothed`（-10~+10）、`scores.news_adjustment`（新聞影子假設調整，未套用，`news_adjustment_applied=false`；`hypothetical_adjustment` 相容舊名）、`scores.news_items`（最新 10 則）、`treenews_hard_events`
+  - 影子欄位：`exit_shadow` 為 4h baseline（無鎖定）vs lock_only（1.5ATR/60% 同主帳）對照（2026-12-27 改 4h 口徑自 10000 起算，唯一對照帳；lock4h_shadow 不重複）；`entry_shadow`/`lock4h_shadow`/`scores.news_smoothed_auth_sq` 已於 2026-12-27 停止，固定 `null` + `*_discontinued`，前端勿顯示
   - `recent_events`（進出場/訊號，非心跳）
 - 已停用欄位（2026-12-24 使用者決定）：`scores.leading_raw` / `leading_smoothed` / `composite` / `agreement` / `leading_detail` 固定 `null`，前端勿顯示；`scores.leading_composite_discontinued: "2026-12-24"`。
-- 影子測試僅保留峰值鎖定 1.5ATR/60%（2026-12-27 使用者恢復，1%/60% 刪除）；其餘影子已停止，前端勿顯示其面板/變體。
+- 影子僅保留 4h baseline vs lock_only 對照與新聞影子（未套用）；其餘影子已停止，前端勿顯示其面板/變體。
 - 完整欄位表以 Muse 端 `FEED_API.md` 為準，欄位增減會先同步本筆記。
 
 ## 3. 部署規則
@@ -41,17 +41,17 @@
 - 網站顯示原則：乾淨淺色、每點標文字（進場/移動停利/硬停損/現價/布林軌，附價格與圖例）、不重疊不截斷、狀態文字單一正確。
 - 憑證走安全輸入，永不寫進 repo、筆記或聊天。
 
-## 4. 已套用項目、影子清單與邊界（新聞評分與 TreeNews 硬事件非影子，已套用紙上移動停利；僅峰值鎖定 1.5ATR/60% 影子於 2026-12-27 恢復、其餘影子已停止；永不放寬硬停損，對照帳 trail_px_base/trail_px_news）
+## 4. 主帳、影子清單與邊界（4h+lock 主帳；新聞評分/TreeNews 硬事件照常記錄通知但調整為影子未套用；僅 4h baseline vs lock_only 對照保留、其餘影子已停止；硬停損不動，對照帳 trail_px_base）
 
 | 項目 | 內容 | 狀態 |
 |---|---|---|
-| 新聞評分（已套用，非影子） | 最新 10 則方向/真實度、EMA 平滑、移動停利調整（收緊上限 25%、放寬上限 15% 僅移動停利、硬事件 50%+出場評估、永不放寬硬停損） | 2026-12-27 使用者決定套用紙上移停（閘門未過）；J 段（2026-12-27 08:00 硬事件只抓當日最新新聞：活躍清單只留當日台北日期發布 high、舊的移除；同事件不進 top10 評分只計一次，`counted_in_score=false`、`hard_event_excluded_items` 對帳）驗證照常累積，閘門 ≥672 樣本且跨度 ≥7 天、+4h 命中 >55%、corr >0.15；2026-12-29 檢查只報告 |
+| 新聞評分（影子未套用） | 最新 10 則方向/真實度、EMA 平滑、假設移動停利調整（收緊上限 25%、放寬上限 15%、硬事件 50%，只記錄） | 2026-12-27 主引擎升級 4h+lock 後退回影子，不干擾主帳；J 段（2026-12-27 08:00 硬事件只抓當日最新新聞：活躍清單只留當日台北日期發布 high、舊的移除；同事件不進 top10 評分只計一次，`counted_in_score=false`、`hard_event_excluded_items` 對帳）驗證照常累積，閘門 ≥672 樣本且跨度 ≥7 天、+4h 命中 >55%、corr >0.15；2026-12-29 檢查只報告 |
 | 可信度平方變體 | 與現行分數並行比 corr | 2026-12-27 已停止，歷史保留 |
 | 進場影子 | A 純分數進場 vs B 突破+分數過濾 | 2026-12-27 已停止，歷史保留 |
-| 出場影子 | 峰值鎖定 1.5×ATR/60% vs 現行（baseline） | 2026-12-27 恢復（唯一保留影子）；1%/60% 已刪除，歷史保留 |
-| TreeNews 硬事件主源（已套用，非影子） | WebSocket 秒級推送＋每 5 分鐘 REST 備援、kind/importance/mainStock 判定、語意去重 24h；首次 high 通知一次、當日活躍 high（台北日期、發布時間為準，舊的移除）驅動已套用新聞調整 | 2026-12-27 切換主源；同日新聞評分主源亦換 TreeNews+交易所公告/RSS補漏，Keenable完整移除（J段硬事件只抓當日、閘門重新累積）；領先/未佐證率驗證中；新聞調整已套用紙上移停、不動硬停損 |
+| 出場對照 | 4h baseline（無鎖定）vs lock_only 1.5×ATR/60%（同主帳） | 2026-12-27 改 4h 口徑自 10000 起算（唯一對照帳）；舊 1h 封存 |
+| TreeNews 硬事件主源（新聞影子） | WebSocket 秒級推送＋每 5 分鐘 REST 備援、kind/importance/mainStock 判定、語意去重 24h；首次 high 通知一次、當日活躍 high 只供影子假設調整 | 2026-12-27 切換主源、新聞主源 TreeNews+公告/RSS補漏、Keenable移除；領先/未佐證率驗證中；影子未套用、不干擾 4h 主帳、硬停損不動 |
 | 硬事件提前出場 | 已取消 | 2026-12-27 使用者取消，歷史保留，勿復活 |
-| 4h+lock 影子 | 4h BB20,2 穿越、2×ATR 盤中硬停損、2.5×ATR 移動＋1.5×ATR/60% 鎖定、獨立 10,000 權益 | 2026-12-27 已停止，歷史保留 |
+| 4h+lock | 已升級為主引擎（見第 1 節）；原 lock4h_shadow 停止不重複，對照由 exit_shadow 4h baseline vs lock_only 承接 | 2026-12-27 使用者指示升級 |
 | 串流守護 | 秒級硬停損假設觸發記錄 | 只記錄不結算；修復成功靜默 |
 
 已停止封存（勿復活，除非使用者要求）：預測型子分數（2026-12-23）、領先指標與合成分數（2026-12-24）、出場組合版（2026-12-25）、分段鎖定（沙盒未採用，維持固定 60%）。
@@ -81,6 +81,8 @@
 3. 差異先查口徑（定義/冷卻/截止點），再談結論；複驗結論與殘差寫回本檔踩坑區。
 4. 程式碼變更：Muse 說明→推送→使用者 redeploy→截圖確認。
 
-- **L 段利多硬事件（2026-12-27 08:53 CST 使用者指示）**：ETF核准/大額買入（>=US$100M 或 >=1,000 BTC）/監管利多/主權採用，`hard_event_direction=bullish/bearish`（缺欄位=bearish）；社群利多只記錄 low。雙向調整：不利持倉（利空對多單、利多對空單）50% 收緊、有利放寬上限 15%，永不放寬硬停損；只抓當日、語意去重、只計一次（不進 top10）。閘門自 L 段重新累積。
+- **L 段利多硬事件（2026-12-27 08:53 CST 使用者指示）**：ETF核准/大額買入（>=US$100M 或 >=1,000 BTC）/監管利多/主權採用，`hard_event_direction=bullish/bearish`（缺欄位=bearish）；社群利多只記錄 low。雙向假設調整（影子未套用）：不利持倉 50% 收緊、有利放寬上限 15%；只抓當日、語意去重、只計一次（不進 top10）。閘門自 L 段重新累積。
 
 - **M 段硬事件來源取消 Twitter/X（2026-12-27 09:08 CST 使用者指示）**：Twitter/X 來源利空/利多皆不判硬事件、不入帳、不通知、不驅動調整，舊 log 活躍/待通知殘留濾除且不擋同事件非 Twitter 來源觸發；普通新聞評分社群保留（真實性封頂 40、top10 社群上限不變）。Truth 利多仍只記錄 low。閘門樣本自 M 段重新累積（672 筆+7 天、+4h 命中 >55%、corr >0.15），F/G/H/I/J/K/L 段不計入。
+
+- **4h 主引擎升級（2026-12-27 10:52 CST 使用者指示）**：主帳改 4h BB20,2 嚴格穿越次根開盤、2×ATR intrabar 硬停損（5 分鐘盤中檢查保留）、2.5×ATR 移停+1.5ATR/60% 鎖定取較有利、冷卻訊號根≥出場根+2、risk 1% notional≤1.0、成本 0.07/0.14%/邊、無 gating、無 ER48/4hEMA；舊 1h 4 筆 9962.23 封存、新帳 10000 起算；新聞調整退回影子未套用；exit_shadow 改 4h baseline vs lock_only 唯一對照。網站 app.js 標籤同步推送，需使用者重新部署才上線。

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T05:26:58.924116+00:00",
+ "generated_at_utc": "2026-12-27T05:42:05.233307+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49223.46,
+  "live_at_export": 49295.18,
   "last_closed_close": 49297.83,
   "snapshot_as_of_tpe": "2026-12-27T12:01:57+08:00"
  },
@@ -63,9 +63,9 @@
   "updated_at": "2026-12-27T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T05:26:46.827687+00:00",
+  "generated_at_utc": "2026-12-27T05:41:54.307409+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -14.55,
+  "news_raw_uncapped": -14.49,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (L segment, bullish+bearish)",
    "pool_items": 47,
@@ -78,7 +78,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -5.96,
+     "composite_if_scored": -5.92,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -300,7 +300,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.22,
+    "composite": -3.2,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 6,
     "cluster_latest_at": "2026-12-27T04:15:05.426000+00:00",
@@ -429,7 +429,7 @@
     "source": "techcrunch.com",
     "direction_score": -5,
     "authenticity": 45,
-    "composite": -2.13,
+    "composite": -2.11,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:30:32.811000+00:00",
@@ -461,7 +461,7 @@
     "source": "theblock.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.45,
+    "composite": -2.43,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:22:15.283000+00:00",
@@ -556,7 +556,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -5.96,
+    "composite_if_scored": -5.92,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -589,10 +589,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "okx_fallback",
+   "price_source": "binance_vision",
    "sim_last_bar_utc": "2026-12-27T00:00:00Z",
-   "last_close": 49295.9,
-   "bars": 1199
+   "last_close": 49297.83,
+   "bars": 999
   },
   "summaries": {
    "baseline": {
@@ -631,7 +631,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T05:26:58Z"
+  "generated_at_utc": "2026-12-27T05:42:05Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",
@@ -706,10 +706,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T04:16:35.590571+00:00",
-   "last_msg_at_utc": "2026-12-27T05:09:20.206596+00:00",
-   "last_item_at_utc": "2026-12-27T05:09:20.232977+00:00",
-   "msgs_total": 4,
-   "items_total": 4,
+   "last_msg_at_utc": "2026-12-27T05:40:07.235898+00:00",
+   "last_item_at_utc": "2026-12-27T05:40:07.242112+00:00",
+   "msgs_total": 5,
+   "items_total": 5,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -845,7 +845,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T05:26:35Z"
+  "generated_at_utc": "2026-12-27T05:41:41Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

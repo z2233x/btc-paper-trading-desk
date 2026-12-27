@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T02:55:40.796289+00:00",
+ "generated_at_utc": "2026-12-27T02:57:06.303316+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49227.76,
+  "live_at_export": 49233.78,
   "last_closed_close": 49345.75,
   "snapshot_as_of_tpe": "2026-12-27T10:55:39+08:00"
  },
@@ -63,9 +63,9 @@
   "updated_at": "2026-12-27T10:55:39+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T02:41:49.039903+00:00",
+  "generated_at_utc": "2026-12-27T02:56:58.522650+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -11.93,
+  "news_raw_uncapped": -11.89,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (L segment, bullish+bearish)",
    "pool_items": 41,
@@ -78,7 +78,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -6.45,
+     "composite_if_scored": -6.41,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -148,14 +148,16 @@
   "keenable_hard_event_discontinued": "2026-12-27",
   "news_adjustment": {
    "applied": false,
-   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 使用者同意套用到紙上移動停利，閘門未過；引擎每根K依平滑分調整距離，對照帳 trail_px_base）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
+   "mode": "shadow_only",
+   "shadow_since": "2026-12-27",
+   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
     "favorable_score": -10.0,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 735.1,
+    "basis_distance": 2168.33,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -171,7 +173,7 @@
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 735.1,
+    "basis_distance": 2168.33,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -182,20 +184,20 @@
     "exit_evaluation": false
    },
    "current_position": null,
-   "applies_to_current": null,
-   "mode": "shadow_only",
-   "shadow_since": "2026-12-27"
+   "applies_to_current": null
   },
   "hypothetical_adjustment": {
    "applied": false,
-   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 使用者同意套用到紙上移動停利，閘門未過；引擎每根K依平滑分調整距離，對照帳 trail_px_base）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
+   "mode": "shadow_only",
+   "shadow_since": "2026-12-27",
+   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
     "favorable_score": -10.0,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 735.1,
+    "basis_distance": 2168.33,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -211,7 +213,7 @@
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 735.1,
+    "basis_distance": 2168.33,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -222,9 +224,7 @@
     "exit_evaluation": false
    },
    "current_position": null,
-   "applies_to_current": null,
-   "mode": "shadow_only",
-   "shadow_since": "2026-12-27"
+   "applies_to_current": null
   },
   "news_items": [
    {
@@ -361,7 +361,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.49,
+    "composite": -3.47,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 4,
     "cluster_latest_at": "2026-12-26T23:05:40.539000+00:00",
@@ -518,7 +518,7 @@
     "source": "decrypt.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.34,
+    "composite": -2.32,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T17:01:09.335000+00:00",
@@ -555,7 +555,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -6.45,
+    "composite_if_scored": -6.41,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -630,7 +630,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T02:55:40Z"
+  "generated_at_utc": "2026-12-27T02:57:06Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",
@@ -639,7 +639,7 @@
  "lock4h_shadow": null,
  "lock4h_shadow_discontinued": "2026-12-27",
  "treenews_hard_events": {
-  "mode": "primary hard-event source; active high events drive news adjustment APPLIED to paper trailing stop since 2026-12-27; hard stop never loosened; first high event notifies once via schedule",
+  "mode": "primary hard-event source; news adjustment SHADOW ONLY since 2026-12-27 4h upgrade (not applied, engine does not read scores); hard stop untouched; first high event notifies once via schedule",
   "news_adjustment_applied": false,
   "news_adjustment_mode": "shadow_only",
   "news_adjustment_shadow_since": "2026-12-27",
@@ -650,9 +650,9 @@
    "formal_start_utc": "2026-12-26T13:31:00+00:00",
    "reference_case": "2026-12-25 Coinbase $80M：TreeNews 20:36/20:42 CST 推送 vs Keenable 21:21 偵測（外部查證，不計正式樣本）",
    "primary_since_utc": "2026-12-26T22:40:00+00:00",
-   "primary_rule": "2026-12-27起TreeNews為硬事件與新聞評分主源，交易所公告/RSS補漏，Keenable完整移除（不耗額度）；首次high正式候選通知一次，當日（台北日期、發布時間為準）high為活躍清單驅動新聞調整（2026-12-27已套用到紙上移動停利，硬停損永不放寬；非當日不入帳/不通知/不進活躍，舊的移除），low只記錄；切換前候選不回溯通知",
+   "primary_rule": "2026-12-27起TreeNews為硬事件與新聞評分主源，交易所公告/RSS補漏，Keenable完整移除（不耗額度）；首次high正式候選通知一次，當日（台北日期、發布時間為準）high為活躍清單供影子假設調整（2026-12-27退回影子未套用，不干擾4h主帳、硬停損不動；非當日不入帳/不通知/不進活躍，舊的移除），low只記錄；切換前候選不回溯通知",
    "uncorroborated_note": "24h內未被RSS/交易所公告提及佐證為誤報率代理指標，不等於假新聞",
-   "gate_note": "新聞調整已依使用者決定於2026-12-27套用紙上移停（閘門未過）；驗證照常累積至12/29閘門與25筆檢討判讀，永不套用到/放寬硬停損"
+   "gate_note": "新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock）；驗證照常累積至12/29閘門判讀，永不自動套用、硬停損不動"
   },
   "summary": {
    "candidates_formal": 2,
@@ -844,7 +844,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T02:51:42Z"
+  "generated_at_utc": "2026-12-27T02:56:44Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

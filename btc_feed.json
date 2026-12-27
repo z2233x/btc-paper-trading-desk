@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T08:42:15.145322+00:00",
+ "generated_at_utc": "2026-12-27T08:56:55.203595+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49794.11,
+  "live_at_export": 49816.48,
   "last_closed_close": 49610.6,
   "snapshot_as_of_tpe": "2026-12-27T16:02:01+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2026-12-27T16:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T08:42:03.743052+00:00",
-  "news_raw": -7.43,
-  "news_raw_uncapped": -7.43,
+  "generated_at_utc": "2026-12-27T08:56:47.592968+00:00",
+  "news_raw": -7.41,
+  "news_raw_uncapped": -7.41,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (M segment, bullish+bearish)",
-   "pool_items": 57,
+   "pool_items": 58,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 7
@@ -78,7 +78,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -5.43,
+     "composite_if_scored": -5.39,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -90,7 +90,7 @@
    ],
    "hard_event_excluded_count": 1
   },
-  "news_smoothed": -9.43,
+  "news_smoothed": -9.19,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -152,7 +152,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -9.43,
+    "favorable_score": -9.19,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -168,7 +168,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 9.43,
+    "favorable_score": 9.19,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -192,7 +192,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -9.43,
+    "favorable_score": -9.19,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -208,7 +208,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 9.43,
+    "favorable_score": 9.19,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -227,6 +227,36 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Injective 🥷 (@injective): <https://twitter.com/injective/status/2137099626755084627> Injective 🥷 (@injective) A quantum-proof Injective infrastructure stack. L O A D I N G https://t.co/BKcODjA5uS https://twitter.com/injective/status/2137099626755084627 X",
+    "url": "https://discord.com/channels/739552603322450092/751021588962344992/1586667610051838015",
+    "published_at": "2026-12-27T08:50:39.225000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T08:50:39.225000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Injective 🥷 (@injective): <https://twitter",
+     "時": "2026-12-27T08:50:39.225000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "TIMES OF INDIA: Crypto founder tells former Meta chief AI scientist Yann LeCun that his successor Alexandr Wang is 'winning'; LeCun replies: You are probably too stupid to understand, but",
@@ -422,39 +452,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Lookonchain (@lookonchain): A newly created wallet withdrew 251,326 $VVV ($8.36M) from #Bybit and staked all of it. https://arkm.com/explorer/address/0x68a476499327A5778fe30812DC3320A2dbA93dA4",
-    "url": "https://x.com/lookonchain/status/2137080929676087425",
-    "published_at": "2026-12-27T06:59:33.743000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T06:59:33.743000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "bybit-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Lookonchain (@lookonchain): A newly created wallet withdrew 251,326 $VVV ($8",
-     "時": "2026-12-27T06:59:33.743000+00:00",
-     "地": null,
-     "物": [
-      "wallet",
-      "bybit"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
@@ -462,7 +459,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -2.93,
+    "composite": -2.91,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 7,
     "cluster_latest_at": "2026-12-27T05:48:12.995000+00:00",
@@ -561,7 +558,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -5.43,
+    "composite_if_scored": -5.39,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -636,7 +633,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T08:42:15Z"
+  "generated_at_utc": "2026-12-27T08:56:55Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",
@@ -711,10 +708,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T08:14:44.919147+00:00",
-   "last_msg_at_utc": "2026-12-27T08:25:11.626916+00:00",
-   "last_item_at_utc": "2026-12-27T08:25:11.660754+00:00",
-   "msgs_total": 4,
-   "items_total": 4,
+   "last_msg_at_utc": "2026-12-27T08:50:38.265070+00:00",
+   "last_item_at_utc": "2026-12-27T08:50:38.309392+00:00",
+   "msgs_total": 5,
+   "items_total": 5,
    "reconnects": 1,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -850,7 +847,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T08:41:45Z"
+  "generated_at_utc": "2026-12-27T08:56:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

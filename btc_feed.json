@@ -1,20 +1,20 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T11:57:13.749686+00:00",
+ "generated_at_utc": "2026-12-27T12:09:22.283628+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
   "signal": "4h",
   "scores": "持倉5m/空手15m",
-  "scores_source": "TreeNews主源+交易所公告/RSS補漏（2026-12-27 M段硬事件來源取消Twitter/X（普通評分社群保留）、利多硬事件雙向調整、只抓當日，Keenable完整移除）",
+  "scores_source": "TreeNews主源+交易所公告/RSS補漏（2026-12-27 N段回顧/調查報導舊案不算新硬事件（M段取消Twitter/X硬事件來源、普通評分社群保留）、利多硬事件雙向調整、只抓當日，Keenable完整移除）",
   "hard_events": "TreeNews主源+公告/RSS補漏每5m（2026-12-27）",
   "price": "frontend_direct_binance_recommended"
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50096.71,
-  "last_closed_close": 49610.6,
-  "snapshot_as_of_tpe": "2026-12-27T16:02:01+08:00"
+  "live_at_export": 49998.75,
+  "last_closed_close": 50017.82,
+  "snapshot_as_of_tpe": "2026-12-27T20:01:56+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -35,10 +35,10 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 50597.96,
-   "mid": 49165.71,
-   "lower": 47733.46,
-   "atr14": 805.26,
+   "upper": 50456.01,
+   "mid": 49308.18,
+   "lower": 48160.35,
+   "atr14": 797.04,
    "position": "inside"
   },
   "news_adjustment": {
@@ -60,35 +60,59 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2026-12-27T16:02:01+08:00"
+  "updated_at": "2026-12-27T20:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T11:57:01.810308+00:00",
-  "news_raw": 0.48,
-  "news_raw_uncapped": 0.48,
+  "generated_at_utc": "2026-12-27T12:09:11.460987+00:00",
+  "news_raw": 2.43,
+  "news_raw_uncapped": 2.43,
   "dedup_summary": {
-   "basis": "semantic event cluster representative-only + active hard-event single-counting (M segment, bullish+bearish)",
-   "pool_items": 63,
+   "basis": "semantic event cluster representative-only + active hard-event single-counting (N segment, bullish+bearish)",
+   "pool_items": 64,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
+     "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+     "cluster": null,
+     "composite_if_scored": 0.0,
+     "hard_event_match": null
+    },
+    {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
-     "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -4.94,
-     "hard_event_match": {
-      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
-      "entity": "binance",
-      "event_type": "hack_loss",
-      "semantic_key": "semantic:binance:hack_loss:6300m",
-      "detected_at_utc": "2026-12-26T19:11:37.993905+00:00"
-     }
+     "cluster": null,
+     "composite_if_scored": -4.26,
+     "hard_event_match": null
+    },
+    {
+     "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
+     "cluster": null,
+     "composite_if_scored": -1.07,
+     "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 1
+   "hard_event_excluded_count": 3,
+   "retrospective_old_case_excluded_from_scoring": [
+    {
+     "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+     "composite_if_scored": 0.0,
+     "excluded_reason": "retrospective_or_statistics:year in review"
+    },
+    {
+     "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
+     "composite_if_scored": -4.26,
+     "excluded_reason": "retrospective_old_case:\\bbefore (a |the )?(separate|another|different) group (stole|hacked|drained|took)\\b"
+    },
+    {
+     "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
+     "composite_if_scored": -1.07,
+     "excluded_reason": "retrospective_old_case:\\bbefore (its|the|a) \\$?[\\d.,]+ ?(billion|million|b|m)? ?(hack|breach|theft)\\b"
+    }
+   ],
+   "retrospective_old_case_excluded_count": 3
   },
-  "news_smoothed": -2.82,
+  "news_smoothed": 2.43,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -99,37 +123,12 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [
-   {
-    "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
-    "reason": "被駭大額損失",
-    "hard_event_direction": "bearish",
-    "source": "Blogs",
-    "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-    "hard_event_relevance": "high",
-    "detected_at_utc": "2026-12-26T19:11:37.993905+00:00",
-    "published_at_utc": "2026-12-26T19:09:09.311000+00:00",
-    "semantic_key": "semantic:binance:hack_loss:6300m",
-    "entity": "binance",
-    "event_type": "hack_loss",
-    "amount_usd": 6300000000.0,
-    "kind": "hack",
-    "importance": 3,
-    "main_stock": null,
-    "symbols": [
-     "THE_USDT"
-    ],
-    "source_feed": "treenews",
-    "hard_event_source": "treenews_primary",
-    "duplicate_count": 1,
-    "counted_in_score": false,
-    "scoring_note": "硬事件規則計一次，不進 top10 評分（避免重複計分）"
-   }
-  ],
+  "hard_events": [],
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "twitter_hard_event_excluded": true,
-  "segment": "M",
-  "segment_start_utc": "2026-12-27T01:08:00+00:00",
+  "retrospective_old_case_excluded": true,
+  "segment": "N",
+  "segment_start_utc": "2026-12-27T12:08:00+00:00",
   "news_source": "treenews_primary+rss_exchange_gapfill",
   "fetch_status": {
    "treenews": "ok:50",
@@ -138,7 +137,7 @@
    "rss:theblock.co": "ok:15",
    "rss:decrypt.co": "ok:15"
   },
-  "gate_note": "M段（2026-12-27 09:08 CST起硬事件來源取消Twitter/X，普通評分社群保留；利多硬事件ETF核准/大額買入/監管利多/主權採用，hard_event_direction=bullish/bearish；只抓當日、同事件不進top10評分只計一次）閘門樣本重新累積：672筆+7天、+4h命中>55%、corr>0.15；F/G/H/I/J/K/L段不計入；新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock），假設調整只記錄",
+  "gate_note": "N段（2026-12-27 20:08 CST起回顧/調查報導舊案不算新硬事件、不進top10評分；M段取消Twitter/X硬事件來源，普通評分社群保留；利多硬事件ETF核准/大額買入/監管利多/主權採用，hard_event_direction=bullish/bearish；只抓當日、同事件不進top10評分只計一次）閘門樣本重新累積：672筆+7天、+4h命中>55%、corr>0.15；F/G/H/I/J/K/L/M段不計入；新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock），假設調整只記錄",
   "news_adjustment_applied": false,
   "news_adjustment_mode": "shadow_only",
   "news_adjustment_shadow_since": "2026-12-27",
@@ -148,37 +147,37 @@
    "applied": false,
    "mode": "shadow_only",
    "shadow_since": "2026-12-27",
-   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
+   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.82,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
+    "favorable_score": 2.43,
+    "action": "放寬移動停利",
+    "direction": "loosen",
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2013.15,
+    "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
-    "hard_event_adverse": true,
+    "hard_event_bearish": 0,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.82,
-    "action": "放寬移動停利（硬事件有利）",
-    "direction": "loosen",
-    "pct": 15,
+    "favorable_score": -2.43,
+    "action": "收緊移動停利",
+    "direction": "tighten",
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2013.15,
+    "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -188,43 +187,105 @@
    "applied": false,
    "mode": "shadow_only",
    "shadow_since": "2026-12-27",
-   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
+   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.82,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
+    "favorable_score": 2.43,
+    "action": "放寬移動停利",
+    "direction": "loosen",
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2013.15,
+    "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
-    "hard_event_adverse": true,
+    "hard_event_bearish": 0,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.82,
-    "action": "放寬移動停利（硬事件有利）",
-    "direction": "loosen",
-    "pct": 15,
+    "favorable_score": -2.43,
+    "action": "收緊移動停利",
+    "direction": "tighten",
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2013.15,
+    "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false
    },
    "current_position": null,
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "ALGO: Beyond Layer-1: Algorand is all in on post-quantum security for the digital economy",
+    "url": "https://algorand.co/blog/beyond-layer-1-algorand-is-all-in-on-post-quantum-security-for-the-digital-economy",
+    "published_at": "2026-12-27T12:00:01.956000+00:00",
+    "source": "algorand.co",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T12:00:01.956000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "ALGO: Beyond Layer-1: Algorand is all in on post-quantum security for the digital economy",
+     "時": "2026-12-27T12:00:01.956000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: Bitcoin's government adoption came with a hefty price tag in 2026",
+    "url": "https://cointelegraph.com/news/bitcoins-government-adoption-hefty-price-tag-2026",
+    "published_at": "2026-12-27T12:00:00.040000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 3,
+    "authenticity": 65,
+    "composite": 1.95,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T12:00:00.040000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+adoption"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "COINTELEGRAPH: Bitcoin's government adoption came with a hefty price tag in 2026",
+     "時": "2026-12-27T12:00:00.040000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Lookonchain (@lookonchain): Whale bc1qu9 withdrew another 359.3 $BTC ($17.68M) from #OKX 8 hours ago. Over the past 2 months, this whale has withdrawn a total of 8,698.8 $BTC ($544.8M) from #OKX at an average price of $62,631 and is now down $112M. https://arkm.com/explorer/address/bc1qu9mlg6h65m7pz",
@@ -469,75 +530,24 @@
       "okx"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "OKX to adjust funding intervals for selected leveraged ETF perpetual futures and X-Perps",
-    "url": "https://www.okx.com/help/okx-to-adjust-funding-intervals-for-selected-leveraged-etf-perpetual-futures-and-x-perps",
-    "published_at": "2026-12-27T07:14:03.114000+00:00",
-    "source": "okx.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T07:14:03.114000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "okx-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "OKX to adjust funding intervals for selected leveraged ETF perpetual futures and X-Perps",
-     "時": "2026-12-27T07:14:03.114000+00:00",
-     "地": null,
-     "物": [
-      "etf",
-      "okx"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "OKX to adjust funding intervals and rate limits for selected leveraged ETF perpetual futures and X-Perps",
-    "url": "https://www.okx.com/help/okx-to-adjust-funding-intervals-and-rate-limits-for-selected-leveraged-etf-perpetual-futures-and-x-perps",
-    "published_at": "2026-12-27T07:12:03.972000+00:00",
-    "source": "okx.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T07:12:03.972000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "okx-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "OKX to adjust funding intervals and rate limits for selected leveraged ETF perpetual futures and X-Perps",
-     "時": "2026-12-27T07:12:03.972000+00:00",
-     "地": null,
-     "物": [
-      "etf",
-      "okx"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
+   {
+    "type": "news",
+    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+    "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-26T18:00:00+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "composite_if_scored": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
+   },
    {
     "type": "news",
     "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
@@ -545,19 +555,28 @@
     "published_at": "2026-12-26T19:09:09.311000+00:00",
     "source": "theblock.co",
     "direction_score": -9,
-    "authenticity": 75,
+    "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.94,
-    "cluster": "event:binance:hack_loss",
-    "cluster_size": 2,
-    "excluded_from_scoring": "active_hard_event",
-    "hard_event_match": {
-     "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
-     "entity": "binance",
-     "event_type": "hack_loss",
-     "semantic_key": "semantic:binance:hack_loss:6300m",
-     "detected_at_utc": "2026-12-26T19:11:37.993905+00:00"
-    }
+    "composite_if_scored": -4.26,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
+   },
+   {
+    "type": "social",
+    "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
+    "url": "https://x.com/TheBlockCo/status/2136935381996314739",
+    "published_at": "2026-12-26T21:21:12.450000+00:00",
+    "source": "x.com",
+    "direction_score": -9,
+    "authenticity": 25,
+    "composite": 0.0,
+    "composite_if_scored": -1.07,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
    }
   ]
  },
@@ -580,10 +599,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "binance_vision",
-   "sim_last_bar_utc": "2026-12-27T04:00:00Z",
-   "last_close": 49610.6,
-   "bars": 999
+   "price_source": "okx_fallback",
+   "sim_last_bar_utc": "2026-12-27T08:00:00Z",
+   "last_close": 50016.1,
+   "bars": 1199
   },
   "summaries": {
    "baseline": {
@@ -622,7 +641,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T11:57:13Z"
+  "generated_at_utc": "2026-12-27T12:09:22Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",
@@ -638,7 +657,7 @@
   "design": {
    "source": "https://news.treeofalpha.com/api/news?limit=50",
    "poll": "WebSocket wss://news.treeofalpha.com/ws 常駐秒級推送為主通道（2026-12-27 使用者同意，自癒重連）；REST 隨新聞排程每5分鐘輪詢保留備援（12次/小時 << 30req/min上限）",
-   "rule": "kind hack/outage 或硬事件關鍵字候選（含利多：ETF核准/大額買入>=US$100M或>=1000BTC/監管利多/主權採用，L段2026-12-27；Twitter/X來源不判硬事件（M段2026-12-27，普通評分社群保留）、Truth利多只記錄low）；mainStock COIN/MSTR、symbols BTC/ETH、主流主體判 high；語意去重（主體+類型+金額，24h）",
+   "rule": "kind hack/outage 或硬事件關鍵字候選（含利多：ETF核准/大額買入>=US$100M或>=1000BTC/監管利多/主權採用，L段2026-12-27；Twitter/X來源不判硬事件（M段2026-12-27，普通評分社群保留）、回顧/調查報導舊案不算新硬事件（N段2026-12-27，不入帳/不通知/不進活躍/不進top10評分）、Truth利多只記錄low）；mainStock COIN/MSTR、symbols BTC/ETH、主流主體判 high；語意去重（主體+類型+金額，24h）",
    "formal_start_utc": "2026-12-26T13:31:00+00:00",
    "reference_case": "2026-12-25 Coinbase $80M：TreeNews 20:36/20:42 CST 推送 vs Keenable 21:21 偵測（外部查證，不計正式樣本）",
    "primary_since_utc": "2026-12-26T22:40:00+00:00",
@@ -647,10 +666,10 @@
    "gate_note": "新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock）；驗證照常累積至12/29閘門判讀，永不自動套用、硬停損不動"
   },
   "summary": {
-   "candidates_formal": 2,
-   "candidates_high": 2,
+   "candidates_formal": 1,
+   "candidates_high": 1,
    "candidates_bullish": 0,
-   "candidates_bearish": 2,
+   "candidates_bearish": 1,
    "corroborated": 0,
    "corroboration_source": "rss+exchange_announcement (G段)",
    "lead_samples": 0,
@@ -659,44 +678,20 @@
    "matured_24h": 0,
    "uncorroborated_24h": 0,
    "uncorroborated_rate": null,
-   "active_high_today": 1,
-   "active_high_24h": 1,
+   "active_high_today": 0,
+   "active_high_24h": 0,
    "new_notify_this_run": 0,
    "pending_notify": 0
   },
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "primary_since_utc": "2026-12-26T22:40:00+00:00",
-  "hard_events": [
-   {
-    "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
-    "reason": "被駭大額損失",
-    "hard_event_direction": "bearish",
-    "source": "Blogs",
-    "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-    "hard_event_relevance": "high",
-    "detected_at_utc": "2026-12-26T19:11:37.993905+00:00",
-    "published_at_utc": "2026-12-26T19:09:09.311000+00:00",
-    "semantic_key": "semantic:binance:hack_loss:6300m",
-    "entity": "binance",
-    "event_type": "hack_loss",
-    "amount_usd": 6300000000.0,
-    "kind": "hack",
-    "importance": 3,
-    "main_stock": null,
-    "symbols": [
-     "THE_USDT"
-    ],
-    "source_feed": "treenews",
-    "hard_event_source": "treenews_primary",
-    "duplicate_count": 1
-   }
-  ],
+  "hard_events": [],
   "hard_event_window": "today_taipei_published",
   "hard_events_new": [],
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-27T11:36:50.551038+00:00",
+   "connected_at_utc": "2026-12-27T12:08:48.284939+00:00",
    "last_msg_at_utc": null,
    "last_item_at_utc": null,
    "msgs_total": 0,
@@ -807,36 +802,9 @@
     "backfilled": false,
     "keenable_first_seen_utc": null,
     "lead_vs_keenable_min": null
-   },
-   {
-    "id": "treenews:1798312149311TBNKhbtBecbsgs6b",
-    "detected_at_utc": "2026-12-26T19:11:37.993905+00:00",
-    "published_at_utc": "2026-12-26T19:09:09.311000+00:00",
-    "publish_lag_sec": 149,
-    "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
-    "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-    "source": "Blogs",
-    "kind": "hack",
-    "importance": 3,
-    "main_stock": null,
-    "symbols": [
-     "THE_USDT"
-    ],
-    "reason": "被駭大額損失",
-    "relevance": "high",
-    "semantic": {
-     "entity": "binance",
-     "event_type": "hack_loss",
-     "amount_usd": 6300000000.0,
-     "key": "semantic:binance:hack_loss:6300m"
-    },
-    "semantic_key": "semantic:binance:hack_loss:6300m",
-    "backfilled": false,
-    "keenable_first_seen_utc": null,
-    "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T11:56:48Z"
+  "generated_at_utc": "2026-12-27T12:09:11Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
@@ -878,7 +846,7 @@
   "entry_shadow/lock4h_shadow": "已於2026-12-27停止，固定 null（歷史保留）",
   "exit_shadow": "4h baseline（無鎖定）vs lock_only（1.5ATR/60%同主帳）對照，2026-12-27改4h口徑自10000起算；舊1h封存、lock4h_shadow不重複",
   "hard_exit_shadow": "硬事件提前出場影子已於 2026-12-27 取消，固定 null（歷史保留）",
-  "scores.hard_events": "TreeNews主源+公告/RSS補漏活躍high硬事件（只留當日台北日期發布，舊的移除；hard_event_direction=bullish利多/bearish利空，舊資料無欄位=bearish；counted_in_score=false，同一事件不進top10評分，只由影子假設調整計一次（未套用）；Twitter/X來源不判硬事件，M段2026-12-27，普通評分社群保留）",
+  "scores.hard_events": "TreeNews主源+公告/RSS補漏活躍high硬事件（只留當日台北日期發布，舊的移除；hard_event_direction=bullish利多/bearish利空，舊資料無欄位=bearish；counted_in_score=false，同一事件不進top10評分，只由影子假設調整計一次（未套用）；Twitter/X來源不判硬事件，M段2026-12-27，普通評分社群保留；回顧/調查報導舊案不算新硬事件，N段2026-12-27）",
   "scores.news_source": "新聞評分來源：TreeNews主源+Binance公告/RSS補漏（I段2026-12-27 07:50起硬事件只計一次，閘門重新累積）",
   "treenews_hard_events.summary": "TreeNews硬事件主源（2026-12-27切換；lead_vs_corroboration領先分鐘（vs RSS/公告補漏）、uncorroborated_rate未佐證率代理；首次high通知一次，新聞影子未套用、不干擾4h主帳、硬停損不動）"
  }

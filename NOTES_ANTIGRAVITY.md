@@ -74,6 +74,8 @@
 8. **同步延遲**：引擎已出場但空間/網站仍顯示持倉，是 feed/同步節奏問題，先查 `generated_at_utc` 與引擎 state，不要誤判引擎未結算。
 9. **VM 重啟清 /etc**：systemd unit 反覆遺失無法持久化，靠 ensure_guard.py 5 分鐘自癒；修復成功靜默，只報失敗。
 
+10. **前端覆蓋**（2026-12-27）：Muse 推的 `bafd5bf` 是從舊版 `public/app.js`（`72f3824`）覆寫上去，蓋掉 Antigravity 先前改好的新版面（`607e5ed`/`da1ae48`），造成 `index.html`（`#engineCardsGrid`/`#newsScoreBox`）與舊 app.js（`#agentCardsGrid`）對不上、整區空白。Antigravity 已保留新版面、合併 4h＋新聞影子文案推上 main（`7e98bb5`）並重新部署。**規則：改 `public/app.js` 或 `public/index.html` 前，先從遠端 main 拉取最新版再修改**（本地 clone 可能落後遠端多個 commit、且有未提交改動，不可直接拿本地檔覆寫）；推送時帶檔案 sha 做樂觀鎖，推完讀回 byte-identical，並核對 index.html 與 app.js 的元素 id 對得上。
+
 ## 6. 協作流程
 
 1. Antigravity 開工先讀本檔＋SOUL.md/AGENTS.md（使用者提供）。

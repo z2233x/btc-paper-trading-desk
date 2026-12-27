@@ -96,3 +96,8 @@
 - 新增脈絡規則：交易所提幣 +3、轉入交易所 -3、ETF 延遲 -3。硬事件詞補 phishing/drainer/釣魚攻擊/錢包被盜。
 - N 段僅 6 筆，閘門自 O 段重新累積（672 筆+7 天、+4h >55%、corr >0.15）；新聞影子未套用、不干擾 4h 主帳。
 - fixture `news_shadow/test_keywords_fixture.py` 38 方向 + 11 硬事件全過（舊案/回顧排除、真新事件不誤殺）。
+
+## ETH 前瞻影子帳（2026-12-27 使用者同意）
+- 主流幣歷史回測 ETH 期望值與 BTC 相當、近期更強，使用者同意加 ETH 前瞻影子帳：同 4h+lock1.5/60 口徑、10,000 USDT 乾淨起算、首次只處理最近一根已收完 4h K 不回補，只記錄不下單、不干擾 BTC 主帳、新聞未套用。
+- 引擎 `quant-backtest/eth_shadow/eth_engine.py`（複用 paper/engine.py 狀態機，獨立 state/signals）；併入 4h 排程與 5 分鐘硬停損排程；feed 新增 `eth_forward_shadow` 欄位。
+- 網站新增 ETH 影子面板（#ethShadowPanel，讀 feed.eth_forward_shadow，純新增未覆寫版面）；需重新部署才顯示。套用與否待前瞻樣本與使用者決定，歷史回測非前瞻證明。

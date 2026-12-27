@@ -392,9 +392,10 @@ function renderTopStatus() {
 }
 
 function renderAgentCards() {
-  const grid = document.getElementById("agentCardsGrid");
+  const engineGrid = document.getElementById("engineCardsGrid");
+  const newsBox = document.getElementById("newsScoreBox");
   const tsEl = document.getElementById("scoresTimestamp");
-  if (!grid || !state.feed) return;
+  if ((!engineGrid && !newsBox) || !state.feed) return;
 
   const eng = state.feed.engine || {};
   const sc = state.feed.scores || {};
@@ -475,7 +476,10 @@ function renderAgentCards() {
         .filter((e) => !isTwitterHard(e))) : [])
     .sort((a,b)=>String(b.detected_at_utc||b.published_at_utc||"").localeCompare(String(a.detected_at_utc||a.published_at_utc||"")));
   const openFolds = new Set(
-    [...grid.querySelectorAll("details[data-fold-id][open]")].map((el) => el.dataset.foldId)
+    [
+      ...(engineGrid ? engineGrid.querySelectorAll("details[data-fold-id][open]") : []),
+      ...(newsBox ? newsBox.querySelectorAll("details[data-fold-id][open]") : []),
+    ].map((el) => el.dataset.foldId)
   );
   const foldAttr = (id) => `data-fold-id="${id}"${openFolds.has(id) ? " open" : ""}`;
 
@@ -534,8 +538,8 @@ function renderAgentCards() {
   const fmtShadowMeta = (sm) =>
     `${sm.trades ?? "—"} 筆 · 勝率 ${sm.win_rate == null ? "—" : (sm.win_rate * 100).toFixed(1) + "%"} · 捕捉 ${sm.avg_capture_rate == null ? "—" : (sm.avg_capture_rate * 100).toFixed(1) + "%"}`;
 
-  grid.innerHTML = `
-    <div class="overview-left">
+  if (engineGrid) {
+    engineGrid.innerHTML = `
       <!-- Card 1: 策略引擎 -->
       <div class="subcard flex-col gap-2">
         <div class="card-head">
@@ -552,7 +556,7 @@ function renderAgentCards() {
         </div>
       </div>
 
-      <!-- Card 3: 峰值鎖定影子 1.5ATR/60% -->
+      <!-- Card 2: 峰值鎖定影子 1.5ATR/60% -->
       <div class="subcard flex-col gap-2">
         <div class="card-head">
           <span class="font-bold">峰值鎖定影子</span>
@@ -576,63 +580,60 @@ function renderAgentCards() {
           <div class="info-fold-body">影子對照帳（1%/60% 版已刪除）；1.5ATR/60% 已於 2026-12-27 套用紙上引擎出場，硬停損不動。</div>
         </details>
       </div>
-    </div>
+    `;
+  }
 
-    <!-- Card 2: 新聞評分（已套用紙上移動停利） -->
-    <div class="subcard flex-col gap-2">
-      <div class="card-head">
-        <span class="font-bold">新聞評分</span>
-        <span class="pill pill-sky">已套用移停 · TreeNews</span>
-      </div>
-      ${staleScoreWarn}
-      <div class="score-kpi-grid mono">
-        <div class="kv-box">
-          <div class="kv-label">總綜合分（${newsItemsArr.length} 則）</div>
-          <div class="font-bold ${spaceTone(totalComposite)}" style="font-size:22px;margin-top:2px;">${fmtSignedSpace(totalComposite)}</div>
-          <div class="text-2xs muted">${totalComposite > 0 ? "整體偏多" : totalComposite < 0 ? "整體偏空" : "整體中性"}</div>
+  if (newsBox) {
+    newsBox.innerHTML = `
+      <div class="subcard flex-col gap-2">
+        ${staleScoreWarn}
+        <div class="score-kpi-grid mono">
+          <div class="kv-box">
+            <div class="kv-label">總綜合分（${newsItemsArr.length} 則）</div>
+            <div class="font-bold ${spaceTone(totalComposite)}" style="font-size:22px;margin-top:2px;">${fmtSignedSpace(totalComposite)}</div>
+            <div class="text-2xs muted">${totalComposite > 0 ? "整體偏多" : totalComposite < 0 ? "整體偏空" : "整體中性"}</div>
+          </div>
+          <div class="kv-box">
+            <div class="kv-label">目前持倉調整</div>
+            ${appCur
+              ? `<div class="font-bold" style="font-size:15px;margin-top:4px;">${esc(appCur.action || "")} ${appCur.pct ?? "—"}%</div>
+                 <div class="text-2xs muted">目前${dir === 1 ? "做多" : "做空"} · 有利分 ${fmtSignedSpace(appCur.favorable_score)}</div>`
+              : `<div class="font-bold" style="font-size:15px;margin-top:4px;">無對應調整</div>
+                 <div class="text-2xs muted">目前空倉</div>`}
+          </div>
         </div>
-        <div class="kv-box">
-          <div class="kv-label">目前持倉調整</div>
-          ${appCur
-            ? `<div class="font-bold" style="font-size:15px;margin-top:4px;">${esc(appCur.action || "")} ${appCur.pct ?? "—"}%</div>
-               <div class="text-2xs muted">目前${dir === 1 ? "做多" : "做空"} · 有利分 ${fmtSignedSpace(appCur.favorable_score)}</div>`
-            : `<div class="font-bold" style="font-size:15px;margin-top:4px;">無對應調整</div>
-               <div class="text-2xs muted">目前空倉</div>`}
-        </div>
-      </div>
 
-      <div class="kv-box flex-col gap-1-5 mono">
-        <div class="flex flex-wrap items-center justify-between gap-1 text-xs">
-          <span class="muted">新聞平滑分 (EMA)</span>
-          <strong class="${spaceTone(newsVal)}">${fmtSignedSpace(newsVal)} · ${newsVal > 0.5 ? "偏多" : newsVal < -0.5 ? "偏空" : "中性"}</strong>
+        <div class="kv-box flex-col gap-1-5 mono">
+          <div class="flex flex-wrap items-center justify-between gap-1 text-xs">
+            <span class="muted">新聞平滑分 (EMA)</span>
+            <strong class="${spaceTone(newsVal)}">${fmtSignedSpace(newsVal)} · ${newsVal > 0.5 ? "偏多" : newsVal < -0.5 ? "偏空" : "中性"}</strong>
+          </div>
+          <div class="adj-grid text-2xs">
+            <div class="break-any"><span class="muted">若做多：</span>${adjCompact(adj.if_long)}</div>
+            <div class="break-any"><span class="muted">若做空：</span>${adjCompact(adj.if_short)}</div>
+          </div>
         </div>
-        <div class="adj-grid text-2xs">
-          <div class="break-any"><span class="muted">若做多：</span>${adjCompact(adj.if_long)}</div>
-          <div class="break-any"><span class="muted">若做空：</span>${adjCompact(adj.if_short)}</div>
+
+        <div class="text-xs break-any" style="line-height:1.5;">
+          <div class="flex flex-wrap items-center justify-between gap-1">
+            <span class="font-bold">活躍硬事件（當日 ${hardEventsList.length} 則）</span>
+            <span class="text-2xs muted mono">台北時間</span>
+          </div>
+          ${hardEventsHtml}
+          ${hardExcludedHtml}
         </div>
       </div>
+    `;
+  }
 
-      <div class="text-xs break-any" style="line-height:1.5;">
-        <div class="flex flex-wrap items-center justify-between gap-1">
-          <span class="font-bold">活躍硬事件（當日 ${hardEventsList.length} 則）</span>
-          <span class="text-2xs muted mono">台北時間</span>
-        </div>
-        ${hardEventsHtml}
-        ${hardExcludedHtml}
-      </div>
-
-      <details class="info-fold" ${foldAttr("news-rules")}>
-        <summary class="info-fold-sum">
-          <span class="info-fold-label">評分來源與調整邏輯說明</span>
-          <span class="text-2xs muted mono">${fmtTpeMdHm(sc.generated_at_utc)} (${fmtAgeSpace(sc.generated_at_utc)})</span>
-        </summary>
-        <div class="info-fold-body break-any">
-          <div>最新 ${newsItemsArr.length} 則 BTC 新聞評分，已套用到紙上移動停利（非影子測試）；硬事件與評分主源為 TreeNews（WebSocket 秒級推送），交易所公告／RSS 補漏候選同樣入帳判定。</div>
-          <div style="margin-top:6px;">調整邏輯（已套用紙上交易）：以移動停利距離為基準，新聞對持倉有利時最多放寬 15%、不利時最多收緊 25%；當日活躍硬事件（只抓當日最新新聞，舊的移除；含利多：ETF核准/大額買入/監管利多/主權採用）不利持倉（利空對多單、利多對空單）時移動停利距離收緊 50%（砍半），有利持倉（利多對多單、利空對空單）最多放寬 15%，同一事件不進 top10 評分、只計一次避免重複計分，永不放寬硬停損。峰值鎖定 1.5ATR／60% 亦已套用，與新聞調整後的移動停利取較有利者。</div>
-        </div>
-      </details>
-    </div>
-  `;
+  const foldMetaEl = document.getElementById("newsFoldMeta");
+  if (foldMetaEl) {
+    foldMetaEl.textContent = `${fmtTpeMdHm(sc.generated_at_utc)} (${fmtAgeSpace(sc.generated_at_utc)})`;
+  }
+  const srcExplainEl = document.getElementById("newsSourceExplain");
+  if (srcExplainEl) {
+    srcExplainEl.textContent = `最新 ${newsItemsArr.length} 則 BTC 新聞評分，已套用到紙上移動停利（非影子測試）；硬事件與評分主源為 TreeNews（WebSocket 秒級推送），交易所公告／RSS 補漏候選同樣入帳判定。`;
+  }
 }
 
 function renderPositionPanel() {
@@ -848,8 +849,6 @@ function renderNewsList() {
     return;
   }
 
-  const newsMethodOpen = Boolean(box.querySelector('details[data-fold-id="news-method"][open]'));
-
   box.innerHTML = items
     .map((n, idx) => {
       const dir = Number(n.direction_score);
@@ -878,12 +877,7 @@ function renderNewsList() {
         </article>
       `;
     })
-    .join("") + `
-      <details class="info-fold" style="margin-top:2px;" data-fold-id="news-method"${newsMethodOpen ? " open" : ""}>
-        <summary class="info-fold-sum"><span class="info-fold-label">評分方式說明</span></summary>
-        <div class="info-fold-body break-any">評分方式：關鍵字判方向分（−10 利空 ～ +10 利多，人＋事＋時＋地＋物拆解），真實性分 0–100（來源層級與新鮮度），綜合分 ＝ 方向分 × 真實性 ÷ 100。新聞可能落後價格或為假消息，分數已用於紙上移動停利調整，不構成投資建議。</div>
-      </details>
-    `;
+    .join("");
 }
 
 function recordScoreSnapshot(feed) {

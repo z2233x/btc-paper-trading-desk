@@ -269,21 +269,26 @@
       border-top-color: rgba(245, 158, 11, 0.22);
     }
 
-    /* Responsive Overview Grid: Left (Engine + Peak Lock) / Right (News Score) on Desktop */
-    .overview-grid {
+    /* Responsive Grids */
+    .engine-cards-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 10px;
       min-width: 0;
     }
-    .overview-left {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
+    @media (min-width: 720px) {
+      .engine-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    /* Unified News Section: Score + Hard Events (left/top) & Latest 10 News (right/bottom) */
+    .news-unified-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
       min-width: 0;
     }
-    @media (min-width: 900px) {
-      .overview-grid {
+    @media (min-width: 960px) {
+      .news-unified-grid {
         grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
         align-items: start;
       }
@@ -342,15 +347,6 @@
     }
     @media (min-width: 640px) {
       .bb-kv-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    }
-
-    .two-col-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-    @media (min-width: 1024px) {
-      .two-col-grid { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); }
     }
 
     /* Bollinger Band Position Bar */
@@ -430,7 +426,7 @@
 
     /* News List & Terminal */
     .scroll-box {
-      max-height: 430px;
+      max-height: 500px;
       overflow-y: auto;
       overflow-x: hidden;
       display: flex;
@@ -460,7 +456,7 @@
       border: 1px solid #1e293b;
       border-radius: 10px;
       padding: 10px;
-      max-height: 430px;
+      max-height: 360px;
       overflow-y: auto;
       overflow-x: hidden;
       display: flex;
@@ -552,25 +548,17 @@
       </details>
     </header>
 
-    <!-- 2. 策略引擎、峰值鎖定與新聞評分 -->
-    <section class="panel">
-      <div class="sec-head">
-        <div class="sec-title">策略與新聞評分</div>
-        <span id="scoresTimestamp" class="text-xs muted mono">分數產出：—</span>
-      </div>
-      <div id="agentCardsGrid" class="overview-grid"></div>
-    </section>
-
-    <!-- 3. 持倉與紙上權益面板 -->
-    <section class="panel">
-      <div class="sec-head">
-        <div class="sec-title">持倉與紙上權益</div>
+    <!-- 2. 策略引擎、峰值鎖定與持倉權益 -->
+    <section class="panel flex-col gap-3">
+      <div class="sec-head" style="margin-bottom:0;">
+        <div class="sec-title">策略引擎與紙上權益</div>
         <span id="strategyLabel" class="text-xs muted mono break-any">—</span>
       </div>
+      <div id="engineCardsGrid" class="engine-cards-grid"></div>
       <div id="positionPanel" class="flex-col gap-2"></div>
     </section>
 
-    <!-- 4. 布林通道位置條 -->
+    <!-- 3. 布林通道位置條 -->
     <section class="panel">
       <div class="sec-head">
         <div class="sec-title">布林通道（BB20,2）</div>
@@ -579,23 +567,47 @@
       <div id="bollingerPanel"></div>
     </section>
 
-    <!-- 5 & 6. 最新 10 則新聞列表 + 事件日誌終端機 -->
-    <section class="two-col-grid">
-      <div class="panel">
-        <div class="sec-head">
-          <div class="sec-title">最新 10 則新聞</div>
-          <span id="newsCountBadge" class="text-xs muted mono">0 則</span>
+    <!-- 4. 單一完整新聞區：新聞評分＋活躍硬事件＋最新 10 則新聞 -->
+    <section class="panel flex-col gap-3">
+      <div class="sec-head" style="margin-bottom:0;">
+        <div class="sec-title">
+          <span>新聞評分與快訊</span>
+          <span class="pill pill-sky">已套用移停 · TreeNews</span>
         </div>
-        <div id="newsList" class="scroll-box"></div>
+        <span id="scoresTimestamp" class="text-xs muted mono">分數產出：—</span>
       </div>
 
-      <div class="panel">
-        <div class="sec-head">
-          <div class="sec-title">事件日誌</div>
-          <span id="eventCountBadge" class="text-xs muted mono">0 筆</span>
+      <div class="news-unified-grid">
+        <div id="newsScoreBox" class="flex-col gap-2 min-w-0"></div>
+        <div class="flex-col gap-2 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="font-bold text-xs muted">最新 10 則新聞</span>
+            <span id="newsCountBadge" class="text-xs muted mono">0 則</span>
+          </div>
+          <div id="newsList" class="scroll-box"></div>
         </div>
-        <div id="eventTerminal" class="terminal-box mono"></div>
       </div>
+
+      <details class="info-fold" id="newsUnifiedFold">
+        <summary class="info-fold-sum">
+          <span class="info-fold-label">新聞來源、評分方式與調整邏輯說明</span>
+          <span id="newsFoldMeta" class="text-2xs muted mono">—</span>
+        </summary>
+        <div class="info-fold-body break-any">
+          <div id="newsSourceExplain">最新 10 則 BTC 新聞評分，已套用到紙上移動停利（非影子測試）；硬事件與評分主源為 TreeNews（WebSocket 秒級推送），交易所公告／RSS 補漏候選同樣入帳判定。</div>
+          <div style="margin-top:6px;">調整邏輯（已套用紙上交易）：以移動停利距離為基準，新聞對持倉有利時最多放寬 15%、不利時最多收緊 25%；當日活躍硬事件（只抓當日最新新聞，舊的移除；含利多：ETF核准/大額買入/監管利多/主權採用）不利持倉（利空對多單、利多對空單）時移動停利距離收緊 50%（砍半），有利持倉（利多對多單、利空對空單）最多放寬 15%，同一事件不進 top10 評分、只計一次避免重複計分，永不放寬硬停損。峰值鎖定 1.5ATR／60% 亦已套用，與新聞調整後的移動停利取較有利者。</div>
+          <div style="margin-top:6px;">評分方式：關鍵字判方向分（−10 利空 ～ +10 利多，人＋事＋時＋地＋物拆解），真實性分 0–100（來源層級與新鮮度），綜合分 ＝ 方向分 × 真實性 ÷ 100。新聞可能落後價格或為假消息，分數已用於紙上移動停利調整，不構成投資建議。</div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 5. 事件日誌 -->
+    <section class="panel">
+      <div class="sec-head">
+        <div class="sec-title">事件日誌</div>
+        <span id="eventCountBadge" class="text-xs muted mono">0 筆</span>
+      </div>
+      <div id="eventTerminal" class="terminal-box mono"></div>
     </section>
 
   </div>

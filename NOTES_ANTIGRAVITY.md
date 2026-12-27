@@ -101,3 +101,9 @@
 - 主流幣歷史回測 ETH 期望值與 BTC 相當、近期更強，使用者同意加 ETH 前瞻影子帳：同 4h+lock1.5/60 口徑、10,000 USDT 乾淨起算、首次只處理最近一根已收完 4h K 不回補，只記錄不下單、不干擾 BTC 主帳、新聞未套用。
 - 引擎 `quant-backtest/eth_shadow/eth_engine.py`（複用 paper/engine.py 狀態機，獨立 state/signals）；併入 4h 排程與 5 分鐘硬停損排程；feed 新增 `eth_forward_shadow` 欄位。
 - 網站新增 ETH 影子面板（#ethShadowPanel，讀 feed.eth_forward_shadow，純新增未覆寫版面）；需重新部署才顯示。套用與否待前瞻樣本與使用者決定，歷史回測非前瞻證明。
+
+## P 段跨日重報去重（2026-12-27 22:05 CST，使用者指出舊聞誤判）
+- 12/25 Coinbase $80M 事件 12/27 21:55 以「over Christmas」重報被判新硬事件：語意去重窗僅 24h 且原事件早於 TreeNews 帳本。
+- 修正：去重窗 24h→7 天（同主體+類型+金額相容一週內不入帳/不通知/不進活躍，金額比>1.5 仍判新事件）；日曆舊案排除（聖誕/新年引用落在節慶窗外、明確月日早於發布日、上週/數日前/平日提週末，標題命中不受 breaking 豁免）；Twitter/X 帳本列作去重證據（仍不判硬事件）。
+- fixture `test_old_news_fixture.py` 19 項全過；閘門自 P 段重新累積（672 筆+7 天、+4h>55%、corr>0.15），F–O 不計入。新聞影子未套用、不干擾 4h 主帳。
+- 網站讀 feed 即顯示 P 段與空硬事件清單；顯示端防禦濾除若要同步日曆規則，改 public/app.js 前先拉遠端 main 最新版。

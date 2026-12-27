@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T17:07:18.904401+00:00",
+ "generated_at_utc": "2026-12-27T17:22:28.691666+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49970.89,
+  "live_at_export": 49906.01,
   "last_closed_close": 50017.82,
   "snapshot_as_of_tpe": "2026-12-27T20:01:56+08:00"
  },
@@ -63,14 +63,16 @@
   "updated_at": "2026-12-27T20:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T17:07:03.248546+00:00",
-  "news_raw": 3.95,
-  "news_raw_uncapped": 3.95,
+  "generated_at_utc": "2026-12-27T17:22:15.823066+00:00",
+  "news_raw": 4.45,
+  "news_raw_uncapped": 4.45,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 71,
+   "pool_items": 73,
    "selected_events": 10,
-   "selected_cluster_sizes": {},
+   "selected_cluster_sizes": {
+    "saylor-buying": 1
+   },
    "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
@@ -82,7 +84,7 @@
     {
      "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
      "cluster": null,
-     "composite_if_scored": -1.99,
+     "composite_if_scored": -1.98,
      "hard_event_match": null
     },
     {
@@ -100,19 +102,19 @@
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
      "cluster": null,
-     "composite_if_scored": -0.45,
+     "composite_if_scored": -0.44,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
      "cluster": null,
-     "composite_if_scored": -1.14,
+     "composite_if_scored": -1.12,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
      "cluster": null,
-     "composite_if_scored": -0.93,
+     "composite_if_scored": -0.92,
      "hard_event_match": null
     },
     {
@@ -131,7 +133,7 @@
     },
     {
      "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
-     "composite_if_scored": -1.99,
+     "composite_if_scored": -1.98,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -146,17 +148,17 @@
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
-     "composite_if_scored": -0.45,
+     "composite_if_scored": -0.44,
      "excluded_reason": "retrospective_old_case:\\bbefore (its|the|a) \\$?[\\d.,]+ ?(billion|million|b|m)? ?(hack|breach|theft)\\b"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
-     "composite_if_scored": -1.14,
+     "composite_if_scored": -1.12,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-22"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
-     "composite_if_scored": -0.93,
+     "composite_if_scored": -0.92,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -167,7 +169,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": 2.82,
+  "news_smoothed": 3.02,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -204,10 +206,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 2.82,
+    "favorable_score": 3.02,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 4,
+    "pct": 5,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
@@ -220,10 +222,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.82,
+    "favorable_score": -3.02,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
@@ -244,10 +246,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 2.82,
+    "favorable_score": 3.02,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 4,
+    "pct": 5,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
@@ -260,10 +262,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -2.82,
+    "favorable_score": -3.02,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
@@ -279,6 +281,77 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Injective 🥷 (@injective): <https://twitter.com/injective/status/2137229300999069881> Injective 🥷 (@injective) The governance proposal to launch Injective Frontier, has officially passed the community vote. Next up: the official release of Injective’s first public post-quantum testnet, laying the fou",
+    "url": "https://discord.com/channels/739552603322450092/751021588962344992/1586795277921288223",
+    "published_at": "2026-12-27T17:17:57.500000+00:00",
+    "source": "discord.com",
+    "direction_score": 3,
+    "authenticity": 25,
+    "composite": 0.75,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T17:17:57.500000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+quantum-resistant"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Injective 🥷 (@injective): <https://twitter",
+     "時": "2026-12-27T17:17:57.500000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "The Block (@TheBlockCo): THE BLOCK: No Strategy bitcoin buy this week? Michael Saylor has not posted his customary chart teaser on X yet today, missing his typical window by hours. The last time he skipped a chart post, on Oct. 25, Strategy didn't make a BTC purchase that week.",
+    "url": "https://x.com/TheBlockCo/status/2137235691692310576",
+    "published_at": "2026-12-27T17:14:31.903000+00:00",
+    "source": "x.com",
+    "direction_score": 9,
+    "authenticity": 25,
+    "composite": 2.25,
+    "cluster": "saylor-buying",
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T17:14:31.903000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+buy",
+     "+purchase",
+     "saylor-neutral",
+     "+saylor-buying"
+    ],
+    "decomposition": {
+     "人": [
+      "saylor"
+     ],
+     "事": "The Block (@TheBlockCo): THE BLOCK: No Strategy bitcoin buy this week",
+     "時": "2026-12-27T17:14:31.903000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "btc",
+      "saylor"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Donald J. Trump (@realDonaldTrump): Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of criminals, t",
@@ -312,72 +385,6 @@
       "usa"
      ],
      "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "Aptos Labs (@AptosLabs): On @Aptos, an account's address is separate from the key that controls it. So AIP-137 works in place: an account swaps in a post-quantum SLH-DSA key with a single transaction, keeping its address and balances. @TheStreet on how it fits together: https://www.thestreet.com/cry",
-    "url": "https://x.com/AptosLabs/status/2137232106506117126",
-    "published_at": "2026-12-27T17:00:17.089000+00:00",
-    "source": "x.com",
-    "direction_score": 5,
-    "authenticity": 25,
-    "composite": 1.25,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T17:00:17.089000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+approve",
-     "+upgrade"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Aptos Labs (@AptosLabs): On @Aptos, an account's address is separate from the key that controls it",
-     "時": "2026-12-27T17:00:17.089000+00:00",
-     "地": null,
-     "物": [
-      "quantum"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Aptos (@Aptos): AIP-137 moved in stages: accepted, merged into the codebase, tested on testnet, approved by governance, and now live on Aptos mainnet. Accounts can add post-quantum signatures while keeping the same address and the same funds. @TheStreet has the story: https://www.thestreet.com/crypt",
-    "url": "https://x.com/Aptos/status/2137232082804048364",
-    "published_at": "2026-12-27T17:00:11.392000+00:00",
-    "source": "x.com",
-    "direction_score": 5,
-    "authenticity": 25,
-    "composite": 1.25,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T17:00:11.392000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+approved",
-     "+upgrade"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Aptos (@Aptos): AIP-137 moved in stages: accepted, merged into the codebase, tested on testnet, approved by governance, ",
-     "時": "2026-12-27T17:00:11.392000+00:00",
-     "地": null,
-     "物": [
-      "quantum"
-     ]
     }
    },
    {
@@ -614,7 +621,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.99,
+    "composite_if_scored": -1.98,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -659,7 +666,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.45,
+    "composite_if_scored": -0.44,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -674,7 +681,7 @@
     "direction_score": -10,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.14,
+    "composite_if_scored": -1.12,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -689,7 +696,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.93,
+    "composite_if_scored": -0.92,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -773,7 +780,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T17:07:18Z"
+  "generated_at_utc": "2026-12-27T17:22:28Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1401,10 +1408,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T14:41:25.099205+00:00",
-   "last_msg_at_utc": "2026-12-27T17:02:24.977041+00:00",
-   "last_item_at_utc": "2026-12-27T17:02:25.005278+00:00",
-   "msgs_total": 25,
-   "items_total": 25,
+   "last_msg_at_utc": "2026-12-27T17:17:56.350191+00:00",
+   "last_item_at_utc": "2026-12-27T17:17:56.358424+00:00",
+   "msgs_total": 27,
+   "items_total": 27,
    "reconnects": 4,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1513,7 +1520,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T17:06:45Z"
+  "generated_at_utc": "2026-12-27T17:21:51Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

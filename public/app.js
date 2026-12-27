@@ -962,6 +962,215 @@ function renderEventTerminal() {
     .join("");
 }
 
+// =========================================================================
+// 影子量化（2026-12-27）：績效歸因／風控影子／訊號品質過濾影子
+// - 資料來自 /api/quant（後端以公開 4h K 線複製主引擎口徑），每 5 分鐘重抓
+// - 只展示影子假設，不套用主帳、不下單；與主帳不一致時以主帳為準
+// =========================================================================
+const QUANT_POLL_MS = 5 * 60 * 1000;
+const quantState = { data: null, error: null };
+
+const EXIT_LABEL = { hard_stop: "硬停損", trail: "移動停利", peak_lock: "峰值鎖定" };
+const fmtRatioPct = (v, d = 1) => (v == null || !Number.isFinite(Number(v)) ? "—" : `${(Number(v) * 100).toFixed(d)}%`);
+const fmtR = (v) => (v == null || !Number.isFinite(Number(v)) ? "—" : `${Number(v) > 0 ? "+" : ""}${Number(v).toFixed(2)}R`);
+const pnlTone = (v) => (Number(v) > 0 ? "txt-green" : Number(v) < 0 ? "txt-red" : "muted");
+
+function quantCmpCard(title, sub, s, note) {
+  if (!s) return "";
+  return `<div class="kv-box flex-col gap-1">
+    <div class="flex flex-wrap items-center justify-between gap-1">
+      <span class="font-bold text-xs">${esc(title)}</span>
+      <span class="text-2xs muted">${esc(sub)}</span>
+    </div>
+    <div class="mono font-bold ${pnlTone(s.total_pnl_usdt)}" style="font-size:18px;">${fmtSignedUsd(s.total_pnl_usdt, 2)}</div>
+    <div class="mono text-2xs muted">${s.trades ?? 0} 筆 · 勝率 ${fmtRatioPct(s.win_rate)} · 最大回撤 <span class="${Number(s.max_drawdown) < 0 ? "txt-red" : "muted"}">${fmtPct(s.max_drawdown, 2, true)}</span></div>
+    <div class="mono text-2xs muted">2x 成本權益 ${fmtUsd(s.equity_cost2, 2)}</div>
+    ${note ? `<div class="text-2xs muted break-any">${note}</div>` : ""}
+  </div>`;
+}
+
+function quantGroupTable(groups, labelMap, title) {
+  const keys = Object.keys(groups || {});
+  if (!keys.length) return "";
+  return `<div class="flex-col gap-1">
+    <div class="q-sub-title">${esc(title)}</div>
+    <div class="q-table-wrap"><table class="q-table mono">
+      <thead><tr><th>分組</th><th>筆數</th><th>勝率</th><th>平均R</th><th>捕捉率</th><th>損益</th></tr></thead>
+      <tbody>${keys.map((k) => {
+        const g = groups[k];
+        return `<tr><td>${esc(labelMap[k] || k)}</td><td>${g.n}</td><td>${fmtRatioPct(g.win_rate)}</td><td class="${pnlTone(g.avg_r)}">${fmtR(g.avg_r)}</td><td>${fmtRatioPct(g.capture_agg)}</td><td class="${pnlTone(g.sum_pnl_usdt)}">${fmtSignedUsd(g.sum_pnl_usdt, 0)}</td></tr>`;
+      }).join("")}</tbody>
+    </table></div>
+  </div>`;
+}
+
+function quantTradesTable(rows, { showNews }) {
+  if (!rows?.length) return "";
+  return `<div class="q-table-wrap"><table class="q-table mono">
+    <thead><tr>
+      <th>#·方向</th><th>訊號根(TPE)</th><th>進場</th><th>出場</th><th>出場原因</th><th>持有</th>
+      <th>R</th><th>MFE</th><th>捕捉率</th><th>品質</th><th>量能比</th><th>寬度百分位</th>
+      ${showNews ? "<th>新聞分</th>" : ""}<th>風控倍數</th><th>損益</th>
+    </tr></thead>
+    <tbody>${rows.map((r) => {
+      const q = r.quality || {};
+      const news = r.news_at_signal;
+      return `<tr>
+        <td><span class="${r.dir === 1 ? "txt-green" : "txt-red"}">${r.n} ${r.dir === 1 ? "多" : "空"}</span></td>
+        <td>${fmtTpeMdHm(r.signal_bar_utc)}</td>
+        <td>${fmtUsd(r.entry_px, 0)}</td>
+        <td>${fmtUsd(r.exit_px, 0)}</td>
+        <td>${esc(EXIT_LABEL[r.exit_reason] || r.exit_reason)}</td>
+        <td>${r.bars_held}根</td>
+        <td class="${pnlTone(r.r_mult)}">${fmtR(r.r_mult)}</td>
+        <td>${r.mfe_r == null ? "—" : `${Number(r.mfe_r).toFixed(2)}R`}</td>
+        <td title="MFE<0.5R 時不計">${r.capture == null ? "—" : fmtRatioPct(r.capture, 0)}</td>
+        <td><span class="pill ${q.grade === "A" ? "pill-green" : q.grade === "B" ? "pill-amber" : "pill-muted"}">${esc(q.grade || "—")}</span></td>
+        <td class="${q.pass_vol ? "" : "muted"}">${q.vol_ratio == null ? "—" : Number(q.vol_ratio).toFixed(2) + "x"}</td>
+        <td class="${q.pass_bw ? "" : "muted"}">${fmtRatioPct(q.bw_pct, 0)}</td>
+        ${showNews ? `<td>${news ? `<span class="${spaceTone(news.value)}">${fmtSignedSpace(news.value)}</span>` : `<span class="muted">未記錄</span>`}</td>` : ""}
+        <td title="${esc((r.risk_reasons || []).join("；"))}">${r.risk_mult == null ? "—" : "×" + Number(r.risk_mult).toFixed(2)}</td>
+        <td class="${pnlTone(r.pnl_usdt)}">${fmtSignedUsd(r.pnl_usdt, 0)}</td>
+      </tr>`;
+    }).join("")}</tbody>
+  </table></div>`;
+}
+
+function renderQuantPanel() {
+  const box = document.getElementById("quantPanel");
+  const tsEl = document.getElementById("quantTimestamp");
+  if (!box) return;
+  const d = quantState.data;
+  if (!d) {
+    if (tsEl) tsEl.textContent = quantState.error ? "暫時無法取得" : "計算中…";
+    box.innerHTML = `<div class="muted text-xs">${quantState.error ? `影子計算暫時無法取得（${esc(quantState.error)}），不影響主帳顯示。` : "載入影子計算中…"}</div>`;
+    return;
+  }
+  if (tsEl) {
+    tsEl.textContent = `計算 ${fmtTpeMdHm(d.generated_at_utc)} · ${d.data_source === "binance_vision" ? "Binance" : "OKX 備援"} 4h${d.stale ? " · 上次結果" : ""}`;
+  }
+  const openFolds = new Set([...box.querySelectorAll("details[data-fold-id][open]")].map((el) => el.dataset.foldId));
+  const foldAttr = (id) => `data-fold-id="${id}"${openFolds.has(id) ? " open" : ""}`;
+
+  const g = d.live_gate || {};
+  const fw = d.forward || {};
+  const hi = d.history || {};
+  const rec = fw.reconcile || {};
+  const ic = d.indicator_check || {};
+  const fr = d.filter_rule || {};
+  const rr = d.risk_rule || {};
+
+  const recPill = rec.match === true
+    ? `<span class="pill pill-green">複製引擎與主帳一致（${rec.replica_trades} 筆）</span>`
+    : rec.match === false
+    ? `<span class="pill pill-red">與主帳不一致：複製 ${rec.replica_trades} 筆／主帳 ${rec.feed_trades ?? "—"} 筆，以主帳為準</span>`
+    : `<span class="pill pill-muted">主帳對帳待 feed</span>`;
+  const icPill = ic.match
+    ? `<span class="pill pill-green">布林／ATR 與主帳吻合</span>`
+    : `<span class="pill pill-amber">布林／ATR 與主帳有差異（可能不同 K 棒時點）</span>`;
+
+  const gateHtml = `
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <span class="q-sub-title">風控影子閘門（下一根 4h 收盤 ${fmtTpeMdHm(g.next_close_utc)} 若出現訊號）</span>
+      <span class="pill ${g.block_new_entries ? "pill-red" : Number(g.combined_mult) < 1 ? "pill-amber" : "pill-green"}">${g.block_new_entries ? "影子：禁開新倉" : `影子倉位 ×${Number(g.combined_mult ?? 1).toFixed(2)}`}</span>
+    </div>
+    <div class="q-gate-grid mono">
+      <div class="kv-box">
+        <div class="kv-label">連虧降倉</div>
+        <div class="kv-val" style="font-size:15px;">×${Number(g.streak_mult ?? 1).toFixed(2)}</div>
+        <div class="text-2xs muted">主帳連虧 ${g.cur_losing_streak ?? 0} 筆（≥2×0.5、≥4×0.25）</div>
+      </div>
+      <div class="kv-box">
+        <div class="kv-label">波動縮倉</div>
+        <div class="kv-val" style="font-size:15px;">×${Number(g.vol_mult ?? 1).toFixed(2)}</div>
+        <div class="text-2xs muted">ATR% ${fmtRatioPct(g.atr_pct, 2)} · 為近120根中位數 ${g.atr_ratio == null ? "—" : Number(g.atr_ratio).toFixed(2)} 倍</div>
+      </div>
+      <div class="kv-box">
+        <div class="kv-label">硬事件禁開新倉</div>
+        <div class="kv-val ${g.block_new_entries ? "txt-red" : "txt-green"}" style="font-size:15px;">${g.block_new_entries ? "禁開" : "允許"}</div>
+        <div class="text-2xs muted break-any">${(g.hard_events_active || []).length ? (() => { const t = String(g.hard_events_active[0]?.title || ""); return `當日活躍 ${(g.hard_events_active || []).length} 則：${esc(t.length > 40 ? t.slice(0, 40) + "…" : t)}`; })() : "當日無活躍高等級硬事件"}</div>
+      </div>
+      <div class="kv-box">
+        <div class="kv-label">訊號品質（最新收盤根）</div>
+        <div class="kv-val ${g.filter_would_pass_now ? "txt-green" : "muted"}" style="font-size:15px;">${g.filter_would_pass_now ? "過濾通過" : "過濾未過"}</div>
+        <div class="text-2xs muted">量能 ${g.bar_vol_ratio == null ? "—" : Number(g.bar_vol_ratio).toFixed(2) + "x"} · 寬度百分位 ${fmtRatioPct(g.bar_bw_pct, 0)}</div>
+      </div>
+    </div>
+    <div class="text-2xs muted">硬事件只擋新倉、不動既有持倉與硬停損；以上皆為影子假設，主引擎照原規則執行。</div>`;
+
+  const fwMain = fw.main || {};
+  const fwHtml = `
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <span class="q-sub-title">前瞻影子（自 4h 主帳起算 ${fmtTpeMdHm(fw.start_bar_utc)}，${fw.bars ?? 0} 根 K 棒）</span>
+      <span class="flex flex-wrap gap-1">${recPill}${icPill}</span>
+    </div>
+    <div class="q-cmp-grid">
+      ${quantCmpCard("主帳規則（複製）", "無風控、無過濾", fwMain, `平均 ${fmtR(fwMain.avg_r)} · 捕捉率 ${fmtRatioPct(fwMain.capture_agg)}`)}
+      ${quantCmpCard("風控影子", "連虧／波動／硬事件", fw.risk_shadow, "同一串訊號，只改假設倉位")}
+      ${quantCmpCard("訊號過濾影子", "布林寬度＋量能", fw.filter_shadow, `訊號 ${fw.filter_shadow?.signals_total ?? 0}，淘汰 ${fw.filter_shadow?.signals_rejected ?? 0}`)}
+    </div>
+    ${fw.trades?.length
+      ? `<div class="q-sub-title">每筆歸因（新→舊）</div>${quantTradesTable(fw.trades, { showNews: true })}`
+      : `<div class="text-xs muted">4h 主帳尚無完成交易（樣本 0），每筆歸因與影子對照待累積；依既定流程 25 筆檢討、不提前下結論。${fw.open ? `目前複製引擎持${fw.open.dir === 1 ? "多" : "空"}，品質 ${esc(fw.open.quality?.grade || "—")}。` : ""}</div>`}
+    ${quantGroupTable(fw.by_news, { same: "新聞同向", neutral: "新聞中性", against: "新聞反向" }, "依進場時新聞分")}`;
+
+  const hiHtml = `
+    <details class="info-fold" ${foldAttr("quant-history")}>
+      <summary class="info-fold-sum">
+        <span class="info-fold-label">歷史重播參考（樣本內・非主帳・不構成績效證明）</span>
+        <span class="text-2xs muted mono">${fmtTpeMdHm(hi.start_bar_utc)} 起 · ${hi.trades_total ?? 0} 筆</span>
+      </summary>
+      <div class="info-fold-body flex-col gap-3">
+        <div class="pill pill-amber" style="align-self:flex-start;">近 ${hi.bars ?? 0} 根 4h K 棒重播，樣本小、重疊且未經多重檢定折減，只用來檢查邏輯；無歷史新聞分與硬事件資料，風控影子只含連虧／波動</div>
+        <div class="q-cmp-grid">
+          ${quantCmpCard("主帳規則（複製）", "無風控、無過濾", hi.main, `平均 ${fmtR(hi.main?.avg_r)} · 捕捉率 ${fmtRatioPct(hi.main?.capture_agg)}`)}
+          ${quantCmpCard("風控影子", "連虧／波動", hi.risk_shadow, "")}
+          ${quantCmpCard("訊號過濾影子", "布林寬度＋量能", hi.filter_shadow, `訊號 ${hi.filter_shadow?.signals_total ?? 0}，淘汰 ${hi.filter_shadow?.signals_rejected ?? 0}`)}
+        </div>
+        ${quantGroupTable(hi.filter_subset, { pass: "過濾通過", reject: "過濾淘汰" }, "主帳交易依過濾結果分組")}
+        ${quantGroupTable(hi.by_grade, { A: "A 量能＋寬度皆通過", B: "B 通過一項", C: "C 皆未通過" }, "依訊號品質")}
+        ${quantGroupTable(hi.by_exit, EXIT_LABEL, "依出場原因")}
+        ${quantGroupTable(hi.by_dir, { long: "做多", short: "做空" }, "依方向")}
+        <div class="q-sub-title">最近 ${hi.trades?.length ?? 0} 筆（新→舊）</div>
+        ${quantTradesTable(hi.trades, { showNews: false })}
+      </div>
+    </details>`;
+
+  const ruleHtml = `
+    <details class="info-fold" ${foldAttr("quant-rules")}>
+      <summary class="info-fold-sum"><span class="info-fold-label">規則、口徑與限制說明</span><span class="text-2xs muted mono">${esc(fr.id || "")} · ${esc(rr.id || "")}</span></summary>
+      <div class="info-fold-body break-any">
+        <div><strong>訊號品質過濾（預先登記 ${esc(fr.registered_at_tpe || "")}，不依回測結果調參）</strong>：${esc(fr.text || "")}。A＝兩項皆過、B＝過一項、C＝皆未過。</div>
+        <div style="margin-top:6px;"><strong>風控影子（預先登記）</strong>：${esc(rr.text || "")}。只改假設倉位、不改訊號與出場；硬事件禁開以訊號根收盤時的伺服器快照判定（快照 ${d.snapshots?.count ?? 0} 筆，重啟會清空）。</div>
+        <div style="margin-top:6px;"><strong>績效歸因</strong>：R＝實現漲跌 ÷ 硬停損距離；MFE＝持倉期間最大有利漲跌（盤中高低點）；捕捉率＝實現 ÷ MFE（單筆 MFE<0.5R 不計，彙總用 Σ實現÷ΣMFE）；新聞分為訊號根收盤時的 EMA 平滑分（feed 事件或伺服器快照，無則顯示未記錄）。</div>
+        <div style="margin-top:6px;"><strong>複製口徑</strong>：BB20,2 母體標準差嚴格穿越、次根開盤成交；冷卻訊號根≥出場根+2；硬停損 2×ATR14（Wilder）盤中觸價；2.5×ATR 移停＋1.5ATR/60% 峰值鎖定收盤確認；risk 1%、notional≤1.0；成本 0.07%/邊（另記 0.14%）。對帳不一致時以主帳為準。</div>
+        <div style="margin-top:6px;">${esc(d.disclaimer || "")}</div>
+      </div>
+    </details>`;
+
+  box.innerHTML = `
+    <div class="subcard flex-col gap-2">${gateHtml}</div>
+    <div class="subcard flex-col gap-2">${fwHtml}</div>
+    ${hiHtml}
+    ${ruleHtml}`;
+}
+
+async function fetchQuant(force = false) {
+  try {
+    const resp = await fetch(`/api/quant${force ? "?force=1" : ""}`, { cache: "no-store" });
+    const data = await resp.json();
+    if (data?.ok) {
+      quantState.data = data;
+      quantState.error = data.stale ? data.error || null : null;
+    } else {
+      quantState.error = data?.error || `HTTP ${resp.status}`;
+    }
+  } catch (err) {
+    quantState.error = err?.message || String(err);
+  }
+  renderQuantPanel();
+}
+
 function renderAll() {
   renderTopStatus();
   renderLivePrice();
@@ -1002,10 +1211,13 @@ async function fetchFeed(force = false) {
 }
 
 document.getElementById("refreshBtn")?.addEventListener("click", () => fetchFeed(true));
+document.getElementById("refreshBtn")?.addEventListener("click", () => fetchQuant(true));
 
 updateTaipeiClock();
 connectBinanceWs();
 fetchFeed(false);
+fetchQuant();
+setInterval(fetchQuant, QUANT_POLL_MS);
 
 // 1s tick for Taipei clock + 60s auto-refresh countdown
 setInterval(() => {

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T02:11:58.580944+00:00",
+ "generated_at_utc": "2026-12-27T02:27:08.415276+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整與峰值鎖定1.5ATR/60%已於2026-12-27套用到紙上出場（新聞閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49222.12,
+  "live_at_export": 49228.13,
   "last_closed_close": 49286.32,
   "snapshot_as_of_tpe": "2026-12-27T10:02:01+08:00"
  },
@@ -54,12 +54,12 @@
   "updated_at": "2026-12-27T10:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T02:11:49.305511+00:00",
+  "generated_at_utc": "2026-12-27T02:26:54.044000+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -12.01,
+  "news_raw_uncapped": -11.97,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (L segment, bullish+bearish)",
-   "pool_items": 38,
+   "pool_items": 40,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 4
@@ -69,7 +69,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -6.55,
+     "composite_if_scored": -6.5,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -216,6 +216,66 @@
   },
   "news_items": [
    {
+    "type": "news",
+    "title": "Donald J. Trump (@realDonaldTrump)",
+    "url": "",
+    "published_at": "2026-12-27T02:12:13.927000+00:00",
+    "source": "",
+    "direction_score": 0,
+    "authenticity": 0,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T02:12:13.927000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "Donald J",
+     "時": "2026-12-27T02:12:13.927000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/855/847/960/875/026/original/49fea2aa8f3f9ad5.mp4",
+    "url": "https://truthsocial.com/@realDonaldTrump/117855848548247821",
+    "published_at": "2026-12-27T02:12:13.927000+00:00",
+    "source": "truthsocial.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T02:12:13.927000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "Donald J",
+     "時": "2026-12-27T02:12:13.927000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
     "type": "social",
     "title": "Wu Blockchain (@WuBlockchain): Dragonfly Partner Reviews 2026 Predictions, Admits He Was Wrong About Bitcoin Reaching $150K Dragonfly Managing Partner Haseeb Qureshi reviewed his 2026 crypto predictions, rating 21 as correct, seven as incorrect and four as inconclusive, for a self-assessed hit rate ",
     "url": "https://x.com/WuBlockchain/status/2136998990726201354",
@@ -276,36 +336,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Dash (@Dashpay): Two types of shielded pools on Dash Platform 🛡️ High-volume tokens (think stablecoins) get their own dedicated pool for a strong anonymity set from real usage. Low-volume tokens join a shared common pool so even rare transactions stay private. Dedicated pools today. Shared pools com",
-    "url": "https://x.com/Dashpay/status/2136968886817833458",
-    "published_at": "2026-12-26T23:34:20.655000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-26T23:34:20.655000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Dash (@Dashpay): Two types of shielded pools on Dash Platform 🛡️ High-volume tokens (think stablecoins) get their own de",
-     "時": "2026-12-26T23:34:20.655000+00:00",
-     "地": [
-      "usa"
-     ],
-     "物": null
-    }
-   },
-   {
     "type": "news",
     "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
@@ -313,7 +343,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.54,
+    "composite": -3.51,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 4,
     "cluster_latest_at": "2026-12-26T23:05:40.539000+00:00",
@@ -470,7 +500,7 @@
     "source": "decrypt.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.37,
+    "composite": -2.36,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T17:01:09.335000+00:00",
@@ -495,38 +525,6 @@
       "xrp"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "THE STREET: China plans another drastic Bitcoin move after 5 years",
-    "url": "https://www.thestreet.com/crypto/markets/china-plans-another-drastic-bitcoin-move-after-5-years",
-    "published_at": "2026-12-26T15:15:09.253000+00:00",
-    "source": "thestreet.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-26T15:15:09.253000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "THE STREET: China plans another drastic Bitcoin move after 5 years",
-     "時": "2026-12-26T15:15:09.253000+00:00",
-     "地": [
-      "china"
-     ],
-     "物": [
-      "bitcoin"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -539,7 +537,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -6.55,
+    "composite_if_scored": -6.5,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -569,9 +567,9 @@
   },
   "meta": {
    "score_field": "smoothed_score",
-   "score_samples": 479,
+   "score_samples": 480,
    "score_first_utc": "2026-12-22T04:24:33Z",
-   "score_last_utc": "2026-12-27T02:11:49Z",
+   "score_last_utc": "2026-12-27T02:26:54Z",
    "sim_first_bar_utc": "2026-12-22T04:00:00Z",
    "sim_last_bar_utc": "2026-12-27T01:00:00Z",
    "last_close": 49286.32,
@@ -731,7 +729,7 @@
     }
    ]
   },
-  "generated_at_utc": "2026-12-27T02:11:58Z"
+  "generated_at_utc": "2026-12-27T02:27:04Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "hard_exit_shadow": null,
@@ -803,11 +801,11 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-27T01:09:56.696200+00:00",
-   "last_msg_at_utc": "2026-12-27T01:59:27.199610+00:00",
-   "last_item_at_utc": "2026-12-27T01:59:27.247966+00:00",
-   "msgs_total": 4,
-   "items_total": 4,
+   "connected_at_utc": "2026-12-27T02:26:35.423653+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -943,7 +941,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T02:11:39Z"
+  "generated_at_utc": "2026-12-27T02:26:42Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T04:57:06.915051+00:00",
+ "generated_at_utc": "2026-12-27T05:12:05.192877+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49201.3,
+  "live_at_export": 49231.91,
   "last_closed_close": 49297.83,
   "snapshot_as_of_tpe": "2026-12-27T12:01:57+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2026-12-27T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T04:56:47.872044+00:00",
+  "generated_at_utc": "2026-12-27T05:11:54.840249+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -12.42,
+  "news_raw_uncapped": -14.6,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (L segment, bullish+bearish)",
-   "pool_items": 45,
+   "pool_items": 47,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 6
@@ -78,7 +78,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -6.05,
+     "composite_if_scored": -6.01,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -228,6 +228,71 @@
   },
   "news_items": [
    {
+    "type": "social",
+    "title": "Injective 🥷 (@injective): Just a few more hours until the governance proposal to launch Injective Frontier, the official $INJ post-quantum testnet passes. Have you voted yet?",
+    "url": "https://x.com/injective/status/2137051192257896826",
+    "published_at": "2026-12-27T05:01:23.782000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T05:01:23.782000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Injective 🥷 (@injective): Just a few more hours until the governance proposal to launch Injective Frontier, the official",
+     "時": "2026-12-27T05:01:23.782000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Catizen (@CatizenAI): Over 1,100 validators holding $289M went silent in Lido's Launchnodes breach, yet $0 was stolen. See how two-key design kept ETH safe. Will Bitcoin bounce or drop next? Tell me below! #Ethereum #Bitcoin",
+    "url": "https://x.com/CatizenAI/status/2137050892775968879",
+    "published_at": "2026-12-27T05:00:12.182000+00:00",
+    "source": "x.com",
+    "direction_score": -9,
+    "authenticity": 25,
+    "composite": -2.25,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T05:00:12.182000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-stolen",
+     "-breach",
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Catizen (@CatizenAI): Over 1,100 validators holding $289M went silent in Lido's Launchnodes breach, yet $0 was stolen",
+     "時": "2026-12-27T05:00:12.182000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "ethereum"
+     ]
+    }
+   },
+   {
     "type": "news",
     "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
@@ -235,7 +300,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.27,
+    "composite": -3.24,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 6,
     "cluster_latest_at": "2026-12-27T04:15:05.426000+00:00",
@@ -327,40 +392,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): USDC’s Market Cap on Solana Falls Nearly 40% This Year, Market Share Drops Below 50% According to CryptoSlate, citing DefiLlama data, USDC’s market capitalization on Solana has declined approximately 40% this year, from around $10 billion to $6 billion, with its market",
-    "url": "https://x.com/WuBlockchain/status/2137014380952994204",
-    "published_at": "2026-12-27T02:35:07.465000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T02:35:07.465000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral",
-     "sol-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Wu Blockchain (@WuBlockchain): USDC’s Market Cap on Solana Falls Nearly 40% This Year, Market Share Drops Below 50% Acco",
-     "時": "2026-12-27T02:35:07.465000+00:00",
-     "地": null,
-     "物": [
-      "ethereum",
-      "solana"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "Donald J. Trump (@realDonaldTrump)",
     "url": "",
@@ -391,36 +422,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/855/847/960/875/026/original/49fea2aa8f3f9ad5.mp4",
-    "url": "https://truthsocial.com/@realDonaldTrump/117855848548247821",
-    "published_at": "2026-12-27T02:12:13.927000+00:00",
-    "source": "truthsocial.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T02:12:13.927000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Donald J",
-     "時": "2026-12-27T02:12:13.927000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
     "type": "news",
     "title": "TECHCRUNCH: North Korean crypto hacks are reportedly powered by AI and social engineering",
     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
@@ -428,7 +429,7 @@
     "source": "techcrunch.com",
     "direction_score": -5,
     "authenticity": 45,
-    "composite": -2.16,
+    "composite": -2.14,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:30:32.811000+00:00",
@@ -460,7 +461,7 @@
     "source": "theblock.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.49,
+    "composite": -2.47,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:22:15.283000+00:00",
@@ -555,7 +556,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -6.05,
+    "composite_if_scored": -6.01,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -588,10 +589,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "okx_fallback",
+   "price_source": "binance_vision",
    "sim_last_bar_utc": "2026-12-27T00:00:00Z",
-   "last_close": 49295.9,
-   "bars": 1199
+   "last_close": 49297.83,
+   "bars": 999
   },
   "summaries": {
    "baseline": {
@@ -630,7 +631,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T04:57:06Z"
+  "generated_at_utc": "2026-12-27T05:12:05Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",
@@ -705,10 +706,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T04:16:35.590571+00:00",
-   "last_msg_at_utc": "2026-12-27T04:21:43.755568+00:00",
-   "last_item_at_utc": "2026-12-27T04:21:43.767957+00:00",
-   "msgs_total": 1,
-   "items_total": 1,
+   "last_msg_at_utc": "2026-12-27T05:09:20.206596+00:00",
+   "last_item_at_utc": "2026-12-27T05:09:20.232977+00:00",
+   "msgs_total": 4,
+   "items_total": 4,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -844,7 +845,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T04:56:36Z"
+  "generated_at_utc": "2026-12-27T05:11:44Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

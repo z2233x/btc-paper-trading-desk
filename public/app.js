@@ -463,7 +463,7 @@ function renderAgentCards() {
     return Number.isFinite(t) &&
       new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei" }).format(new Date(t)) === todayTpe;
   };
-  // M 段（2026-12-27 使用者指示）：Twitter/X 不判硬事件，顯示端
+  // M 段取消 Twitter/X 硬事件來源、N 段回顧/調查舊案不算新硬事件（2026-12-27），顯示端
   // 防禦濾除（普通評分社群新聞保留）。
   const isTwitterHard = (e) => {
     const src = String((e && e.source) || "").trim().toLowerCase();
@@ -471,9 +471,13 @@ function renderAgentCards() {
     return ["twitter", "x", "x.com", "twitter.com"].includes(src)
       || url.includes("://x.com/") || url.includes("://twitter.com/");
   };
+  // N 段（2026-12-27 使用者同意）：回顧/調查報導舊案不算新硬
+  // 事件，顯示端防禦濾除（主判定在評分器，feed 已濾時為冪等）。
+  const isOldCaseHard = (e) => /biggest stories|year in review|annual review|before (a |the )?(separate|another|different) group (stole|hacked|drained)|separate group stole|before (its|the|a) \$?[\d.,]+ ?(billion|million|b|m)? ?(hack|breach|theft)|回顧|年度盤點|調查報導|舊案/i
+    .test(String(e.title || ""));
   const hardEventsList = (Array.isArray(sc.hard_events)
     ? dedupHardEvents(sc.hard_events.filter(isTodayTpe)
-        .filter((e) => !isTwitterHard(e))) : [])
+        .filter((e) => !isTwitterHard(e) && !isOldCaseHard(e))) : [])
     .sort((a,b)=>String(b.detected_at_utc||b.published_at_utc||"").localeCompare(String(a.detected_at_utc||a.published_at_utc||"")));
   const openFolds = new Set(
     [

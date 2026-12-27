@@ -432,8 +432,9 @@ function renderAgentCards() {
   const dirTitle = dir === 1 ? "做多 LONG (+1)" : dir === -1 ? "做空 SHORT (-1)" : "空手 FLAT (0)";
   const dirClass = dir === 1 ? "txt-green" : dir === -1 ? "txt-red" : "muted";
 
-  // TreeNews 主源（2026-12-27 切換，Keenable 完整移除；I段
-  // 硬事件只計一次）：sc.hard_events 為 TreeNews 活躍 high 清單，
+  // TreeNews 主源（2026-12-27 切換，Keenable 完整移除；J段
+  // 硬事件只抓當日最新新聞）：sc.hard_events 為 TreeNews 當日
+  // （台北日期、發布時間為準）活躍 high 清單，舊的移除；
   // 同一事件不進 top10 評分（counted_in_score=false），只由
   // 硬事件 50% 規則計一次，避免與普通新聞重複計分
   // 硬事件同事件多來源只顯示一則（2026-12-27）：feed 已去重，
@@ -453,9 +454,16 @@ function renderAgentCards() {
     }
     return kept;
   };
-  // 活躍硬事件：偵測時間新→舊（與空間一致），同事件已合併
+  // 活躍硬事件（當日）：防禦層再濾發布時間台北日期＝今日，
+  // 舊事件不顯示；偵測時間新→舊（與空間一致），同事件已合併
+  const todayTpe = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei" }).format(new Date());
+  const isTodayTpe = (e) => {
+    const t = Date.parse(e.published_at_utc || e.published_at || e.detected_at_utc || e.detected_at || "");
+    return Number.isFinite(t) &&
+      new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei" }).format(new Date(t)) === todayTpe;
+  };
   const hardEventsList = (Array.isArray(sc.hard_events)
-    ? dedupHardEvents(sc.hard_events) : [])
+    ? dedupHardEvents(sc.hard_events.filter(isTodayTpe)) : [])
     .sort((a,b)=>String(b.detected_at_utc||b.published_at_utc||"").localeCompare(String(a.detected_at_utc||a.published_at_utc||"")));
   const hardEventsHtml = hardEventsList.length
     ? hardEventsList.map((e) => {
@@ -473,7 +481,7 @@ function renderAgentCards() {
           <span class="mono muted">發布 ${fmtTpeFull(pub)}　偵測 ${fmtTpeFull(det)}　延遲 ${Number.isFinite(lag) ? lag.toFixed(1) : "無資料"} 分鐘</span>
         </div>`;
       }).join("")
-    : `<div style="margin-top:6px;">目前無活躍硬事件。</div>`;
+    : `<div style="margin-top:6px;">目前無當日活躍硬事件。</div>`;
   const hardExcludedArr = Array.isArray(sc.hard_event_excluded_items)
     ? sc.hard_event_excluded_items : [];
   const hardExcludedHtml = hardExcludedArr.length
@@ -551,10 +559,10 @@ function renderAgentCards() {
         若做空 ${adjLine(adj.if_short)}
       </div>
       <div class="text-xs muted break-any" style="line-height:1.55;">
-        調整邏輯（已套用紙上交易）：以移動停利距離為基準，新聞對持倉有利時最多放寬 15%、不利時最多收緊 25%；活躍硬事件不利持倉時移動停利距離收緊 50%（砍半），同一事件不進 top10 評分、只計一次避免重複計分，永不放寬硬停損。峰值鎖定 1.5ATR／60% 亦已套用，與新聞調整後的移動停利取較有利者。
+        調整邏輯（已套用紙上交易）：以移動停利距離為基準，新聞對持倉有利時最多放寬 15%、不利時最多收緊 25%；當日活躍硬事件（只抓當日最新新聞，舊的移除）不利持倉時移動停利距離收緊 50%（砍半），同一事件不進 top10 評分、只計一次避免重複計分，永不放寬硬停損。峰值鎖定 1.5ATR／60% 亦已套用，與新聞調整後的移動停利取較有利者。
       </div>
       <div class="text-xs break-any" style="line-height:1.55;">
-        <span class="font-bold">活躍硬事件（${hardEventsList.length} 則）</span>
+        <span class="font-bold">活躍硬事件（當日 ${hardEventsList.length} 則）</span>
         <span class="muted">發布／偵測時間為台北時間，延遲＝發布→偵測</span>
         ${hardEventsHtml}
         ${hardExcludedHtml}

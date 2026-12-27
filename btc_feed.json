@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T19:52:34.891855+00:00",
+ "generated_at_utc": "2026-12-27T20:07:08.325776+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50209.59,
-  "last_closed_close": 50017.82,
-  "snapshot_as_of_tpe": "2026-12-27T20:01:56+08:00"
+  "live_at_export": 50088.25,
+  "last_closed_close": 50198.7,
+  "snapshot_as_of_tpe": "2026-12-28T04:01:56+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -35,10 +35,10 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 50456.01,
-   "mid": 49308.18,
-   "lower": 48160.35,
-   "atr14": 797.04,
+   "upper": 50378.44,
+   "mid": 49508.15,
+   "lower": 48637.86,
+   "atr14": 787.72,
    "position": "inside"
   },
   "news_adjustment": {
@@ -60,15 +60,15 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2026-12-27T20:01:56+08:00"
+  "updated_at": "2026-12-28T04:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T19:52:11.704963+00:00",
+  "generated_at_utc": "2026-12-27T20:06:51.883048+00:00",
   "news_raw": -0.15,
   "news_raw_uncapped": -0.15,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 81,
+   "pool_items": 80,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "etf-flow": 1
@@ -84,13 +84,13 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
      "cluster": null,
-     "composite_if_scored": -0.97,
+     "composite_if_scored": -0.96,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
      "cluster": null,
-     "composite_if_scored": -0.8,
+     "composite_if_scored": -0.78,
      "hard_event_match": null
     },
     {
@@ -109,12 +109,12 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
-     "composite_if_scored": -0.97,
+     "composite_if_scored": -0.96,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-22"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
-     "composite_if_scored": -0.8,
+     "composite_if_scored": -0.78,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -125,7 +125,7 @@
    ],
    "retrospective_old_case_excluded_count": 4
   },
-  "news_smoothed": 3.05,
+  "news_smoothed": 2.67,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -162,12 +162,12 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.05,
+    "favorable_score": 2.67,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 5,
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1992.6,
+    "basis_distance": 1969.3,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -178,12 +178,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -3.05,
+    "favorable_score": -2.67,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 8,
+    "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1992.6,
+    "basis_distance": 1969.3,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -202,12 +202,12 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.05,
+    "favorable_score": 2.67,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 5,
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1992.6,
+    "basis_distance": 1969.3,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -218,12 +218,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -3.05,
+    "favorable_score": -2.67,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 8,
+    "pct": 7,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1992.6,
+    "basis_distance": 1969.3,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -574,7 +574,7 @@
     "direction_score": -10,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.97,
+    "composite_if_scored": -0.96,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -589,7 +589,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.8,
+    "composite_if_scored": -0.78,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -632,8 +632,8 @@
   },
   "meta": {
    "price_source": "binance_vision",
-   "sim_last_bar_utc": "2026-12-27T12:00:00Z",
-   "last_close": 49939.69,
+   "sim_last_bar_utc": "2026-12-27T16:00:00Z",
+   "last_close": 50198.7,
    "bars": 999
   },
   "summaries": {
@@ -673,7 +673,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T19:52:24Z"
+  "generated_at_utc": "2026-12-27T20:07:08Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1222,16 +1222,16 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 1609.14,
-   "mid": 1577.01,
-   "lower": 1544.87,
-   "atr14": 27.45,
+   "upper": 1613.33,
+   "mid": 1579.19,
+   "lower": 1545.05,
+   "atr14": 27.2,
    "position": "inside"
   },
   "price": {
-   "live_at_export": 1600.15,
-   "last_closed_close": 1599.32,
-   "snapshot_as_of_tpe": "2026-12-28T00:02:30+08:00",
+   "live_at_export": 1604.96,
+   "last_closed_close": 1607.56,
+   "snapshot_as_of_tpe": "2026-12-28T04:02:01+08:00",
    "price_source": "binance_vision"
   },
   "shadow": {
@@ -1240,7 +1240,7 @@
    "start_equity": 10000.0,
    "note": "ETH前瞻影子帳10000乾淨起算，只記錄不下單；同BTC 4h+lock口徑；不干擾BTC主帳；新聞未套用；歷史回測ETH期望值與BTC相當、近期更強，非前瞻證明"
   },
-  "updated_at": "2026-12-28T00:02:30+08:00",
+  "updated_at": "2026-12-28T04:02:01+08:00",
   "recent_events": [
    {
     "ts": "2026-12-27T21:41:34+08:00",
@@ -1413,7 +1413,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T19:51:55Z"
+  "generated_at_utc": "2026-12-27T20:06:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

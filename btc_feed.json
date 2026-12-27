@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T03:11:51.312473+00:00",
+ "generated_at_utc": "2026-12-27T03:26:54.934511+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49262.51,
+  "live_at_export": 49255.32,
   "last_closed_close": 49345.75,
   "snapshot_as_of_tpe": "2026-12-27T10:55:39+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2026-12-27T10:55:39+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T03:11:39.516641+00:00",
+  "generated_at_utc": "2026-12-27T03:26:43.676863+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -11.84,
+  "news_raw_uncapped": -14.0,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (L segment, bullish+bearish)",
-   "pool_items": 41,
+   "pool_items": 42,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 4
@@ -78,7 +78,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -6.37,
+     "composite_if_scored": -6.32,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -228,6 +228,39 @@
   },
   "news_items": [
    {
+    "type": "news",
+    "title": "WSJ: North Korean hackers exploit US AI to steal faces and crypto assets",
+    "url": "https://jp.wsj.com/articles/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-c27a84d5",
+    "published_at": "2026-12-27T03:14:12.642000+00:00",
+    "source": "jp.wsj.com",
+    "direction_score": -10,
+    "authenticity": 45,
+    "composite": -4.5,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T03:14:12.642000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-hack",
+     "-exploit"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "WSJ: North Korean hackers exploit US AI to steal faces and crypto assets",
+     "時": "2026-12-27T03:14:12.642000+00:00",
+     "地": [
+      "korea"
+     ],
+     "物": null
+    }
+   },
+   {
     "type": "social",
     "title": "Wu Blockchain (@WuBlockchain): USDC’s Market Cap on Solana Falls Nearly 40% This Year, Market Share Drops Below 50% According to CryptoSlate, citing DefiLlama data, USDC’s market capitalization on Solana has declined approximately 40% this year, from around $10 billion to $6 billion, with its market",
     "url": "https://x.com/WuBlockchain/status/2137014380952994204",
@@ -361,7 +394,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.44,
+    "composite": -3.41,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 4,
     "cluster_latest_at": "2026-12-26T23:05:40.539000+00:00",
@@ -426,7 +459,7 @@
     "source": "theblock.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.6,
+    "composite": -2.59,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:22:15.283000+00:00",
@@ -509,40 +542,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "DECRYPT: The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-    "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-    "published_at": "2026-12-26T17:01:09.335000+00:00",
-    "source": "decrypt.co",
-    "direction_score": -4,
-    "authenticity": 65,
-    "composite": -2.3,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-26T17:01:09.335000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-ban",
-     "xrp-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "DECRYPT: The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-     "時": "2026-12-26T17:01:09.335000+00:00",
-     "地": null,
-     "物": [
-      "ripple",
-      "xrp"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -555,7 +554,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -6.37,
+    "composite_if_scored": -6.32,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -630,7 +629,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T03:11:48Z"
+  "generated_at_utc": "2026-12-27T03:26:54Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",
@@ -705,10 +704,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T02:26:35.423653+00:00",
-   "last_msg_at_utc": "2026-12-27T02:35:06.846743+00:00",
-   "last_item_at_utc": "2026-12-27T02:35:06.908785+00:00",
-   "msgs_total": 1,
-   "items_total": 1,
+   "last_msg_at_utc": "2026-12-27T03:14:17.028340+00:00",
+   "last_item_at_utc": "2026-12-27T03:14:17.073317+00:00",
+   "msgs_total": 2,
+   "items_total": 2,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -844,7 +843,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T03:11:33Z"
+  "generated_at_utc": "2026-12-27T03:26:35Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

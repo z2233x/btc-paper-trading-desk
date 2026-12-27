@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T02:27:08.415276+00:00",
+ "generated_at_utc": "2026-12-27T02:42:00.951089+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整與峰值鎖定1.5ATR/60%已於2026-12-27套用到紙上出場（新聞閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49228.13,
+  "live_at_export": 49196.42,
   "last_closed_close": 49286.32,
   "snapshot_as_of_tpe": "2026-12-27T10:02:01+08:00"
  },
@@ -54,12 +54,12 @@
   "updated_at": "2026-12-27T10:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T02:26:54.044000+00:00",
+  "generated_at_utc": "2026-12-27T02:41:49.039903+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -11.97,
+  "news_raw_uncapped": -11.93,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (L segment, bullish+bearish)",
-   "pool_items": 40,
+   "pool_items": 41,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 4
@@ -69,7 +69,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -6.5,
+     "composite_if_scored": -6.45,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -216,6 +216,40 @@
   },
   "news_items": [
    {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): USDC’s Market Cap on Solana Falls Nearly 40% This Year, Market Share Drops Below 50% According to CryptoSlate, citing DefiLlama data, USDC’s market capitalization on Solana has declined approximately 40% this year, from around $10 billion to $6 billion, with its market",
+    "url": "https://x.com/WuBlockchain/status/2137014380952994204",
+    "published_at": "2026-12-27T02:35:07.465000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T02:35:07.465000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral",
+     "sol-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): USDC’s Market Cap on Solana Falls Nearly 40% This Year, Market Share Drops Below 50% Acco",
+     "時": "2026-12-27T02:35:07.465000+00:00",
+     "地": null,
+     "物": [
+      "ethereum",
+      "solana"
+     ]
+    }
+   },
+   {
     "type": "news",
     "title": "Donald J. Trump (@realDonaldTrump)",
     "url": "",
@@ -308,34 +342,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): Murad's 2027 Outlook: Three Tips for Crypto Investors Crypto investor Murad Mahmudov @MustStopMurad shared three pieces of advice for crypto investors in 2027 during a December 20 interview with Altcoin Daily. First, he believes trading is becoming increasingly difficu",
-    "url": "https://x.com/WuBlockchain/status/2136975351670526231",
-    "published_at": "2026-12-27T00:00:02.097000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T00:00:02.097000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Wu Blockchain (@WuBlockchain): Murad's 2027 Outlook: Three Tips for Crypto Investors Crypto investor Murad Mahmudov @Mus",
-     "時": "2026-12-27T00:00:02.097000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
     "type": "news",
     "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
@@ -343,7 +349,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.51,
+    "composite": -3.49,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 4,
     "cluster_latest_at": "2026-12-26T23:05:40.539000+00:00",
@@ -500,7 +506,7 @@
     "source": "decrypt.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.36,
+    "composite": -2.34,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T17:01:09.335000+00:00",
@@ -537,7 +543,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -6.5,
+    "composite_if_scored": -6.45,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -567,9 +573,9 @@
   },
   "meta": {
    "score_field": "smoothed_score",
-   "score_samples": 480,
+   "score_samples": 481,
    "score_first_utc": "2026-12-22T04:24:33Z",
-   "score_last_utc": "2026-12-27T02:26:54Z",
+   "score_last_utc": "2026-12-27T02:41:49Z",
    "sim_first_bar_utc": "2026-12-22T04:00:00Z",
    "sim_last_bar_utc": "2026-12-27T01:00:00Z",
    "last_close": 49286.32,
@@ -729,7 +735,7 @@
     }
    ]
   },
-  "generated_at_utc": "2026-12-27T02:27:04Z"
+  "generated_at_utc": "2026-12-27T02:41:56Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "hard_exit_shadow": null,
@@ -802,10 +808,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T02:26:35.423653+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-27T02:35:06.846743+00:00",
+   "last_item_at_utc": "2026-12-27T02:35:06.908785+00:00",
+   "msgs_total": 1,
+   "items_total": 1,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -941,7 +947,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T02:26:42Z"
+  "generated_at_utc": "2026-12-27T02:41:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

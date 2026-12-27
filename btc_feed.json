@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T20:52:07.129130+00:00",
+ "generated_at_utc": "2026-12-27T21:08:08.179255+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49834.44,
+  "live_at_export": 49749.22,
   "last_closed_close": 50198.7,
   "snapshot_as_of_tpe": "2026-12-28T04:01:56+08:00"
  },
@@ -63,7 +63,7 @@
   "updated_at": "2026-12-28T04:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T20:51:58.236185+00:00",
+  "generated_at_utc": "2026-12-27T21:07:30.361589+00:00",
   "news_raw": -0.15,
   "news_raw_uncapped": -0.15,
   "dedup_summary": {
@@ -78,19 +78,19 @@
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
      "cluster": null,
-     "composite_if_scored": -0.36,
+     "composite_if_scored": -0.35,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
      "cluster": null,
-     "composite_if_scored": -0.92,
+     "composite_if_scored": -0.9,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
      "cluster": null,
-     "composite_if_scored": -0.75,
+     "composite_if_scored": -0.74,
      "hard_event_match": null
     },
     {
@@ -104,17 +104,17 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
-     "composite_if_scored": -0.36,
+     "composite_if_scored": -0.35,
      "excluded_reason": "retrospective_old_case:\\bbefore (its|the|a) \\$?[\\d.,]+ ?(billion|million|b|m)? ?(hack|breach|theft)\\b"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
-     "composite_if_scored": -0.92,
+     "composite_if_scored": -0.9,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-22"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
-     "composite_if_scored": -0.75,
+     "composite_if_scored": -0.74,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -125,7 +125,7 @@
    ],
    "retrospective_old_case_excluded_count": 4
   },
-  "news_smoothed": 1.77,
+  "news_smoothed": 1.53,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -162,10 +162,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.77,
+    "favorable_score": 1.53,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 3,
+    "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 1969.3,
     "hypothetical_trail_px": null,
@@ -178,7 +178,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.77,
+    "favorable_score": -1.53,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 4,
@@ -202,10 +202,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.77,
+    "favorable_score": 1.53,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 3,
+    "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 1969.3,
     "hypothetical_trail_px": null,
@@ -218,7 +218,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.77,
+    "favorable_score": -1.53,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 4,
@@ -559,7 +559,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.36,
+    "composite_if_scored": -0.35,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -574,7 +574,7 @@
     "direction_score": -10,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.92,
+    "composite_if_scored": -0.9,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -589,7 +589,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.75,
+    "composite_if_scored": -0.74,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -673,7 +673,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T20:52:06Z"
+  "generated_at_utc": "2026-12-27T21:07:58Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1301,10 +1301,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T19:51:44.682097+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-27T21:00:38.498817+00:00",
+   "last_item_at_utc": "2026-12-27T21:00:38.572994+00:00",
+   "msgs_total": 1,
+   "items_total": 1,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1413,7 +1413,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T20:51:41Z"
+  "generated_at_utc": "2026-12-27T21:07:08Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

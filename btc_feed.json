@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T00:11:15.739245+00:00",
+ "generated_at_utc": "2026-12-27T00:27:03.003823+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整與峰值鎖定1.5ATR/60%已於2026-12-27套用到紙上出場（新聞閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49385.44,
+  "live_at_export": 49416.0,
   "last_closed_close": 49345.75,
   "snapshot_as_of_tpe": "2026-12-27T08:02:03+08:00"
  },
@@ -54,9 +54,9 @@
   "updated_at": "2026-12-27T08:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T00:11:04.001313+00:00",
+  "generated_at_utc": "2026-12-27T00:26:54.519925+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -11.11,
+  "news_raw_uncapped": -11.07,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (I segment)",
    "pool_items": 37,
@@ -69,7 +69,7 @@
     {
      "title": "CROWDFUNDINSIDER: Ethereum Staking Migration Begins as Launchnodes Exits Lido After Security Breach",
      "cluster": null,
-     "composite_if_scored": -1.59,
+     "composite_if_scored": -1.58,
      "hard_event_match": {
       "title": "Lido (@LidoFinance): Following yesterday's disclosure, Lido contributors are assisting Launchnodes with the orderly exit of its validators from the Lido protocol, a precaution following an investigation into an infrastructure compromise at Launchnodes. The Lido protocol and its smart contracts are not affected. \n\nThere continues to be no indication that validator keys were accessed or indication that there is an elevated risk of slashing. Withdrawal credentials for Lido validators point to protocol contracts, so no Node Operator can redirect staked ETH.\n\nOn Dec 23, within minutes of its investigation beginning, Launchnodes took the potentially impacted validator infrastructure offline, where it remains as a precaution. Public disclosure followed on Dec 25, once the affected infrastructure was isolated and the exit plan was in place. Since Dec 23, missed rewards and penalties have been reflected as normal in daily stETH rebases via the Lido oracle.\n\nAs with previous Node Operator rotations, the exit is proceeding in an orderly way, demonstrating the operational security that keeps the protocol resilient. Stake is migrating via the consolidation flow to efficiently distribute ETH across the diverse validator set of the Lido protocol. \n\nWhile these validators are offline, a minor decrease of ~ 9bps in stETH APR is expected below a pre-offline reference of 2.30%. This may be partially offset by other factors including higher execution layer rewards and withdrawal finalization (e.g. the 12/26 rebase of 2.27%).\n\nBy the numbers:\n• ~2.75% of Lido stake is operated by Launchnodes\n• 1,144 validators holding 259,596 ETH are being exited, with 182,897 ETH currently offline\n• Most of that stake moves to other Curated Module operators over ~17 days\n• If the validators stay offline until migration completes, the estimated impact is ~421 ETH, about 0.17% of one year's staking rewards, or less than one day of protocol rewards. Launchnodes will be asked to reimburse stakers once the final figure is known, as in past incidents \n\nNo action is required from stETH holders or integrators. Lido's diverse Node Operator set and reserve fund of over 6,800 stETH are designed to contain and mitigate disruptions.\n\nThe Curated Module Committee will share updates on the forum: https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
       "entity": "launchnodes",
@@ -305,7 +305,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.75,
+    "composite": -3.72,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 4,
     "cluster_latest_at": "2026-12-26T23:05:40.539000+00:00",
@@ -496,7 +496,7 @@
     "source": "decrypt.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.51,
+    "composite": -2.5,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T17:01:09.335000+00:00",
@@ -565,7 +565,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.59,
+    "composite_if_scored": -1.58,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -616,12 +616,12 @@
   },
   "meta": {
    "score_field": "smoothed_score",
-   "score_samples": 467,
+   "score_samples": 472,
    "score_first_utc": "2026-12-22T04:24:33Z",
-   "score_last_utc": "2026-12-26T23:36:45Z",
+   "score_last_utc": "2026-12-27T00:26:54Z",
    "sim_first_bar_utc": "2026-12-22T04:00:00Z",
-   "sim_last_bar_utc": "2026-12-26T22:00:00Z",
-   "last_close": 49263.19,
+   "sim_last_bar_utc": "2026-12-26T23:00:00Z",
+   "last_close": 49345.75,
    "note": "歷史回算跨評分口徑小改（F 段/最早報導/查詢新鮮度），樣本僅約 2 天，僅供初步觀察"
   },
   "summaries": {
@@ -778,7 +778,7 @@
     }
    ]
   },
-  "generated_at_utc": "2026-12-26T23:36:58Z"
+  "generated_at_utc": "2026-12-27T00:27:02Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "hard_exit_shadow": null,
@@ -1132,7 +1132,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T00:11:03Z"
+  "generated_at_utc": "2026-12-27T00:26:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

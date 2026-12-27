@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T01:27:51.733098+00:00",
+ "generated_at_utc": "2026-12-27T01:42:13.793121+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整與峰值鎖定1.5ATR/60%已於2026-12-27套用到紙上出場（新聞閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49264.58,
+  "live_at_export": 49282.2,
   "last_closed_close": 49239.95,
   "snapshot_as_of_tpe": "2026-12-27T09:02:02+08:00"
  },
@@ -54,12 +54,12 @@
   "updated_at": "2026-12-27T09:02:02+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T01:27:32.591050+00:00",
+  "generated_at_utc": "2026-12-27T01:41:58.556555+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -10.88,
+  "news_raw_uncapped": -12.1,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (L segment, bullish+bearish)",
-   "pool_items": 37,
+   "pool_items": 38,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 4
@@ -69,7 +69,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -6.69,
+     "composite_if_scored": -6.64,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -217,6 +217,38 @@
   "news_items": [
    {
     "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): Dragonfly Partner Reviews 2026 Predictions, Admits He Was Wrong About Bitcoin Reaching $150K Dragonfly Managing Partner Haseeb Qureshi reviewed his 2026 crypto predictions, rating 21 as correct, seven as incorrect and four as inconclusive, for a self-assessed hit rate ",
+    "url": "https://x.com/WuBlockchain/status/2136998990726201354",
+    "published_at": "2026-12-27T01:33:58.043000+00:00",
+    "source": "x.com",
+    "direction_score": -5,
+    "authenticity": 25,
+    "composite": -1.25,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T01:33:58.043000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-hack"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): Dragonfly Partner Reviews 2026 Predictions, Admits He Was Wrong About Bitcoin Reaching $1",
+     "時": "2026-12-27T01:33:58.043000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
+   {
+    "type": "social",
     "title": "Wu Blockchain (@WuBlockchain): Murad's 2027 Outlook: Three Tips for Crypto Investors Crypto investor Murad Mahmudov @MustStopMurad shared three pieces of advice for crypto investors in 2027 during a December 20 interview with Altcoin Daily. First, he believes trading is becoming increasingly difficu",
     "url": "https://x.com/WuBlockchain/status/2136975351670526231",
     "published_at": "2026-12-27T00:00:02.097000+00:00",
@@ -281,7 +313,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.61,
+    "composite": -3.59,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 4,
     "cluster_latest_at": "2026-12-26T23:05:40.539000+00:00",
@@ -303,40 +335,6 @@
      "地": null,
      "物": [
       "coinbase"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Arbitrum (@arbitrum): Grow your app at Arbitrum's Open House in collaboration with Robinhood Chain Join our 3-week online Buildathon starting February 8th for dedicated mentorship + $100K in prizes and grants Teams building on Arbitrum One or Robinhood Chain can register today: https://openhouse.arb",
-    "url": "https://x.com/arbitrum/status/2136951670974116270",
-    "published_at": "2026-12-26T22:25:56.226000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-26T22:25:56.226000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "robinhood-neutral"
-    ],
-    "decomposition": {
-     "人": [
-      "robinhood"
-     ],
-     "事": "Arbitrum (@arbitrum): Grow your app at Arbitrum's Open House in collaboration with Robinhood Chain Join our 3-week onlin",
-     "時": "2026-12-26T22:25:56.226000+00:00",
-     "地": null,
-     "物": [
-      "robinhood"
      ]
     }
    },
@@ -472,7 +470,7 @@
     "source": "decrypt.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.42,
+    "composite": -2.41,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T17:01:09.335000+00:00",
@@ -541,7 +539,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -6.69,
+    "composite_if_scored": -6.64,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -571,9 +569,9 @@
   },
   "meta": {
    "score_field": "smoothed_score",
-   "score_samples": 476,
+   "score_samples": 477,
    "score_first_utc": "2026-12-22T04:24:33Z",
-   "score_last_utc": "2026-12-27T01:27:32Z",
+   "score_last_utc": "2026-12-27T01:41:58Z",
    "sim_first_bar_utc": "2026-12-22T04:00:00Z",
    "sim_last_bar_utc": "2026-12-27T00:00:00Z",
    "last_close": 49239.95,
@@ -733,7 +731,7 @@
     }
    ]
   },
-  "generated_at_utc": "2026-12-27T01:27:40Z"
+  "generated_at_utc": "2026-12-27T01:42:06Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "hard_exit_shadow": null,
@@ -806,10 +804,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T01:09:56.696200+00:00",
-   "last_msg_at_utc": "2026-12-27T01:14:15.309313+00:00",
-   "last_item_at_utc": "2026-12-27T01:14:15.333222+00:00",
-   "msgs_total": 1,
-   "items_total": 1,
+   "last_msg_at_utc": "2026-12-27T01:33:57.340541+00:00",
+   "last_item_at_utc": "2026-12-27T01:33:57.366387+00:00",
+   "msgs_total": 2,
+   "items_total": 2,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -945,7 +943,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T01:26:48Z"
+  "generated_at_utc": "2026-12-27T01:41:48Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

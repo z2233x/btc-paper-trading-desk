@@ -462,8 +462,17 @@ function renderAgentCards() {
     return Number.isFinite(t) &&
       new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei" }).format(new Date(t)) === todayTpe;
   };
+  // M 段（2026-12-27 使用者指示）：Twitter/X 不判硬事件，顯示端
+  // 防禦濾除（普通評分社群新聞保留）。
+  const isTwitterHard = (e) => {
+    const src = String((e && e.source) || "").trim().toLowerCase();
+    const url = String((e && e.url) || "").toLowerCase();
+    return ["twitter", "x", "x.com", "twitter.com"].includes(src)
+      || url.includes("://x.com/") || url.includes("://twitter.com/");
+  };
   const hardEventsList = (Array.isArray(sc.hard_events)
-    ? dedupHardEvents(sc.hard_events.filter(isTodayTpe)) : [])
+    ? dedupHardEvents(sc.hard_events.filter(isTodayTpe)
+        .filter((e) => !isTwitterHard(e))) : [])
     .sort((a,b)=>String(b.detected_at_utc||b.published_at_utc||"").localeCompare(String(a.detected_at_utc||a.published_at_utc||"")));
   const hardEventsHtml = hardEventsList.length
     ? hardEventsList.map((e) => {

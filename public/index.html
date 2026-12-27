@@ -480,6 +480,47 @@
     }
     .kv-label { font-size: 11px; color: #94a3b8; }
     .kv-val { font-size: 16px; font-weight: 800; margin-top: 2px; }
+
+    /* 影子量化區（2026-12-27） */
+    .q-gate-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    @media (min-width: 768px) {
+      .q-gate-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    .q-cmp-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    @media (min-width: 720px) {
+      .q-cmp-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    .q-table-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid #1e293b;
+      border-radius: 8px;
+    }
+    .q-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 11px;
+      white-space: nowrap;
+    }
+    .q-table th, .q-table td {
+      padding: 5px 7px;
+      border-bottom: 1px solid #111a2b;
+      text-align: right;
+    }
+    .q-table th { color: #94a3b8; font-weight: 600; background: #060a12; position: sticky; top: 0; }
+    .q-table td:first-child, .q-table th:first-child { text-align: left; }
+    .q-table tr:last-child td { border-bottom: none; }
+    .q-sub-title { font-size: 12px; font-weight: 700; color: #e2e8f0; }
   </style>
 </head>
 <body>
@@ -565,6 +606,20 @@
         <span id="bbPositionBadge" class="pill pill-muted">—</span>
       </div>
       <div id="bollingerPanel"></div>
+    </section>
+
+    <!-- 3b. 影子量化：績效歸因／風控影子／訊號品質過濾影子（2026-12-27 新增，紙上、不套用主帳） -->
+    <section class="panel flex-col gap-3">
+      <div class="sec-head" style="margin-bottom:0;">
+        <div class="sec-title">
+          <span>績效歸因・風控・訊號品質</span>
+          <span class="pill pill-amber">影子 · 未套用主帳</span>
+        </div>
+        <span id="quantTimestamp" class="text-xs muted mono">計算中…</span>
+      </div>
+      <div id="quantPanel" class="flex-col gap-3 min-w-0">
+        <div class="muted text-xs">載入影子計算中…</div>
+      </div>
     </section>
 
     <!-- 4. 單一完整新聞區：新聞評分＋活躍硬事件＋最新 10 則新聞 -->

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T14:22:35.204198+00:00",
+ "generated_at_utc": "2026-12-27T14:37:10.639885+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49769.84,
+  "live_at_export": 49907.0,
   "last_closed_close": 50017.82,
   "snapshot_as_of_tpe": "2026-12-27T20:01:56+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2026-12-27T20:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T14:22:16.356553+00:00",
-  "news_raw": 3.16,
-  "news_raw_uncapped": 3.16,
+  "generated_at_utc": "2026-12-27T14:36:52.901165+00:00",
+  "news_raw": 2.45,
+  "news_raw_uncapped": 2.45,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 60,
+   "pool_items": 62,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -82,13 +82,13 @@
     {
      "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
      "cluster": null,
-     "composite_if_scored": -2.16,
+     "composite_if_scored": -2.14,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Coinbase lost an estimated $86 million to a Christmas Day hack, more than its operating income last quarter. The exchange's CSO said attackers exploited a deposit bug to take \"a small amount\" of corporate cash and that customer funds weren't affected.",
      "cluster": null,
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.43,
      "hard_event_match": null
     },
     {
@@ -100,13 +100,13 @@
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
      "cluster": null,
-     "composite_if_scored": -0.53,
+     "composite_if_scored": -0.52,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
      "cluster": null,
-     "composite_if_scored": -1.33,
+     "composite_if_scored": -1.31,
      "hard_event_match": null
     },
     {
@@ -131,12 +131,12 @@
     },
     {
      "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
-     "composite_if_scored": -2.16,
+     "composite_if_scored": -2.14,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Coinbase lost an estimated $86 million to a Christmas Day hack, more than its operating income last quarter. The exchange's CSO said attackers exploited a deposit bug to take \"a small amount\" of corporate cash and that customer funds weren't affected.",
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.43,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -146,12 +146,12 @@
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
-     "composite_if_scored": -0.53,
+     "composite_if_scored": -0.52,
      "excluded_reason": "retrospective_old_case:\\bbefore (its|the|a) \\$?[\\d.,]+ ?(billion|million|b|m)? ?(hack|breach|theft)\\b"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
-     "composite_if_scored": -1.33,
+     "composite_if_scored": -1.31,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-22"
     },
     {
@@ -167,7 +167,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": 3.17,
+  "news_smoothed": 3.08,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -204,7 +204,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.17,
+    "favorable_score": 3.08,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
@@ -220,7 +220,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -3.17,
+    "favorable_score": -3.08,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 8,
@@ -244,7 +244,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.17,
+    "favorable_score": 3.08,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
@@ -260,7 +260,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -3.17,
+    "favorable_score": -3.08,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 8,
@@ -279,6 +279,64 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "TASNIM: More than 5300 cryptocurrency mining machines were taken out of operation in Semnan",
+    "url": "https://www.tasnimnews.ir/fa/news/1405/10/06/3782514/%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-5300-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%B1%D9%85%D8%B2%D8%A7%D8%B1%D8%B2-%D8%AF%D8%B1-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D8%AF%D8%A7%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC-%D8%B4%D8%AF",
+    "published_at": "2026-12-27T14:31:01.119000+00:00",
+    "source": "tasnimnews.ir",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T14:31:01.119000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "TASNIM: More than 5300 cryptocurrency mining machines were taken out of operation in Semnan",
+     "時": "2026-12-27T14:31:01.119000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Kaspa (@kaspaunchained): last Kaspa dev roundup of 2026. just to be clear, this is one week’s worth. 1 / Testnet 14 “Testnet14 is deployed!” @OriNewman devs can try the new post-quantum signatures and proof checks. QuHash replaces MuHash on TN14. no mainnet changes. Rusty Kaspa v2.3.0-tn14.1 and set",
+    "url": "https://x.com/kaspaunchained/status/2137194405522198872",
+    "published_at": "2026-12-27T14:30:28.482000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T14:30:28.482000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Kaspa (@kaspaunchained): last Kaspa dev roundup of 2026",
+     "時": "2026-12-27T14:30:28.482000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Chainlink (@chainlink): 2026 was a landmark year for regulatory recognition and institutional access to digital commodities, with LINK becoming more widely available across traditional financial markets. • The @SECGov and @CFTC identified LINK as a digital commodity in a joint interpretive release. ",
@@ -445,40 +503,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Lookonchain (@lookonchain): Whale bc1qu9 withdrew another 359.3 $BTC ($17.68M) from #OKX 8 hours ago. Over the past 2 months, this whale has withdrawn a total of 8,698.8 $BTC ($544.8M) from #OKX at an average price of $62,631 and is now down $112M. https://arkm.com/explorer/address/bc1qu9mlg6h65m7pz",
-    "url": "https://x.com/lookonchain/status/2137146446415826969",
-    "published_at": "2026-12-27T11:19:54.155000+00:00",
-    "source": "x.com",
-    "direction_score": 3,
-    "authenticity": 25,
-    "composite": 0.71,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T11:19:54.155000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+exchange-withdrawal",
-     "okx-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Lookonchain (@lookonchain): Whale bc1qu9 withdrew another 359",
-     "時": "2026-12-27T11:19:54.155000+00:00",
-     "地": null,
-     "物": [
-      "btc",
-      "okx"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "MSNBC: 2026 was a brutal year for crypto. 2027 is going to be even worse",
     "url": "https://www.ms.now/opinion/trump-cryptocurrency-bitcoin-democrats-ai",
@@ -563,34 +587,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "TIMES OF INDIA: Crypto founder tells former Meta chief AI scientist Yann LeCun that his successor Alexandr Wang is 'winning'; LeCun replies: You are probably too stupid to understand, but",
-    "url": "https://timesofindia.indiatimes.com/technology/tech-news/crypto-founder-tells-former-meta-chief-ai-scientist-yann-lecun-that-his-successor-alexandr-wang-is-winning-lecun-replies-you-are-probably-too-stupid-to-understand-but-/articleshow/137078086.cms",
-    "published_at": "2026-12-27T08:25:07.600000+00:00",
-    "source": "timesofindia.indiatimes.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T08:25:07.600000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "TIMES OF INDIA: Crypto founder tells former Meta chief AI scientist Yann LeCun that his successor Alexandr Wang is 'winn",
-     "時": "2026-12-27T08:25:07.600000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -618,7 +614,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.16,
+    "composite_if_scored": -2.14,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -633,7 +629,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.44,
+    "composite_if_scored": -0.43,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -663,7 +659,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.53,
+    "composite_if_scored": -0.52,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -678,7 +674,7 @@
     "direction_score": -10,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.33,
+    "composite_if_scored": -1.31,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -777,7 +773,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T14:22:35Z"
+  "generated_at_utc": "2026-12-27T14:37:10Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1405,10 +1401,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T14:04:34.647921+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-27T14:31:05.136032+00:00",
+   "last_item_at_utc": "2026-12-27T14:31:05.170705+00:00",
+   "msgs_total": 3,
+   "items_total": 3,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1517,7 +1513,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T14:21:45Z"
+  "generated_at_utc": "2026-12-27T14:36:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

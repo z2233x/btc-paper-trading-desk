@@ -542,8 +542,8 @@
           <span id="feedUpdatedAt" class="mono text-2xs muted">匯出：—</span>
         </summary>
         <div class="info-fold-body">
-          <div id="disclaimerText" class="break-any">紙上交易數據，非投資建議、不保證獲利；新聞調整已套用到紙上移動停利，未套用到真實資金。</div>
-          <div id="feedCadenceText" class="mono muted text-2xs" style="margin-top:6px;">接口 15m 更新 · 前端每 60s 重抓</div>
+          <div id="disclaimerText" class="break-any">紙上交易數據，非投資建議、不保證獲利；主引擎為 4h + 峰值鎖定 1.5ATR/60%，新聞評分為影子未套用，未涉真實資金。</div>
+          <div id="feedCadenceText" class="mono muted text-2xs" style="margin-top:6px;">訊號 4h · 接口 15m 更新 · 前端每 60s 重抓</div>
         </div>
       </details>
     </header>
@@ -572,7 +572,7 @@
       <div class="sec-head" style="margin-bottom:0;">
         <div class="sec-title">
           <span>新聞評分與快訊</span>
-          <span class="pill pill-sky">已套用移停 · TreeNews</span>
+          <span class="pill pill-amber">影子未套用 · TreeNews</span>
         </div>
         <span id="scoresTimestamp" class="text-xs muted mono">分數產出：—</span>
       </div>
@@ -590,13 +590,13 @@
 
       <details class="info-fold" id="newsUnifiedFold">
         <summary class="info-fold-sum">
-          <span class="info-fold-label">新聞來源、評分方式與調整邏輯說明</span>
+          <span class="info-fold-label">新聞來源、評分方式與影子邏輯說明</span>
           <span id="newsFoldMeta" class="text-2xs muted mono">—</span>
         </summary>
         <div class="info-fold-body break-any">
-          <div id="newsSourceExplain">最新 10 則 BTC 新聞評分，已套用到紙上移動停利（非影子測試）；硬事件與評分主源為 TreeNews（WebSocket 秒級推送），交易所公告／RSS 補漏候選同樣入帳判定。</div>
-          <div style="margin-top:6px;">調整邏輯（已套用紙上交易）：以移動停利距離為基準，新聞對持倉有利時最多放寬 15%、不利時最多收緊 25%；當日活躍硬事件（只抓當日最新新聞，舊的移除；含利多：ETF核准/大額買入/監管利多/主權採用）不利持倉（利空對多單、利多對空單）時移動停利距離收緊 50%（砍半），有利持倉（利多對多單、利空對空單）最多放寬 15%，同一事件不進 top10 評分、只計一次避免重複計分，永不放寬硬停損。峰值鎖定 1.5ATR／60% 亦已套用，與新聞調整後的移動停利取較有利者。</div>
-          <div style="margin-top:6px;">評分方式：關鍵字判方向分（−10 利空 ～ +10 利多，人＋事＋時＋地＋物拆解），真實性分 0–100（來源層級與新鮮度），綜合分 ＝ 方向分 × 真實性 ÷ 100。新聞可能落後價格或為假消息，分數已用於紙上移動停利調整，不構成投資建議。</div>
+          <div id="newsSourceExplain">最新 10 則 BTC 新聞評分，影子記錄未套用（不干擾 4h 主帳出場）；硬事件與評分主源為 TreeNews（WebSocket 秒級推送），交易所公告／RSS 補漏候選同樣入帳判定。</div>
+          <div style="margin-top:6px;">調整邏輯（影子假設，未套用）：以移動停利距離為基準，新聞對持倉有利時最多放寬 15%、不利時最多收緊 25%；當日活躍硬事件（只抓當日最新新聞，舊的移除；含利多：ETF核准/大額買入/監管利多/主權採用）不利持倉（利空對多單、利多對空單）時移動停利距離收緊 50%（砍半），有利持倉（利多對多單、利空對空單）最多放寬 15%，同一事件不進 top10 評分、只計一次避免重複計分，硬停損不動。主引擎為 4h 2.5ATR 移動停利＋峰值鎖定 1.5ATR／60% 取較有利者，新聞不干擾。</div>
+          <div style="margin-top:6px;">評分方式：關鍵字判方向分（−10 利空 ～ +10 利多，人＋事＋時＋地＋物拆解），真實性分 0–100（來源層級與新鮮度），綜合分 ＝ 方向分 × 真實性 ÷ 100。新聞可能落後價格或為假消息，目前僅作影子記錄未套用至主帳，不構成投資建議。</div>
         </div>
       </details>
     </section>

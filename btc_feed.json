@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T05:57:14.657390+00:00",
+ "generated_at_utc": "2026-12-27T06:12:07.598520+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49265.13,
+  "live_at_export": 49221.34,
   "last_closed_close": 49297.83,
   "snapshot_as_of_tpe": "2026-12-27T12:01:57+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2026-12-27T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T05:56:59.712454+00:00",
+  "generated_at_utc": "2026-12-27T06:11:56.532337+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -14.44,
+  "news_raw_uncapped": -14.38,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (M segment, bullish+bearish)",
-   "pool_items": 48,
+   "pool_items": 49,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 7
@@ -78,7 +78,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -5.88,
+     "composite_if_scored": -5.83,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -228,6 +228,36 @@
   },
   "news_items": [
    {
+    "type": "social",
+    "title": "Injective 🥷 (@injective): <https://twitter.com/injective/status/2137051192257896826> Injective 🥷 (@injective) Just a few more hours until the governance proposal to launch Injective Frontier, the official $INJ post-quantum testnet passes. Have you voted yet? https://t.co/ESYb6F7uvq https://twitter.c",
+    "url": "https://discord.com/channels/739552603322450092/751021588962344992/1586624797104939139",
+    "published_at": "2026-12-27T06:00:31.727000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T06:00:31.727000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Injective 🥷 (@injective): <https://twitter",
+     "時": "2026-12-27T06:00:31.727000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
+   {
     "type": "news",
     "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
@@ -235,7 +265,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.18,
+    "composite": -3.15,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 7,
     "cluster_latest_at": "2026-12-27T05:48:12.995000+00:00",
@@ -326,39 +356,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): CZ Recalls His First Bear Market: Even He Had Doubts When Bitcoin Fell to $150 Binance founder Changpeng Zhao (CZ) @cz_binance recalled in a November 28 interview with New Era Finance Podcast that Bitcoin fell from around $1,000 to $150 in 2015, when many believed the ",
-    "url": "https://x.com/WuBlockchain/status/2137035746498490603",
-    "published_at": "2026-12-27T04:00:01.241000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T04:00:01.241000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "binance-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Wu Blockchain (@WuBlockchain): CZ Recalls His First Bear Market: Even He Had Doubts When Bitcoin Fell to $150 Binance fo",
-     "時": "2026-12-27T04:00:01.241000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "binance"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "WSJ: North Korean hackers exploit US AI to steal faces and crypto assets",
     "url": "https://jp.wsj.com/articles/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-c27a84d5",
@@ -429,7 +426,7 @@
     "source": "techcrunch.com",
     "direction_score": -5,
     "authenticity": 45,
-    "composite": -2.1,
+    "composite": -2.08,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:30:32.811000+00:00",
@@ -461,7 +458,7 @@
     "source": "theblock.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.41,
+    "composite": -2.4,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:22:15.283000+00:00",
@@ -556,7 +553,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -5.88,
+    "composite_if_scored": -5.83,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -589,10 +586,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "okx_fallback",
+   "price_source": "binance_vision",
    "sim_last_bar_utc": "2026-12-27T00:00:00Z",
-   "last_close": 49295.9,
-   "bars": 1199
+   "last_close": 49297.83,
+   "bars": 999
   },
   "summaries": {
    "baseline": {
@@ -631,7 +628,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T05:57:14Z"
+  "generated_at_utc": "2026-12-27T06:12:07Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",
@@ -706,10 +703,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T04:16:35.590571+00:00",
-   "last_msg_at_utc": "2026-12-27T05:48:17.159498+00:00",
-   "last_item_at_utc": "2026-12-27T05:48:17.193236+00:00",
-   "msgs_total": 6,
-   "items_total": 6,
+   "last_msg_at_utc": "2026-12-27T06:00:30.923547+00:00",
+   "last_item_at_utc": "2026-12-27T06:00:30.945885+00:00",
+   "msgs_total": 7,
+   "items_total": 7,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -845,7 +842,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T05:56:44Z"
+  "generated_at_utc": "2026-12-27T06:11:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

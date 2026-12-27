@@ -474,8 +474,9 @@ function renderAgentCards() {
         const title = e.url && String(e.url).startsWith("http")
           ? `<a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer" class="news-title">${esc(e.title || "（無標題）")}</a>`
           : esc(e.title || "（無標題）");
+        const dirBull = (e.hard_event_direction || e.direction) === "bullish";
         return `<div style="margin-top:6px;">
-          <span class="pill pill-amber">硬事件${e.hard_event_relevance ? ` · ${esc(e.hard_event_relevance)}` : ""} · 不進評分·只計一次</span>
+          <span class="pill pill-amber">硬事件 · ${dirBull ? "利多" : "利空"}${e.hard_event_relevance ? ` · ${esc(e.hard_event_relevance)}` : ""} · 不進評分·只計一次</span>
           <span>${esc(e.reason || "")}</span> <span class="muted">${esc(e.source || "")}</span>${dupTxt}<br/>
           ${title}<br/>
           <span class="mono muted">發布 ${fmtTpeFull(pub)}　偵測 ${fmtTpeFull(det)}　延遲 ${Number.isFinite(lag) ? lag.toFixed(1) : "無資料"} 分鐘</span>
@@ -559,7 +560,7 @@ function renderAgentCards() {
         若做空 ${adjLine(adj.if_short)}
       </div>
       <div class="text-xs muted break-any" style="line-height:1.55;">
-        調整邏輯（已套用紙上交易）：以移動停利距離為基準，新聞對持倉有利時最多放寬 15%、不利時最多收緊 25%；當日活躍硬事件（只抓當日最新新聞，舊的移除）不利持倉時移動停利距離收緊 50%（砍半），同一事件不進 top10 評分、只計一次避免重複計分，永不放寬硬停損。峰值鎖定 1.5ATR／60% 亦已套用，與新聞調整後的移動停利取較有利者。
+        調整邏輯（已套用紙上交易）：以移動停利距離為基準，新聞對持倉有利時最多放寬 15%、不利時最多收緊 25%；當日活躍硬事件（只抓當日最新新聞，舊的移除；含利多：ETF核准/大額買入/監管利多/主權採用）不利持倉（利空對多單、利多對空單）時移動停利距離收緊 50%（砍半），有利持倉（利多對多單、利空對空單）最多放寬 15%，同一事件不進 top10 評分、只計一次避免重複計分，永不放寬硬停損。峰值鎖定 1.5ATR／60% 亦已套用，與新聞調整後的移動停利取較有利者。
       </div>
       <div class="text-xs break-any" style="line-height:1.55;">
         <span class="font-bold">活躍硬事件（當日 ${hardEventsList.length} 則）</span>

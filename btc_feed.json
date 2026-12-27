@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T07:12:41.403469+00:00",
+ "generated_at_utc": "2026-12-27T07:27:08.107590+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": null,
+  "live_at_export": 49526.12,
   "last_closed_close": 49297.83,
   "snapshot_as_of_tpe": "2026-12-27T12:01:57+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2026-12-27T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T07:12:11.786932+00:00",
+  "generated_at_utc": "2026-12-27T07:26:58.194605+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -13.79,
+  "news_raw_uncapped": -13.74,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (M segment, bullish+bearish)",
-   "pool_items": 52,
+   "pool_items": 54,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 7
@@ -78,7 +78,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -5.67,
+     "composite_if_scored": -5.63,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -228,6 +228,74 @@
   },
   "news_items": [
    {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): Star Xu: OKX Will Comply With Local CRS and CARF Requirements, Asian Users Need Not Overinterpret Them OKX founder and CEO Star Xu addressed discussions surrounding the Common Reporting Standard (CRS) and Crypto-Asset Reporting Framework (CARF), stating that OKX’s oper",
+    "url": "https://x.com/WuBlockchain/status/2137086019484954797",
+    "published_at": "2026-12-27T07:19:47.350000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T07:19:47.350000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "okx-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): Star Xu: OKX Will Comply With Local CRS and CARF Requirements, Asian Users Need Not Overi",
+     "時": "2026-12-27T07:19:47.350000+00:00",
+     "地": [
+      "china"
+     ],
+     "物": [
+      "exchange",
+      "okx"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "OKX to adjust funding intervals for selected leveraged ETF perpetual futures and X-Perps",
+    "url": "https://www.okx.com/help/okx-to-adjust-funding-intervals-for-selected-leveraged-etf-perpetual-futures-and-x-perps",
+    "published_at": "2026-12-27T07:14:03.114000+00:00",
+    "source": "okx.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T07:14:03.114000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "okx-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "OKX to adjust funding intervals for selected leveraged ETF perpetual futures and X-Perps",
+     "時": "2026-12-27T07:14:03.114000+00:00",
+     "地": null,
+     "物": [
+      "etf",
+      "okx"
+     ]
+    }
+   },
+   {
     "type": "news",
     "title": "OKX to adjust funding intervals and rate limits for selected leveraged ETF perpetual futures and X-Perps",
     "url": "https://www.okx.com/help/okx-to-adjust-funding-intervals-and-rate-limits-for-selected-leveraged-etf-perpetual-futures-and-x-perps",
@@ -329,36 +397,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Injective 🥷 (@injective): <https://twitter.com/injective/status/2137051192257896826> Injective 🥷 (@injective) Just a few more hours until the governance proposal to launch Injective Frontier, the official $INJ post-quantum testnet passes. Have you voted yet? https://t.co/ESYb6F7uvq https://twitter.c",
-    "url": "https://discord.com/channels/739552603322450092/751021588962344992/1586624797104939139",
-    "published_at": "2026-12-27T06:00:31.727000+00:00",
-    "source": "discord.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T06:00:31.727000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Injective 🥷 (@injective): <https://twitter",
-     "時": "2026-12-27T06:00:31.727000+00:00",
-     "地": null,
-     "物": [
-      "quantum"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
@@ -366,7 +404,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.06,
+    "composite": -3.04,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 7,
     "cluster_latest_at": "2026-12-27T05:48:12.995000+00:00",
@@ -462,7 +500,7 @@
     "source": "techcrunch.com",
     "direction_score": -5,
     "authenticity": 45,
-    "composite": -2.02,
+    "composite": -2.01,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:30:32.811000+00:00",
@@ -494,7 +532,7 @@
     "source": "theblock.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.33,
+    "composite": -2.31,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:22:15.283000+00:00",
@@ -517,38 +555,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "CROWDFUNDINSIDER: Ondo Finance and Mizuho-Backed Asset Management One Focus on Japanese ETF Tokenization",
-    "url": "https://www.crowdfundinsider.com/2026/12/332421-ondo-finance-and-mizuho-backed-asset-management-one-focus-on-japanese-etf-tokenization",
-    "published_at": "2026-12-26T18:56:59.801000+00:00",
-    "source": "crowdfundinsider.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-26T18:56:59.801000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "CROWDFUNDINSIDER: Ondo Finance and Mizuho-Backed Asset Management One Focus on Japanese ETF Tokenization",
-     "時": "2026-12-26T18:56:59.801000+00:00",
-     "地": [
-      "japan"
-     ],
-     "物": [
-      "etf"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -561,7 +567,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -5.67,
+    "composite_if_scored": -5.63,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -594,10 +600,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "okx_fallback",
+   "price_source": "binance_vision",
    "sim_last_bar_utc": "2026-12-27T00:00:00Z",
-   "last_close": 49295.9,
-   "bars": 1199
+   "last_close": 49297.83,
+   "bars": 999
   },
   "summaries": {
    "baseline": {
@@ -636,7 +642,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T07:12:41Z"
+  "generated_at_utc": "2026-12-27T07:27:07Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",
@@ -711,10 +717,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T04:16:35.590571+00:00",
-   "last_msg_at_utc": "2026-12-27T07:12:03.101384+00:00",
-   "last_item_at_utc": "2026-12-27T07:12:03.114599+00:00",
-   "msgs_total": 12,
-   "items_total": 12,
+   "last_msg_at_utc": "2026-12-27T07:19:46.485229+00:00",
+   "last_item_at_utc": "2026-12-27T07:19:46.527755+00:00",
+   "msgs_total": 14,
+   "items_total": 14,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -850,7 +856,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T07:12:03Z"
+  "generated_at_utc": "2026-12-27T07:26:43Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

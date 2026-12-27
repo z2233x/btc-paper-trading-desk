@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T02:42:00.951089+00:00",
+ "generated_at_utc": "2026-12-27T02:54:09.566612+00:00",
  "mode": "paper_trading",
- "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整與峰值鎖定1.5ATR/60%已於2026-12-27套用到紙上出場（新聞閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
+ "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
-  "signal": "1h",
+  "signal": "4h",
   "scores": "持倉5m/空手15m",
   "scores_source": "TreeNews主源+交易所公告/RSS補漏（2026-12-27 M段硬事件來源取消Twitter/X（普通評分社群保留）、利多硬事件雙向調整、只抓當日，Keenable完整移除）",
   "hard_events": "TreeNews主源+公告/RSS補漏每5m（2026-12-27）",
@@ -12,46 +12,55 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49196.42,
-  "last_closed_close": 49286.32,
-  "snapshot_as_of_tpe": "2026-12-27T10:02:01+08:00"
+  "live_at_export": 49227.26,
+  "last_closed_close": 49345.75,
+  "snapshot_as_of_tpe": "2026-12-27T10:53:49+08:00"
  },
  "engine": {
-  "strategy": "BB20,2 breakout + hard_stop 2xATR + trail2.5 + news-adjusted trail + peak lock 1.5ATR/60% (2026-12-27)",
-  "equity_usdt": 9962.229694779762,
-  "equity_cost2_usdt": 9931.566991159381,
-  "peak_equity_usdt": 10071.04567733778,
-  "max_drawdown": -0.01080483457669923,
+  "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
+  "equity_usdt": 10000.0,
+  "equity_cost2_usdt": 10000.0,
+  "peak_equity_usdt": 10000.0,
+  "max_drawdown": 0.0,
   "halted": false,
   "position": null,
   "pending_entry": null,
   "pending_exit": null,
   "stats": {
-   "trades": 4,
-   "wins": 2,
-   "sum_net_ret": -0.008839082489447264,
-   "sum_net_ret_cost2": -0.014439082489447266,
-   "cur_losing_streak": 1,
-   "longest_losing_streak": 1
+   "trades": 0,
+   "wins": 0,
+   "sum_net_ret": 0.0,
+   "sum_net_ret_cost2": 0.0,
+   "cur_losing_streak": 0,
+   "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 49640.25,
-   "mid": 49299.76,
-   "lower": 48959.27,
-   "atr14": 294.04,
+   "upper": 50805.99,
+   "mid": 48928.03,
+   "lower": 47050.06,
+   "atr14": 867.33,
    "position": "inside"
   },
   "news_adjustment": {
-   "applied_since_tpe": "2026-12-27T07:04:00+08:00",
-   "note": "使用者明確同意套用（閘門未過已提醒）；收緊上限25%、放寬上限15%只限移動停利、硬事件50%、永不放寬硬停損；分數過期>2h不調整；對照帳 trail_px_base/news_adj_log.jsonl"
+   "applied": false,
+   "mode": "shadow_only",
+   "shadow_since_tpe": "2026-12-27T10:52:52+08:00",
+   "note": "新聞調整移停2026-12-27退回影子：引擎不再讀新聞分數、不干擾4h主帳出場；新聞評分/硬事件照常記錄與通知，假設調整只在news_shadow記錄；硬停損不動"
   },
   "peak_lock": {
-   "applied_since_tpe": "2026-12-27T07:08:00+08:00",
+   "applied_since_tpe": "2026-12-27T10:52:52+08:00",
    "activate_atr": 1.5,
    "ratio": 0.6,
-   "note": "使用者指示套用；峰值浮盈達1.5xATR（訊號根）啟動，下限=進場+峰值浮盈x60%只進不退；有效出場線=新聞調整移停與鎖定下限取較有利者；硬停損不動；對照帳 trail_px_base/trail_px_news"
+   "note": "使用者指示套用；峰值浮盈達1.5xATR（訊號根）啟動，下限=進場+峰值浮盈x60%只進不退；有效出場線=2.5xATR移停與鎖定下限取較有利者；硬停損不動；對照帳 trail_px_base；新聞影子未套用"
   },
-  "updated_at": "2026-12-27T10:02:01+08:00"
+  "archived_1h": {
+   "equity": 9962.23,
+   "trades": 4,
+   "archive": "archive_1h_20261227/state_1h_final_20261227.json + signals_1h_final_20261227.jsonl",
+   "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
+  },
+  "interval": "4h",
+  "updated_at": "2026-12-27T10:53:49+08:00"
  },
  "scores": {
   "generated_at_utc": "2026-12-27T02:41:49.039903+00:00",
@@ -131,14 +140,14 @@
    "rss:theblock.co": "ok:15",
    "rss:decrypt.co": "ok:15"
   },
-  "gate_note": "M段（2026-12-27 09:08 CST起硬事件來源取消Twitter/X，普通評分社群保留；利多硬事件ETF核准/大額買入/監管利多/主權採用，hard_event_direction=bullish/bearish；不利持倉50%收緊、有利放寬上限15%；只抓當日、同事件不進top10評分只計一次）閘門樣本重新累積：672筆+7天、+4h命中>55%、corr>0.15；F/G/H/I/J/K/L段不計入；新聞調整已依使用者決定套用紙上移停（閘門未過）",
-  "news_adjustment_applied": true,
-  "news_adjustment_applied_since": "2026-12-27",
+  "gate_note": "M段（2026-12-27 09:08 CST起硬事件來源取消Twitter/X，普通評分社群保留；利多硬事件ETF核准/大額買入/監管利多/主權採用，hard_event_direction=bullish/bearish；只抓當日、同事件不進top10評分只計一次）閘門樣本重新累積：672筆+7天、+4h命中>55%、corr>0.15；F/G/H/I/J/K/L段不計入；新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock），假設調整只記錄",
+  "news_adjustment_applied": false,
+  "news_adjustment_mode": "shadow_only",
+  "news_adjustment_shadow_since": "2026-12-27",
   "keenable_discontinued": "2026-12-27",
   "keenable_hard_event_discontinued": "2026-12-27",
   "news_adjustment": {
-   "applied": true,
-   "applied_since": "2026-12-27",
+   "applied": false,
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 使用者同意套用到紙上移動停利，閘門未過；引擎每根K依平滑分調整距離，對照帳 trail_px_base）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
     "favorable_score": -10.0,
@@ -173,11 +182,12 @@
     "exit_evaluation": false
    },
    "current_position": null,
-   "applies_to_current": null
+   "applies_to_current": null,
+   "mode": "shadow_only",
+   "shadow_since": "2026-12-27"
   },
   "hypothetical_adjustment": {
-   "applied": true,
-   "applied_since": "2026-12-27",
+   "applied": false,
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 使用者同意套用到紙上移動停利，閘門未過；引擎每根K依平滑分調整距離，對照帳 trail_px_base）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
     "favorable_score": -10.0,
@@ -212,7 +222,9 @@
     "exit_evaluation": false
    },
    "current_position": null,
-   "applies_to_current": null
+   "applies_to_current": null,
+   "mode": "shadow_only",
+   "shadow_since": "2026-12-27"
   },
   "news_items": [
    {
@@ -557,42 +569,43 @@
    }
   ]
  },
- "shadow_tests_discontinued": "2026-12-27 except exit_shadow peak-lock 1.5ATR/60% restored 2026-12-27",
+ "shadow_tests_discontinued": "2026-12-27 except exit_shadow 4h baseline vs lock_only; news adjustment shadow-only since 2026-12-27 4h upgrade",
  "entry_shadow": null,
  "entry_shadow_discontinued": "2026-12-27",
  "exit_shadow": {
   "design": {
-   "peak_lock": "峰值浮盈達 +1.5xATR 啟動，停利下限=進場+峰值獲利x60%，只進不退",
-   "news_tighten_discontinued": "新聞轉向收緊已於 2026-12-27 停止（使用者決定），歷史紀錄保留於 exit_shadow_log.jsonl，不再累積",
-   "lock_pct1_discontinued": "峰值鎖定 1%/60% 已於 2026-12-27 刪除（使用者決定，與 1.5ATR 版相同），歷史紀錄保留於 exit_shadow_log.jsonl，不再累積",
-   "restored": "2026-12-27 使用者恢復峰值鎖定影子，只留 baseline + lock_only（1.5ATR/60%）；其餘影子維持停止",
-   "combo_discontinued": "組合版已於 2026-12-25 停止（使用者決定），歷史紀錄保留於 exit_shadow_log.jsonl，不再累積",
-   "entry": "BB 突破鏡像現行引擎，硬停損 2xATR",
+   "tf": "4h",
+   "formal_start_utc": "2026-12-27T02:52:52Z",
+   "entry": "4h BB20,2 mother-sd strict cross, next 4h open",
+   "baseline": "2.5xATR trail only (no lock, no news)",
+   "lock_only": "baseline + peak lock 1.5ATR/60% (same as main engine)",
+   "peak_lock": "峰值浮盈達 +1.5xATR 訊號根啟動，下限=進場+峰值獲利x60%，只進不退",
+   "news": "新聞調整2026-12-27退回影子，不干擾主帳與本對照帳",
    "cost_per_side": 0.0007,
-   "risk_frac": 0.01
+   "cost2_per_side": 0.0014,
+   "risk_frac": 0.01,
+   "archived_1h": "exit_shadow_state_1h_archive_20261227.json",
+   "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "score_field": "smoothed_score",
-   "score_samples": 481,
-   "score_first_utc": "2026-12-22T04:24:33Z",
-   "score_last_utc": "2026-12-27T02:41:49Z",
-   "sim_first_bar_utc": "2026-12-22T04:00:00Z",
-   "sim_last_bar_utc": "2026-12-27T01:00:00Z",
-   "last_close": 49286.32,
-   "note": "歷史回算跨評分口徑小改（F 段/最早報導/查詢新鮮度），樣本僅約 2 天，僅供初步觀察"
+   "price_source": "binance_vision",
+   "sim_last_bar_utc": "2026-12-26T20:00:00Z",
+   "last_close": 49345.75,
+   "bars": 999
   },
   "summaries": {
    "baseline": {
     "mode": "baseline",
-    "trades": 3,
-    "wins": 1,
-    "win_rate": 0.3333,
-    "expectancy_net_ret": -0.003441,
-    "total_pnl_usdt": -45.53,
-    "equity": 9954.47,
-    "max_drawdown": -0.010746,
-    "avg_capture_rate": -8.7259,
-    "capture_samples": 3,
+    "tf": "4h",
+    "trades": 0,
+    "wins": 0,
+    "win_rate": null,
+    "total_pnl_usdt": 0.0,
+    "equity": 10000.0,
+    "equity_cost2": 10000.0,
+    "max_drawdown": 0.0,
+    "avg_capture_rate": null,
+    "capture_samples": 0,
     "halted": false,
     "open_position": null,
     "pending_entry": null,
@@ -600,152 +613,36 @@
    },
    "lock_only": {
     "mode": "lock_only",
-    "trades": 3,
-    "wins": 2,
-    "win_rate": 0.6667,
-    "expectancy_net_ret": 0.005836,
-    "total_pnl_usdt": 96.13,
-    "equity": 10096.13,
-    "max_drawdown": -0.010746,
-    "avg_capture_rate": -8.4788,
-    "capture_samples": 3,
+    "tf": "4h",
+    "trades": 0,
+    "wins": 0,
+    "win_rate": null,
+    "total_pnl_usdt": 0.0,
+    "equity": 10000.0,
+    "equity_cost2": 10000.0,
+    "max_drawdown": 0.0,
+    "avg_capture_rate": null,
+    "capture_samples": 0,
     "halted": false,
     "open_position": null,
     "pending_entry": null,
     "pending_exit": null
    }
   },
-  "trades": {
-   "baseline": [
-    {
-     "mode": "baseline",
-     "dir": 1,
-     "reason": "atr_trail",
-     "entry_bar_utc": "2026-12-22T21:00:00Z",
-     "exit_bar_utc": "2026-12-23T04:00:00Z",
-     "entry_px": 47058.9,
-     "exit_px": 47046.0,
-     "peak_profit_px": 1696.0,
-     "peak_profit_ret": 0.03604,
-     "capture_rate": -0.0076,
-     "lock_activated": false,
-     "tighten_count": 0,
-     "gross_ret": -0.000274,
-     "net_ret": -0.001674,
-     "notional_frac": 0.476982,
-     "pnl_usdt": -7.99,
-     "equity_after": 9992.01
-    },
-    {
-     "mode": "baseline",
-     "dir": 1,
-     "reason": "atr_trail",
-     "entry_bar_utc": "2026-12-24T06:00:00Z",
-     "exit_bar_utc": "2026-12-24T20:00:00Z",
-     "entry_px": 47743.9,
-     "exit_px": 48360.1,
-     "peak_profit_px": 2055.7,
-     "peak_profit_ret": 0.043057,
-     "capture_rate": 0.2998,
-     "lock_activated": false,
-     "tighten_count": 0,
-     "gross_ret": 0.012906,
-     "net_ret": 0.011506,
-     "notional_frac": 0.614039,
-     "pnl_usdt": 70.6,
-     "equity_after": 10062.61
-    },
-    {
-     "mode": "baseline",
-     "dir": 1,
-     "reason": "hard_stop",
-     "entry_bar_utc": "2026-12-25T10:00:00Z",
-     "exit_bar_utc": "2026-12-25T13:00:00Z",
-     "entry_px": 50386.1,
-     "exit_px": 49441.12,
-     "peak_profit_px": 35.7,
-     "peak_profit_ret": 0.000709,
-     "capture_rate": -26.4699,
-     "lock_activated": false,
-     "tighten_count": 0,
-     "gross_ret": -0.018755,
-     "net_ret": -0.020155,
-     "notional_frac": 0.533199,
-     "pnl_usdt": -108.14,
-     "equity_after": 9954.47
-    }
-   ],
-   "lock_only": [
-    {
-     "mode": "lock_only",
-     "dir": 1,
-     "reason": "peak_lock",
-     "entry_bar_utc": "2026-12-22T21:00:00Z",
-     "exit_bar_utc": "2026-12-23T00:00:00Z",
-     "entry_px": 47058.9,
-     "exit_px": 48034.8,
-     "peak_profit_px": 1696.0,
-     "peak_profit_ret": 0.03604,
-     "capture_rate": 0.5754,
-     "lock_activated": true,
-     "tighten_count": 0,
-     "gross_ret": 0.020738,
-     "net_ret": 0.019338,
-     "notional_frac": 0.476982,
-     "pnl_usdt": 92.24,
-     "equity_after": 10092.24
-    },
-    {
-     "mode": "lock_only",
-     "dir": 1,
-     "reason": "peak_lock",
-     "entry_bar_utc": "2026-12-24T06:00:00Z",
-     "exit_bar_utc": "2026-12-24T19:00:00Z",
-     "entry_px": 47743.9,
-     "exit_px": 48685.7,
-     "peak_profit_px": 2055.7,
-     "peak_profit_ret": 0.043057,
-     "capture_rate": 0.4581,
-     "lock_activated": true,
-     "tighten_count": 0,
-     "gross_ret": 0.019726,
-     "net_ret": 0.018326,
-     "notional_frac": 0.614039,
-     "pnl_usdt": 113.57,
-     "equity_after": 10205.81
-    },
-    {
-     "mode": "lock_only",
-     "dir": 1,
-     "reason": "hard_stop",
-     "entry_bar_utc": "2026-12-25T10:00:00Z",
-     "exit_bar_utc": "2026-12-25T13:00:00Z",
-     "entry_px": 50386.1,
-     "exit_px": 49441.12,
-     "peak_profit_px": 35.7,
-     "peak_profit_ret": 0.000709,
-     "capture_rate": -26.4699,
-     "lock_activated": false,
-     "tighten_count": 0,
-     "gross_ret": -0.018755,
-     "net_ret": -0.020155,
-     "notional_frac": 0.533199,
-     "pnl_usdt": -109.68,
-     "equity_after": 10096.13
-    }
-   ]
-  },
-  "generated_at_utc": "2026-12-27T02:41:56Z"
+  "trades": [],
+  "generated_at_utc": "2026-12-27T02:53:40Z"
  },
  "exit_shadow_restored": "2026-12-27",
+ "exit_shadow_tf": "4h",
  "hard_exit_shadow": null,
  "hard_exit_shadow_discontinued": "2026-12-27",
  "lock4h_shadow": null,
  "lock4h_shadow_discontinued": "2026-12-27",
  "treenews_hard_events": {
   "mode": "primary hard-event source; active high events drive news adjustment APPLIED to paper trailing stop since 2026-12-27; hard stop never loosened; first high event notifies once via schedule",
-  "news_adjustment_applied": true,
-  "news_adjustment_applied_since": "2026-12-27",
+  "news_adjustment_applied": false,
+  "news_adjustment_mode": "shadow_only",
+  "news_adjustment_shadow_since": "2026-12-27",
   "design": {
    "source": "https://news.treeofalpha.com/api/news?limit=50",
    "poll": "WebSocket wss://news.treeofalpha.com/ws 常駐秒級推送為主通道（2026-12-27 使用者同意，自癒重連）；REST 隨新聞排程每5分鐘輪詢保留備援（12次/小時 << 30req/min上限）",
@@ -947,11 +844,28 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T02:41:36Z"
+  "generated_at_utc": "2026-12-27T02:51:42Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
- "recent_events": [],
+ "recent_events": [
+  {
+   "ts": "2026-12-27T10:53:46+08:00",
+   "event": "engine_init",
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "bar_open_utc": "2026-12-26T20:00:00+00:00",
+   "start_equity": 10000.0,
+   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
+   "archived_1h": {
+    "equity": 9962.23,
+    "trades": 4,
+    "archive": "archive_1h_20261227/state_1h_final_20261227.json + signals_1h_final_20261227.jsonl",
+    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
+   },
+   "note": "4h+lock1.5/60主帳乾淨起算；舊1h 4筆9962.23封存不混帳；種子last_processed=切換時最後已收完4h根，首個訊號根為其後收盤根；新聞調整退回影子未套用；只記錄不下單"
+  }
+ ],
  "field_notes": {
   "engine.position.dir": "1=做多 -1=做空 null=空手",
   "scores.news_smoothed": "新聞 EMA 平滑分，-10~+10，正偏多負偏空（J段硬事件只抓當日）",
@@ -959,21 +873,21 @@
   "scores.dedup_summary": "同事件語意cluster去重摘要（代表only，轉載權重0且不佔top10）+活躍硬事件排除評分清單（只計一次）",
   "scores.news_smoothed_auth_sq": "可信度平方變體已於2026-12-27停止，固定 null（歷史保留）",
   "scores.leading_raw/leading_smoothed/composite/agreement/leading_detail": "領先指標與合成分數已於 2026-12-24 停止測試，固定 null（schema 相容保留）",
-  "scores.news_adjustment": "新聞調整（2026-12-27已套用到紙上移動停利：收緊≤25%/放寬≤15%/硬事件50%，永不放寬硬停損）",
-  "scores.hypothetical_adjustment": "同 scores.news_adjustment，舊欄位名保留相容；實際已套用紙上移停",
-  "scores.news_adjustment_applied": "true=新聞調整已套用紙上移動停利（2026-12-27起，閘門未過）",
-  "engine.position.trail_px": "有效出場線：新聞調整移停與峰值鎖定下限取較有利者（2026-12-27套用）",
-  "engine.position.trail_px_news": "新聞調整後移動停利（未含峰值鎖定）對照帳",
+  "scores.news_adjustment": "新聞影子假設調整（2026-12-27退回影子未套用：收緊≤25%/放寬≤15%/硬事件50%僅記錄，不干擾4h主帳、硬停損不動）",
+  "scores.hypothetical_adjustment": "同 scores.news_adjustment，影子假設調整未套用",
+  "scores.news_adjustment_applied": "false=新聞調整影子未套用（2026-12-27主引擎升級4h+lock起退回影子）",
+  "engine.position.trail_px": "有效出場線：4h 2.5xATR移停與峰值鎖定下限取較有利者（新聞影子不干擾）",
+  "engine.position.trail_px_news": "固定null（新聞退回影子，引擎不讀分數）",
   "engine.position.lock_floor": "峰值鎖定下限（峰值浮盈達1.5xATR訊號根啟動，下限=進場+峰值浮盈x60%，只進不退；null=未啟動）",
   "engine.position.peak_profit_px": "峰值浮盈（極值收盤vs進場，價格單位）",
-  "engine.peak_lock": "峰值鎖定1.5ATR/60%套用時點與規則（2026-12-27使用者指示，硬停損不動）",
-  "engine.position.trail_px_base": "未調整2.5xATR移動停利對照帳",
-  "engine.news_adjustment": "套用時點與規則（2026-12-27使用者同意，閘門未過）",
+  "engine.peak_lock": "4h主帳峰值鎖定1.5ATR/60%規則（2026-12-27升級，硬停損不動）",
+  "engine.position.trail_px_base": "4h 2.5xATR移動停利（未含鎖定）對照帳",
+  "engine.news_adjustment": "影子標記（applied=false，2026-12-27退回影子未套用）",
   "entry_shadow/lock4h_shadow": "已於2026-12-27停止，固定 null（歷史保留）",
-  "exit_shadow": "峰值鎖定影子2026-12-27恢復，只留 baseline + lock_only（1.5ATR/60%）；1%/60%已刪除，歷史log保留",
+  "exit_shadow": "4h baseline（無鎖定）vs lock_only（1.5ATR/60%同主帳）對照，2026-12-27改4h口徑自10000起算；舊1h封存、lock4h_shadow不重複",
   "hard_exit_shadow": "硬事件提前出場影子已於 2026-12-27 取消，固定 null（歷史保留）",
-  "scores.hard_events": "TreeNews主源+公告/RSS補漏活躍high硬事件（只留當日台北日期發布，舊的移除；hard_event_direction=bullish利多/bearish利空，舊資料無欄位=bearish；counted_in_score=false，同一事件不進top10評分，只由硬事件規則計一次：不利持倉50%收緊、有利放寬上限15%；Twitter/X來源不判硬事件，M段2026-12-27，普通評分社群保留）",
+  "scores.hard_events": "TreeNews主源+公告/RSS補漏活躍high硬事件（只留當日台北日期發布，舊的移除；hard_event_direction=bullish利多/bearish利空，舊資料無欄位=bearish；counted_in_score=false，同一事件不進top10評分，只由影子假設調整計一次（未套用）；Twitter/X來源不判硬事件，M段2026-12-27，普通評分社群保留）",
   "scores.news_source": "新聞評分來源：TreeNews主源+Binance公告/RSS補漏（I段2026-12-27 07:50起硬事件只計一次，閘門重新累積）",
-  "treenews_hard_events.summary": "TreeNews硬事件主源（2026-12-27切換；lead_vs_corroboration領先分鐘（vs RSS/公告補漏）、uncorroborated_rate未佐證率代理；首次high通知一次，新聞調整已套用紙上移停、不動硬停損）"
+  "treenews_hard_events.summary": "TreeNews硬事件主源（2026-12-27切換；lead_vs_corroboration領先分鐘（vs RSS/公告補漏）、uncorroborated_rate未佐證率代理；首次high通知一次，新聞影子未套用、不干擾4h主帳、硬停損不動）"
  }
 }

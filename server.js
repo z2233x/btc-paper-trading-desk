@@ -1,6 +1,7 @@
 import express from "express";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { getQuant, recordFeedSnapshot } from "./quant/service.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
@@ -48,6 +49,11 @@ async function fetchUpstreamFeed(force = false) {
     feedCache.data = json;
     feedCache.fetchedAtMs = Date.now();
     feedCache.lastError = null;
+    try {
+      recordFeedSnapshot(json); // 影子歸因用：記錄新聞分／硬事件快照（僅記憶體）
+    } catch {
+      // ignore
+    }
     return {
       ok: true,
       cached: false,
@@ -91,6 +97,17 @@ app.get("/api/btc-feed", async (req, res) => {
   return res.json(result);
 });
 
+// 影子量化：績效歸因／風控影子／訊號品質過濾影子（紙上、只讀、不套用主帳）
+app.get("/api/quant", async (req, res) => {
+  const force = req.query.force === "1";
+  const result = await getQuant(async () => (await fetchUpstreamFeed(false)).feed, force);
+  res.setHeader("Cache-Control", "no-store");
+  if (!result.ok) {
+    return res.status(502).json(result);
+  }
+  return res.json(result);
+});
+
 app.get("/api/health", (_req, res) => {
   res.json({
     ok: true,
@@ -108,4 +125,6 @@ const host = process.env.K_SERVICE ? "0.0.0.0" : "127.0.0.1";
 app.listen(port, host, () => {
   console.log(`BTC Paper Trading Desk listening on http://localhost:${port}`);
   fetchUpstreamFeed(true);
+  // 每 5 分鐘背景抓 feed，累積新聞分／硬事件快照供影子歸因（伺服器重啟會清空）
+  setInterval(() => fetchUpstreamFeed(true).catch(() => {}), 5 * 60 * 1000);
 });

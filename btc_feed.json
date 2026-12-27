@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T02:54:09.566612+00:00",
+ "generated_at_utc": "2026-12-27T02:55:40.796289+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49227.26,
+  "live_at_export": 49227.76,
   "last_closed_close": 49345.75,
-  "snapshot_as_of_tpe": "2026-12-27T10:53:49+08:00"
+  "snapshot_as_of_tpe": "2026-12-27T10:55:39+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -60,7 +60,7 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2026-12-27T10:53:49+08:00"
+  "updated_at": "2026-12-27T10:55:39+08:00"
  },
  "scores": {
   "generated_at_utc": "2026-12-27T02:41:49.039903+00:00",
@@ -630,7 +630,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T02:53:40Z"
+  "generated_at_utc": "2026-12-27T02:55:40Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",

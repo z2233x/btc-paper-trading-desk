@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T13:26:31.974957+00:00",
+ "generated_at_utc": "2026-12-27T13:40:15.366054+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -649,6 +649,528 @@
   "generated_at_utc": "2026-12-27T13:12:10Z"
  },
  "exit_shadow_restored": "2026-12-27",
+ "multi_coin_shadow": {
+  "design": "BTC/ETH/SOL/BNB/XRP/DOGE 同4h BB20,2穿越+lock1.5/60, risk1%, 成本0.07/0.14%/邊, 2021-2026歷史回測(影子,非前瞻證明)",
+  "since": "2026-12-27",
+  "results": {
+   "BTCUSDT": {
+    "oos_2021_2024": {
+     "1x": {
+      "n": 256,
+      "total_pct": 73.77035746939144,
+      "max_dd_pct": -8.922285468727498,
+      "win_rate": 0.48046875,
+      "pf_usd": 1.4564309743055148,
+      "pf_ret": 1.2057165742240112,
+      "streak": 4,
+      "fee_usd": 1586.565045657649,
+      "lock_activated": 131,
+      "expectancy_usd_per_trade": 28.81654588648105,
+      "expectancy_pct_per_trade": 0.2455311798818556
+     },
+     "2x": {
+      "n": 256,
+      "total_pct": 54.10339560982962,
+      "max_dd_pct": -12.080464205330799,
+      "win_rate": 0.47265625,
+      "pf_usd": 1.3372418124550212,
+      "pf_ret": 1.122317218305529,
+      "streak": 4,
+      "fee_usd": 2970.334296216978,
+      "lock_activated": 131,
+      "expectancy_usd_per_trade": 21.134138910089703,
+      "expectancy_pct_per_trade": 0.1984424082870081
+     }
+    },
+    "recent_2025_2026": {
+     "1x": {
+      "n": 141,
+      "total_pct": 12.05384799638567,
+      "max_dd_pct": -8.62870386068958,
+      "win_rate": 0.48226950354609927,
+      "pf_usd": 1.1537858242260335,
+      "pf_ret": 1.0453809740501345,
+      "streak": 8,
+      "fee_usd": 929.1340954190752,
+      "lock_activated": 71,
+      "expectancy_usd_per_trade": 8.548828366230897,
+      "expectancy_pct_per_trade": 0.09711985903994028
+     },
+     "2x": {
+      "n": 141,
+      "total_pct": 2.830002700531087,
+      "max_dd_pct": -10.21726319734122,
+      "win_rate": 0.48226950354609927,
+      "pf_usd": 1.0356425311395485,
+      "pf_ret": 0.9426056024572091,
+      "streak": 8,
+      "fee_usd": 1779.7504510616523,
+      "lock_activated": 71,
+      "expectancy_usd_per_trade": 2.0070941138517755,
+      "expectancy_pct_per_trade": 0.03613149683213362
+     }
+    },
+    "all_2021_2026": {
+     "1x": {
+      "n": 397,
+      "total_pct": 94.7163722215279,
+      "max_dd_pct": -8.922285468727498,
+      "win_rate": 0.4811083123425693,
+      "pf_usd": 1.3180249582594359,
+      "pf_ret": 1.1592844358814824,
+      "streak": 8,
+      "fee_usd": 3201.124684637373,
+      "lock_activated": 202,
+      "expectancy_usd_per_trade": 23.858028267387347,
+      "expectancy_pct_per_trade": 0.19282086190021816
+     },
+     "2x": {
+      "n": 397,
+      "total_pct": 58.464525867197814,
+      "max_dd_pct": -12.080464205330799,
+      "win_rate": 0.4760705289672544,
+      "pf_usd": 1.2067443548156536,
+      "pf_ret": 1.069780962175876,
+      "streak": 8,
+      "fee_usd": 5712.990174684244,
+      "lock_activated": 202,
+      "expectancy_usd_per_trade": 14.726580822971737,
+      "expectancy_pct_per_trade": 0.14079545988615846
+     }
+    }
+   },
+   "ETHUSDT": {
+    "oos_2021_2024": {
+     "1x": {
+      "n": 270,
+      "total_pct": 45.21063347013086,
+      "max_dd_pct": -14.407946425225093,
+      "win_rate": 0.42962962962962964,
+      "pf_usd": 1.269320574487257,
+      "pf_ret": 1.0626109811449553,
+      "streak": 6,
+      "fee_usd": 1214.5741618633679,
+      "lock_activated": 124,
+      "expectancy_usd_per_trade": 16.744679063011326,
+      "expectancy_pct_per_trade": 0.15939760334134723
+     },
+     "2x": {
+      "n": 270,
+      "total_pct": 31.158633292419392,
+      "max_dd_pct": -15.740468616048775,
+      "win_rate": 0.42962962962962964,
+      "pf_usd": 1.1870486782554255,
+      "pf_ret": 1.005962471931375,
+      "streak": 6,
+      "fee_usd": 2302.9007520503583,
+      "lock_activated": 124,
+      "expectancy_usd_per_trade": 11.540234552747894,
+      "expectancy_pct_per_trade": 0.12160608589771907
+     }
+    },
+    "recent_2025_2026": {
+     "1x": {
+      "n": 137,
+      "total_pct": 35.24619908748261,
+      "max_dd_pct": -10.363071670200974,
+      "win_rate": 0.45255474452554745,
+      "pf_usd": 1.4189275639361327,
+      "pf_ret": 1.1799623824621674,
+      "streak": 7,
+      "fee_usd": 661.1680582659864,
+      "lock_activated": 68,
+      "expectancy_usd_per_trade": 25.727152618600453,
+      "expectancy_pct_per_trade": 0.24848566284808904
+     },
+     "2x": {
+      "n": 137,
+      "total_pct": 28.154709742237728,
+      "max_dd_pct": -11.3759500628844,
+      "win_rate": 0.45255474452554745,
+      "pf_usd": 1.3299880739443113,
+      "pf_ret": 1.1062836136395844,
+      "streak": 7,
+      "fee_usd": 1285.2415365685965,
+      "lock_activated": 68,
+      "expectancy_usd_per_trade": 20.5508830235311,
+      "expectancy_pct_per_trade": 0.2090167790420961
+     }
+    },
+    "all_2021_2026": {
+     "1x": {
+      "n": 407,
+      "total_pct": 96.39186243920798,
+      "max_dd_pct": -14.407946425225093,
+      "win_rate": 0.43734643734643736,
+      "pf_usd": 1.3323384711007018,
+      "pf_ret": 1.0968184208889273,
+      "streak": 7,
+      "fee_usd": 2174.6604875735716,
+      "lock_activated": 192,
+      "expectancy_usd_per_trade": 23.6835042848176,
+      "expectancy_pct_per_trade": 0.18938547595172467
+     },
+     "2x": {
+      "n": 407,
+      "total_pct": 68.08596579778585,
+      "max_dd_pct": -15.740468616048775,
+      "win_rate": 0.43734643734643736,
+      "pf_usd": 1.2444866648834836,
+      "pf_ret": 1.0353242166655299,
+      "streak": 7,
+      "fee_usd": 3988.6059859202187,
+      "lock_activated": 192,
+      "expectancy_usd_per_trade": 16.728738525254492,
+      "expectancy_pct_per_trade": 0.1510293413296101
+     }
+    }
+   },
+   "SOLUSDT": {
+    "oos_2021_2024": {
+     "1x": {
+      "n": 275,
+      "total_pct": 22.165339828417242,
+      "max_dd_pct": -12.502889499850534,
+      "win_rate": 0.48,
+      "pf_usd": 1.1598749516579248,
+      "pf_ret": 1.0345230564000274,
+      "streak": 6,
+      "fee_usd": 673.3116430857433,
+      "lock_activated": 140,
+      "expectancy_usd_per_trade": 8.060123573969781,
+      "expectancy_pct_per_trade": 0.08377340007807253
+     },
+     "2x": {
+      "n": 275,
+      "total_pct": 14.68757550653672,
+      "max_dd_pct": -13.298330425376669,
+      "win_rate": 0.48,
+      "pf_usd": 1.1063171237792002,
+      "pf_ret": 0.9962935532847373,
+      "streak": 6,
+      "fee_usd": 1303.4140262812139,
+      "lock_activated": 140,
+      "expectancy_usd_per_trade": 5.340936547831493,
+      "expectancy_pct_per_trade": 0.06078402040144891
+     }
+    },
+    "recent_2025_2026": {
+     "1x": {
+      "n": 153,
+      "total_pct": 1.1087041591011149,
+      "max_dd_pct": -15.744185512102415,
+      "win_rate": 0.43137254901960786,
+      "pf_usd": 1.0123148059336375,
+      "pf_ret": 0.8860408691056982,
+      "streak": 9,
+      "fee_usd": 571.0602483864724,
+      "lock_activated": 69,
+      "expectancy_usd_per_trade": 0.7246432412425262,
+      "expectancy_pct_per_trade": 0.024796726526388695
+     },
+     "2x": {
+      "n": 153,
+      "total_pct": -4.160054966390858,
+      "max_dd_pct": -17.17933686699097,
+      "win_rate": 0.43137254901960786,
+      "pf_usd": 0.9541809271570276,
+      "pf_ret": 0.8329123180399827,
+      "streak": 9,
+      "fee_usd": 1112.3667679916996,
+      "lock_activated": 69,
+      "expectancy_usd_per_trade": -2.7189901741116107,
+      "expectancy_pct_per_trade": -0.010215911073665571
+     }
+    },
+    "all_2021_2026": {
+     "1x": {
+      "n": 428,
+      "total_pct": 23.519792032074882,
+      "max_dd_pct": -15.74418551210246,
+      "win_rate": 0.46261682242990654,
+      "pf_usd": 1.0945985514610514,
+      "pf_ret": 0.9949783694179618,
+      "streak": 9,
+      "fee_usd": 1370.9493361520808,
+      "lock_activated": 209,
+      "expectancy_usd_per_trade": 5.4952785121669425,
+      "expectancy_pct_per_trade": 0.06269061724300799
+     },
+     "2x": {
+      "n": 428,
+      "total_pct": 9.916509325843915,
+      "max_dd_pct": -17.179336866990923,
+      "win_rate": 0.46261682242990654,
+      "pf_usd": 1.040930441416885,
+      "pf_ret": 0.9523608961675879,
+      "streak": 9,
+      "fee_usd": 2579.160503231318,
+      "lock_activated": 209,
+      "expectancy_usd_per_trade": 2.316941431271904,
+      "expectancy_pct_per_trade": 0.035403203775999106
+     }
+    }
+   },
+   "BNBUSDT": {
+    "oos_2021_2024": {
+     "1x": {
+      "n": 276,
+      "total_pct": 58.42841271252024,
+      "max_dd_pct": -21.507871061219973,
+      "win_rate": 0.4420289855072464,
+      "pf_usd": 1.2711812279646937,
+      "pf_ret": 1.3205491480458282,
+      "streak": 9,
+      "fee_usd": 1666.4481756275452,
+      "lock_activated": 128,
+      "expectancy_usd_per_trade": 21.169714750913162,
+      "expectancy_pct_per_trade": 0.20246232674280645
+     },
+     "2x": {
+      "n": 276,
+      "total_pct": 41.70929542128192,
+      "max_dd_pct": -24.12331972672672,
+      "win_rate": 0.4384057971014493,
+      "pf_usd": 1.1948407945642492,
+      "pf_ret": 1.2507405642863958,
+      "streak": 9,
+      "fee_usd": 3152.7449573899735,
+      "lock_activated": 128,
+      "expectancy_usd_per_trade": 15.112063558435482,
+      "expectancy_pct_per_trade": 0.16198528589039896
+     }
+    },
+    "recent_2025_2026": {
+     "1x": {
+      "n": 140,
+      "total_pct": 1.3086577908984154,
+      "max_dd_pct": -23.515237163441682,
+      "win_rate": 0.4642857142857143,
+      "pf_usd": 1.0166349528565752,
+      "pf_ret": 0.9896345972421425,
+      "streak": 7,
+      "fee_usd": 853.3057609042979,
+      "lock_activated": 65,
+      "expectancy_usd_per_trade": 0.9347555649274928,
+      "expectancy_pct_per_trade": 0.021071103593805655
+     },
+     "2x": {
+      "n": 140,
+      "total_pct": -6.425997565001507,
+      "max_dd_pct": -26.365857991631948,
+      "win_rate": 0.4642857142857143,
+      "pf_usd": 0.9194107536474676,
+      "pf_ret": 0.8987705959241771,
+      "streak": 7,
+      "fee_usd": 1641.2450502357326,
+      "lock_activated": 65,
+      "expectancy_usd_per_trade": -4.589998260715379,
+      "expectancy_pct_per_trade": -0.035644359673284665
+     }
+    },
+    "all_2021_2026": {
+     "1x": {
+      "n": 416,
+      "total_pct": 60.501698478479305,
+      "max_dd_pct": -23.515237163441693,
+      "win_rate": 0.4495192307692308,
+      "pf_usd": 1.1778973982432819,
+      "pf_ret": 1.2396994434627695,
+      "streak": 9,
+      "fee_usd": 3018.3269482127175,
+      "lock_activated": 193,
+      "expectancy_usd_per_trade": 14.543677518865271,
+      "expectancy_pct_per_trade": 0.14141720356766196
+     },
+     "2x": {
+      "n": 416,
+      "total_pct": 32.6030595481297,
+      "max_dd_pct": -26.365857991631923,
+      "win_rate": 0.44711538461538464,
+      "pf_usd": 1.0996839548372703,
+      "pf_ret": 1.1636649974898694,
+      "streak": 9,
+      "fee_usd": 5478.5417542156965,
+      "lock_activated": 193,
+      "expectancy_usd_per_trade": 7.837273929838828,
+      "expectancy_pct_per_trade": 0.09547530901800542
+     }
+    }
+   },
+   "XRPUSDT": {
+    "oos_2021_2024": {
+     "1x": {
+      "n": 276,
+      "total_pct": -16.529615258182805,
+      "max_dd_pct": -32.6555102804618,
+      "win_rate": 0.42028985507246375,
+      "pf_usd": 0.8749212436830716,
+      "pf_ret": 0.9382930448228044,
+      "streak": 8,
+      "fee_usd": 806.774309376248,
+      "lock_activated": 122,
+      "expectancy_usd_per_trade": -5.988991035573434,
+      "expectancy_pct_per_trade": -0.057438306674791766
+     },
+     "2x": {
+      "n": 276,
+      "total_pct": -23.620039954556514,
+      "max_dd_pct": -38.0801722431781,
+      "win_rate": 0.41304347826086957,
+      "pf_usd": 0.8209456752188986,
+      "pf_ret": 0.8912775133528785,
+      "streak": 8,
+      "fee_usd": 1547.2029468901849,
+      "lock_activated": 122,
+      "expectancy_usd_per_trade": -8.557985490781379,
+      "expectancy_pct_per_trade": -0.08956118803264583
+     }
+    },
+    "recent_2025_2026": {
+     "1x": {
+      "n": 139,
+      "total_pct": 8.929095733154103,
+      "max_dd_pct": -10.311727448345021,
+      "win_rate": 0.49640287769784175,
+      "pf_usd": 1.1218014731782817,
+      "pf_ret": 1.0039230748991126,
+      "streak": 4,
+      "fee_usd": 593.1078745956365,
+      "lock_activated": 73,
+      "expectancy_usd_per_trade": 6.423809879966944,
+      "expectancy_pct_per_trade": 0.07435406298941376
+     },
+     "2x": {
+      "n": 139,
+      "total_pct": 3.2361824436090814,
+      "max_dd_pct": -12.626927632269469,
+      "win_rate": 0.4892086330935252,
+      "pf_usd": 1.0435956291953572,
+      "pf_ret": 0.9365321450531898,
+      "streak": 5,
+      "fee_usd": 1154.7312938229054,
+      "lock_activated": 73,
+      "expectancy_usd_per_trade": 2.3281888083518263,
+      "expectancy_pct_per_trade": 0.03570458441216718
+     }
+    },
+    "all_2021_2026": {
+     "1x": {
+      "n": 415,
+      "total_pct": -9.07646469575396,
+      "max_dd_pct": -32.6555102804618,
+      "win_rate": 0.4457831325301205,
+      "pf_usd": 0.9530555120264659,
+      "pf_ret": 0.9557804594508088,
+      "streak": 8,
+      "fee_usd": 1301.8437342352402,
+      "lock_activated": 195,
+      "expectancy_usd_per_trade": -2.187099926687665,
+      "expectancy_pct_per_trade": -0.013295802136660276
+     },
+     "2x": {
+      "n": 415,
+      "total_pct": -21.148245097130303,
+      "max_dd_pct": -38.0801722431781,
+      "win_rate": 0.43855421686746987,
+      "pf_usd": 0.887875362998697,
+      "pf_ret": 0.903384900865217,
+      "streak": 8,
+      "fee_usd": 2429.186247744352,
+      "lock_activated": 195,
+      "expectancy_usd_per_trade": -5.095962674007315,
+      "expectancy_pct_per_trade": -0.04760470039450364
+     }
+    }
+   },
+   "DOGEUSDT": {
+    "oos_2021_2024": {
+     "1x": {
+      "n": 270,
+      "total_pct": 8.338844678782209,
+      "max_dd_pct": -29.994069747044914,
+      "win_rate": 0.42592592592592593,
+      "pf_usd": 1.0532953292547607,
+      "pf_ret": 1.1703415790996297,
+      "streak": 10,
+      "fee_usd": 851.4290232301975,
+      "lock_activated": 124,
+      "expectancy_usd_per_trade": 3.0884609921415973,
+      "expectancy_pct_per_trade": 0.04168035884473441
+     },
+     "2x": {
+      "n": 270,
+      "total_pct": 0.47016277700049347,
+      "max_dd_pct": -32.00723424938877,
+      "win_rate": 0.42592592592592593,
+      "pf_usd": 1.0030120503377722,
+      "pf_ret": 1.123270187623737,
+      "streak": 10,
+      "fee_usd": 1642.8181737126959,
+      "lock_activated": 124,
+      "expectancy_usd_per_trade": 0.17413436185205725,
+      "expectancy_pct_per_trade": 0.013768870330595971
+     }
+    },
+    "recent_2025_2026": {
+     "1x": {
+      "n": 146,
+      "total_pct": 5.419338890867564,
+      "max_dd_pct": -15.942746259129937,
+      "win_rate": 0.410958904109589,
+      "pf_usd": 1.0657091917077401,
+      "pf_ret": 0.9171493933906666,
+      "streak": 7,
+      "fee_usd": 495.78749536865604,
+      "lock_activated": 62,
+      "expectancy_usd_per_trade": 3.7118759526490366,
+      "expectancy_pct_per_trade": 0.05229942209913068
+     },
+     "2x": {
+      "n": 146,
+      "total_pct": 0.5536359861140427,
+      "max_dd_pct": -17.792505565669703,
+      "win_rate": 0.410958904109589,
+      "pf_usd": 1.0066253651325954,
+      "pf_ret": 0.8671774373169794,
+      "streak": 7,
+      "fee_usd": 968.6576444524026,
+      "lock_activated": 62,
+      "expectancy_usd_per_trade": 0.37920273021512374,
+      "expectancy_pct_per_trade": 0.019883592358841632
+     }
+    },
+    "all_2021_2026": {
+     "1x": {
+      "n": 416,
+      "total_pct": 14.210093822375969,
+      "max_dd_pct": -29.994069747044914,
+      "win_rate": 0.4206730769230769,
+      "pf_usd": 1.0578076468523963,
+      "pf_ret": 1.093163814698397,
+      "streak": 10,
+      "fee_usd": 1388.55946777447,
+      "lock_activated": 186,
+      "expectancy_usd_per_trade": 3.4158879380712,
+      "expectancy_pct_per_trade": 0.045407241621517706
+     },
+     "2x": {
+      "n": 416,
+      "total_pct": 1.0264017534413528,
+      "max_dd_pct": -32.00723424938877,
+      "win_rate": 0.4206730769230769,
+      "pf_usd": 1.004275784897287,
+      "pf_ret": 1.044854477454082,
+      "streak": 10,
+      "fee_usd": 2616.030085845883,
+      "lock_activated": 186,
+      "expectancy_usd_per_trade": 0.24673119073110986,
+      "expectancy_pct_per_trade": 0.015914902580893724
+     }
+    }
+   }
+  }
+ },
  "exit_shadow_tf": "4h",
  "hard_exit_shadow": null,
  "hard_exit_shadow_discontinued": "2026-12-27",
@@ -697,10 +1219,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T13:26:20.411044+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-27T13:30:08.767922+00:00",
+   "last_item_at_utc": "2026-12-27T13:30:08.785733+00:00",
+   "msgs_total": 2,
+   "items_total": 2,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -809,7 +1331,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T13:26:03Z"
+  "generated_at_utc": "2026-12-27T13:36:49Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

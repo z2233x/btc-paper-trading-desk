@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T00:42:00.473348+00:00",
+ "generated_at_utc": "2026-12-27T00:55:08.712402+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；新聞調整與峰值鎖定1.5ATR/60%已於2026-12-27套用到紙上出場（新聞閘門未過），未套用到真實資金。影子測試僅保留峰值鎖定1.5ATR/60%（2026-12-27恢復，1%/60%刪除），其餘已於2026-12-27停止。",
  "cadence": {
   "signal": "1h",
   "scores": "持倉5m/空手15m",
-  "scores_source": "TreeNews主源+交易所公告/RSS補漏（2026-12-27 K段硬事件TreeNews主源+公告/RSS補漏入帳、只抓當日，Keenable完整移除）",
+  "scores_source": "TreeNews主源+交易所公告/RSS補漏（2026-12-27 L段利多硬事件新增（ETF核准/大額買入/監管利多/主權採用，雙向調整）、只抓當日，Keenable完整移除）",
   "hard_events": "TreeNews主源+公告/RSS補漏每5m（2026-12-27）",
   "price": "frontend_direct_binance_recommended"
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49353.72,
+  "live_at_export": 49315.52,
   "last_closed_close": 49345.75,
   "snapshot_as_of_tpe": "2026-12-27T08:02:03+08:00"
  },
@@ -54,11 +54,11 @@
   "updated_at": "2026-12-27T08:02:03+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T00:41:49.892480+00:00",
+  "generated_at_utc": "2026-12-27T00:54:56.157700+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -11.03,
+  "news_raw_uncapped": -10.98,
   "dedup_summary": {
-   "basis": "semantic event cluster representative-only + active hard-event single-counting (I segment)",
+   "basis": "semantic event cluster representative-only + active hard-event single-counting (L segment, bullish+bearish)",
    "pool_items": 37,
    "selected_events": 10,
    "selected_cluster_sizes": {
@@ -69,7 +69,7 @@
     {
      "title": "CROWDFUNDINSIDER: Ethereum Staking Migration Begins as Launchnodes Exits Lido After Security Breach",
      "cluster": null,
-     "composite_if_scored": -1.57,
+     "composite_if_scored": -1.56,
      "hard_event_match": {
       "title": "Lido (@LidoFinance): Following yesterday's disclosure, Lido contributors are assisting Launchnodes with the orderly exit of its validators from the Lido protocol, a precaution following an investigation into an infrastructure compromise at Launchnodes. The Lido protocol and its smart contracts are not affected. \n\nThere continues to be no indication that validator keys were accessed or indication that there is an elevated risk of slashing. Withdrawal credentials for Lido validators point to protocol contracts, so no Node Operator can redirect staked ETH.\n\nOn Dec 23, within minutes of its investigation beginning, Launchnodes took the potentially impacted validator infrastructure offline, where it remains as a precaution. Public disclosure followed on Dec 25, once the affected infrastructure was isolated and the exit plan was in place. Since Dec 23, missed rewards and penalties have been reflected as normal in daily stETH rebases via the Lido oracle.\n\nAs with previous Node Operator rotations, the exit is proceeding in an orderly way, demonstrating the operational security that keeps the protocol resilient. Stake is migrating via the consolidation flow to efficiently distribute ETH across the diverse validator set of the Lido protocol. \n\nWhile these validators are offline, a minor decrease of ~ 9bps in stETH APR is expected below a pre-offline reference of 2.30%. This may be partially offset by other factors including higher execution layer rewards and withdrawal finalization (e.g. the 12/26 rebase of 2.27%).\n\nBy the numbers:\n• ~2.75% of Lido stake is operated by Launchnodes\n• 1,144 validators holding 259,596 ETH are being exited, with 182,897 ETH currently offline\n• Most of that stake moves to other Curated Module operators over ~17 days\n• If the validators stay offline until migration completes, the estimated impact is ~421 ETH, about 0.17% of one year's staking rewards, or less than one day of protocol rewards. Launchnodes will be asked to reimburse stakers once the final figure is known, as in past incidents \n\nNo action is required from stETH holders or integrators. Lido's diverse Node Operator set and reserve fund of over 6,800 stETH are designed to contain and mitigate disruptions.\n\nThe Curated Module Committee will share updates on the forum: https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
       "entity": "launchnodes",
@@ -108,6 +108,7 @@
    {
     "title": "Lido (@LidoFinance): Following yesterday's disclosure, Lido contributors are assisting Launchnodes with the orderly exit of its validators from the Lido protocol, a precaution following an investigation into an infrastructure compromise at Launchnodes. The Lido protocol and its smart contracts are not affected. \n\nThere continues to be no indication that validator keys were accessed or indication that there is an elevated risk of slashing. Withdrawal credentials for Lido validators point to protocol contracts, so no Node Operator can redirect staked ETH.\n\nOn Dec 23, within minutes of its investigation beginning, Launchnodes took the potentially impacted validator infrastructure offline, where it remains as a precaution. Public disclosure followed on Dec 25, once the affected infrastructure was isolated and the exit plan was in place. Since Dec 23, missed rewards and penalties have been reflected as normal in daily stETH rebases via the Lido oracle.\n\nAs with previous Node Operator rotations, the exit is proceeding in an orderly way, demonstrating the operational security that keeps the protocol resilient. Stake is migrating via the consolidation flow to efficiently distribute ETH across the diverse validator set of the Lido protocol. \n\nWhile these validators are offline, a minor decrease of ~ 9bps in stETH APR is expected below a pre-offline reference of 2.30%. This may be partially offset by other factors including higher execution layer rewards and withdrawal finalization (e.g. the 12/26 rebase of 2.27%).\n\nBy the numbers:\n• ~2.75% of Lido stake is operated by Launchnodes\n• 1,144 validators holding 259,596 ETH are being exited, with 182,897 ETH currently offline\n• Most of that stake moves to other Curated Module operators over ~17 days\n• If the validators stay offline until migration completes, the estimated impact is ~421 ETH, about 0.17% of one year's staking rewards, or less than one day of protocol rewards. Launchnodes will be asked to reimburse stakers once the final figure is known, as in past incidents \n\nNo action is required from stETH holders or integrators. Lido's diverse Node Operator set and reserve fund of over 6,800 stETH are designed to contain and mitigate disruptions.\n\nThe Curated Module Committee will share updates on the forum: https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
     "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
     "source": "Twitter",
     "url": "https://x.com/LidoFinance/status/2136859614469911009#",
     "hard_event_relevance": "high",
@@ -130,6 +131,7 @@
    {
     "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
     "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
     "source": "Blogs",
     "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
     "hard_event_relevance": "high",
@@ -153,8 +155,8 @@
    }
   ],
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
-  "segment": "K",
-  "segment_start_utc": "2026-12-27T00:11:00+00:00",
+  "segment": "L",
+  "segment_start_utc": "2026-12-27T00:53:00+00:00",
   "news_source": "treenews_primary+rss_exchange_gapfill",
   "fetch_status": {
    "treenews": "ok:50",
@@ -163,7 +165,7 @@
    "rss:theblock.co": "ok:15",
    "rss:decrypt.co": "ok:15"
   },
-  "gate_note": "J段（2026-12-27 08:00 CST起硬事件只抓當日最新新聞：活躍清單只留當日台北日期發布high，舊的移除；同事件不進top10評分只計一次）閘門樣本重新累積：672筆+7天、+4h命中>55%、corr>0.15；F/G/H/I段不計入；新聞調整已依使用者決定套用紙上移停（閘門未過）",
+  "gate_note": "L段（2026-12-27 08:53 CST起利多硬事件新增：ETF核准/大額買入/監管利多/主權採用，hard_event_direction=bullish/bearish；不利持倉50%收緊、有利放寬上限15%；只抓當日、同事件不進top10評分只計一次）閘門樣本重新累積：672筆+7天、+4h命中>55%、corr>0.15；F/G/H/I/J/K段不計入；新聞調整已依使用者決定套用紙上移停（閘門未過）",
   "news_adjustment_applied": true,
   "news_adjustment_applied_since": "2026-12-27",
   "keenable_discontinued": "2026-12-27",
@@ -171,7 +173,7 @@
   "news_adjustment": {
    "applied": true,
    "applied_since": "2026-12-27",
-   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源活躍high）不利持倉時 50% 大幅收緊＋出場評估（2026-12-27 使用者同意套用到紙上移動停利，閘門未過；引擎每根K依平滑分調整距離，對照帳 trail_px_base）；I段起活躍硬事件同事件不進top10評分，只計一次避免重複計分；J段起硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
+   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用，L段2026-12-27新增）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 使用者同意套用到紙上移動停利，閘門未過；引擎每根K依平滑分調整距離，對照帳 trail_px_base）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
     "favorable_score": -10.0,
     "action": "大幅收緊移動停利＋出場評估",
@@ -182,13 +184,15 @@
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
+    "hard_event_bullish": 0,
+    "hard_event_bearish": 2,
     "hard_event_adverse": true,
     "hard_event_favorable": false,
     "exit_evaluation": true
    },
    "if_short": {
     "favorable_score": 10.0,
-    "action": "放寬移動停利",
+    "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
@@ -196,6 +200,8 @@
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
+    "hard_event_bullish": 0,
+    "hard_event_bearish": 2,
     "hard_event_adverse": false,
     "hard_event_favorable": true,
     "exit_evaluation": false
@@ -206,7 +212,7 @@
   "hypothetical_adjustment": {
    "applied": true,
    "applied_since": "2026-12-27",
-   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源活躍high）不利持倉時 50% 大幅收緊＋出場評估（2026-12-27 使用者同意套用到紙上移動停利，閘門未過；引擎每根K依平滑分調整距離，對照帳 trail_px_base）；I段起活躍硬事件同事件不進top10評分，只計一次避免重複計分；J段起硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
+   "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用，L段2026-12-27新增）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 使用者同意套用到紙上移動停利，閘門未過；引擎每根K依平滑分調整距離，對照帳 trail_px_base）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
     "favorable_score": -10.0,
     "action": "大幅收緊移動停利＋出場評估",
@@ -217,13 +223,15 @@
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
+    "hard_event_bullish": 0,
+    "hard_event_bearish": 2,
     "hard_event_adverse": true,
     "hard_event_favorable": false,
     "exit_evaluation": true
    },
    "if_short": {
     "favorable_score": 10.0,
-    "action": "放寬移動停利",
+    "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
@@ -231,6 +239,8 @@
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
+    "hard_event_bullish": 0,
+    "hard_event_bearish": 2,
     "hard_event_adverse": false,
     "hard_event_favorable": true,
     "exit_evaluation": false
@@ -305,7 +315,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.7,
+    "composite": -3.67,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 4,
     "cluster_latest_at": "2026-12-26T23:05:40.539000+00:00",
@@ -496,7 +506,7 @@
     "source": "decrypt.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.48,
+    "composite": -2.46,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T17:01:09.335000+00:00",
@@ -565,7 +575,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.57,
+    "composite_if_scored": -1.56,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -792,7 +802,7 @@
   "design": {
    "source": "https://news.treeofalpha.com/api/news?limit=50",
    "poll": "WebSocket wss://news.treeofalpha.com/ws 常駐秒級推送為主通道（2026-12-27 使用者同意，自癒重連）；REST 隨新聞排程每5分鐘輪詢保留備援（12次/小時 << 30req/min上限）",
-   "rule": "kind hack/outage 或硬事件關鍵字候選；mainStock COIN/MSTR、symbols BTC/ETH、主流主體判 high；語意去重（主體+類型+金額，24h）",
+   "rule": "kind hack/outage 或硬事件關鍵字候選（含利多：ETF核准/大額買入>=US$100M或>=1000BTC/監管利多/主權採用，L段2026-12-27；社群來源利多只記錄low）；mainStock COIN/MSTR、symbols BTC/ETH、主流主體判 high；語意去重（主體+類型+金額，24h）",
    "formal_start_utc": "2026-12-26T13:31:00+00:00",
    "reference_case": "2026-12-25 Coinbase $80M：TreeNews 20:36/20:42 CST 推送 vs Keenable 21:21 偵測（外部查證，不計正式樣本）",
    "primary_since_utc": "2026-12-26T22:40:00+00:00",
@@ -803,6 +813,8 @@
   "summary": {
    "candidates_formal": 3,
    "candidates_high": 3,
+   "candidates_bullish": 0,
+   "candidates_bearish": 3,
    "corroborated": 0,
    "corroboration_source": "rss+exchange_announcement (G段)",
    "lead_samples": 0,
@@ -822,6 +834,7 @@
    {
     "title": "Lido (@LidoFinance): Following yesterday's disclosure, Lido contributors are assisting Launchnodes with the orderly exit of its validators from the Lido protocol, a precaution following an investigation into an infrastructure compromise at Launchnodes. The Lido protocol and its smart contracts are not affected. \n\nThere continues to be no indication that validator keys were accessed or indication that there is an elevated risk of slashing. Withdrawal credentials for Lido validators point to protocol contracts, so no Node Operator can redirect staked ETH.\n\nOn Dec 23, within minutes of its investigation beginning, Launchnodes took the potentially impacted validator infrastructure offline, where it remains as a precaution. Public disclosure followed on Dec 25, once the affected infrastructure was isolated and the exit plan was in place. Since Dec 23, missed rewards and penalties have been reflected as normal in daily stETH rebases via the Lido oracle.\n\nAs with previous Node Operator rotations, the exit is proceeding in an orderly way, demonstrating the operational security that keeps the protocol resilient. Stake is migrating via the consolidation flow to efficiently distribute ETH across the diverse validator set of the Lido protocol. \n\nWhile these validators are offline, a minor decrease of ~ 9bps in stETH APR is expected below a pre-offline reference of 2.30%. This may be partially offset by other factors including higher execution layer rewards and withdrawal finalization (e.g. the 12/26 rebase of 2.27%).\n\nBy the numbers:\n• ~2.75% of Lido stake is operated by Launchnodes\n• 1,144 validators holding 259,596 ETH are being exited, with 182,897 ETH currently offline\n• Most of that stake moves to other Curated Module operators over ~17 days\n• If the validators stay offline until migration completes, the estimated impact is ~421 ETH, about 0.17% of one year's staking rewards, or less than one day of protocol rewards. Launchnodes will be asked to reimburse stakers once the final figure is known, as in past incidents \n\nNo action is required from stETH holders or integrators. Lido's diverse Node Operator set and reserve fund of over 6,800 stETH are designed to contain and mitigate disruptions.\n\nThe Curated Module Committee will share updates on the forum: https://research.lido.fi/t/security-disclosure-launchnodes-precautionary-exits/12340",
     "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
     "source": "Twitter",
     "url": "https://x.com/LidoFinance/status/2136859614469911009#",
     "hard_event_relevance": "high",
@@ -842,6 +855,7 @@
    {
     "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
     "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
     "source": "Blogs",
     "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
     "hard_event_relevance": "high",
@@ -867,7 +881,7 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-27T00:06:38.475954+00:00",
+   "connected_at_utc": "2026-12-27T00:54:54.433873+00:00",
    "last_msg_at_utc": null,
    "last_item_at_utc": null,
    "msgs_total": 0,
@@ -1132,7 +1146,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T00:41:42Z"
+  "generated_at_utc": "2026-12-27T00:54:44Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
@@ -1157,7 +1171,7 @@
   "entry_shadow/lock4h_shadow": "已於2026-12-27停止，固定 null（歷史保留）",
   "exit_shadow": "峰值鎖定影子2026-12-27恢復，只留 baseline + lock_only（1.5ATR/60%）；1%/60%已刪除，歷史log保留",
   "hard_exit_shadow": "硬事件提前出場影子已於 2026-12-27 取消，固定 null（歷史保留）",
-  "scores.hard_events": "TreeNews主源活躍high硬事件（只留當日台北日期發布，舊的移除；counted_in_score=false，同一事件不進top10評分，只由硬事件50%規則計一次）",
+  "scores.hard_events": "TreeNews主源+公告/RSS補漏活躍high硬事件（只留當日台北日期發布，舊的移除；hard_event_direction=bullish利多/bearish利空，舊資料無欄位=bearish；counted_in_score=false，同一事件不進top10評分，只由硬事件規則計一次：不利持倉50%收緊、有利放寬上限15%）",
   "scores.news_source": "新聞評分來源：TreeNews主源+Binance公告/RSS補漏（I段2026-12-27 07:50起硬事件只計一次，閘門重新累積）",
   "treenews_hard_events.summary": "TreeNews硬事件主源（2026-12-27切換；lead_vs_corroboration領先分鐘（vs RSS/公告補漏）、uncorroborated_rate未佐證率代理；首次high通知一次，新聞調整已套用紙上移停、不動硬停損）"
  }

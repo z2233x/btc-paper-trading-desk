@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T13:41:59.605388+00:00",
+ "generated_at_utc": "2026-12-27T13:56:58.025367+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49442.09,
+  "live_at_export": null,
   "last_closed_close": 50017.82,
   "snapshot_as_of_tpe": "2026-12-27T20:01:56+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2026-12-27T20:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T13:41:47.169427+00:00",
-  "news_raw": 3.61,
-  "news_raw_uncapped": 3.61,
+  "generated_at_utc": "2026-12-27T13:56:49.235683+00:00",
+  "news_raw": 3.6,
+  "news_raw_uncapped": 3.6,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (O segment, bullish+bearish)",
-   "pool_items": 59,
+   "pool_items": 60,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -80,6 +80,18 @@
      "hard_event_match": null
     },
     {
+     "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+     "cluster": "event:coinbase:hack_loss",
+     "composite_if_scored": -2.52,
+     "hard_event_match": {
+      "title": "JUST THE NEWS: Hackers fleece $80 million from crypto company Coinbase over Christmas",
+      "entity": "coinbase",
+      "event_type": "hack_loss",
+      "semantic_key": "semantic:coinbase:hack_loss:80m",
+      "detected_at_utc": "2026-12-27T13:55:47.525522+00:00"
+     }
+    },
+    {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": null,
      "composite_if_scored": 0.0,
@@ -88,11 +100,11 @@
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
      "cluster": null,
-     "composite_if_scored": -0.55,
+     "composite_if_scored": -0.54,
      "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 3,
+   "hard_event_excluded_count": 4,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
@@ -106,13 +118,13 @@
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: North Korean hackers breached the computers of at least five Binance workers, including two execs, before its $6.3B hack, the WSJ reported. The 'FaceStealer' operation hit 1,400+ victims and used AI extensively. Binance says it found no evidence of lost funds.",
-     "composite_if_scored": -0.55,
+     "composite_if_scored": -0.54,
      "excluded_reason": "retrospective_old_case:\\bbefore (its|the|a) \\$?[\\d.,]+ ?(billion|million|b|m)? ?(hack|breach|theft)\\b"
     }
    ],
    "retrospective_old_case_excluded_count": 3
   },
-  "news_smoothed": 3.42,
+  "news_smoothed": 3.44,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -123,7 +135,33 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "JUST THE NEWS: Hackers fleece $80 million from crypto company Coinbase over Christmas",
+    "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
+    "source": "Blogs",
+    "url": "https://justthenews.com/nation/economy/hackers-fleece-80-million-crypto-company-coinbase-over-christmas",
+    "hard_event_relevance": "high",
+    "detected_at_utc": "2026-12-27T13:55:47.525522+00:00",
+    "published_at_utc": "2026-12-27T13:55:43.493000+00:00",
+    "semantic_key": "semantic:coinbase:hack_loss:80m",
+    "entity": "coinbase",
+    "event_type": "hack_loss",
+    "amount_usd": 80000000.0,
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "THE_USDT"
+    ],
+    "source_feed": "treenews",
+    "hard_event_source": "treenews_primary",
+    "duplicate_count": 1,
+    "counted_in_score": false,
+    "scoring_note": "硬事件規則計一次，不進 top10 評分（避免重複計分）"
+   }
+  ],
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "twitter_hard_event_excluded": true,
   "retrospective_old_case_excluded": true,
@@ -149,23 +187,23 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.42,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 5,
+    "favorable_score": 3.44,
+    "action": "大幅收緊移動停利＋出場評估",
+    "direction": "tighten",
+    "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
-    "hard_event_adverse": false,
+    "hard_event_bearish": 1,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -3.42,
+    "favorable_score": -3.44,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 9,
@@ -173,11 +211,11 @@
     "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
+    "hard_event_bearish": 1,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -189,23 +227,23 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.42,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 5,
+    "favorable_score": 3.44,
+    "action": "大幅收緊移動停利＋出場評估",
+    "direction": "tighten",
+    "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
-    "hard_event_adverse": false,
+    "hard_event_bearish": 1,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -3.42,
+    "favorable_score": -3.44,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 9,
@@ -213,11 +251,11 @@
     "basis_distance": 1992.6,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
+    "hard_event_bearish": 1,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -361,7 +399,7 @@
     "source": "x.com",
     "direction_score": 3,
     "authenticity": 25,
-    "composite": 0.73,
+    "composite": 0.72,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-27T11:19:54.155000+00:00",
@@ -555,6 +593,27 @@
    },
    {
     "type": "news",
+    "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+    "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+    "published_at": "2026-12-26T18:11:46.183000+00:00",
+    "source": "theblock.co",
+    "direction_score": -5,
+    "authenticity": 75,
+    "composite": 0.0,
+    "composite_if_scored": -2.52,
+    "cluster": "event:coinbase:hack_loss",
+    "cluster_size": 9,
+    "excluded_from_scoring": "active_hard_event",
+    "hard_event_match": {
+     "title": "JUST THE NEWS: Hackers fleece $80 million from crypto company Coinbase over Christmas",
+     "entity": "coinbase",
+     "event_type": "hack_loss",
+     "semantic_key": "semantic:coinbase:hack_loss:80m",
+     "detected_at_utc": "2026-12-27T13:55:47.525522+00:00"
+    }
+   },
+   {
+    "type": "news",
     "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
     "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
     "published_at": "2026-12-26T19:09:09.311000+00:00",
@@ -577,7 +636,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.55,
+    "composite_if_scored": -0.54,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -646,7 +705,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T13:41:56Z"
+  "generated_at_utc": "2026-12-27T13:56:57Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1248,36 +1307,84 @@
    "gate_note": "新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock）；驗證照常累積至12/29閘門判讀，永不自動套用、硬停損不動"
   },
   "summary": {
-   "candidates_formal": 1,
-   "candidates_high": 1,
+   "candidates_formal": 2,
+   "candidates_high": 2,
    "candidates_bullish": 0,
-   "candidates_bearish": 1,
+   "candidates_bearish": 2,
    "corroborated": 0,
    "corroboration_source": "rss+exchange_announcement (G段)",
    "lead_samples": 0,
    "lead_median_min": null,
    "lead_mean_min": null,
-   "matured_24h": 0,
-   "uncorroborated_24h": 0,
-   "uncorroborated_rate": null,
-   "active_high_today": 0,
-   "active_high_24h": 0,
-   "new_notify_this_run": 0,
+   "matured_24h": 1,
+   "uncorroborated_24h": 1,
+   "uncorroborated_rate": 1.0,
+   "active_high_today": 1,
+   "active_high_24h": 1,
+   "new_notify_this_run": 1,
    "pending_notify": 0
   },
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "primary_since_utc": "2026-12-26T22:40:00+00:00",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "JUST THE NEWS: Hackers fleece $80 million from crypto company Coinbase over Christmas",
+    "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
+    "source": "Blogs",
+    "url": "https://justthenews.com/nation/economy/hackers-fleece-80-million-crypto-company-coinbase-over-christmas",
+    "hard_event_relevance": "high",
+    "detected_at_utc": "2026-12-27T13:55:47.525522+00:00",
+    "published_at_utc": "2026-12-27T13:55:43.493000+00:00",
+    "semantic_key": "semantic:coinbase:hack_loss:80m",
+    "entity": "coinbase",
+    "event_type": "hack_loss",
+    "amount_usd": 80000000.0,
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "THE_USDT"
+    ],
+    "source_feed": "treenews",
+    "hard_event_source": "treenews_primary",
+    "duplicate_count": 1
+   }
+  ],
   "hard_event_window": "today_taipei_published",
-  "hard_events_new": [],
+  "hard_events_new": [
+   {
+    "title": "JUST THE NEWS: Hackers fleece $80 million from crypto company Coinbase over Christmas",
+    "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
+    "source": "Blogs",
+    "url": "https://justthenews.com/nation/economy/hackers-fleece-80-million-crypto-company-coinbase-over-christmas",
+    "hard_event_relevance": "high",
+    "detected_at_utc": "2026-12-27T13:55:47.525522+00:00",
+    "published_at_utc": "2026-12-27T13:55:43.493000+00:00",
+    "semantic_key": "semantic:coinbase:hack_loss:80m",
+    "entity": "coinbase",
+    "event_type": "hack_loss",
+    "amount_usd": 80000000.0,
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "THE_USDT"
+    ],
+    "source_feed": "treenews",
+    "hard_event_source": "treenews_primary",
+    "duplicate_count": 1
+   }
+  ],
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T13:26:20.411044+00:00",
-   "last_msg_at_utc": "2026-12-27T13:30:08.767922+00:00",
-   "last_item_at_utc": "2026-12-27T13:30:08.785733+00:00",
-   "msgs_total": 2,
-   "items_total": 2,
+   "last_msg_at_utc": "2026-12-27T13:55:47.525340+00:00",
+   "last_item_at_utc": "2026-12-27T13:55:47.568287+00:00",
+   "msgs_total": 4,
+   "items_total": 4,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1384,9 +1491,40 @@
     "backfilled": false,
     "keenable_first_seen_utc": null,
     "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:1798379743492JTNHf8mfccCoC",
+    "source_feed": "treenews",
+    "detected_at_utc": "2026-12-27T13:55:47.525522+00:00",
+    "published_at_utc": "2026-12-27T13:55:43.493000+00:00",
+    "publish_lag_sec": 4,
+    "title": "JUST THE NEWS: Hackers fleece $80 million from crypto company Coinbase over Christmas",
+    "url": "https://justthenews.com/nation/economy/hackers-fleece-80-million-crypto-company-coinbase-over-christmas",
+    "source": "Blogs",
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "THE_USDT"
+    ],
+    "reason": "被駭大額損失",
+    "relevance": "high",
+    "hard_event_direction": "bearish",
+    "detected_via": "ws",
+    "semantic": {
+     "entity": "coinbase",
+     "event_type": "hack_loss",
+     "amount_usd": 80000000.0,
+     "direction": "bearish",
+     "key": "semantic:coinbase:hack_loss:80m"
+    },
+    "semantic_key": "semantic:coinbase:hack_loss:80m",
+    "backfilled": false,
+    "corroboration_first_seen_utc": null,
+    "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T13:41:37Z"
+  "generated_at_utc": "2026-12-27T13:56:41Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

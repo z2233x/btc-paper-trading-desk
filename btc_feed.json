@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T22:37:09.250172+00:00",
+ "generated_at_utc": "2026-12-27T22:41:55.245637+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49525.96,
+  "live_at_export": 49471.32,
   "last_closed_close": 50198.7,
   "snapshot_as_of_tpe": "2026-12-28T04:01:56+08:00"
  },
@@ -123,7 +123,33 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
+    "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
+    "source": "Blogs",
+    "url": "https://www.crowdfundinsider.com/2026/12/332583-digital-asset-theft-tops-10b-in-2026-as-binance-hack-skews-threat-data-ai-accelerates-cyberattacks-and-crypto-self-custody-breaks",
+    "hard_event_relevance": "high",
+    "detected_at_utc": "2026-12-27T22:39:51.132720+00:00",
+    "published_at_utc": "2026-12-27T22:39:46.845000+00:00",
+    "semantic_key": "semantic:binance:hack_loss:10000m",
+    "entity": "binance",
+    "event_type": "hack_loss",
+    "amount_usd": 10000000000.0,
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "AI_USDT"
+    ],
+    "source_feed": "treenews",
+    "hard_event_source": "treenews_primary",
+    "duplicate_count": 1,
+    "counted_in_score": false,
+    "scoring_note": "硬事件規則計一次，不進 top10 評分（避免重複計分）"
+   }
+  ],
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "twitter_hard_event_excluded": true,
   "retrospective_old_case_excluded": true,
@@ -1238,10 +1264,10 @@
    "gate_note": "新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock）；驗證照常累積至12/29閘門判讀，永不自動套用、硬停損不動"
   },
   "summary": {
-   "candidates_formal": 1,
-   "candidates_high": 1,
+   "candidates_formal": 2,
+   "candidates_high": 2,
    "candidates_bullish": 0,
-   "candidates_bearish": 1,
+   "candidates_bearish": 2,
    "corroborated": 0,
    "corroboration_source": "rss+exchange_announcement (G段)",
    "lead_samples": 0,
@@ -1250,24 +1276,72 @@
    "matured_24h": 1,
    "uncorroborated_24h": 1,
    "uncorroborated_rate": 1.0,
-   "active_high_today": 0,
-   "active_high_24h": 0,
-   "new_notify_this_run": 0,
+   "active_high_today": 1,
+   "active_high_24h": 1,
+   "new_notify_this_run": 1,
    "pending_notify": 0
   },
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "primary_since_utc": "2026-12-26T22:40:00+00:00",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
+    "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
+    "source": "Blogs",
+    "url": "https://www.crowdfundinsider.com/2026/12/332583-digital-asset-theft-tops-10b-in-2026-as-binance-hack-skews-threat-data-ai-accelerates-cyberattacks-and-crypto-self-custody-breaks",
+    "hard_event_relevance": "high",
+    "detected_at_utc": "2026-12-27T22:39:51.132720+00:00",
+    "published_at_utc": "2026-12-27T22:39:46.845000+00:00",
+    "semantic_key": "semantic:binance:hack_loss:10000m",
+    "entity": "binance",
+    "event_type": "hack_loss",
+    "amount_usd": 10000000000.0,
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "AI_USDT"
+    ],
+    "source_feed": "treenews",
+    "hard_event_source": "treenews_primary",
+    "duplicate_count": 1
+   }
+  ],
   "hard_event_window": "today_taipei_published",
-  "hard_events_new": [],
+  "hard_events_new": [
+   {
+    "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
+    "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
+    "source": "Blogs",
+    "url": "https://www.crowdfundinsider.com/2026/12/332583-digital-asset-theft-tops-10b-in-2026-as-binance-hack-skews-threat-data-ai-accelerates-cyberattacks-and-crypto-self-custody-breaks",
+    "hard_event_relevance": "high",
+    "detected_at_utc": "2026-12-27T22:39:51.132720+00:00",
+    "published_at_utc": "2026-12-27T22:39:46.845000+00:00",
+    "semantic_key": "semantic:binance:hack_loss:10000m",
+    "entity": "binance",
+    "event_type": "hack_loss",
+    "amount_usd": 10000000000.0,
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "AI_USDT"
+    ],
+    "source_feed": "treenews",
+    "hard_event_source": "treenews_primary",
+    "duplicate_count": 1
+   }
+  ],
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T22:37:03.661785+00:00",
-   "last_msg_at_utc": "2026-12-27T22:16:13.843309+00:00",
-   "last_item_at_utc": "2026-12-27T22:16:13.908774+00:00",
-   "msgs_total": 1,
-   "items_total": 1,
+   "last_msg_at_utc": "2026-12-27T22:39:51.132562+00:00",
+   "last_item_at_utc": "2026-12-27T22:39:51.170016+00:00",
+   "msgs_total": 2,
+   "items_total": 2,
    "reconnects": 4,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1374,9 +1448,40 @@
     "backfilled": false,
     "keenable_first_seen_utc": null,
     "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:1798411186844CDATT1i2aBHSTDAACaCSB",
+    "source_feed": "treenews",
+    "detected_at_utc": "2026-12-27T22:39:51.132720+00:00",
+    "published_at_utc": "2026-12-27T22:39:46.845000+00:00",
+    "publish_lag_sec": 4,
+    "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
+    "url": "https://www.crowdfundinsider.com/2026/12/332583-digital-asset-theft-tops-10b-in-2026-as-binance-hack-skews-threat-data-ai-accelerates-cyberattacks-and-crypto-self-custody-breaks",
+    "source": "Blogs",
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "AI_USDT"
+    ],
+    "reason": "被駭大額損失",
+    "relevance": "high",
+    "hard_event_direction": "bearish",
+    "detected_via": "ws",
+    "semantic": {
+     "entity": "binance",
+     "event_type": "hack_loss",
+     "amount_usd": 10000000000.0,
+     "direction": "bearish",
+     "key": "semantic:binance:hack_loss:10000m"
+    },
+    "semantic_key": "semantic:binance:hack_loss:10000m",
+    "backfilled": false,
+    "corroboration_first_seen_utc": null,
+    "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T22:36:39Z"
+  "generated_at_utc": "2026-12-27T22:41:37Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

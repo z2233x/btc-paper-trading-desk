@@ -1171,6 +1171,38 @@ async function fetchQuant(force = false) {
   renderQuantPanel();
 }
 
+
+// ETH 前瞻影子帳（2026-12-27 使用者同意）：讀 feed.eth_forward_shadow，
+// 同 BTC 4h+lock 口徑 10000 起算，只記錄不下單、不干擾 BTC 主帳。
+function renderEthShadow() {
+  const box = document.getElementById("ethShadowPanel");
+  const tsEl = document.getElementById("ethShadowTimestamp");
+  if (!box) return;
+  const e = state.feed?.eth_forward_shadow;
+  if (!e) {
+    if (tsEl) tsEl.textContent = "—";
+    box.innerHTML = `<div class="muted text-xs">feed 尚未包含 ETH 影子帳（eth_forward_shadow），不影響 BTC 主帳顯示。</div>`;
+    return;
+  }
+  if (tsEl) tsEl.textContent = `更新 ${esc(e.updated_at || "—")}`;
+  const pos = e.position;
+  const bb = e.bollinger || {};
+  const st = e.stats || {};
+  const posText = pos
+    ? `${pos.dir === 1 ? "做多" : "做空"} 進場 ${fmtUsd(pos.entry_px)} · 硬停損 ${fmtUsd(pos.hard_stop)} · 有效出場線 ${fmtUsd(pos.trail_px)}${pos.lock_floor != null ? ` · 鎖定下限 ${fmtUsd(pos.lock_floor)}` : ""}`
+    : (e.pending_entry ? `待進場（${e.pending_entry.dir === 1 ? "做多" : "做空"}，次根 4h 開盤）` : "空手，無掛單");
+  const bbText = bb.position === "above_upper" ? "收盤在上軌之上" : bb.position === "below_lower" ? "收盤在下軌之下" : "布林通道內";
+  box.innerHTML = `
+    <div class="q-gate-grid mono">
+      <div class="kv-box"><div class="kv-label">影子權益（1x 成本）</div><div class="kv-val" style="font-size:15px;">${fmtUsd(e.equity_usdt)}</div></div>
+      <div class="kv-box"><div class="kv-label">權益（2x 成本對照）</div><div class="kv-val" style="font-size:15px;">${fmtUsd(e.equity_cost2_usdt)}</div></div>
+      <div class="kv-box"><div class="kv-label">完成交易／勝場</div><div class="kv-val" style="font-size:15px;">${st.trades ?? 0} 筆／${st.wins ?? 0} 勝</div></div>
+      <div class="kv-box"><div class="kv-label">ETH 現價（feed 快照）</div><div class="kv-val" style="font-size:15px;">${fmtUsd(e.price?.live_at_export)}</div></div>
+    </div>
+    <div class="text-xs">持倉：${esc(posText)}</div>
+    <div class="text-xs muted">布林上軌 ${fmtUsd(bb.upper)} · 中軌 ${fmtUsd(bb.mid)} · 下軌 ${fmtUsd(bb.lower)} · ATR14 ${bb.atr14 ?? "—"} · ${esc(bbText)}。同 BTC 4h BB20,2 穿越＋2ATR 硬停損＋2.5ATR 移停＋峰值鎖定 1.5ATR/60%，2026-12-27 起 10,000 USDT 前瞻起算；歷史回測非前瞻證明，套用與否待樣本與使用者決定。</div>`;
+}
+
 function renderAll() {
   renderTopStatus();
   renderLivePrice();
@@ -1179,6 +1211,7 @@ function renderAll() {
   renderBollingerBar();
   renderNewsList();
   renderEventTerminal();
+  renderEthShadow();
 }
 
 // =========================================================================

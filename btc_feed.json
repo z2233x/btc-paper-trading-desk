@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T07:57:24.181150+00:00",
+ "generated_at_utc": "2026-12-27T08:12:27.350846+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49618.65,
-  "last_closed_close": 49297.83,
-  "snapshot_as_of_tpe": "2026-12-27T12:01:57+08:00"
+  "live_at_export": 49632.15,
+  "last_closed_close": 49610.6,
+  "snapshot_as_of_tpe": "2026-12-27T16:02:01+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -35,10 +35,10 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 50720.05,
-   "mid": 49038.56,
-   "lower": 47357.07,
-   "atr14": 828.91,
+   "upper": 50597.96,
+   "mid": 49165.71,
+   "lower": 47733.46,
+   "atr14": 805.26,
    "position": "inside"
   },
   "news_adjustment": {
@@ -60,15 +60,15 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2026-12-27T12:01:57+08:00"
+  "updated_at": "2026-12-27T16:02:01+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T07:57:04.179980+00:00",
+  "generated_at_utc": "2026-12-27T08:12:08.726067+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -13.64,
+  "news_raw_uncapped": -11.32,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (M segment, bullish+bearish)",
-   "pool_items": 54,
+   "pool_items": 55,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 7
@@ -78,7 +78,7 @@
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -5.55,
+     "composite_if_scored": -5.51,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -157,7 +157,7 @@
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2072.28,
+    "basis_distance": 2013.15,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -173,7 +173,7 @@
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2072.28,
+    "basis_distance": 2013.15,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -197,7 +197,7 @@
     "direction": "tighten",
     "pct": 50,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2072.28,
+    "basis_distance": 2013.15,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -213,7 +213,7 @@
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2072.28,
+    "basis_distance": 2013.15,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": true,
@@ -227,6 +227,39 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "OKX to adjust funding intervals for Samsung Electronics and selected leveraged ETF perpetual futures and X-Perps",
+    "url": "https://www.okx.com/help/okx-to-adjust-funding-intervals-for-samsung-electronics-and-selected-leveraged-etf-perpetual-futures-and-x-perps",
+    "published_at": "2026-12-27T08:00:03.949000+00:00",
+    "source": "okx.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-27T08:00:03.949000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "okx-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "OKX to adjust funding intervals for Samsung Electronics and selected leveraged ETF perpetual futures and X-Perps",
+     "時": "2026-12-27T08:00:03.949000+00:00",
+     "地": null,
+     "物": [
+      "etf",
+      "okx"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Wu Blockchain (@WuBlockchain): Star Xu: OKX Will Comply With Local CRS and CARF Requirements, Asian Users Need Not Overinterpret Them OKX founder and CEO Star Xu addressed discussions surrounding the Common Reporting Standard (CRS) and Crypto-Asset Reporting Framework (CARF), stating that OKX’s oper",
@@ -404,7 +437,7 @@
     "source": "theblock.co",
     "direction_score": -5,
     "authenticity": 75,
-    "composite": -3.0,
+    "composite": -2.98,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 7,
     "cluster_latest_at": "2026-12-27T05:48:12.995000+00:00",
@@ -500,7 +533,7 @@
     "source": "techcrunch.com",
     "direction_score": -5,
     "authenticity": 45,
-    "composite": -1.98,
+    "composite": -1.96,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:30:32.811000+00:00",
@@ -523,38 +556,6 @@
      ],
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "THE BLOCK: UAE 'spy sheikh' gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
-    "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
-    "published_at": "2026-12-26T21:22:15.283000+00:00",
-    "source": "theblock.co",
-    "direction_score": -4,
-    "authenticity": 65,
-    "composite": -2.28,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-26T21:22:15.283000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-ban"
-    ],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "THE BLOCK: UAE 'spy sheikh' gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
-     "時": "2026-12-26T21:22:15.283000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -567,7 +568,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -5.55,
+    "composite_if_scored": -5.51,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -601,8 +602,8 @@
   },
   "meta": {
    "price_source": "binance_vision",
-   "sim_last_bar_utc": "2026-12-27T00:00:00Z",
-   "last_close": 49297.83,
+   "sim_last_bar_utc": "2026-12-27T04:00:00Z",
+   "last_close": 49610.6,
    "bars": 999
   },
   "summaries": {
@@ -642,7 +643,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T07:57:24Z"
+  "generated_at_utc": "2026-12-27T08:12:27Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",
@@ -717,10 +718,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T07:36:33.759639+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-27T08:00:02.990882+00:00",
+   "last_item_at_utc": "2026-12-27T08:00:03.048774+00:00",
+   "msgs_total": 1,
+   "items_total": 1,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -856,7 +857,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T07:56:45Z"
+  "generated_at_utc": "2026-12-27T08:11:45Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

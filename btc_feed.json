@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-27T05:42:05.233307+00:00",
+ "generated_at_utc": "2026-12-27T05:57:14.657390+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49295.18,
+  "live_at_export": 49265.13,
   "last_closed_close": 49297.83,
   "snapshot_as_of_tpe": "2026-12-27T12:01:57+08:00"
  },
@@ -63,22 +63,22 @@
   "updated_at": "2026-12-27T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-27T05:41:54.307409+00:00",
+  "generated_at_utc": "2026-12-27T05:56:59.712454+00:00",
   "news_raw": -10.0,
-  "news_raw_uncapped": -14.49,
+  "news_raw_uncapped": -14.44,
   "dedup_summary": {
-   "basis": "semantic event cluster representative-only + active hard-event single-counting (L segment, bullish+bearish)",
-   "pool_items": 47,
+   "basis": "semantic event cluster representative-only + active hard-event single-counting (M segment, bullish+bearish)",
+   "pool_items": 48,
    "selected_events": 10,
    "selected_cluster_sizes": {
-    "event:coinbase:hack_loss": 6
+    "event:coinbase:hack_loss": 7
    },
-   "duplicates_suppressed_in_selected_clusters": 5,
+   "duplicates_suppressed_in_selected_clusters": 6,
    "hard_event_excluded_from_scoring": [
     {
      "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -5.92,
+     "composite_if_scored": -5.88,
      "hard_event_match": {
       "title": "THE BLOCK: North Korean hackers breached two Binance executives' computers before separate group stole $6.3 billion",
       "entity": "binance",
@@ -228,6 +228,39 @@
   },
   "news_items": [
    {
+    "type": "news",
+    "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+    "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+    "published_at": "2026-12-26T18:11:46.183000+00:00",
+    "source": "theblock.co",
+    "direction_score": -5,
+    "authenticity": 75,
+    "composite": -3.18,
+    "cluster": "event:coinbase:hack_loss",
+    "cluster_size": 7,
+    "cluster_latest_at": "2026-12-27T05:48:12.995000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-hack",
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+     "時": "2026-12-26T18:11:46.183000+00:00",
+     "地": null,
+     "物": [
+      "coinbase"
+     ]
+    }
+   },
+   {
     "type": "social",
     "title": "Injective 🥷 (@injective): Just a few more hours until the governance proposal to launch Injective Frontier, the official $INJ post-quantum testnet passes. Have you voted yet?",
     "url": "https://x.com/injective/status/2137051192257896826",
@@ -289,39 +322,6 @@
      "物": [
       "bitcoin",
       "ethereum"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
-    "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-    "published_at": "2026-12-26T18:11:46.183000+00:00",
-    "source": "theblock.co",
-    "direction_score": -5,
-    "authenticity": 75,
-    "composite": -3.2,
-    "cluster": "event:coinbase:hack_loss",
-    "cluster_size": 6,
-    "cluster_latest_at": "2026-12-27T04:15:05.426000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-hack",
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "THE BLOCK: Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
-     "時": "2026-12-26T18:11:46.183000+00:00",
-     "地": null,
-     "物": [
-      "coinbase"
      ]
     }
    },
@@ -429,7 +429,7 @@
     "source": "techcrunch.com",
     "direction_score": -5,
     "authenticity": 45,
-    "composite": -2.11,
+    "composite": -2.1,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:30:32.811000+00:00",
@@ -461,7 +461,7 @@
     "source": "theblock.co",
     "direction_score": -4,
     "authenticity": 65,
-    "composite": -2.43,
+    "composite": -2.41,
     "cluster": null,
     "cluster_size": 1,
     "cluster_latest_at": "2026-12-26T21:22:15.283000+00:00",
@@ -556,7 +556,7 @@
     "direction_score": -9,
     "authenticity": 75,
     "composite": 0.0,
-    "composite_if_scored": -5.92,
+    "composite_if_scored": -5.88,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -589,10 +589,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "binance_vision",
+   "price_source": "okx_fallback",
    "sim_last_bar_utc": "2026-12-27T00:00:00Z",
-   "last_close": 49297.83,
-   "bars": 999
+   "last_close": 49295.9,
+   "bars": 1199
   },
   "summaries": {
    "baseline": {
@@ -631,7 +631,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-27T05:42:05Z"
+  "generated_at_utc": "2026-12-27T05:57:14Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "exit_shadow_tf": "4h",
@@ -706,10 +706,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-27T04:16:35.590571+00:00",
-   "last_msg_at_utc": "2026-12-27T05:40:07.235898+00:00",
-   "last_item_at_utc": "2026-12-27T05:40:07.242112+00:00",
-   "msgs_total": 5,
-   "items_total": 5,
+   "last_msg_at_utc": "2026-12-27T05:48:17.159498+00:00",
+   "last_item_at_utc": "2026-12-27T05:48:17.193236+00:00",
+   "msgs_total": 6,
+   "items_total": 6,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -845,7 +845,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-27T05:41:41Z"
+  "generated_at_utc": "2026-12-27T05:56:44Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

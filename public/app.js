@@ -533,10 +533,10 @@ function renderAgentCards() {
     <div class="subcard flex-col gap-2">
       <div class="flex items-center justify-between gap-2">
         <span class="font-bold">新聞評分（已套用紙上移動停利）</span>
-        <span class="pill pill-sky">已套用紙上移動停利 · 硬事件主源 TreeNews</span>
+        <span class="pill pill-sky">已套用紙上移動停利 · 硬事件 TreeNews主源＋公告/RSS補漏</span>
       </div>
       <div class="text-xs muted break-any" style="line-height:1.55;">
-        最新 ${newsItemsArr.length} 則 BTC 新聞評分，已套用到紙上移動停利（非影子測試）；硬事件與評分主源為 TreeNews（WebSocket 秒級推送），交易所公告／RSS 補漏。<br/>
+        最新 ${newsItemsArr.length} 則 BTC 新聞評分，已套用到紙上移動停利（非影子測試）；硬事件與評分主源為 TreeNews（WebSocket 秒級推送），交易所公告／RSS 補漏候選同樣入帳判定。<br/>
         評分生成 ${fmtTpeGen(sc.generated_at_utc)}（${fmtAgeSpace(sc.generated_at_utc)}） · 台北時間${genAgeMin !== null && genAgeMin > 45 ? "。已超過 45 分鐘未更新，顯示的是上次評分。" : ""}
       </div>
       <div class="flex gap-2 mono">

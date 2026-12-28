@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T06:12:06.790733+00:00",
+ "generated_at_utc": "2026-12-28T06:17:01.986686+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48382.01,
+  "live_at_export": 48440.71,
   "last_closed_close": 48596.84,
   "snapshot_as_of_tpe": "2026-12-28T12:01:57+08:00"
  },
@@ -67,12 +67,12 @@
   "updated_at": "2026-12-28T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T06:11:52.353826+00:00",
-  "news_raw": 0.85,
-  "news_raw_uncapped": 0.85,
+  "generated_at_utc": "2026-12-28T06:16:50.726531+00:00",
+  "news_raw": -0.05,
+  "news_raw_uncapped": -0.05,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 94,
+   "pool_items": 95,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -183,7 +183,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": 1.19,
+  "news_smoothed": 1.14,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -246,7 +246,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.19,
+    "favorable_score": 1.14,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -262,7 +262,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.19,
+    "favorable_score": -1.14,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -286,7 +286,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.19,
+    "favorable_score": 1.14,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -302,7 +302,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.19,
+    "favorable_score": -1.14,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -321,6 +321,36 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "WSJ: North Korean hackers use US AI to steal faces, files and cryptocurrency",
+    "url": "https://cn.wsj.com/articles/%E6%9C%9D%E9%B2%9C%E9%BB%91%E5%AE%A2%E5%88%A9%E7%94%A8%E7%BE%8E%E5%9B%BDai%E7%9B%97%E7%94%A8%E4%BA%BA%E8%84%B8-%E7%AA%83%E5%8F%96%E6%96%87%E4%BB%B6%E5%92%8C%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81-56ebbebd",
+    "published_at": "2026-12-28T06:16:38.530000+00:00",
+    "source": "cn.wsj.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T06:16:38.530000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "WSJ: North Korean hackers use US AI to steal faces, files and cryptocurrency",
+     "時": "2026-12-28T06:16:38.530000+00:00",
+     "地": [
+      "korea"
+     ],
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "Here’s what happened in crypto today",
@@ -603,38 +633,6 @@
       "bitcoin"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "ZEC: Zcash: ZODL team proposes ending support for Lightwalletd at NU9 activation, steering wallets to Zinder and other indexers",
-    "url": "https://forum.zcashcommunity.com/t/60576",
-    "published_at": "2026-12-28T00:00:30.590000+00:00",
-    "source": "forum.zcashcommunity.com",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T00:00:30.590000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+support"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "ZEC: Zcash: ZODL team proposes ending support for Lightwalletd at NU9 activation, steering wallets to Zinder and other i",
-     "時": "2026-12-28T00:00:30.590000+00:00",
-     "地": null,
-     "物": [
-      "wallet"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -850,7 +848,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T06:12:06Z"
+  "generated_at_utc": "2026-12-28T06:17:01Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1436,7 +1434,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T06:12:09.901382+00:00",
+  "updated_at_utc": "2026-12-28T06:17:04.313205+00:00",
   "archived_entries": 1,
   "summary": {
    "n_closed": 0,
@@ -1610,10 +1608,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T05:06:32.965320+00:00",
-   "last_msg_at_utc": "2026-12-28T06:00:01.830409+00:00",
-   "last_item_at_utc": "2026-12-28T06:00:01.861759+00:00",
-   "msgs_total": 13,
-   "items_total": 13,
+   "last_msg_at_utc": "2026-12-28T06:16:42.563817+00:00",
+   "last_item_at_utc": "2026-12-28T06:16:42.592456+00:00",
+   "msgs_total": 14,
+   "items_total": 14,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1753,7 +1751,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T06:11:39Z"
+  "generated_at_utc": "2026-12-28T06:16:42Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

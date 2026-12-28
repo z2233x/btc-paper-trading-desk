@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T13:57:23.518478+00:00",
+ "generated_at_utc": "2026-12-28T14:02:16.559484+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48599.13,
+  "live_at_export": null,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,15 +79,17 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T13:56:52.135025+00:00",
+  "generated_at_utc": "2026-12-28T14:01:45.798548+00:00",
   "news_raw": 0.0,
   "news_raw_uncapped": 0.0,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
    "pool_items": 176,
    "selected_events": 10,
-   "selected_cluster_sizes": {},
-   "duplicates_suppressed_in_selected_clusters": 0,
+   "selected_cluster_sizes": {
+    "saylor": 3
+   },
+   "duplicates_suppressed_in_selected_clusters": 2,
    "hard_event_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
@@ -104,7 +106,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.63,
+     "composite_if_scored": -1.62,
      "hard_event_match": null
     },
     {
@@ -158,7 +160,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.63,
+     "composite_if_scored": -1.62,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -400,6 +402,40 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
+    "url": "https://view.tree.news/stories/CXVrEh5VQd2pRii0NgzG1w",
+    "published_at": "2026-12-28T11:01:44.247000+00:00",
+    "source": "view.tree.news",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "cluster": "saylor",
+    "cluster_size": 3,
+    "cluster_latest_at": "2026-12-28T14:01:18.906000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "saylor-neutral",
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
+     "時": "2026-12-28T11:01:44.247000+00:00",
+     "地": null,
+     "物": [
+      "coinbase",
+      "mstr"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "COINTELEGRAPH: Vietnam grants first crypto exchange license to SCEX",
@@ -675,36 +711,6 @@
       "quantum"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "PRN: Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion",
-    "url": "https://www.prnewswire.co.uk/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975142.html",
-    "published_at": "2026-12-28T13:30:02.794000+00:00",
-    "source": "prnewswire.co.uk",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T13:30:02.794000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "PRN: Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6",
-     "時": "2026-12-28T13:30:02.794000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -747,7 +753,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.63,
+    "composite_if_scored": -1.62,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -942,7 +948,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T13:57:09Z"
+  "generated_at_utc": "2026-12-28T14:01:59Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1594,7 +1600,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T13:57:26.491291+00:00",
+  "updated_at_utc": "2026-12-28T14:02:19.117058+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1741,7 +1747,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T13:57:09.944655+00:00",
+  "generated_at_utc": "2026-12-28T14:01:59.865831+00:00",
   "events_total": 479,
   "events_settled": 462,
   "events_pending": 17,
@@ -1861,11 +1867,11 @@
     "current_weight": 3,
     "n_events": 63,
     "btc_60m": {
-     "n": 62,
-     "mean_ret_pct": 0.0576,
-     "median_ret_pct": 0.0456,
-     "signed_mean_pct": 0.0576,
-     "hit_rate": 0.548
+     "n": 63,
+     "mean_ret_pct": 0.066,
+     "median_ret_pct": 0.0688,
+     "signed_mean_pct": 0.066,
+     "hit_rate": 0.556
     },
     "btc_240m": {
      "n": 62,
@@ -1875,11 +1881,11 @@
      "hit_rate": 0.613
     },
     "eth_60m": {
-     "n": 62,
-     "mean_ret_pct": 0.0786,
-     "median_ret_pct": 0.0485,
-     "signed_mean_pct": 0.0786,
-     "hit_rate": 0.565
+     "n": 63,
+     "mean_ret_pct": 0.0853,
+     "median_ret_pct": 0.0703,
+     "signed_mean_pct": 0.0853,
+     "hit_rate": 0.571
     },
     "eth_240m": {
      "n": 62,
@@ -2581,11 +2587,11 @@
     "current_weight": 3,
     "n_events": 15,
     "btc_60m": {
-     "n": 14,
-     "mean_ret_pct": 0.2883,
-     "median_ret_pct": 0.3046,
-     "signed_mean_pct": 0.2883,
-     "hit_rate": 0.857
+     "n": 15,
+     "mean_ret_pct": 0.3082,
+     "median_ret_pct": 0.3242,
+     "signed_mean_pct": 0.3082,
+     "hit_rate": 0.867
     },
     "btc_240m": {
      "n": 14,
@@ -2595,11 +2601,11 @@
      "hit_rate": 0.571
     },
     "eth_60m": {
-     "n": 14,
-     "mean_ret_pct": 0.3881,
-     "median_ret_pct": 0.3405,
-     "signed_mean_pct": 0.3881,
-     "hit_rate": 0.857
+     "n": 15,
+     "mean_ret_pct": 0.3957,
+     "median_ret_pct": 0.3632,
+     "signed_mean_pct": 0.3957,
+     "hit_rate": 0.867
     },
     "eth_240m": {
      "n": 14,
@@ -5627,10 +5633,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T13:16:37.537892+00:00",
-   "last_msg_at_utc": "2026-12-28T13:57:05.009843+00:00",
-   "last_item_at_utc": "2026-12-28T13:57:05.018471+00:00",
-   "msgs_total": 24,
-   "items_total": 24,
+   "last_msg_at_utc": "2026-12-28T14:02:10.872734+00:00",
+   "last_item_at_utc": "2026-12-28T14:02:10.904665+00:00",
+   "msgs_total": 27,
+   "items_total": 27,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5768,7 +5774,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T13:57:05Z"
+  "generated_at_utc": "2026-12-28T14:02:10Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

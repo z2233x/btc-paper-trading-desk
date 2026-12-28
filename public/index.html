@@ -521,6 +521,59 @@
     .q-table td:first-child, .q-table th:first-child { text-align: left; }
     .q-table tr:last-child td { border-bottom: none; }
     .q-sub-title { font-size: 12px; font-weight: 700; color: #e2e8f0; }
+
+    /* 首屏 BTC 圖表（2026-12-28 修空白：canvas K線+布林軌+價格軸） */
+    .chart-wrap {
+      position: relative;
+      width: 100%;
+      height: 280px;
+      background: #060a12;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    @media (max-width: 640px) { .chart-wrap { height: 230px; } }
+    #btcChart { display: block; width: 100%; height: 100%; }
+    .chart-legend {
+      display: flex; flex-wrap: wrap; gap: 4px 12px;
+      font-size: 11px; color: #cbd5e1; min-width: 0;
+    }
+    .chart-legend-item { display: inline-flex; align-items: center; gap: 5px; overflow-wrap: anywhere; }
+    .chart-legend-item i { width: 14px; height: 3px; border-radius: 2px; display: inline-block; flex-shrink: 0; }
+
+    /* 距觸發距離列 */
+    .trigger-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    @media (min-width: 720px) {
+      .trigger-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    /* 策略文字不截斷：整行換行顯示（2026-12-28） */
+    .strategy-label {
+      flex: 1 1 100%;
+      min-width: 0;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      line-height: 1.5;
+    }
+
+    /* 新聞分數條（app.js scoreBarHtml 使用，原缺 CSS 造成空白） */
+    .score-track {
+      position: relative;
+      height: 8px;
+      border-radius: 999px;
+      background: #1e293b;
+      overflow: hidden;
+    }
+    .score-mid {
+      position: absolute; left: 50%; top: 0; bottom: 0;
+      width: 1px; background: #64748b;
+    }
+    .score-fill { position: absolute; top: 0; bottom: 0; border-radius: 999px; }
   </style>
 </head>
 <body>
@@ -589,11 +642,25 @@
       </details>
     </header>
 
+    <!-- 1b. 首屏 BTC 4h 圖表＋距觸發距離（2026-12-28） -->
+    <section class="panel flex-col gap-2">
+      <div class="sec-head" style="margin-bottom:0;">
+        <div class="sec-title">BTC 4h K線與布林通道</div>
+        <span id="chartMeta" class="text-xs muted mono">圖表載入中…</span>
+      </div>
+      <div class="chart-wrap"><canvas id="btcChart" aria-label="BTC 4小時K線與布林通道圖"></canvas></div>
+      <div id="chartLegend" class="chart-legend"></div>
+      <div id="triggerDistance" class="trigger-grid mono">
+        <div class="kv-box"><div class="kv-label">距觸發距離</div><div class="text-xs muted" style="margin-top:4px;">等待 feed 布林軌道…</div></div>
+      </div>
+      <div class="text-2xs muted break-any">觸發定義：4h 收盤嚴格穿越軌道（前一根收盤在軌內、本根收盤在軌外）才產生訊號、次根開盤成交；軌道於每根收盤重算，下方距離以 feed 最新軌道與現價估算，僅供參考、不保證觸發。</div>
+    </section>
+
     <!-- 2. 策略引擎、峰值鎖定與持倉權益 -->
     <section class="panel flex-col gap-3">
       <div class="sec-head" style="margin-bottom:0;">
         <div class="sec-title">策略引擎與紙上權益</div>
-        <span id="strategyLabel" class="text-xs muted mono break-any">—</span>
+        <span id="strategyLabel" class="text-xs muted mono strategy-label">—</span>
       </div>
       <div id="engineCardsGrid" class="engine-cards-grid"></div>
       <div id="positionPanel" class="flex-col gap-2"></div>

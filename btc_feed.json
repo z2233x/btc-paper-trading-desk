@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T21:22:33.362025+00:00",
+ "generated_at_utc": "2026-12-28T21:27:33.263397+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48835.12,
+  "live_at_export": 48892.95,
   "last_closed_close": 48593.23,
   "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T04:01:58+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T21:21:55.793155+00:00",
-  "news_raw": -2.6,
-  "news_raw_uncapped": -2.6,
+  "generated_at_utc": "2026-12-28T21:27:02.323412+00:00",
+  "news_raw": -1.7,
+  "news_raw_uncapped": -1.7,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 230,
+   "pool_items": 228,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -128,13 +128,13 @@
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "cluster": null,
-     "composite_if_scored": -2.08,
+     "composite_if_scored": -2.07,
      "hard_event_match": null
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
      "cluster": null,
-     "composite_if_scored": -2.21,
+     "composite_if_scored": -2.2,
      "hard_event_match": null
     },
     {
@@ -220,12 +220,12 @@
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
-     "composite_if_scored": -2.08,
+     "composite_if_scored": -2.07,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
-     "composite_if_scored": -2.21,
+     "composite_if_scored": -2.2,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -479,6 +479,73 @@
   "news_items": [
    {
     "type": "news",
+    "title": "UNCHAINED: Lido Lays Out a Plan to Protect 9.6 Million Staked ETH From Quantum Computers",
+    "url": "https://unchainedcrypto.com/lido-lays-out-a-plan-to-protect-9-6-million-staked-eth-from-quantum-computers",
+    "published_at": "2026-12-28T21:25:08.611000+00:00",
+    "source": "unchainedcrypto.com",
+    "direction_score": 2,
+    "authenticity": 45,
+    "composite": 0.9,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T21:25:08.611000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+protect",
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "UNCHAINED: Lido Lays Out a Plan to Protect 9",
+     "時": "2026-12-28T21:25:08.611000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "BLOOMBERG: Stock Movers: Norwegian Cruise USA Rare Earth Coinbase (Podcast)",
+    "url": "https://www.bloomberg.com/news/audio/2026-12-28/stock-movers-norwegian-cruise-usa-rare-earth-coinbase-podcast",
+    "published_at": "2026-12-28T21:23:31.030000+00:00",
+    "source": "bloomberg.com",
+    "direction_score": 0,
+    "authenticity": 85,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T21:23:31.030000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "BLOOMBERG: Stock Movers: Norwegian Cruise USA Rare Earth Coinbase (Podcast)",
+     "時": "2026-12-28T21:23:31.030000+00:00",
+     "地": [
+      "usa"
+     ],
+     "物": [
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "news",
     "title": "COINTELEGRAPH: Bitget Wallet denies breach after discovery of fake AI agent tools",
     "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
     "published_at": "2026-12-28T21:15:02.909000+00:00",
@@ -688,72 +755,6 @@
     }
    },
    {
-    "type": "news",
-    "title": "UNCHAINED: Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt",
-    "url": "https://unchainedcrypto.com/binance-owned-korean-exchange-gopax-reopens-after-a-52-day-trading-halt",
-    "published_at": "2026-12-28T20:25:08.578000+00:00",
-    "source": "unchainedcrypto.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T20:25:08.578000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "binance-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "UNCHAINED: Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt",
-     "時": "2026-12-28T20:25:08.578000+00:00",
-     "地": [
-      "korea"
-     ],
-     "物": [
-      "exchange",
-      "binance"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "UNCHAINED: Espresso CEO Says Bitcoin Should Not Rush a Quantum Soft Fork Without Consensus",
-    "url": "https://unchainedcrypto.com/espresso-ceo-says-bitcoin-should-not-rush-a-quantum-soft-fork-without-consensus",
-    "published_at": "2026-12-28T20:05:09.764000+00:00",
-    "source": "unchainedcrypto.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T20:05:09.764000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "UNCHAINED: Espresso CEO Says Bitcoin Should Not Rush a Quantum Soft Fork Without Consensus",
-     "時": "2026-12-28T20:05:09.764000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "quantum"
-     ]
-    }
-   },
-   {
     "type": "social",
     "title": "Aave (@aave): New governance forum thread at: @LlamaRisk [ARFC] Frozen LST and LRT Unwind on Aave V3 Core [Governance] Summary LlamaRisk proposes the next step in unwinding frozen LSTs and LRTs on Aave V3 Ethereum Core. This is a follow-up to the ARFC on Repositioning Aave V3 Core Around Established",
     "url": "https://discord.com/channels/602826299974877205/823583274864607282/1587192446842962069",
@@ -886,7 +887,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.08,
+    "composite_if_scored": -2.07,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -901,7 +902,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.21,
+    "composite_if_scored": -2.2,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1126,7 +1127,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T21:22:07Z"
+  "generated_at_utc": "2026-12-28T21:27:13Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1820,7 +1821,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T21:22:35.902437+00:00",
+  "updated_at_utc": "2026-12-28T21:27:35.248472+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1967,10 +1968,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T21:22:07.984480+00:00",
+  "generated_at_utc": "2026-12-28T21:27:13.994270+00:00",
   "events_total": 502,
-  "events_settled": 492,
-  "events_pending": 10,
+  "events_settled": 491,
+  "events_pending": 11,
   "keywords_tracked": 107,
   "keywords": [
    {
@@ -2802,42 +2803,6 @@
     "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=-0.2329%"
    },
    {
-    "keyword": "buy",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 15,
-    "btc_60m": {
-     "n": 15,
-     "mean_ret_pct": 0.3082,
-     "median_ret_pct": 0.3242,
-     "signed_mean_pct": 0.3082,
-     "hit_rate": 0.867
-    },
-    "btc_240m": {
-     "n": 15,
-     "mean_ret_pct": 0.1946,
-     "median_ret_pct": 0.7058,
-     "signed_mean_pct": 0.1946,
-     "hit_rate": 0.6
-    },
-    "eth_60m": {
-     "n": 15,
-     "mean_ret_pct": 0.3957,
-     "median_ret_pct": 0.3632,
-     "signed_mean_pct": 0.3957,
-     "hit_rate": 0.867
-    },
-    "eth_240m": {
-     "n": 15,
-     "mean_ret_pct": 0.3508,
-     "median_ret_pct": 0.6366,
-     "signed_mean_pct": 0.3508,
-     "hit_rate": 0.6
-    },
-    "suggested_weight": 0.17,
-    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=0.1946%"
-   },
-   {
     "keyword": "quantum-resistant",
     "direction": 1,
     "current_weight": 3,
@@ -2944,6 +2909,42 @@
     },
     "suggested_weight": -0.07,
     "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=0.079%"
+   },
+   {
+    "keyword": "buy",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 14,
+    "btc_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.3099,
+     "median_ret_pct": 0.3401,
+     "signed_mean_pct": 0.3099,
+     "hit_rate": 0.857
+    },
+    "btc_240m": {
+     "n": 14,
+     "mean_ret_pct": 0.2745,
+     "median_ret_pct": 0.7376,
+     "signed_mean_pct": 0.2745,
+     "hit_rate": 0.643
+    },
+    "eth_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.4073,
+     "median_ret_pct": 0.4108,
+     "signed_mean_pct": 0.4073,
+     "hit_rate": 0.857
+    },
+    "eth_240m": {
+     "n": 14,
+     "mean_ret_pct": 0.4321,
+     "median_ret_pct": 0.761,
+     "signed_mean_pct": 0.4321,
+     "hit_rate": 0.643
+    },
+    "suggested_weight": 0.23,
+    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=0.2745%"
    },
    {
     "keyword": "buys",
@@ -4170,6 +4171,42 @@
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
+    "keyword": "protect",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 4,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.1042,
+     "median_ret_pct": 0.2495,
+     "signed_mean_pct": 0.1042,
+     "hit_rate": 0.667
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": -0.4905,
+     "median_ret_pct": -0.198,
+     "signed_mean_pct": -0.4905,
+     "hit_rate": 0.333
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.2566,
+     "median_ret_pct": 0.2233,
+     "signed_mean_pct": 0.2566,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": -0.8728,
+     "median_ret_pct": -0.2846,
+     "signed_mean_pct": -0.8728,
+     "hit_rate": 0.333
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
     "keyword": "bankruptcy",
     "direction": -1,
     "current_weight": -5,
@@ -4345,42 +4382,6 @@
      "median_ret_pct": 0.8416,
      "signed_mean_pct": 0.9829,
      "hit_rate": 1.0
-    },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
-   },
-   {
-    "keyword": "protect",
-    "direction": 1,
-    "current_weight": 2,
-    "n_events": 3,
-    "btc_60m": {
-     "n": 3,
-     "mean_ret_pct": 0.1042,
-     "median_ret_pct": 0.2495,
-     "signed_mean_pct": 0.1042,
-     "hit_rate": 0.667
-    },
-    "btc_240m": {
-     "n": 3,
-     "mean_ret_pct": -0.4905,
-     "median_ret_pct": -0.198,
-     "signed_mean_pct": -0.4905,
-     "hit_rate": 0.333
-    },
-    "eth_60m": {
-     "n": 3,
-     "mean_ret_pct": 0.2566,
-     "median_ret_pct": 0.2233,
-     "signed_mean_pct": 0.2566,
-     "hit_rate": 0.667
-    },
-    "eth_240m": {
-     "n": 3,
-     "mean_ret_pct": -0.8728,
-     "median_ret_pct": -0.2846,
-     "signed_mean_pct": -0.8728,
-     "hit_rate": 0.333
     },
     "suggested_weight": null,
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
@@ -4962,42 +4963,6 @@
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
-    "keyword": "trump-pro-crypto",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 2,
-    "btc_60m": {
-     "n": 2,
-     "mean_ret_pct": 0.1845,
-     "median_ret_pct": 0.1845,
-     "signed_mean_pct": 0.1845,
-     "hit_rate": 1.0
-    },
-    "btc_240m": {
-     "n": 2,
-     "mean_ret_pct": -0.0499,
-     "median_ret_pct": -0.0499,
-     "signed_mean_pct": -0.0499,
-     "hit_rate": 0.5
-    },
-    "eth_60m": {
-     "n": 2,
-     "mean_ret_pct": 0.1482,
-     "median_ret_pct": 0.1482,
-     "signed_mean_pct": 0.1482,
-     "hit_rate": 1.0
-    },
-    "eth_240m": {
-     "n": 2,
-     "mean_ret_pct": -0.0755,
-     "median_ret_pct": -0.0755,
-     "signed_mean_pct": -0.0755,
-     "hit_rate": 0.5
-    },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
-   },
-   {
     "keyword": "淨流出",
     "direction": -1,
     "current_weight": -4,
@@ -5281,6 +5246,42 @@
      "median_ret_pct": -0.6252,
      "signed_mean_pct": -0.6252,
      "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "trump-pro-crypto",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.0838,
+     "median_ret_pct": 0.0838,
+     "signed_mean_pct": 0.0838,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.8238,
+     "median_ret_pct": 0.8238,
+     "signed_mean_pct": 0.8238,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.0627,
+     "median_ret_pct": 0.0627,
+     "signed_mean_pct": 0.0627,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.6366,
+     "median_ret_pct": 0.6366,
+     "signed_mean_pct": 0.6366,
+     "hit_rate": 1.0
     },
     "suggested_weight": null,
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
@@ -5881,10 +5882,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T21:06:32.794802+00:00",
-   "last_msg_at_utc": "2026-12-28T21:15:07.181445+00:00",
-   "last_item_at_utc": "2026-12-28T21:15:07.247610+00:00",
-   "msgs_total": 2,
-   "items_total": 2,
+   "last_msg_at_utc": "2026-12-28T21:25:12.913174+00:00",
+   "last_item_at_utc": "2026-12-28T21:25:12.981545+00:00",
+   "msgs_total": 4,
+   "items_total": 4,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6080,7 +6081,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T21:21:39Z"
+  "generated_at_utc": "2026-12-28T21:26:43Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

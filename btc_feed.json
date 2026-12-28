@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T10:22:01.454482+00:00",
+ "generated_at_utc": "2026-12-28T10:27:02.608906+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48323.64,
+  "live_at_export": 48260.67,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T10:21:51.168800+00:00",
+  "generated_at_utc": "2026-12-28T10:26:52.360604+00:00",
   "news_raw": -1.05,
   "news_raw_uncapped": -1.05,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 129,
+   "pool_items": 130,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -122,7 +122,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.81,
+     "composite_if_scored": -1.8,
      "hard_event_match": null
     },
     {
@@ -163,7 +163,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.81,
+     "composite_if_scored": -1.8,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -404,6 +404,38 @@
   "news_items": [
    {
     "type": "social",
+    "title": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956) RI details:: 🟡 Stuck Transactions for more than 600 blocks Detected! Tx: 2355\\.\\.4415 (https://runescan.io/tx/2355EA65AE2755F02C28B9DF555D980FAE03F412D09CC5B5EB933068D5FB4415) OU",
+    "url": "https://discord.com/channels/838986635756044328/1305970141808295976/1587053281291804716",
+    "published_at": "2026-12-28T10:23:10.863000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T10:23:10.863000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956",
+     "時": "2026-12-28T10:23:10.863000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
+   {
+    "type": "social",
     "title": "0G Foundation (@0G_Foundation): Most AI networks spent 2026 talking about what they might build. Across the 0G ecosystem, builders shipped an open economy you can actually use: - 0G Chain live with 100+ models and 1,105.61B tokens served - USDZ launched as a 1:1 PYUSD-backed stablecoin on 0G Chain -",
     "url": "https://x.com/0G_Foundation/status/2137492287546331634",
     "published_at": "2026-12-28T10:14:09.238000+00:00",
@@ -588,38 +620,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "THORChain (@THORChain): : Triggered by: High_outbound_volume_600 : Alert Type: High_outbound_volume_600 (C-13956) RI details:: (START) High volume of transactions detected in THORChain outbound queue: Transaction Count: 501 : Chain: Ethereum Timestamp: 2026-12-28 09:45 UTC (in your time zone) Catego",
-    "url": "https://discord.com/channels/838986635756044328/1305970141808295976/1587043808254754877",
-    "published_at": "2026-12-28T09:45:31.593000+00:00",
-    "source": "discord.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T09:45:31.593000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "THORChain (@THORChain): : Triggered by: High_outbound_volume_600 : Alert Type: High_outbound_volume_600 (C-13956) RI det",
-     "時": "2026-12-28T09:45:31.593000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "THE BLOCK: Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
     "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
@@ -786,7 +786,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.81,
+    "composite_if_scored": -1.8,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -906,7 +906,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T10:22:01Z"
+  "generated_at_utc": "2026-12-28T10:27:02Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1512,7 +1512,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T10:22:04.059188+00:00",
+  "updated_at_utc": "2026-12-28T10:27:05.354314+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1715,10 +1715,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T10:13:13.833226+00:00",
-   "last_msg_at_utc": "2026-12-28T10:14:08.470020+00:00",
-   "last_item_at_utc": "2026-12-28T10:12:18.413425+00:00",
-   "msgs_total": 25,
-   "items_total": 24,
+   "last_msg_at_utc": "2026-12-28T10:23:10.088455+00:00",
+   "last_item_at_utc": "2026-12-28T10:23:10.103425+00:00",
+   "msgs_total": 26,
+   "items_total": 26,
    "reconnects": 11,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1858,7 +1858,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T10:21:39Z"
+  "generated_at_utc": "2026-12-28T10:26:37Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

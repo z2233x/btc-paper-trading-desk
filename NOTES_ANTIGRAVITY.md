@@ -120,4 +120,4 @@
 ## 關鍵字影響記錄（2026-12-28 使用者同意，影子校準參考）
 - 每則新聞關鍵字出現後 BTC/ETH 1h/4h 漲跌統計：`quant-backtest/news_shadow/keyword_impact.py`（pool+shadow_log 歷史回填 url 去重、現行 O/P 詞表重算、Binance vision 1m 收盤失敗切 OKX、快取只補缺口）；逐事件帳本 `keyword_impact_log.jsonl`、彙總 `keyword_impact.json`，併入新聞排程每輪（評分輪）執行。
 - 每關鍵字：n、BTC/ETH 1h/4h 平均/中位報酬、方向命中率、signed_mean（方向調整後）、suggested_weight（n>=5 收縮估計 shrink=n/(n+20)、raw=signed_mean_4h_btc/0.5%、clamp ±6，僅參考）。
-- 純影子：不改評分權重、不套用新聞調整、不干擾 4h 主帳；一則多關鍵字/窗重疊，相關非因果。feed 新增 `keyword_impact` 彙總；網站新增 #keywordImpactPanel（樣本前 15），需重新部署才顯示。
+- 純影子：不改評分權重、不套用新聞調整、不干擾 4h 主帳；一則多關鍵字/窗重疊，相關非因果。feed 保留 `keyword_impact` 彙總與帳本記錄；網站面板已依使用者要求於 2026-12-28 移除顯示（#keywordImpactPanel 與 renderKeywordImpact 刪除，記錄保留），重新部署後生效，勿未經同意加回顯示。

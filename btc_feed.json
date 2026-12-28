@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T07:42:30.170344+00:00",
+ "generated_at_utc": "2026-12-28T07:47:27.588069+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 47865.77,
+  "live_at_export": 47751.79,
   "last_closed_close": 48596.84,
   "snapshot_as_of_tpe": "2026-12-28T12:01:57+08:00"
  },
@@ -67,7 +67,7 @@
   "updated_at": "2026-12-28T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T07:42:09.391720+00:00",
+  "generated_at_utc": "2026-12-28T07:47:15.531264+00:00",
   "news_raw": 0.75,
   "news_raw_uncapped": 0.75,
   "dedup_summary": {
@@ -92,7 +92,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -1.24,
+     "composite_if_scored": -1.23,
      "hard_event_match": {
       "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
       "entity": "binance",
@@ -110,7 +110,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.95,
+     "composite_if_scored": -1.94,
      "hard_event_match": null
     },
     {
@@ -128,7 +128,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -1.24,
+     "composite_if_scored": -1.23,
      "hard_event_match": null
     }
    ],
@@ -151,7 +151,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.95,
+     "composite_if_scored": -1.94,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -166,13 +166,13 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -1.24,
+     "composite_if_scored": -1.23,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     }
    ],
    "retrospective_old_case_excluded_count": 7
   },
-  "news_smoothed": 0.4,
+  "news_smoothed": 0.41,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -235,7 +235,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.4,
+    "favorable_score": 0.41,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -251,7 +251,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.4,
+    "favorable_score": -0.41,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -275,7 +275,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.4,
+    "favorable_score": 0.41,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -291,7 +291,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.4,
+    "favorable_score": -0.41,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -664,7 +664,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.24,
+    "composite_if_scored": -1.23,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -700,7 +700,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.95,
+    "composite_if_scored": -1.94,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -745,7 +745,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.24,
+    "composite_if_scored": -1.23,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -822,7 +822,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T07:42:22Z"
+  "generated_at_utc": "2026-12-28T07:47:27Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1408,7 +1408,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T07:42:32.346910+00:00",
+  "updated_at_utc": "2026-12-28T07:47:30.090848+00:00",
   "archived_entries": 1,
   "summary": {
    "n_closed": 0,
@@ -1582,10 +1582,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T06:56:41.988988+00:00",
-   "last_msg_at_utc": "2026-12-28T07:40:46.636928+00:00",
-   "last_item_at_utc": "2026-12-28T07:40:46.654957+00:00",
-   "msgs_total": 24,
-   "items_total": 24,
+   "last_msg_at_utc": "2026-12-28T07:45:51.002408+00:00",
+   "last_item_at_utc": "2026-12-28T07:45:51.014988+00:00",
+   "msgs_total": 25,
+   "items_total": 25,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1725,7 +1725,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T07:41:41Z"
+  "generated_at_utc": "2026-12-28T07:46:51Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T14:52:27.351039+00:00",
+ "generated_at_utc": "2026-12-28T14:57:23.697938+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48508.66,
+  "live_at_export": 48469.06,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T14:51:56.441435+00:00",
-  "news_raw": 0.0,
-  "news_raw_uncapped": 0.0,
+  "generated_at_utc": "2026-12-28T14:56:49.766261+00:00",
+  "news_raw": -0.75,
+  "news_raw_uncapped": -0.75,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 180,
+   "pool_items": 182,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "saylor": 4
@@ -94,7 +94,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": null,
-     "composite_if_scored": -1.01,
+     "composite_if_scored": -1.0,
      "hard_event_match": null
     },
     {
@@ -106,7 +106,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.59,
+     "composite_if_scored": -1.58,
      "hard_event_match": null
     },
     {
@@ -118,7 +118,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.74,
+     "composite_if_scored": 1.73,
      "hard_event_match": null
     },
     {
@@ -168,7 +168,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-     "composite_if_scored": -1.01,
+     "composite_if_scored": -1.0,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -178,7 +178,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.59,
+     "composite_if_scored": -1.58,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -188,7 +188,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.74,
+     "composite_if_scored": 1.73,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -209,7 +209,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": -0.1,
+  "news_smoothed": -0.13,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -293,7 +293,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.1,
+    "favorable_score": -0.13,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -309,7 +309,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.1,
+    "favorable_score": 0.13,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -326,9 +326,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T14:46:49.983865+00:00",
+     "last_at_utc": "2026-12-28T14:51:56.441435+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T18:46:49.983865+00:00"
+     "next_allowed_at_utc": "2026-12-28T18:51:56.441435+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -342,7 +342,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.1,
+    "favorable_score": 0.13,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -359,9 +359,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T14:46:49.983865+00:00",
+     "last_at_utc": "2026-12-28T14:51:56.441435+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T18:46:49.983865+00:00"
+     "next_allowed_at_utc": "2026-12-28T18:51:56.441435+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -373,7 +373,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.1,
+    "favorable_score": -0.13,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -389,7 +389,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.1,
+    "favorable_score": 0.13,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -406,9 +406,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T14:46:49.983865+00:00",
+     "last_at_utc": "2026-12-28T14:51:56.441435+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T18:46:49.983865+00:00"
+     "next_allowed_at_utc": "2026-12-28T18:51:56.441435+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -422,7 +422,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.1,
+    "favorable_score": 0.13,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -439,15 +439,83 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T14:46:49.983865+00:00",
+     "last_at_utc": "2026-12-28T14:51:56.441435+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T18:46:49.983865+00:00"
+     "next_allowed_at_utc": "2026-12-28T18:51:56.441435+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Robinhood (@RobinhoodApp)",
+    "url": "",
+    "published_at": "2026-12-28T14:52:22.873000+00:00",
+    "source": "",
+    "direction_score": 0,
+    "authenticity": 0,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T14:52:22.873000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "robinhood-neutral"
+    ],
+    "decomposition": {
+     "人": [
+      "robinhood"
+     ],
+     "事": "Robinhood (@RobinhoodApp)",
+     "時": "2026-12-28T14:52:22.873000+00:00",
+     "地": null,
+     "物": [
+      "robinhood"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Robinhood (@RobinhoodApp): We found your people. In the latest In:Focus video, Alysha takes us inside Robinhood Social. Now available to everyone.",
+    "url": "https://x.com/RobinhoodApp/status/2137562306456559753",
+    "published_at": "2026-12-28T14:52:22.873000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T14:52:22.873000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "robinhood-neutral"
+    ],
+    "decomposition": {
+     "人": [
+      "robinhood"
+     ],
+     "事": "Robinhood (@RobinhoodApp): We found your people",
+     "時": "2026-12-28T14:52:22.873000+00:00",
+     "地": null,
+     "物": [
+      "robinhood"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Cardano (@Cardano): Roundtable Talk Shorts: Crypto Protocol Security. Why One Code Change Resets Your Audit. How long does an audit really last? At a recent Roundtable Talk on \"Smart Contract Security, and Continuous Auditing: Why One Check Is No Longer Enough\", @phil_uplc explains why the audit you",
@@ -667,34 +735,6 @@
     }
    },
    {
-    "type": "news",
-    "title": "CROWDFUNDINSIDER: Chinese Authorities Alert AI Devs to New Crypto Mining Malware Targeting Claude Code and Cursor",
-    "url": "https://www.crowdfundinsider.com/2026/12/332759-chinese-authorities-alert-ai-devs-to-new-crypto-mining-malware-targeting-claude-code-and-cursor",
-    "published_at": "2026-12-28T13:34:10.839000+00:00",
-    "source": "crowdfundinsider.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T13:34:10.839000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "CROWDFUNDINSIDER: Chinese Authorities Alert AI Devs to New Crypto Mining Malware Targeting Claude Code and Cursor",
-     "時": "2026-12-28T13:34:10.839000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
     "type": "social",
     "title": "Lookonchain (@lookonchain): AguilaTrades(@AguilaTrades) is back after a series of liquidations! He deposited 172,980 $USDC into Hyperliquid and opened a 40x long on 100 $BTC ($4.85M). Entry price: $48,249.6 Liq. price: $47,110.39 https://x.com/lookonchain/status/2134874230542205214",
     "url": "https://x.com/lookonchain/status/2137542577503281249",
@@ -725,39 +765,6 @@
       "btc"
      ]
     }
-   },
-   {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): BitMine Reaches 5% of Ethereum Supply, Repurchases $27M in Shares BitMine announced that its ETH holdings reached 6.117 million tokens as of December 27, representing 5% of Ethereum’s total supply and achieving its accumulation target. The company repurchased approxima",
-    "url": "https://x.com/WuBlockchain/status/2137542568095408455",
-    "published_at": "2026-12-28T13:33:56.971000+00:00",
-    "source": "x.com",
-    "direction_score": 3,
-    "authenticity": 25,
-    "composite": 0.75,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T13:33:56.971000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+accumulation",
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Wu Blockchain (@WuBlockchain): BitMine Reaches 5% of Ethereum Supply, Repurchases $27M in Shares BitMine announced that ",
-     "時": "2026-12-28T13:33:56.971000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -770,7 +777,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.01,
+    "composite_if_scored": -1.0,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -800,7 +807,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.59,
+    "composite_if_scored": -1.58,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -830,7 +837,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.74,
+    "composite_if_scored": 1.73,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1031,7 +1038,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T14:52:10Z"
+  "generated_at_utc": "2026-12-28T14:57:05Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1683,7 +1690,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T14:52:29.282378+00:00",
+  "updated_at_utc": "2026-12-28T14:57:27.061405+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1830,7 +1837,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T14:52:10.372787+00:00",
+  "generated_at_utc": "2026-12-28T14:57:05.748116+00:00",
   "events_total": 483,
   "events_settled": 466,
   "events_pending": 17,
@@ -5907,7 +5914,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T14:52:22Z"
+  "generated_at_utc": "2026-12-28T14:56:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

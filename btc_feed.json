@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T15:12:40.642357+00:00",
+ "generated_at_utc": "2026-12-28T15:17:22.805058+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48634.27,
+  "live_at_export": 48552.48,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T15:12:08.702297+00:00",
+  "generated_at_utc": "2026-12-28T15:17:00.626450+00:00",
   "news_raw": 0.0,
   "news_raw_uncapped": 0.0,
   "dedup_summary": {
@@ -94,7 +94,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": null,
-     "composite_if_scored": -1.0,
+     "composite_if_scored": -0.99,
      "hard_event_match": null
     },
     {
@@ -124,7 +124,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.81,
+     "composite_if_scored": -0.8,
      "hard_event_match": null
     },
     {
@@ -168,7 +168,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-     "composite_if_scored": -1.0,
+     "composite_if_scored": -0.99,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -193,7 +193,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.81,
+     "composite_if_scored": -0.8,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -326,9 +326,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:07:07.588097+00:00",
+     "last_at_utc": "2026-12-28T15:12:08.702297+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:07:07.588097+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:12:08.702297+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -359,9 +359,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:07:07.588097+00:00",
+     "last_at_utc": "2026-12-28T15:12:08.702297+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:07:07.588097+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:12:08.702297+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -406,9 +406,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:07:07.588097+00:00",
+     "last_at_utc": "2026-12-28T15:12:08.702297+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:07:07.588097+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:12:08.702297+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -439,9 +439,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:07:07.588097+00:00",
+     "last_at_utc": "2026-12-28T15:12:08.702297+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:07:07.588097+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:12:08.702297+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -770,7 +770,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.0,
+    "composite_if_scored": -0.99,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -845,7 +845,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.81,
+    "composite_if_scored": -0.8,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1031,7 +1031,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T15:12:24Z"
+  "generated_at_utc": "2026-12-28T15:17:10Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1683,7 +1683,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T15:12:43.209150+00:00",
+  "updated_at_utc": "2026-12-28T15:17:25.700453+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1830,7 +1830,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T15:12:24.425352+00:00",
+  "generated_at_utc": "2026-12-28T15:17:10.869369+00:00",
   "events_total": 483,
   "events_settled": 467,
   "events_pending": 16,
@@ -5745,10 +5745,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T15:11:39.692473+00:00",
-   "last_msg_at_utc": "2026-12-28T15:12:02.740709+00:00",
-   "last_item_at_utc": null,
-   "msgs_total": 1,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-28T15:16:22.445160+00:00",
+   "last_item_at_utc": "2026-12-28T15:16:22.487535+00:00",
+   "msgs_total": 2,
+   "items_total": 2,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5915,7 +5915,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T15:12:02Z"
+  "generated_at_utc": "2026-12-28T15:16:38Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

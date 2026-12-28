@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T22:27:17.703953+00:00",
+ "generated_at_utc": "2026-12-28T22:32:35.408137+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48621.27,
+  "live_at_export": 48488.32,
   "last_closed_close": 48593.23,
   "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T04:01:58+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T22:26:49.349586+00:00",
-  "news_raw": -1.7,
-  "news_raw_uncapped": -1.7,
+  "generated_at_utc": "2026-12-28T22:32:01.263271+00:00",
+  "news_raw": 0.9,
+  "news_raw_uncapped": 0.9,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 231,
+   "pool_items": 232,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -128,7 +128,7 @@
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "cluster": null,
-     "composite_if_scored": -2.02,
+     "composite_if_scored": -2.01,
      "hard_event_match": null
     },
     {
@@ -170,7 +170,7 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -1.24,
+     "composite_if_scored": -1.23,
      "hard_event_match": null
     },
     {
@@ -220,7 +220,7 @@
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
-     "composite_if_scored": -2.02,
+     "composite_if_scored": -2.01,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -255,13 +255,13 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -1.24,
+     "composite_if_scored": -1.23,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     }
    ],
    "retrospective_old_case_excluded_count": 14
   },
-  "news_smoothed": -1.67,
+  "news_smoothed": -1.56,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -322,7 +322,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.67,
+    "favorable_score": -1.56,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -338,8 +338,8 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.67,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "favorable_score": 1.56,
+    "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -353,14 +353,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T18:31:48.153630+00:00",
      "last_pct": 1,
      "next_allowed_at_utc": "2026-12-28T22:31:48.153630+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 0
+    "effective_pct": 15
    },
    "current_position": {
     "dir": -1,
@@ -371,8 +371,8 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.67,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "favorable_score": 1.56,
+    "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -386,14 +386,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T18:31:48.153630+00:00",
      "last_pct": 1,
      "next_allowed_at_utc": "2026-12-28T22:31:48.153630+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 0
+    "effective_pct": 15
    }
   },
   "hypothetical_adjustment": {
@@ -402,7 +402,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.67,
+    "favorable_score": -1.56,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -418,8 +418,8 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.67,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "favorable_score": 1.56,
+    "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -433,14 +433,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T18:31:48.153630+00:00",
      "last_pct": 1,
      "next_allowed_at_utc": "2026-12-28T22:31:48.153630+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 0
+    "effective_pct": 15
    },
    "current_position": {
     "dir": -1,
@@ -451,8 +451,8 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.67,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "favorable_score": 1.56,
+    "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -466,17 +466,47 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T18:31:48.153630+00:00",
      "last_pct": 1,
      "next_allowed_at_utc": "2026-12-28T22:31:48.153630+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 0
+    "effective_pct": 15
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "THE STREET: Aptos CTO says AI is a bigger threat to crypto security than quantum computers",
+    "url": "https://www.thestreet.com/crypto/innovation/aptos-cto-says-ai-is-a-bigger-threat-to-crypto-security-than-quantum-computers",
+    "published_at": "2026-12-28T22:30:14.395000+00:00",
+    "source": "thestreet.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T22:30:14.395000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "THE STREET: Aptos CTO says AI is a bigger threat to crypto security than quantum computers",
+     "時": "2026-12-28T22:30:14.395000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "The White House (@WhiteHouse): Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland ELIMINATING A DIRECT THREAT TO THE AMERICAN HOMELAND: President Trump will never allow a hostile communist regime to develop and deploy lethal weapons capable of threateni",
@@ -771,38 +801,6 @@
       "coinbase"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: Bitget Wallet denies breach after discovery of fake AI agent tools",
-    "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
-    "published_at": "2026-12-28T21:15:02.909000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": -4,
-    "authenticity": 65,
-    "composite": -2.6,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T21:15:02.909000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-breach"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: Bitget Wallet denies breach after discovery of fake AI agent tools",
-     "時": "2026-12-28T21:15:02.909000+00:00",
-     "地": null,
-     "物": [
-      "wallet"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -905,7 +903,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.02,
+    "composite_if_scored": -2.01,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1010,7 +1008,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.24,
+    "composite_if_scored": -1.23,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1145,7 +1143,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T22:27:04Z"
+  "generated_at_utc": "2026-12-28T22:32:15Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1839,7 +1837,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T22:27:19.509604+00:00",
+  "updated_at_utc": "2026-12-28T22:32:37.923621+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1986,7 +1984,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T22:27:04.146729+00:00",
+  "generated_at_utc": "2026-12-28T22:32:14.506666+00:00",
   "events_total": 502,
   "events_settled": 494,
   "events_pending": 8,
@@ -5908,10 +5906,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T21:06:32.794802+00:00",
-   "last_msg_at_utc": "2026-12-28T22:23:04.669483+00:00",
-   "last_item_at_utc": "2026-12-28T22:23:04.680021+00:00",
-   "msgs_total": 14,
-   "items_total": 14,
+   "last_msg_at_utc": "2026-12-28T22:30:18.630444+00:00",
+   "last_item_at_utc": "2026-12-28T22:30:18.708903+00:00",
+   "msgs_total": 15,
+   "items_total": 15,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6107,7 +6105,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T22:26:38Z"
+  "generated_at_utc": "2026-12-28T22:31:43Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

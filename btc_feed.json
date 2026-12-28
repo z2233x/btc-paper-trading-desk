@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T13:03:03.830833+00:00",
+ "generated_at_utc": "2026-12-28T13:07:56.881576+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48290.1,
+  "live_at_export": null,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,15 +79,18 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T13:02:42.558128+00:00",
-  "news_raw": 1.5,
-  "news_raw_uncapped": 1.5,
+  "generated_at_utc": "2026-12-28T13:07:19.113938+00:00",
+  "news_raw": 0.95,
+  "news_raw_uncapped": 0.95,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 161,
+   "pool_items": 165,
    "selected_events": 10,
-   "selected_cluster_sizes": {},
-   "duplicates_suppressed_in_selected_clusters": 0,
+   "selected_cluster_sizes": {
+    "saylor-buying": 2,
+    "saylor": 2
+   },
+   "duplicates_suppressed_in_selected_clusters": 2,
    "hard_event_excluded_from_scoring": [
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
@@ -194,7 +197,7 @@
    ],
    "retrospective_old_case_excluded_count": 9
   },
-  "news_smoothed": -0.3,
+  "news_smoothed": -0.25,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -231,7 +234,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.3,
+    "favorable_score": -0.25,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -247,7 +250,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 0.3,
+    "favorable_score": 0.25,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -280,7 +283,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.3,
+    "favorable_score": 0.25,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -311,7 +314,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.3,
+    "favorable_score": -0.25,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -327,7 +330,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 0.3,
+    "favorable_score": 0.25,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -360,7 +363,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.3,
+    "favorable_score": 0.25,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -386,6 +389,141 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "The Block (@TheBlockCo): THE BLOCK: No Strategy bitcoin buy this week? Michael Saylor has not posted his customary chart teaser on X yet today, missing his typical window by hours. The last time he skipped a chart post, on Oct. 25, Strategy didn't make a BTC purchase that week.",
+    "url": "https://x.com/TheBlockCo/status/2137235691692310576",
+    "published_at": "2026-12-27T17:14:31.903000+00:00",
+    "source": "x.com",
+    "direction_score": 9,
+    "authenticity": 25,
+    "composite": 0.8,
+    "cluster": "saylor-buying",
+    "cluster_size": 2,
+    "cluster_latest_at": "2026-12-28T13:06:10.320000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+buy",
+     "+purchase",
+     "saylor-neutral",
+     "+saylor-buying"
+    ],
+    "decomposition": {
+     "人": [
+      "saylor"
+     ],
+     "事": "The Block (@TheBlockCo): THE BLOCK: No Strategy bitcoin buy this week",
+     "時": "2026-12-27T17:14:31.903000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "btc",
+      "saylor"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "UNCHAINED: Nomura Is Selling Laser Digital, the Crypto Firm It Launched in 2022, to Marex",
+    "url": "https://unchainedcrypto.com/nomura-is-selling-laser-digital-the-crypto-firm-it-launched-in-2022-to-marex",
+    "published_at": "2026-12-28T13:06:06.569000+00:00",
+    "source": "unchainedcrypto.com",
+    "direction_score": -3,
+    "authenticity": 45,
+    "composite": -1.35,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:06:06.569000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-selling"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "UNCHAINED: Nomura Is Selling Laser Digital, the Crypto Firm It Launched in 2022, to Marex",
+     "時": "2026-12-28T13:06:06.569000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "BLOOMBERG: US Stock Futures Today: Alphabet, Coinbase, Lockheed Martin, Nvidia",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-today-alphabet-coinbase-lockheed-martin-nvidia",
+    "published_at": "2026-12-28T13:04:15.823000+00:00",
+    "source": "bloomberg.com",
+    "direction_score": 0,
+    "authenticity": 85,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:04:15.823000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "BLOOMBERG: US Stock Futures Today: Alphabet, Coinbase, Lockheed Martin, Nvidia",
+     "時": "2026-12-28T13:04:15.823000+00:00",
+     "地": null,
+     "物": [
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
+    "url": "https://view.tree.news/stories/CXVrEh5VQd2pRii0NgzG1w",
+    "published_at": "2026-12-28T11:01:44.247000+00:00",
+    "source": "view.tree.news",
+    "direction_score": 0,
+    "authenticity": 55,
+    "composite": 0.0,
+    "cluster": "saylor",
+    "cluster_size": 2,
+    "cluster_latest_at": "2026-12-28T13:03:30.826000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "saylor-neutral",
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
+     "時": "2026-12-28T11:01:44.247000+00:00",
+     "地": null,
+     "物": [
+      "coinbase",
+      "mstr"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "COINTELEGRAPH: South Korea plans quantum-risk checks for crypto listings in H2 2027",
@@ -481,38 +619,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "AltLayer (@alt_layer): Introducing eth-rattle, ETH2030’s Ethereum Execution Client ETH2030 is building Ethereum clients in Rattle, a new Rust-like programming language from Anthropic. Rattle lets developers write machine-checked proofs about the software they build. We started ETH2030 with an experi",
-    "url": "https://x.com/alt_layer/status/2137530450818298194",
-    "published_at": "2026-12-28T12:45:48.025000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T12:45:48.025000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "AltLayer (@alt_layer): Introducing eth-rattle, ETH2030’s Ethereum Execution Client ETH2030 is building Ethereum clients ",
-     "時": "2026-12-28T12:45:48.025000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "BUSINESS TIMES SG: Vietnam licenses first crypto exchange, sets 6-month deadline for investors",
     "url": "https://www.businesstimes.com.sg/international/asean/vietnam-licenses-first-crypto-exchange-sets-6-month-deadline-investors",
@@ -594,96 +700,6 @@
      "人": null,
      "事": "DECRYPT: The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
      "時": "2026-12-28T12:01:09.859000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "FORTUNE: Current price of Ethereum for December 28, 2026",
-    "url": "https://fortune.com/article/price-of-ethereum-12-28-2026",
-    "published_at": "2026-12-28T12:00:13.305000+00:00",
-    "source": "fortune.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T12:00:13.305000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "FORTUNE: Current price of Ethereum for December 28, 2026",
-     "時": "2026-12-28T12:00:13.305000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "FORTUNE: Current price of Bitcoin for December 28, 2026",
-    "url": "https://fortune.com/article/price-of-bitcoin-12-28-2026",
-    "published_at": "2026-12-28T12:00:09.056000+00:00",
-    "source": "fortune.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T12:00:09.056000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "FORTUNE: Current price of Bitcoin for December 28, 2026",
-     "時": "2026-12-28T12:00:09.056000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: Can crypto self-custody survive the next decade?",
-    "url": "https://cointelegraph.com/news/self-custody-hardware-wallets-next-decade",
-    "published_at": "2026-12-28T12:00:00.216000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T12:00:00.216000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: Can crypto self-custody survive the next decade",
-     "時": "2026-12-28T12:00:00.216000+00:00",
      "地": null,
      "物": null
     }
@@ -851,10 +867,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "binance_vision",
+   "price_source": "okx_fallback",
    "sim_last_bar_utc": "2026-12-28T08:00:00Z",
-   "last_close": 48152.4,
-   "bars": 999
+   "last_close": 48148.6,
+   "bars": 1199
   },
   "summaries": {
    "baseline": {
@@ -875,7 +891,7 @@
     "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48596.83,
+     "entry_px": 48598.9,
      "lock_floor": null,
      "news_early_lock": false,
      "news_tighten": false,
@@ -902,7 +918,7 @@
     "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48596.83,
+     "entry_px": 48598.9,
      "lock_floor": null,
      "news_early_lock": false,
      "news_tighten": false,
@@ -933,7 +949,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T13:02:48Z"
+  "generated_at_utc": "2026-12-28T13:07:36Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1585,7 +1601,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T13:03:10.227249+00:00",
+  "updated_at_utc": "2026-12-28T13:07:59.745896+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1616,7 +1632,7 @@
    },
    "risk_blocked": {
     "n_closed": 0,
-    "n_open": 1,
+    "n_open": 0,
     "wins": 0,
     "win_rate": null,
     "expectancy_usdt": null,
@@ -1689,19 +1705,17 @@
     "id": "live|open|-1|48596.83",
     "status": "open",
     "categories": [
-     "filter_rejected",
-     "risk_blocked"
+     "filter_rejected"
     ],
     "reasons": [
-     "訊號過濾淘汰",
-     "硬事件禁開新倉（目前活躍）"
+     "訊號過濾淘汰"
     ],
     "dir": -1,
     "signal_bar_utc": null,
     "entry_px": 48596.83,
     "mark_px": 48152.4,
     "unreal_ret": 0.00915,
-    "risk_mult": 0,
+    "risk_mult": 1,
     "quality": {
      "vol_ratio": 1.17,
      "bw": 0.033,
@@ -1732,10 +1746,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T13:01:55.425415+00:00",
-  "events_total": 474,
+  "generated_at_utc": "2026-12-28T13:07:36.383711+00:00",
+  "events_total": 476,
   "events_settled": 459,
-  "events_pending": 15,
+  "events_pending": 17,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2063,6 +2077,42 @@
     "suggested_basis": "n=31 shrink=0.61 signed_mean_4h=0.6065%"
    },
    {
+    "keyword": "saylor-buying",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 28,
+    "btc_60m": {
+     "n": 27,
+     "mean_ret_pct": 0.0739,
+     "median_ret_pct": 0.0444,
+     "signed_mean_pct": 0.0739,
+     "hit_rate": 0.556
+    },
+    "btc_240m": {
+     "n": 27,
+     "mean_ret_pct": 0.1841,
+     "median_ret_pct": 0.3618,
+     "signed_mean_pct": 0.1841,
+     "hit_rate": 0.63
+    },
+    "eth_60m": {
+     "n": 27,
+     "mean_ret_pct": 0.1063,
+     "median_ret_pct": 0.0114,
+     "signed_mean_pct": 0.1063,
+     "hit_rate": 0.519
+    },
+    "eth_240m": {
+     "n": 27,
+     "mean_ret_pct": 0.106,
+     "median_ret_pct": 0.2486,
+     "signed_mean_pct": 0.106,
+     "hit_rate": 0.556
+    },
+    "suggested_weight": 0.21,
+    "suggested_basis": "n=27 shrink=0.57 signed_mean_4h=0.1841%"
+   },
+   {
     "keyword": "buying",
     "direction": 1,
     "current_weight": 3,
@@ -2097,42 +2147,6 @@
     },
     "suggested_weight": 0.04,
     "suggested_basis": "n=28 shrink=0.58 signed_mean_4h=0.036%"
-   },
-   {
-    "keyword": "saylor-buying",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 27,
-    "btc_60m": {
-     "n": 27,
-     "mean_ret_pct": 0.0739,
-     "median_ret_pct": 0.0444,
-     "signed_mean_pct": 0.0739,
-     "hit_rate": 0.556
-    },
-    "btc_240m": {
-     "n": 27,
-     "mean_ret_pct": 0.1841,
-     "median_ret_pct": 0.3618,
-     "signed_mean_pct": 0.1841,
-     "hit_rate": 0.63
-    },
-    "eth_60m": {
-     "n": 27,
-     "mean_ret_pct": 0.1063,
-     "median_ret_pct": 0.0114,
-     "signed_mean_pct": 0.1063,
-     "hit_rate": 0.519
-    },
-    "eth_240m": {
-     "n": 27,
-     "mean_ret_pct": 0.106,
-     "median_ret_pct": 0.2486,
-     "signed_mean_pct": 0.106,
-     "hit_rate": 0.556
-    },
-    "suggested_weight": 0.21,
-    "suggested_basis": "n=27 shrink=0.57 signed_mean_4h=0.1841%"
    },
    {
     "keyword": "upgrade",
@@ -2318,7 +2332,7 @@
     "keyword": "selling",
     "direction": -1,
     "current_weight": -3,
-    "n_events": 18,
+    "n_events": 19,
     "btc_60m": {
      "n": 18,
      "mean_ret_pct": 0.005,
@@ -3215,6 +3229,42 @@
     "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=-0.6788%"
    },
    {
+    "keyword": "purchases",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 7,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.2464,
+     "median_ret_pct": 0.3125,
+     "signed_mean_pct": 0.2464,
+     "hit_rate": 0.667
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.5574,
+     "median_ret_pct": 0.4177,
+     "signed_mean_pct": 0.5574,
+     "hit_rate": 0.667
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.2374,
+     "median_ret_pct": 0.3529,
+     "signed_mean_pct": 0.2374,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.5769,
+     "median_ret_pct": 0.8106,
+     "signed_mean_pct": 0.5769,
+     "hit_rate": 0.833
+    },
+    "suggested_weight": 0.26,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.5574%"
+   },
+   {
     "keyword": "surged",
     "direction": 1,
     "current_weight": 2,
@@ -3251,6 +3301,42 @@
     "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=-0.5191%"
    },
    {
+    "keyword": "sold",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 7,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.0406,
+     "median_ret_pct": 0.0044,
+     "signed_mean_pct": -0.0406,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.4477,
+     "median_ret_pct": 0.0776,
+     "signed_mean_pct": -0.4477,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.028,
+     "median_ret_pct": 0.0488,
+     "signed_mean_pct": 0.028,
+     "hit_rate": 0.333
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.1325,
+     "median_ret_pct": 0.1097,
+     "signed_mean_pct": -0.1325,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": 0.21,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.4477%"
+   },
+   {
     "keyword": "cybersec-upgrade",
     "direction": 1,
     "current_weight": 3,
@@ -3285,42 +3371,6 @@
     },
     "suggested_weight": 0.06,
     "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=0.1192%"
-   },
-   {
-    "keyword": "purchases",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 6,
-    "btc_60m": {
-     "n": 6,
-     "mean_ret_pct": 0.2464,
-     "median_ret_pct": 0.3125,
-     "signed_mean_pct": 0.2464,
-     "hit_rate": 0.667
-    },
-    "btc_240m": {
-     "n": 6,
-     "mean_ret_pct": 0.5574,
-     "median_ret_pct": 0.4177,
-     "signed_mean_pct": 0.5574,
-     "hit_rate": 0.667
-    },
-    "eth_60m": {
-     "n": 6,
-     "mean_ret_pct": 0.2374,
-     "median_ret_pct": 0.3529,
-     "signed_mean_pct": 0.2374,
-     "hit_rate": 0.667
-    },
-    "eth_240m": {
-     "n": 6,
-     "mean_ret_pct": 0.5769,
-     "median_ret_pct": 0.8106,
-     "signed_mean_pct": 0.5769,
-     "hit_rate": 0.833
-    },
-    "suggested_weight": 0.26,
-    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.5574%"
    },
    {
     "keyword": "compromised",
@@ -3539,42 +3589,6 @@
     "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.0757%"
    },
    {
-    "keyword": "sold",
-    "direction": -1,
-    "current_weight": -3,
-    "n_events": 6,
-    "btc_60m": {
-     "n": 6,
-     "mean_ret_pct": 0.0406,
-     "median_ret_pct": 0.0044,
-     "signed_mean_pct": -0.0406,
-     "hit_rate": 0.5
-    },
-    "btc_240m": {
-     "n": 6,
-     "mean_ret_pct": 0.4477,
-     "median_ret_pct": 0.0776,
-     "signed_mean_pct": -0.4477,
-     "hit_rate": 0.5
-    },
-    "eth_60m": {
-     "n": 6,
-     "mean_ret_pct": -0.028,
-     "median_ret_pct": 0.0488,
-     "signed_mean_pct": 0.028,
-     "hit_rate": 0.333
-    },
-    "eth_240m": {
-     "n": 6,
-     "mean_ret_pct": 0.1325,
-     "median_ret_pct": 0.1097,
-     "signed_mean_pct": -0.1325,
-     "hit_rate": 0.5
-    },
-    "suggested_weight": 0.21,
-    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.4477%"
-   },
-   {
     "keyword": "rate hike",
     "direction": -1,
     "current_weight": -2,
@@ -3645,6 +3659,42 @@
     },
     "suggested_weight": 0.21,
     "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.4653%"
+   },
+   {
+    "keyword": "acquired",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 5,
+    "btc_60m": {
+     "n": 4,
+     "mean_ret_pct": 0.1051,
+     "median_ret_pct": 0.1699,
+     "signed_mean_pct": 0.1051,
+     "hit_rate": 0.75
+    },
+    "btc_240m": {
+     "n": 4,
+     "mean_ret_pct": 0.9561,
+     "median_ret_pct": 1.0783,
+     "signed_mean_pct": 0.9561,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 4,
+     "mean_ret_pct": 0.2899,
+     "median_ret_pct": 0.2112,
+     "signed_mean_pct": 0.2899,
+     "hit_rate": 0.75
+    },
+    "eth_240m": {
+     "n": 4,
+     "mean_ret_pct": 0.721,
+     "median_ret_pct": 0.6671,
+     "signed_mean_pct": 0.721,
+     "hit_rate": 0.75
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
     "keyword": "collapse",
@@ -3827,52 +3877,16 @@
     "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=0.0375%"
    },
    {
-    "keyword": "acquired",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 4,
-    "btc_60m": {
-     "n": 4,
-     "mean_ret_pct": 0.1051,
-     "median_ret_pct": 0.1699,
-     "signed_mean_pct": 0.1051,
-     "hit_rate": 0.75
-    },
-    "btc_240m": {
-     "n": 4,
-     "mean_ret_pct": 0.9561,
-     "median_ret_pct": 1.0783,
-     "signed_mean_pct": 0.9561,
-     "hit_rate": 1.0
-    },
-    "eth_60m": {
-     "n": 4,
-     "mean_ret_pct": 0.2899,
-     "median_ret_pct": 0.2112,
-     "signed_mean_pct": 0.2899,
-     "hit_rate": 0.75
-    },
-    "eth_240m": {
-     "n": 4,
-     "mean_ret_pct": 0.721,
-     "median_ret_pct": 0.6671,
-     "signed_mean_pct": 0.721,
-     "hit_rate": 0.75
-    },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
-   },
-   {
     "keyword": "exchange-deposit",
     "direction": -1,
     "current_weight": -3,
     "n_events": 4,
     "btc_60m": {
-     "n": 3,
-     "mean_ret_pct": -0.0977,
-     "median_ret_pct": -0.071,
-     "signed_mean_pct": 0.0977,
-     "hit_rate": 1.0
+     "n": 4,
+     "mean_ret_pct": 0.0202,
+     "median_ret_pct": -0.0653,
+     "signed_mean_pct": -0.0202,
+     "hit_rate": 0.75
     },
     "btc_240m": {
      "n": 3,
@@ -3882,11 +3896,11 @@
      "hit_rate": 0.0
     },
     "eth_60m": {
-     "n": 3,
-     "mean_ret_pct": -0.1263,
-     "median_ret_pct": -0.0342,
-     "signed_mean_pct": 0.1263,
-     "hit_rate": 0.667
+     "n": 4,
+     "mean_ret_pct": -0.0091,
+     "median_ret_pct": -0.0102,
+     "signed_mean_pct": 0.0091,
+     "hit_rate": 0.5
     },
     "eth_240m": {
      "n": 3,
@@ -4048,10 +4062,10 @@
     "current_weight": 3,
     "n_events": 4,
     "btc_60m": {
-     "n": 3,
-     "mean_ret_pct": 0.3922,
-     "median_ret_pct": 0.3862,
-     "signed_mean_pct": 0.3922,
+     "n": 4,
+     "mean_ret_pct": 0.3876,
+     "median_ret_pct": 0.3801,
+     "signed_mean_pct": 0.3876,
      "hit_rate": 1.0
     },
     "btc_240m": {
@@ -4062,10 +4076,10 @@
      "hit_rate": 1.0
     },
     "eth_60m": {
-     "n": 3,
-     "mean_ret_pct": 0.4691,
-     "median_ret_pct": 0.5416,
-     "signed_mean_pct": 0.4691,
+     "n": 4,
+     "mean_ret_pct": 0.4375,
+     "median_ret_pct": 0.4422,
+     "signed_mean_pct": 0.4375,
      "hit_rate": 1.0
     },
     "eth_240m": {
@@ -5596,10 +5610,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T13:02:21.145874+00:00",
-   "last_msg_at_utc": "2026-12-28T13:02:33.161642+00:00",
-   "last_item_at_utc": null,
-   "msgs_total": 1,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-28T13:06:10.712849+00:00",
+   "last_item_at_utc": "2026-12-28T13:06:09.540285+00:00",
+   "msgs_total": 5,
+   "items_total": 4,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5708,7 +5722,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T13:02:42Z"
+  "generated_at_utc": "2026-12-28T13:07:01Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T11:47:19.304948+00:00",
+ "generated_at_utc": "2026-12-28T11:52:19.800189+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48236.56,
+  "live_at_export": 48231.28,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T11:46:57.155611+00:00",
-  "news_raw": -3.75,
-  "news_raw_uncapped": -3.75,
+  "generated_at_utc": "2026-12-28T11:51:52.746807+00:00",
+  "news_raw": -3.25,
+  "news_raw_uncapped": -3.25,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 146,
+   "pool_items": 147,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "saylor": 1
@@ -136,7 +136,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.9,
+     "composite_if_scored": 1.89,
      "hard_event_match": null
     },
     {
@@ -175,7 +175,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.9,
+     "composite_if_scored": 1.89,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -186,7 +186,7 @@
    ],
    "retrospective_old_case_excluded_count": 7
   },
-  "news_smoothed": -1.17,
+  "news_smoothed": -1.26,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -249,7 +249,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.17,
+    "favorable_score": -1.26,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -265,7 +265,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.17,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -298,7 +298,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.17,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -329,7 +329,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.17,
+    "favorable_score": -1.26,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -345,7 +345,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.17,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -378,7 +378,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.17,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -404,6 +404,36 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Metis🌿 (@MetisL2): Metis is upgrading its METIS asset model to a more standardized EVM architecture, improving compatibility and simplifying asset management. What does this mean for communities and ecosystem projects? Read the announcement and learn what to expect. Important Notice: Planned METIS A",
+    "url": "https://x.com/MetisL2/status/2137516782047088962",
+    "published_at": "2026-12-28T11:51:29.270000+00:00",
+    "source": "x.com",
+    "direction_score": 2,
+    "authenticity": 25,
+    "composite": 0.5,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T11:51:29.270000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+upgrade"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Metis🌿 (@MetisL2): Metis is upgrading its METIS asset model to a more standardized EVM architecture, improving compatibi",
+     "時": "2026-12-28T11:51:29.270000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "social",
     "title": "CZ 🔶 BNB (@cz_binance): 😱",
@@ -680,36 +710,6 @@
       "mstr"
      ]
     }
-   },
-   {
-    "type": "social",
-    "title": "Grvt (@grvt_io): JUST IN: S&P 500 futures fall 0.6% after President Donald Trump announces US strikes on Cuba's drone and missile program, AP reports. Dow futures fell 0.3%.",
-    "url": "https://x.com/grvt_io/status/2137502606108836146",
-    "published_at": "2026-12-28T10:55:09.311000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T10:55:09.311000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Grvt (@grvt_io): JUST IN: S&P 500 futures fall 0",
-     "時": "2026-12-28T10:55:09.311000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -818,7 +818,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.9,
+    "composite_if_scored": 1.89,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -908,7 +908,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T11:47:09Z"
+  "generated_at_utc": "2026-12-28T11:52:06Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1514,7 +1514,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T11:47:22.462890+00:00",
+  "updated_at_utc": "2026-12-28T11:52:21.913079+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1661,10 +1661,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T11:47:09.872480+00:00",
-  "events_total": 468,
+  "generated_at_utc": "2026-12-28T11:52:06.233898+00:00",
+  "events_total": 469,
   "events_settled": 457,
-  "events_pending": 11,
+  "events_pending": 12,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2064,6 +2064,42 @@
     "suggested_basis": "n=27 shrink=0.57 signed_mean_4h=0.1841%"
    },
    {
+    "keyword": "upgrade",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 24,
+    "btc_60m": {
+     "n": 23,
+     "mean_ret_pct": 0.0594,
+     "median_ret_pct": 0.0891,
+     "signed_mean_pct": 0.0594,
+     "hit_rate": 0.609
+    },
+    "btc_240m": {
+     "n": 23,
+     "mean_ret_pct": -0.0659,
+     "median_ret_pct": -0.046,
+     "signed_mean_pct": -0.0659,
+     "hit_rate": 0.391
+    },
+    "eth_60m": {
+     "n": 23,
+     "mean_ret_pct": 0.143,
+     "median_ret_pct": 0.0581,
+     "signed_mean_pct": 0.143,
+     "hit_rate": 0.565
+    },
+    "eth_240m": {
+     "n": 23,
+     "mean_ret_pct": -0.1754,
+     "median_ret_pct": -0.0991,
+     "signed_mean_pct": -0.1754,
+     "hit_rate": 0.435
+    },
+    "suggested_weight": -0.07,
+    "suggested_basis": "n=23 shrink=0.53 signed_mean_4h=-0.0659%"
+   },
+   {
     "keyword": "sol-sentiment",
     "direction": 1,
     "current_weight": 2,
@@ -2098,42 +2134,6 @@
     },
     "suggested_weight": 0.1,
     "suggested_basis": "n=23 shrink=0.53 signed_mean_4h=0.097%"
-   },
-   {
-    "keyword": "upgrade",
-    "direction": 1,
-    "current_weight": 2,
-    "n_events": 23,
-    "btc_60m": {
-     "n": 23,
-     "mean_ret_pct": 0.0594,
-     "median_ret_pct": 0.0891,
-     "signed_mean_pct": 0.0594,
-     "hit_rate": 0.609
-    },
-    "btc_240m": {
-     "n": 23,
-     "mean_ret_pct": -0.0659,
-     "median_ret_pct": -0.046,
-     "signed_mean_pct": -0.0659,
-     "hit_rate": 0.391
-    },
-    "eth_60m": {
-     "n": 23,
-     "mean_ret_pct": 0.143,
-     "median_ret_pct": 0.0581,
-     "signed_mean_pct": 0.143,
-     "hit_rate": 0.565
-    },
-    "eth_240m": {
-     "n": 23,
-     "mean_ret_pct": -0.1754,
-     "median_ret_pct": -0.0991,
-     "signed_mean_pct": -0.1754,
-     "hit_rate": 0.435
-    },
-    "suggested_weight": -0.07,
-    "suggested_basis": "n=23 shrink=0.53 signed_mean_4h=-0.0659%"
    },
    {
     "keyword": "support",
@@ -5541,10 +5541,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T11:16:34.039899+00:00",
-   "last_msg_at_utc": "2026-12-28T11:43:13.113027+00:00",
-   "last_item_at_utc": "2026-12-28T11:43:13.122786+00:00",
-   "msgs_total": 6,
-   "items_total": 6,
+   "last_msg_at_utc": "2026-12-28T11:52:12.603006+00:00",
+   "last_item_at_utc": "2026-12-28T11:51:58.234988+00:00",
+   "msgs_total": 10,
+   "items_total": 9,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5684,7 +5684,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T11:46:42Z"
+  "generated_at_utc": "2026-12-28T11:52:12Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

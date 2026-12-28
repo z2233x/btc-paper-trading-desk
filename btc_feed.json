@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T11:57:16.751014+00:00",
+ "generated_at_utc": "2026-12-28T12:02:26.371545+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48130.44,
-  "last_closed_close": 48008.42,
-  "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
+  "live_at_export": 48148.47,
+  "last_closed_close": 48152.4,
+  "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -29,8 +29,8 @@
    "entry_px": 48596.83,
    "hard_stop": 50285.298491169844,
    "extreme_close": 48008.42,
-   "trail_px": 50133.956641536424,
-   "trail_px_base": 50133.956641536424,
+   "trail_px": 50077.77902428382,
+   "trail_px_base": 50077.77902428382,
    "trail_px_news": null,
    "news_adj": null,
    "lock_floor": null,
@@ -51,10 +51,10 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 50498.71,
-   "mid": 49455.2,
-   "lower": 48411.7,
-   "atr14": 850.21,
+   "upper": 50582.51,
+   "mid": 49394.18,
+   "lower": 48205.86,
+   "atr14": 827.74,
    "position": "below_lower"
   },
   "news_adjustment": {
@@ -76,15 +76,15 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2026-12-28T16:02:11+08:00"
+  "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T11:56:48.397350+00:00",
+  "generated_at_utc": "2026-12-28T12:01:48.580209+00:00",
   "news_raw": -2.5,
   "news_raw_uncapped": -2.5,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 149,
+   "pool_items": 152,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -104,7 +104,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -1.34,
+     "composite_if_scored": -1.33,
      "hard_event_match": {
       "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
       "entity": "binance",
@@ -134,7 +134,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.89,
+     "composite_if_scored": 1.88,
      "hard_event_match": null
     },
     {
@@ -173,7 +173,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.89,
+     "composite_if_scored": 1.88,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -184,7 +184,7 @@
    ],
    "retrospective_old_case_excluded_count": 7
   },
-  "news_smoothed": -1.31,
+  "news_smoothed": -1.36,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -247,7 +247,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.31,
+    "favorable_score": -1.36,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -263,7 +263,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.31,
+    "favorable_score": 1.36,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -296,7 +296,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.31,
+    "favorable_score": 1.36,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -327,7 +327,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.31,
+    "favorable_score": -1.36,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -343,7 +343,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.31,
+    "favorable_score": 1.36,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -376,7 +376,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.31,
+    "favorable_score": 1.36,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -402,6 +402,154 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "DECRYPT: The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+    "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+    "published_at": "2026-12-28T12:01:09.859000+00:00",
+    "source": "decrypt.co",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T12:01:09.859000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "DECRYPT: The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+     "時": "2026-12-28T12:01:09.859000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "FORTUNE: Current price of Ethereum for December 28, 2026",
+    "url": "https://fortune.com/article/price-of-ethereum-12-28-2026",
+    "published_at": "2026-12-28T12:00:13.305000+00:00",
+    "source": "fortune.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T12:00:13.305000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "FORTUNE: Current price of Ethereum for December 28, 2026",
+     "時": "2026-12-28T12:00:13.305000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "FORTUNE: Current price of Bitcoin for December 28, 2026",
+    "url": "https://fortune.com/article/price-of-bitcoin-12-28-2026",
+    "published_at": "2026-12-28T12:00:09.056000+00:00",
+    "source": "fortune.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T12:00:09.056000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "FORTUNE: Current price of Bitcoin for December 28, 2026",
+     "時": "2026-12-28T12:00:09.056000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: Can crypto self-custody survive the next decade?",
+    "url": "https://cointelegraph.com/news/self-custody-hardware-wallets-next-decade",
+    "published_at": "2026-12-28T12:00:00.216000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T12:00:00.216000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "COINTELEGRAPH: Can crypto self-custody survive the next decade",
+     "時": "2026-12-28T12:00:00.216000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "TASS-RU: In Abkhazia, the ban on cryptocurrency mining has been extended until the end of 2030",
+    "url": "https://tass.ru/ekonomika/28460615",
+    "published_at": "2026-12-28T11:59:19.794000+00:00",
+    "source": "tass.ru",
+    "direction_score": -4,
+    "authenticity": 45,
+    "composite": -1.8,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T11:59:19.794000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-ban"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "TASS-RU: In Abkhazia, the ban on cryptocurrency mining has been extended until the end of 2030",
+     "時": "2026-12-28T11:59:19.794000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "UNCHAINED: $1.66 Billion Bitcoin Transfer Tied to Mt. Gox Shows No Sign of a Sale So Far",
@@ -554,159 +702,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "UNCHAINED: EU Discloses El Salvador's Plan to End Its $1 Million Crypto 'Freedom Visa'",
-    "url": "https://unchainedcrypto.com/eu-discloses-el-salvadors-plan-to-end-its-1-million-crypto-freedom-visa",
-    "published_at": "2026-12-28T11:32:11.619000+00:00",
-    "source": "unchainedcrypto.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T11:32:11.619000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "UNCHAINED: EU Discloses El Salvador's Plan to End Its $1 Million Crypto 'Freedom Visa'",
-     "時": "2026-12-28T11:32:11.619000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "SAFE: Safe shares post-quantum security plans, proposing a PQ Co-Signer for Safe Wallet and seeking community feedback",
-    "url": "https://forum.safe.global/t/7277",
-    "published_at": "2026-12-28T11:19:08.573000+00:00",
-    "source": "forum.safe.global",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T11:19:08.573000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "SAFE: Safe shares post-quantum security plans, proposing a PQ Co-Signer for Safe Wallet and seeking community feedback",
-     "時": "2026-12-28T11:19:08.573000+00:00",
-     "地": null,
-     "物": [
-      "quantum",
-      "wallet"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "CHAINWIRE: GoMining Research: Most countries cracking down on Bitcoin miners have not banned mining",
-    "url": "https://chainwire.org/2026/12/28/gomining-research-most-countries-cracking-down-on-bitcoin-miners-have-not-banned-mining",
-    "published_at": "2026-12-28T11:12:55.946000+00:00",
-    "source": "chainwire.org",
-    "direction_score": -4,
-    "authenticity": 45,
-    "composite": -1.8,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T11:12:55.946000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-banned"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "CHAINWIRE: GoMining Research: Most countries cracking down on Bitcoin miners have not banned mining",
-     "時": "2026-12-28T11:12:55.946000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "FORBES: 'Global Anarchy'—Trump's Cuba Strike Fuels Massive 2027 Bitcoin Price Predictions As War Fears Hit Gold",
-    "url": "https://www.forbes.com/sites/digital-assets/2026/12/28/global-anarchy-trumps-cuba-strike-fuels-massive-2027-bitcoin-price-predictions-as-war-fears-hit-gold",
-    "published_at": "2026-12-28T11:12:23.473000+00:00",
-    "source": "forbes.com",
-    "direction_score": 0,
-    "authenticity": 85,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T11:12:23.473000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "FORBES: 'Global Anarchy'—Trump's Cuba Strike Fuels Massive 2027 Bitcoin Price Predictions As War Fears Hit Gold",
-     "時": "2026-12-28T11:12:23.473000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "UNCHAINED: Trump Family Loses Emirati Partners in Its Planned Crypto Bank, Report Says",
-    "url": "https://unchainedcrypto.com/trump-family-loses-emirati-partners-in-its-planned-crypto-bank-report-says",
-    "published_at": "2026-12-28T11:02:08.523000+00:00",
-    "source": "unchainedcrypto.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T11:02:08.523000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "UNCHAINED: Trump Family Loses Emirati Partners in Its Planned Crypto Bank, Report Says",
-     "時": "2026-12-28T11:02:08.523000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -749,7 +744,7 @@
     "direction_score": -3,
     "authenticity": 55,
     "composite": 0.0,
-    "composite_if_scored": -1.34,
+    "composite_if_scored": -1.33,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -815,7 +810,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.89,
+    "composite_if_scored": 1.88,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -857,10 +852,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "binance_vision",
-   "sim_last_bar_utc": "2026-12-28T04:00:00Z",
-   "last_close": 48008.42,
-   "bars": 999
+   "price_source": "okx_fallback",
+   "sim_last_bar_utc": "2026-12-28T08:00:00Z",
+   "last_close": 48148.6,
+   "bars": 1199
   },
   "summaries": {
    "baseline": {
@@ -878,7 +873,7 @@
     "halted": false,
     "open_position": {
      "dir": -1,
-     "entry_px": 48596.83
+     "entry_px": 48598.9
     },
     "pending_entry": null,
     "pending_exit": null
@@ -898,14 +893,14 @@
     "halted": false,
     "open_position": {
      "dir": -1,
-     "entry_px": 48596.83
+     "entry_px": 48598.9
     },
     "pending_entry": null,
     "pending_exit": null
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T11:57:03Z"
+  "generated_at_utc": "2026-12-28T12:02:05Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1442,12 +1437,24 @@
   "equity_cost2_usdt": 10000.0,
   "peak_equity_usdt": 10000.0,
   "max_drawdown": 0.0,
-  "position": null,
-  "pending_entry": {
+  "position": {
    "dir": -1,
+   "entry_open_ms": 1798444800000,
+   "entry_px": 1531.01,
+   "hard_stop": 1589.661311078861,
+   "extreme_close": 1528.65,
+   "trail_px": 1599.8695046667547,
+   "trail_px_base": 1599.8695046667547,
+   "trail_px_news": null,
+   "news_adj": null,
+   "lock_floor": null,
+   "peak_profit_px": 2.3599999999999,
+   "notional_frac": 0.2610359379590759,
+   "atr_signal": 29.32565553943046,
    "signal_open_ms": 1798430400000,
-   "atr_signal": 29.32565553943046
+   "exit_binding": "atr_trail"
   },
+  "pending_entry": null,
   "pending_exit": null,
   "stats": {
    "trades": 0,
@@ -1458,17 +1465,17 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 1613.81,
-   "mid": 1579.28,
-   "lower": 1544.76,
-   "atr14": 29.33,
+   "upper": 1618.02,
+   "mid": 1577.4,
+   "lower": 1536.78,
+   "atr14": 28.49,
    "position": "below_lower"
   },
   "price": {
-   "live_at_export": 1528.78,
-   "last_closed_close": 1531.21,
-   "snapshot_as_of_tpe": "2026-12-28T16:02:26+08:00",
-   "price_source": "binance_vision"
+   "live_at_export": 1529.98,
+   "last_closed_close": 1528.65,
+   "snapshot_as_of_tpe": "2026-12-28T20:02:18+08:00",
+   "price_source": "okx_fallback"
   },
   "shadow": {
    "mode": "forward_shadow_only",
@@ -1476,7 +1483,7 @@
    "start_equity": 10000.0,
    "note": "ETH前瞻影子帳10000乾淨起算，只記錄不下單；同BTC 4h+lock口徑；不干擾BTC主帳；新聞未套用；歷史回測ETH期望值與BTC相當、近期更強，非前瞻證明"
   },
-  "updated_at": "2026-12-28T16:02:26+08:00",
+  "updated_at": "2026-12-28T20:02:18+08:00",
   "recent_events": [
    {
     "ts": "2026-12-27T21:41:34+08:00",
@@ -1502,6 +1509,40 @@
     "planned_entry": "next_open",
     "planned_hard_stop_dist": 58.65,
     "equity": 10000.0
+   },
+   {
+    "ts": "2026-12-28T20:02:18+08:00",
+    "event": "entry_fill",
+    "symbol": "ETHUSDT",
+    "tf": "4h",
+    "bar_open_utc": "2026-12-28T08:00:00+00:00",
+    "dir": -1,
+    "fill_px": 1531.01,
+    "hard_stop": 1589.66,
+    "notional_frac": 0.261036,
+    "notional_usdt": 2610.36,
+    "equity": 10000.0
+   },
+   {
+    "ts": "2026-12-28T20:02:18+08:00",
+    "event": "trail_update",
+    "symbol": "ETHUSDT",
+    "tf": "4h",
+    "bar_open_utc": "2026-12-28T08:00:00+00:00",
+    "dir": -1,
+    "close": 1528.65,
+    "extreme_close": 1528.65,
+    "trail_px": 1599.87,
+    "trail_px_base": 1599.87,
+    "base_would_exit": false,
+    "news_adj": null,
+    "hard_stop": 1589.66,
+    "trail_px_news": null,
+    "lock_floor": null,
+    "lock_activated": false,
+    "peak_profit_px": 2.36,
+    "exit_binding": "atr_trail",
+    "news_would_exit": null
    }
   ]
  },
@@ -1511,7 +1552,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T11:57:18.395565+00:00",
+  "updated_at_utc": "2026-12-28T12:02:29.190646+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1625,8 +1666,8 @@
     "dir": -1,
     "signal_bar_utc": null,
     "entry_px": 48596.83,
-    "mark_px": 48008.42,
-    "unreal_ret": 0.01211,
+    "mark_px": 48152.4,
+    "unreal_ret": 0.00915,
     "risk_mult": 0,
     "quality": {
      "vol_ratio": 1.17,
@@ -1658,9 +1699,9 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T11:57:03.554435+00:00",
-  "events_total": 470,
-  "events_settled": 458,
+  "generated_at_utc": "2026-12-28T12:02:05.791089+00:00",
+  "events_total": 471,
+  "events_settled": 459,
   "events_pending": 12,
   "keywords_tracked": 106,
   "keywords": [
@@ -2145,11 +2186,11 @@
      "hit_rate": 0.476
     },
     "btc_240m": {
-     "n": 20,
-     "mean_ret_pct": -0.0867,
-     "median_ret_pct": 0.06,
-     "signed_mean_pct": -0.0867,
-     "hit_rate": 0.55
+     "n": 21,
+     "mean_ret_pct": -0.0644,
+     "median_ret_pct": 0.1063,
+     "signed_mean_pct": -0.0644,
+     "hit_rate": 0.571
     },
     "eth_60m": {
      "n": 21,
@@ -2159,14 +2200,14 @@
      "hit_rate": 0.524
     },
     "eth_240m": {
-     "n": 20,
-     "mean_ret_pct": -0.1276,
-     "median_ret_pct": -0.066,
-     "signed_mean_pct": -0.1276,
-     "hit_rate": 0.5
+     "n": 21,
+     "mean_ret_pct": -0.1236,
+     "median_ret_pct": -0.0431,
+     "signed_mean_pct": -0.1236,
+     "hit_rate": 0.476
     },
-    "suggested_weight": -0.09,
-    "suggested_basis": "n=20 shrink=0.50 signed_mean_4h=-0.0867%"
+    "suggested_weight": -0.07,
+    "suggested_basis": "n=21 shrink=0.51 signed_mean_4h=-0.0644%"
    },
    {
     "keyword": "grayscale-buying",
@@ -4833,6 +4874,42 @@
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
+    "keyword": "ban",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.4546,
+     "median_ret_pct": 0.4546,
+     "signed_mean_pct": -0.4546,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.198,
+     "median_ret_pct": -0.198,
+     "signed_mean_pct": 0.198,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.8092,
+     "median_ret_pct": 0.8092,
+     "signed_mean_pct": -0.8092,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.2846,
+     "median_ret_pct": -0.2846,
+     "signed_mean_pct": 0.2846,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
     "keyword": "approval",
     "direction": 1,
     "current_weight": 3,
@@ -5409,42 +5486,6 @@
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
-    "keyword": "ban",
-    "direction": -1,
-    "current_weight": -4,
-    "n_events": 1,
-    "btc_60m": {
-     "n": 1,
-     "mean_ret_pct": 0.4546,
-     "median_ret_pct": 0.4546,
-     "signed_mean_pct": -0.4546,
-     "hit_rate": 0.0
-    },
-    "btc_240m": {
-     "n": 1,
-     "mean_ret_pct": -0.198,
-     "median_ret_pct": -0.198,
-     "signed_mean_pct": 0.198,
-     "hit_rate": 1.0
-    },
-    "eth_60m": {
-     "n": 1,
-     "mean_ret_pct": 0.8092,
-     "median_ret_pct": 0.8092,
-     "signed_mean_pct": -0.8092,
-     "hit_rate": 0.0
-    },
-    "eth_240m": {
-     "n": 1,
-     "mean_ret_pct": -0.2846,
-     "median_ret_pct": -0.2846,
-     "signed_mean_pct": 0.2846,
-     "hit_rate": 1.0
-    },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
-   },
-   {
     "keyword": "banned",
     "direction": -1,
     "current_weight": -4,
@@ -5538,10 +5579,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T11:16:34.039899+00:00",
-   "last_msg_at_utc": "2026-12-28T11:56:40.674051+00:00",
-   "last_item_at_utc": "2026-12-28T11:56:40.683202+00:00",
-   "msgs_total": 11,
-   "items_total": 11,
+   "last_msg_at_utc": "2026-12-28T12:02:21.618216+00:00",
+   "last_item_at_utc": "2026-12-28T12:02:21.629940+00:00",
+   "msgs_total": 19,
+   "items_total": 19,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5681,7 +5722,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T11:56:40Z"
+  "generated_at_utc": "2026-12-28T12:02:21Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
@@ -5760,6 +5801,27 @@
    "extreme_close": 48008.42,
    "trail_px": 50133.96,
    "trail_px_base": 50133.96,
+   "base_would_exit": false,
+   "news_adj": null,
+   "hard_stop": 50285.3,
+   "trail_px_news": null,
+   "lock_floor": null,
+   "lock_activated": false,
+   "peak_profit_px": 588.41,
+   "exit_binding": "atr_trail",
+   "news_would_exit": null
+  },
+  {
+   "ts": "2026-12-28T20:01:59+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "bar_open_utc": "2026-12-28T08:00:00+00:00",
+   "dir": -1,
+   "close": 48152.4,
+   "extreme_close": 48008.42,
+   "trail_px": 50077.78,
+   "trail_px_base": 50077.78,
    "base_would_exit": false,
    "news_adj": null,
    "hard_stop": 50285.3,

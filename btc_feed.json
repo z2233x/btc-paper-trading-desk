@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T18:57:05.630684+00:00",
+ "generated_at_utc": "2026-12-28T19:02:01.926120+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48441.98,
+  "live_at_export": 48512.92,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T18:56:39.695725+00:00",
-  "news_raw": -3.8,
-  "news_raw_uncapped": -3.8,
+  "generated_at_utc": "2026-12-28T19:01:38.314483+00:00",
+  "news_raw": -3.3,
+  "news_raw_uncapped": -3.3,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 219,
+   "pool_items": 217,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 3
@@ -229,7 +229,7 @@
    ],
    "retrospective_old_case_excluded_count": 12
   },
-  "news_smoothed": -1.17,
+  "news_smoothed": -1.26,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -266,7 +266,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.17,
+    "favorable_score": -1.26,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -282,7 +282,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.17,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -315,7 +315,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.17,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -346,7 +346,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.17,
+    "favorable_score": -1.26,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -362,7 +362,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.17,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -395,7 +395,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.17,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -421,6 +421,44 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Espresso ☕️ (@EspressoSys): Earlier this month we introduced PQAI Accounts: one quantum-safe setup across Ethereum, Solana & Bitcoin, no protocol upgrades required. Keep your signers. One address, no rotation. Transfers between accounts for a fraction of a cent. Ethereum first, Q1 2027 👇",
+    "url": "https://x.com/EspressoSys/status/2137624812855976056",
+    "published_at": "2026-12-28T19:00:45.707000+00:00",
+    "source": "x.com",
+    "direction_score": 5,
+    "authenticity": 25,
+    "composite": 1.25,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T19:00:45.707000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral",
+     "+eth-sentiment",
+     "sol-neutral",
+     "+sol-sentiment"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Espresso ☕️ (@EspressoSys): Earlier this month we introduced PQAI Accounts: one quantum-safe setup across Ethereum, Sola",
+     "時": "2026-12-28T19:00:45.707000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "quantum",
+      "ethereum",
+      "solana"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "US Military Strikes Havana Port Drone Facility and Naval Shipyard; Trump Warns Cuba Against Retaliation",
@@ -567,38 +605,6 @@
      "時": "2026-12-28T18:23:46.196000+00:00",
      "地": null,
      "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "Defi App (@defiapp): You can move millions across the world in seconds. But buying a coffee with crypto still feels complicated. The Defi App Card changes that. Spend directly from your wallet with automatic conversion at checkout. No pre-loading. No manual off-ramping. Coming soon.",
-    "url": "https://x.com/defiapp/status/2137612687936811482",
-    "published_at": "2026-12-28T18:12:34.798000+00:00",
-    "source": "x.com",
-    "direction_score": 3,
-    "authenticity": 25,
-    "composite": 0.75,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T18:12:34.798000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+buying"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Defi App (@defiapp): You can move millions across the world in seconds",
-     "時": "2026-12-28T18:12:34.798000+00:00",
-     "地": null,
-     "物": [
-      "wallet"
-     ]
     }
    },
    {
@@ -1017,7 +1023,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T18:56:50Z"
+  "generated_at_utc": "2026-12-28T19:01:45Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1690,7 +1696,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T18:57:07.885972+00:00",
+  "updated_at_utc": "2026-12-28T19:02:05.167510+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1835,10 +1841,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T18:56:49.503500+00:00",
-  "events_total": 495,
+  "generated_at_utc": "2026-12-28T19:01:45.830371+00:00",
+  "events_total": 496,
   "events_settled": 483,
-  "events_pending": 12,
+  "events_pending": 13,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -1914,6 +1920,42 @@
     "suggested_basis": "n=85 shrink=0.81 signed_mean_4h=-0.3454%"
    },
    {
+    "keyword": "eth-sentiment",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 64,
+    "btc_60m": {
+     "n": 63,
+     "mean_ret_pct": 0.066,
+     "median_ret_pct": 0.0688,
+     "signed_mean_pct": 0.066,
+     "hit_rate": 0.556
+    },
+    "btc_240m": {
+     "n": 63,
+     "mean_ret_pct": 0.313,
+     "median_ret_pct": 0.3064,
+     "signed_mean_pct": 0.313,
+     "hit_rate": 0.619
+    },
+    "eth_60m": {
+     "n": 63,
+     "mean_ret_pct": 0.0853,
+     "median_ret_pct": 0.0703,
+     "signed_mean_pct": 0.0853,
+     "hit_rate": 0.571
+    },
+    "eth_240m": {
+     "n": 63,
+     "mean_ret_pct": 0.3975,
+     "median_ret_pct": 0.2749,
+     "signed_mean_pct": 0.3975,
+     "hit_rate": 0.619
+    },
+    "suggested_weight": 0.48,
+    "suggested_basis": "n=63 shrink=0.76 signed_mean_4h=0.313%"
+   },
+   {
     "keyword": "blackrock-buying",
     "direction": 1,
     "current_weight": 3,
@@ -1948,42 +1990,6 @@
     },
     "suggested_weight": 0.69,
     "suggested_basis": "n=63 shrink=0.76 signed_mean_4h=0.4578%"
-   },
-   {
-    "keyword": "eth-sentiment",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 63,
-    "btc_60m": {
-     "n": 63,
-     "mean_ret_pct": 0.066,
-     "median_ret_pct": 0.0688,
-     "signed_mean_pct": 0.066,
-     "hit_rate": 0.556
-    },
-    "btc_240m": {
-     "n": 63,
-     "mean_ret_pct": 0.313,
-     "median_ret_pct": 0.3064,
-     "signed_mean_pct": 0.313,
-     "hit_rate": 0.619
-    },
-    "eth_60m": {
-     "n": 63,
-     "mean_ret_pct": 0.0853,
-     "median_ret_pct": 0.0703,
-     "signed_mean_pct": 0.0853,
-     "hit_rate": 0.571
-    },
-    "eth_240m": {
-     "n": 63,
-     "mean_ret_pct": 0.3975,
-     "median_ret_pct": 0.2749,
-     "signed_mean_pct": 0.3975,
-     "hit_rate": 0.619
-    },
-    "suggested_weight": 0.48,
-    "suggested_basis": "n=63 shrink=0.76 signed_mean_4h=0.313%"
    },
    {
     "keyword": "rally",
@@ -2238,6 +2244,42 @@
     "suggested_basis": "n=31 shrink=0.61 signed_mean_4h=0.6065%"
    },
    {
+    "keyword": "sol-sentiment",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 24,
+    "btc_60m": {
+     "n": 23,
+     "mean_ret_pct": 0.0805,
+     "median_ret_pct": 0.0615,
+     "signed_mean_pct": 0.0805,
+     "hit_rate": 0.565
+    },
+    "btc_240m": {
+     "n": 23,
+     "mean_ret_pct": 0.097,
+     "median_ret_pct": 0.1738,
+     "signed_mean_pct": 0.097,
+     "hit_rate": 0.652
+    },
+    "eth_60m": {
+     "n": 23,
+     "mean_ret_pct": 0.1082,
+     "median_ret_pct": 0.0885,
+     "signed_mean_pct": 0.1082,
+     "hit_rate": 0.522
+    },
+    "eth_240m": {
+     "n": 23,
+     "mean_ret_pct": -0.0875,
+     "median_ret_pct": -0.0626,
+     "signed_mean_pct": -0.0875,
+     "hit_rate": 0.478
+    },
+    "suggested_weight": 0.1,
+    "suggested_basis": "n=23 shrink=0.53 signed_mean_4h=0.097%"
+   },
+   {
     "keyword": "upgrade",
     "direction": 1,
     "current_weight": 2,
@@ -2308,42 +2350,6 @@
     },
     "suggested_weight": -0.23,
     "suggested_basis": "n=18 shrink=0.47 signed_mean_4h=0.248%"
-   },
-   {
-    "keyword": "sol-sentiment",
-    "direction": 1,
-    "current_weight": 2,
-    "n_events": 23,
-    "btc_60m": {
-     "n": 23,
-     "mean_ret_pct": 0.0805,
-     "median_ret_pct": 0.0615,
-     "signed_mean_pct": 0.0805,
-     "hit_rate": 0.565
-    },
-    "btc_240m": {
-     "n": 23,
-     "mean_ret_pct": 0.097,
-     "median_ret_pct": 0.1738,
-     "signed_mean_pct": 0.097,
-     "hit_rate": 0.652
-    },
-    "eth_60m": {
-     "n": 23,
-     "mean_ret_pct": 0.1082,
-     "median_ret_pct": 0.0885,
-     "signed_mean_pct": 0.1082,
-     "hit_rate": 0.522
-    },
-    "eth_240m": {
-     "n": 23,
-     "mean_ret_pct": -0.0875,
-     "median_ret_pct": -0.0626,
-     "signed_mean_pct": -0.0875,
-     "hit_rate": 0.478
-    },
-    "suggested_weight": 0.1,
-    "suggested_basis": "n=23 shrink=0.53 signed_mean_4h=0.097%"
    },
    {
     "keyword": "support",
@@ -5707,10 +5713,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T17:35:54.648323+00:00",
-   "last_msg_at_utc": "2026-12-28T18:56:40.926264+00:00",
-   "last_item_at_utc": "2026-12-28T18:56:34.047537+00:00",
-   "msgs_total": 32,
-   "items_total": 31,
+   "last_msg_at_utc": "2026-12-28T19:00:44.884899+00:00",
+   "last_item_at_utc": "2026-12-28T19:00:44.922381+00:00",
+   "msgs_total": 33,
+   "items_total": 33,
    "reconnects": 7,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5877,7 +5883,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T18:56:40Z"
+  "generated_at_utc": "2026-12-28T19:01:31Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

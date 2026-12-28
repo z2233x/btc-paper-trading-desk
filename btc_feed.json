@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T15:22:33.458953+00:00",
+ "generated_at_utc": "2026-12-28T15:28:06.427617+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48615.97,
+  "live_at_export": 48730.91,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T15:22:04.543754+00:00",
+  "generated_at_utc": "2026-12-28T15:27:11.458136+00:00",
   "news_raw": -2.25,
   "news_raw_uncapped": -2.25,
   "dedup_summary": {
@@ -125,7 +125,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.8,
+     "composite_if_scored": -0.79,
      "hard_event_match": null
     },
     {
@@ -194,7 +194,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.8,
+     "composite_if_scored": -0.79,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -210,7 +210,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": -0.2,
+  "news_smoothed": -0.28,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -294,7 +294,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.2,
+    "favorable_score": -0.28,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -310,7 +310,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.2,
+    "favorable_score": 0.28,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -327,9 +327,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:17:00.626450+00:00",
+     "last_at_utc": "2026-12-28T15:22:04.543754+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:17:00.626450+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:22:04.543754+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -343,7 +343,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.2,
+    "favorable_score": 0.28,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -360,9 +360,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:17:00.626450+00:00",
+     "last_at_utc": "2026-12-28T15:22:04.543754+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:17:00.626450+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:22:04.543754+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -374,7 +374,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.2,
+    "favorable_score": -0.28,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -390,7 +390,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.2,
+    "favorable_score": 0.28,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -407,9 +407,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:17:00.626450+00:00",
+     "last_at_utc": "2026-12-28T15:22:04.543754+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:17:00.626450+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:22:04.543754+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -423,7 +423,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.2,
+    "favorable_score": 0.28,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -440,9 +440,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:17:00.626450+00:00",
+     "last_at_utc": "2026-12-28T15:22:04.543754+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:17:00.626450+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:22:04.543754+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -852,7 +852,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.8,
+    "composite_if_scored": -0.79,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1038,7 +1038,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T15:22:15Z"
+  "generated_at_utc": "2026-12-28T15:27:30Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1690,7 +1690,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T15:22:36.277917+00:00",
+  "updated_at_utc": "2026-12-28T15:28:09.172632+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1837,7 +1837,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T15:22:15.279779+00:00",
+  "generated_at_utc": "2026-12-28T15:27:30.486842+00:00",
   "events_total": 485,
   "events_settled": 467,
   "events_pending": 18,
@@ -5922,7 +5922,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T15:21:40Z"
+  "generated_at_utc": "2026-12-28T15:26:52Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

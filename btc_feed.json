@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T21:42:57.332095+00:00",
+ "generated_at_utc": "2026-12-28T21:47:22.944212+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48773.3,
+  "live_at_export": 48688.0,
   "last_closed_close": 48593.23,
   "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-29T04:01:58+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T21:42:27.405331+00:00",
+  "generated_at_utc": "2026-12-28T21:46:52.949467+00:00",
   "news_raw": -1.7,
   "news_raw_uncapped": -1.7,
   "dedup_summary": {
@@ -116,7 +116,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.43,
+     "composite_if_scored": 1.42,
      "hard_event_match": null
     },
     {
@@ -134,7 +134,7 @@
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
      "cluster": null,
-     "composite_if_scored": -2.19,
+     "composite_if_scored": -2.18,
      "hard_event_match": null
     },
     {
@@ -210,7 +210,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.43,
+     "composite_if_scored": 1.42,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -225,7 +225,7 @@
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
-     "composite_if_scored": -2.19,
+     "composite_if_scored": -2.18,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -857,7 +857,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.43,
+    "composite_if_scored": 1.42,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -902,7 +902,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.19,
+    "composite_if_scored": -2.18,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1127,7 +1127,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T21:42:37Z"
+  "generated_at_utc": "2026-12-28T21:47:04Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1821,7 +1821,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T21:42:59.949392+00:00",
+  "updated_at_utc": "2026-12-28T21:47:25.139029+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1968,7 +1968,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T21:42:40.956071+00:00",
+  "generated_at_utc": "2026-12-28T21:47:04.502577+00:00",
   "events_total": 502,
   "events_settled": 492,
   "events_pending": 10,
@@ -6081,7 +6081,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T21:41:58Z"
+  "generated_at_utc": "2026-12-28T21:46:38Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

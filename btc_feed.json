@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T09:41:58.450699+00:00",
+ "generated_at_utc": "2026-12-28T09:46:56.768567+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48335.78,
+  "live_at_export": 48366.02,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T09:41:43.249759+00:00",
-  "news_raw": -3.0,
-  "news_raw_uncapped": -3.0,
+  "generated_at_utc": "2026-12-28T09:46:47.949278+00:00",
+  "news_raw": -3.3,
+  "news_raw_uncapped": -3.3,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 117,
+   "pool_items": 122,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -140,7 +140,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -1.11,
+     "composite_if_scored": -1.1,
      "hard_event_match": null
     }
    ],
@@ -178,13 +178,13 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -1.11,
+     "composite_if_scored": -1.1,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     }
    ],
    "retrospective_old_case_excluded_count": 7
   },
-  "news_smoothed": -0.92,
+  "news_smoothed": -1.02,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -247,7 +247,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.92,
+    "favorable_score": -1.02,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -263,7 +263,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.92,
+    "favorable_score": 1.02,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -296,7 +296,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.92,
+    "favorable_score": 1.02,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -327,7 +327,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.92,
+    "favorable_score": -1.02,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -343,7 +343,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.92,
+    "favorable_score": 1.02,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -376,7 +376,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.92,
+    "favorable_score": 1.02,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -402,6 +402,158 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "THORChain (@THORChain): : Triggered by: High_outbound_volume_600 : Alert Type: High_outbound_volume_600 (C-13956) RI details:: (START) High volume of transactions detected in THORChain outbound queue: Transaction Count: 501 : Chain: Ethereum Timestamp: 2026-12-28 09:45 UTC (in your time zone) Catego",
+    "url": "https://discord.com/channels/838986635756044328/1305970141808295976/1587043808254754877",
+    "published_at": "2026-12-28T09:45:31.593000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T09:45:31.593000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "THORChain (@THORChain): : Triggered by: High_outbound_volume_600 : Alert Type: High_outbound_volume_600 (C-13956) RI det",
+     "時": "2026-12-28T09:45:31.593000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "THE BLOCK: Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+    "url": "https://www.theblock.co/news/business/2026-12-28-nomura-to-sell-crypto-subsidiary-laser-digital-457905",
+    "published_at": "2026-12-28T09:45:14.239000+00:00",
+    "source": "theblock.co",
+    "direction_score": -3,
+    "authenticity": 65,
+    "composite": -1.95,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T09:45:14.239000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-sell"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "THE BLOCK: Nomura to sell crypto subsidiary Laser Digital to UK firm due to low profitability",
+     "時": "2026-12-28T09:45:14.239000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "BLOOMBERG LAW: Trump Stacks US Federal Courts With Young, Conservative Judges",
+    "url": "https://news.bloomberglaw.com/us-law-week/trump-stacks-us-federal-courts-with-young-conservative-judges",
+    "published_at": "2026-12-28T09:45:06.572000+00:00",
+    "source": "news.bloomberglaw.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T09:45:06.572000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "BLOOMBERG LAW: Trump Stacks US Federal Courts With Young, Conservative Judges",
+     "時": "2026-12-28T09:45:06.572000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Aave (@aave): New governance forum thread at: @LlamaRisk Risk Stewards: Supply Cap Changes on Aave V3 / 2026.12.28 [Risk] Summary LlamaRisk recommends the following parameter changes based on user behavior, on-chain liquidity, and position health observed in the latest review of Aave V3 reserves. Aa",
+    "url": "https://discord.com/channels/602826299974877205/823583274864607282/1587043136952074252",
+    "published_at": "2026-12-28T09:42:52.120000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T09:42:52.120000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Aave (@aave): New governance forum thread at: @LlamaRisk Risk Stewards: Supply Cap Changes on Aave V3 / 2026",
+     "時": "2026-12-28T09:42:52.120000+00:00",
+     "地": null,
+     "物": [
+      "btc"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "AAVE: Aave risk steward LlamaRisk raises cbBTC supply cap to 32,500 on V3 Core, cuts USD₮0 cap to 75M on Arbitrum",
+    "url": "https://governance.aave.com/t/26859",
+    "published_at": "2026-12-28T09:42:31.207000+00:00",
+    "source": "governance.aave.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T09:42:31.207000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "AAVE: Aave risk steward LlamaRisk raises cbBTC supply cap to 32,500 on V3 Core, cuts USD₮0 cap to 75M on Arbitrum",
+     "時": "2026-12-28T09:42:31.207000+00:00",
+     "地": null,
+     "物": [
+      "btc"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "UNCHAINED: Coinbase Patches Deposit Bug After Theft Estimated at About 1% of Its Corporate Cash",
@@ -498,38 +650,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956) RI details:: 🟡 Stuck Transactions for more than 600 blocks Detected! Tx: 8D58\\.\\.4967 (https://runescan.io/tx/8D58A8D3D499585102B97873E773DDAE68561D8E3733CF22494BB9E83A604967) OU",
-    "url": "https://discord.com/channels/838986635756044328/1305970141808295976/1587030653763985409",
-    "published_at": "2026-12-28T08:53:15.756000+00:00",
-    "source": "discord.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T08:53:15.756000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956",
-     "時": "2026-12-28T08:53:15.756000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "COINTELEGRAPH: China warns of crypto mining malware targeting AI developers",
     "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies",
@@ -589,129 +709,6 @@
      "物": [
       "bitcoin"
      ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Grvt (@grvt_io): JUST IN: President Donald Trump says a US \"precision strike\" on Cuba destroyed a military facility and naval shipyard in the Port of Havana, CBS News reports. The US military had sent hundreds of troops to the area around Cuba in recent weeks.",
-    "url": "https://x.com/grvt_io/status/2137465665720320115",
-    "published_at": "2026-12-28T08:28:21.979000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T08:28:21.979000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Grvt (@grvt_io): JUST IN: President Donald Trump says a US \"precision strike\" on Cuba destroyed a military facility and ",
-     "時": "2026-12-28T08:28:21.979000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "FARS NEWS: The US attack brought Bitcoin to the ground",
-    "url": "https://view.tree.news/stories/8yEPxN9jRl6Myg0qzrEXpQ",
-    "published_at": "2026-12-28T08:08:53.588000+00:00",
-    "source": "view.tree.news",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T08:08:53.588000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "FARS NEWS: The US attack brought Bitcoin to the ground",
-     "時": "2026-12-28T08:08:53.588000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "Binance Will Cease Support for Deposits and Withdrawals of Tokens on Selected Networks - 2027-01-03",
-    "url": "https://tree.news/preview_article?id=1798444810353",
-    "published_at": "2026-12-28T08:00:11.562000+00:00",
-    "source": "tree.news",
-    "direction_score": 2,
-    "authenticity": 45,
-    "composite": 0.9,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T08:00:11.562000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+support",
-     "binance-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Binance Will Cease Support for Deposits and Withdrawals of Tokens on Selected Networks - 2027-01-03",
-     "時": "2026-12-28T08:00:11.562000+00:00",
-     "地": null,
-     "物": [
-      "binance"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "BLOOMBERG: Nomura Agrees to Sell Crypto Unit Laser Digital After Losses",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/nomura-agrees-to-sell-crypto-unit-laser-digital-after-losses-marex-group",
-    "published_at": "2026-12-28T07:57:04.480000+00:00",
-    "source": "bloomberg.com",
-    "direction_score": -3,
-    "authenticity": 85,
-    "composite": -2.55,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T07:57:04.480000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-sell"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "BLOOMBERG: Nomura Agrees to Sell Crypto Unit Laser Digital After Losses",
-     "時": "2026-12-28T07:57:04.480000+00:00",
-     "地": null,
-     "物": null
     }
    }
   ],
@@ -836,7 +833,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.11,
+    "composite_if_scored": -1.1,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -911,7 +908,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T09:41:55Z"
+  "generated_at_utc": "2026-12-28T09:46:56Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1517,7 +1514,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T09:42:01.400381+00:00",
+  "updated_at_utc": "2026-12-28T09:46:58.778783+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1720,10 +1717,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T09:06:42.935403+00:00",
-   "last_msg_at_utc": "2026-12-28T09:37:24.020374+00:00",
-   "last_item_at_utc": "2026-12-28T09:37:24.031422+00:00",
-   "msgs_total": 8,
-   "items_total": 8,
+   "last_msg_at_utc": "2026-12-28T09:45:30.838713+00:00",
+   "last_item_at_utc": "2026-12-28T09:45:18.520700+00:00",
+   "msgs_total": 13,
+   "items_total": 12,
    "reconnects": 4,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1863,7 +1860,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T09:41:35Z"
+  "generated_at_utc": "2026-12-28T09:46:38Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T12:47:24.546282+00:00",
+ "generated_at_utc": "2026-12-28T12:52:18.920466+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48298.94,
+  "live_at_export": null,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T12:46:54.801230+00:00",
+  "generated_at_utc": "2026-12-28T12:51:50.778310+00:00",
   "news_raw": -1.8,
   "news_raw_uncapped": -1.8,
   "dedup_summary": {
@@ -104,7 +104,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -1.31,
+     "composite_if_scored": -1.3,
      "hard_event_match": {
       "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
       "entity": "binance",
@@ -140,7 +140,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.93,
+     "composite_if_scored": -0.92,
      "hard_event_match": null
     },
     {
@@ -184,7 +184,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.93,
+     "composite_if_scored": -0.92,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -195,7 +195,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": -1.33,
+  "news_smoothed": -1.35,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -258,7 +258,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.33,
+    "favorable_score": -1.35,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -274,7 +274,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.33,
+    "favorable_score": 1.35,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -307,7 +307,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.33,
+    "favorable_score": 1.35,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -338,7 +338,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.33,
+    "favorable_score": -1.35,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -354,7 +354,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.33,
+    "favorable_score": 1.35,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -387,7 +387,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.33,
+    "favorable_score": 1.35,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -748,7 +748,7 @@
     "direction_score": -3,
     "authenticity": 55,
     "composite": 0.0,
-    "composite_if_scored": -1.31,
+    "composite_if_scored": -1.3,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -829,7 +829,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.93,
+    "composite_if_scored": -0.92,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -852,7 +852,7 @@
    }
   ]
  },
- "shadow_tests_discontinued": "2026-12-27 except exit_shadow 4h baseline vs lock_only; news adjustment shadow-only since 2026-12-27 4h upgrade",
+ "shadow_tests_discontinued": "2026-12-27 except exit_shadow 4h baseline vs lock_only vs lock_news (2026-12-28); news adjustment shadow-only since 2026-12-27 4h upgrade",
  "entry_shadow": null,
  "entry_shadow_discontinued": "2026-12-27",
  "exit_shadow": {
@@ -862,8 +862,13 @@
    "entry": "4h BB20,2 mother-sd strict cross, next 4h open",
    "baseline": "2.5xATR trail only (no lock, no news)",
    "lock_only": "baseline + peak lock 1.5ATR/60% (same as main engine)",
+   "lock_news": "lock_only + 新聞調控峰值鎖定（2026-12-28 預先登記）：不利早鎖0.5ATR/60%、已鎖加緊75%；有利延後2.0ATR/60%、已鎖放寬50%；死區1.5ATR/60%；只進不退，硬停損不動",
+   "lock_news_start_utc": "2026-12-28T12:49:51Z",
+   "lock_news_start_note": "自下一筆新進場訊號起乾淨起算（訊號根收盤晚於 lock_news_start_utc），不回補歷史、不套入進行中空單；比較 lock_only vs lock_news 以同一批交易對齊",
+   "lock_news_news_input": "僅4h收盤判定：shadow_log 中 generated_at<=收盤的最後一筆P段快照（>2h過期中性），favorable_score=dir*news_smoothed，門檻±2.5；當日活躍high硬事件（排除Twitter/X與舊案），不利/有利並存保守優先視為不利",
+   "lock_news_acceptance": "同批>=25筆且配合P段新聞閘門，比較 lock_news vs lock_only 2x成本期望值與最大回撤，使用者決定是否採用；驗收前不切主帳",
    "peak_lock": "峰值浮盈達 +1.5xATR 訊號根啟動，下限=進場+峰值獲利x60%，只進不退",
-   "news": "新聞調整2026-12-27退回影子，不干擾主帳與本對照帳",
+   "news": "新聞調整2026-12-27退回影子，不干擾主帳、baseline與lock_only；僅lock_news影子帳讀新聞調控鎖定",
    "cost_per_side": 0.0007,
    "cost2_per_side": 0.0014,
    "risk_frac": 0.01,
@@ -871,10 +876,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "binance_vision",
+   "price_source": "okx_fallback",
    "sim_last_bar_utc": "2026-12-28T08:00:00Z",
-   "last_close": 48152.4,
-   "bars": 999
+   "last_close": 48148.6,
+   "bars": 1199
   },
   "summaries": {
    "baseline": {
@@ -890,9 +895,16 @@
     "avg_capture_rate": null,
     "capture_samples": 0,
     "halted": false,
+    "news_early_lock_trades": 0,
+    "news_tighten_trades": 0,
+    "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48596.83
+     "entry_px": 48598.9,
+     "lock_floor": null,
+     "news_early_lock": false,
+     "news_tighten": false,
+     "news_relax": false
     },
     "pending_entry": null,
     "pending_exit": null
@@ -910,16 +922,43 @@
     "avg_capture_rate": null,
     "capture_samples": 0,
     "halted": false,
+    "news_early_lock_trades": 0,
+    "news_tighten_trades": 0,
+    "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48596.83
+     "entry_px": 48598.9,
+     "lock_floor": null,
+     "news_early_lock": false,
+     "news_tighten": false,
+     "news_relax": false
     },
+    "pending_entry": null,
+    "pending_exit": null
+   },
+   "lock_news": {
+    "mode": "lock_news",
+    "tf": "4h",
+    "trades": 0,
+    "wins": 0,
+    "win_rate": null,
+    "total_pnl_usdt": 0.0,
+    "equity": 10000.0,
+    "equity_cost2": 10000.0,
+    "max_drawdown": 0.0,
+    "avg_capture_rate": null,
+    "capture_samples": 0,
+    "halted": false,
+    "news_early_lock_trades": 0,
+    "news_tighten_trades": 0,
+    "news_relax_trades": 0,
+    "open_position": null,
     "pending_entry": null,
     "pending_exit": null
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T12:47:10Z"
+  "generated_at_utc": "2026-12-28T12:52:05Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1571,7 +1610,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T12:47:26.467056+00:00",
+  "updated_at_utc": "2026-12-28T12:52:21.784958+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1718,7 +1757,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T12:47:10.873990+00:00",
+  "generated_at_utc": "2026-12-28T12:52:05.353920+00:00",
   "events_total": 473,
   "events_settled": 459,
   "events_pending": 14,
@@ -2126,11 +2165,11 @@
     "current_weight": 2,
     "n_events": 24,
     "btc_60m": {
-     "n": 23,
-     "mean_ret_pct": 0.0594,
-     "median_ret_pct": 0.0891,
-     "signed_mean_pct": 0.0594,
-     "hit_rate": 0.609
+     "n": 24,
+     "mean_ret_pct": 0.0655,
+     "median_ret_pct": 0.1212,
+     "signed_mean_pct": 0.0655,
+     "hit_rate": 0.625
     },
     "btc_240m": {
      "n": 23,
@@ -2140,11 +2179,11 @@
      "hit_rate": 0.391
     },
     "eth_60m": {
-     "n": 23,
-     "mean_ret_pct": 0.143,
-     "median_ret_pct": 0.0581,
-     "signed_mean_pct": 0.143,
-     "hit_rate": 0.565
+     "n": 24,
+     "mean_ret_pct": 0.1447,
+     "median_ret_pct": 0.0812,
+     "signed_mean_pct": 0.1447,
+     "hit_rate": 0.583
     },
     "eth_240m": {
      "n": 23,
@@ -2450,11 +2489,11 @@
     "current_weight": 3,
     "n_events": 16,
     "btc_60m": {
-     "n": 15,
-     "mean_ret_pct": 0.2296,
-     "median_ret_pct": 0.1871,
-     "signed_mean_pct": 0.2296,
-     "hit_rate": 0.733
+     "n": 16,
+     "mean_ret_pct": 0.2282,
+     "median_ret_pct": 0.1969,
+     "signed_mean_pct": 0.2282,
+     "hit_rate": 0.75
     },
     "btc_240m": {
      "n": 15,
@@ -2464,11 +2503,11 @@
      "hit_rate": 0.667
     },
     "eth_60m": {
-     "n": 15,
-     "mean_ret_pct": 0.2068,
-     "median_ret_pct": 0.1189,
-     "signed_mean_pct": 0.2068,
-     "hit_rate": 0.667
+     "n": 16,
+     "mean_ret_pct": 0.2054,
+     "median_ret_pct": 0.1269,
+     "signed_mean_pct": 0.2054,
+     "hit_rate": 0.688
     },
     "eth_240m": {
      "n": 15,
@@ -5749,7 +5788,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T12:46:41Z"
+  "generated_at_utc": "2026-12-28T12:51:35Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
@@ -5879,7 +5918,7 @@
   "engine.news_adjustment": "影子標記（applied=false，2026-12-27退回影子未套用）",
   "entry_shadow/lock4h_shadow": "已於2026-12-27停止，固定 null（歷史保留）",
   "eth_forward_shadow": "ETH前瞻影子帳（2026-12-27使用者同意，同4h+lock口徑10000起算，只記錄不下單、不干擾BTC主帳；position.dir 1多/-1空/null空手）",
-  "exit_shadow": "4h baseline（無鎖定）vs lock_only（1.5ATR/60%同主帳）對照，2026-12-27改4h口徑自10000起算；舊1h封存、lock4h_shadow不重複",
+  "exit_shadow": "4h baseline（無鎖定）vs lock_only（1.5ATR/60%同主帳）vs lock_news（新聞調控峰值鎖定影子，2026-12-28新增：不利早鎖0.5ATR/60%已鎖75%、有利延後2.0ATR/60%已鎖50%、死區1.5ATR/60%，只進不退、硬停損不動；design.lock_news_start_utc起下一筆訊號起算不回補；同批>=25筆+P段閘門驗收）對照，2026-12-27改4h口徑自10000起算；舊1h封存、lock4h_shadow不重複",
   "counterfactual_ledger": "反事實帳本（2026-12-28使用者同意，影子記錄不干擾主帳）：主帳訊號被訊號品質過濾淘汰/硬事件禁開/連虧波動縮倉時的假設進出場、淨報酬、峰值捕獲率（同主帳口徑），類別可重疊、縮倉只計被縮份額，硬事件快照缺失標unknown；完成>=10筆才比較期望值；quant重播重建+feed_export歸檔counterfactual_archive.json",
   "hard_exit_shadow": "硬事件提前出場影子已於 2026-12-27 取消，固定 null（歷史保留）",
   "keyword_impact": "關鍵字影響記錄（2026-12-28使用者同意，影子校準參考）：每關鍵字n、BTC/ETH 1h/4h平均/中位報酬、方向命中率、signed_mean（方向調整後，正=方向正確）、suggested_weight（n>=5收縮估計，帶符號，僅參考未套用）；一則多關鍵字/窗重疊，相關非因果",

@@ -19,16 +19,19 @@ gcloud run deploy sol-quant-desk \
 
 把本 zip 解壓後的檔案交給 Antigravity，請它以現有專案覆蓋部署；或把修改後的 `public/app.js`、`public/index.html`、`server.js`、`README.md` 貼回原專案再部署。
 
-## feed 來源與環境變數設定
+## feed 來源與環境變數設定（repo 私人，授權抓取）
 
-- 目前預設 feed 端點為自動更新來源：`https://raw.githubusercontent.com/z2233x/btc-paper-trading-desk/feed/btc_feed.json`
-- 上游每 15 分鐘自動推送最新數據至 `feed` 分支，不再有快照到期問題；前端每 60 秒重新抓取 `/api/btc-feed`。
-- 未來如需更換端點不用改程式碼，設定環境變數 `BTC_FEED_URL` 即可：
+- repo 已改私人（2026-12-28），公開 raw 連結 `https://raw.githubusercontent.com/z2233x/btc-paper-trading-desk/feed/btc_feed.json` 回 404，網站改用 token 授權抓取：server 帶 `Authorization: Bearer <token>` 呼叫 GitHub Contents API 讀 `feed` 分支的 `btc_feed.json`。
+- **部署必做**：在 Cloud Run 設定環境變數 `BTC_FEED_TOKEN`（或 `GITHUB_TOKEN`）。token 用 fine-grained PAT：只限 `btc-paper-trading-desk` 這個 repo、Contents **唯讀**（read-only）即可，不要用有寫入權限的 token 放網站。token 只放 Cloud Run 環境變數（建議用 Secret Manager 掛載），絕不寫進程式碼、repo、前端或聊天。
+- 沒設 token 時 server 退回 raw 公開連結，私人 repo 會抓不到（網站顯示舊快取/錯誤）；部署後開 `/api/health` 確認 `feedAuthConfigured: true` 且 `feedError: null`。
+- 上游每 15 分鐘自動推送最新數據至 `feed` 分支；前端每 60 秒重新抓取 `/api/btc-feed`。
+- 如需更換端點不用改程式碼：`BTC_FEED_URL` 覆寫端點（有 token 且 host 為 `api.github.com`/`raw.githubusercontent.com` 時才會帶授權）、`BTC_FEED_API_URL` 覆寫授權端點。
 
 ```bash
-gcloud run services update antigravity-quant-desk \
-  --region asia-southeast1 \
-  --set-env-vars BTC_FEED_URL=<新的 btc_feed.json 連結>
+# 設定唯讀 token（值不要貼進任何檔案或聊天；建議改用 Secret Manager）
+gcloud run services update sol-quant-desk \
+  --region asia-east1 \
+  --set-env-vars BTC_FEED_TOKEN=<唯讀 PAT>
 ```
 
 ## 本機驗證
@@ -36,6 +39,8 @@ gcloud run services update antigravity-quant-desk \
 ```bash
 npm install
 npm start            # http://localhost:8080
+# 私人 repo 授權抓 feed（token 只放環境變數）：
+BTC_FEED_TOKEN=<唯讀 PAT> npm start
 # 或指定 feed 來源：
 BTC_FEED_URL=<feed 連結> npm start
 ```

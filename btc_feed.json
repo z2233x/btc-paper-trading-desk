@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T19:52:22.294663+00:00",
+ "generated_at_utc": "2026-12-28T19:57:31.072388+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48561.12,
+  "live_at_export": 48554.94,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,9 +79,9 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T19:51:52.559715+00:00",
-  "news_raw": -0.91,
-  "news_raw_uncapped": -0.91,
+  "generated_at_utc": "2026-12-28T19:56:52.144935+00:00",
+  "news_raw": -0.9,
+  "news_raw_uncapped": -0.9,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
    "pool_items": 220,
@@ -440,7 +440,7 @@
     "source": "unchainedcrypto.com",
     "direction_score": -8,
     "authenticity": 55,
-    "composite": -3.96,
+    "composite": -3.95,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 3,
     "cluster_latest_at": "2026-12-28T19:45:09.882000+00:00",
@@ -1057,7 +1057,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T19:52:04Z"
+  "generated_at_utc": "2026-12-28T19:57:10Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1730,7 +1730,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T19:52:24.949280+00:00",
+  "updated_at_utc": "2026-12-28T19:57:33.902182+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1875,10 +1875,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T19:52:04.972106+00:00",
+  "generated_at_utc": "2026-12-28T19:57:10.802167+00:00",
   "events_total": 499,
-  "events_settled": 486,
-  "events_pending": 13,
+  "events_settled": 487,
+  "events_pending": 12,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -3226,11 +3226,11 @@
      "hit_rate": 0.778
     },
     "btc_240m": {
-     "n": 8,
-     "mean_ret_pct": 0.5027,
-     "median_ret_pct": 0.4177,
-     "signed_mean_pct": 0.5027,
-     "hit_rate": 0.75
+     "n": 9,
+     "mean_ret_pct": 0.4555,
+     "median_ret_pct": 0.3894,
+     "signed_mean_pct": 0.4555,
+     "hit_rate": 0.778
     },
     "eth_60m": {
      "n": 9,
@@ -3240,14 +3240,14 @@
      "hit_rate": 0.667
     },
     "eth_240m": {
-     "n": 8,
-     "mean_ret_pct": 0.5377,
-     "median_ret_pct": 0.6488,
-     "signed_mean_pct": 0.5377,
-     "hit_rate": 0.875
+     "n": 9,
+     "mean_ret_pct": 0.5412,
+     "median_ret_pct": 0.5733,
+     "signed_mean_pct": 0.5412,
+     "hit_rate": 0.889
     },
-    "suggested_weight": 0.29,
-    "suggested_basis": "n=8 shrink=0.29 signed_mean_4h=0.5027%"
+    "suggested_weight": 0.28,
+    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=0.4555%"
    },
    {
     "keyword": "net inflow",
@@ -5747,10 +5747,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T19:11:31.407618+00:00",
-   "last_msg_at_utc": "2026-12-28T19:45:59.834804+00:00",
-   "last_item_at_utc": "2026-12-28T19:45:14.101351+00:00",
-   "msgs_total": 13,
-   "items_total": 12,
+   "last_msg_at_utc": "2026-12-28T19:52:56.032288+00:00",
+   "last_item_at_utc": "2026-12-28T19:52:56.041430+00:00",
+   "msgs_total": 14,
+   "items_total": 14,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5917,7 +5917,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T19:51:40Z"
+  "generated_at_utc": "2026-12-28T19:56:38Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

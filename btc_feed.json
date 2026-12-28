@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T15:28:06.427617+00:00",
+ "generated_at_utc": "2026-12-28T15:32:21.725878+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48730.91,
+  "live_at_export": 48854.76,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,18 +79,17 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T15:27:11.458136+00:00",
+  "generated_at_utc": "2026-12-28T15:31:53.203074+00:00",
   "news_raw": -2.25,
   "news_raw_uncapped": -2.25,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 191,
+   "pool_items": 192,
    "selected_events": 10,
    "selected_cluster_sizes": {
-    "event:coinbase:hack_loss": 1,
-    "saylor": 4
+    "event:coinbase:hack_loss": 1
    },
-   "duplicates_suppressed_in_selected_clusters": 3,
+   "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
@@ -107,7 +106,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.56,
+     "composite_if_scored": -1.55,
      "hard_event_match": null
     },
     {
@@ -119,7 +118,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.71,
+     "composite_if_scored": 1.7,
      "hard_event_match": null
     },
     {
@@ -179,7 +178,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.56,
+     "composite_if_scored": -1.55,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -189,7 +188,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.71,
+     "composite_if_scored": 1.7,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -210,7 +209,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": -0.28,
+  "news_smoothed": -0.36,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -294,7 +293,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.28,
+    "favorable_score": -0.36,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -310,7 +309,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.28,
+    "favorable_score": 0.36,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -327,9 +326,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:22:04.543754+00:00",
+     "last_at_utc": "2026-12-28T15:27:11.458136+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:22:04.543754+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:27:11.458136+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -343,7 +342,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.28,
+    "favorable_score": 0.36,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -360,9 +359,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:22:04.543754+00:00",
+     "last_at_utc": "2026-12-28T15:27:11.458136+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:22:04.543754+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:27:11.458136+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -374,7 +373,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.28,
+    "favorable_score": -0.36,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -390,7 +389,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.28,
+    "favorable_score": 0.36,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -407,9 +406,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:22:04.543754+00:00",
+     "last_at_utc": "2026-12-28T15:27:11.458136+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:22:04.543754+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:27:11.458136+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -423,7 +422,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.28,
+    "favorable_score": 0.36,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -440,15 +439,77 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:22:04.543754+00:00",
+     "last_at_utc": "2026-12-28T15:27:11.458136+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:22:04.543754+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:27:11.458136+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "WSJ: Crypto Stocks Lower Amid Fears From Chips Bill",
+    "url": "https://www.wsj.com/articles/crypto-stocks-lower-amid-fears-from-chips-bill-310830f8",
+    "published_at": "2026-12-28T15:29:25.917000+00:00",
+    "source": "wsj.com",
+    "direction_score": 0,
+    "authenticity": 85,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T15:29:25.917000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "WSJ: Crypto Stocks Lower Amid Fears From Chips Bill",
+     "時": "2026-12-28T15:29:25.917000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Arbitrum (@arbitrum): In 2026, Arbitrum Open House, in collaboration with Robinhood Chain, became the platform for founders shaping the programmable economy - 3,988 global builders - $950K in prizes - 259 products live on the Arbitrum Platform with nearly 1M transactions Join us in São Paulo in 2027",
+    "url": "https://discord.com/channels/585084330037084172/1011661546289627207/1587130230064025640",
+    "published_at": "2026-12-28T15:28:56.520000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T15:28:56.520000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "robinhood-neutral"
+    ],
+    "decomposition": {
+     "人": [
+      "robinhood"
+     ],
+     "事": "Arbitrum (@arbitrum): In 2026, Arbitrum Open House, in collaboration with Robinhood Chain, became the platform for found",
+     "時": "2026-12-28T15:28:56.520000+00:00",
+     "地": null,
+     "物": [
+      "robinhood"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "BARRONS: Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
@@ -635,40 +696,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Arbitrum (@arbitrum): In 2026, Arbitrum Open House, in collaboration with Robinhood Chain, became the platform for founders shaping the programmable economy: > 3,988 global builders > $950K in prizes > 259 products live on the Arbitrum Platform with nearly 1M transactions Join us in São Paulo in 202",
-    "url": "https://x.com/arbitrum/status/2137566679098138649",
-    "published_at": "2026-12-28T15:09:45.398000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T15:09:45.398000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "robinhood-neutral"
-    ],
-    "decomposition": {
-     "人": [
-      "robinhood"
-     ],
-     "事": "Arbitrum (@arbitrum): In 2026, Arbitrum Open House, in collaboration with Robinhood Chain, became the platform for found",
-     "時": "2026-12-28T15:09:45.398000+00:00",
-     "地": null,
-     "物": [
-      "robinhood"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "DECRYPT: The Year in Quantum Computing 2026: Forcing Crypto's Hand",
     "url": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
@@ -731,40 +758,6 @@
       "robinhood"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
-    "url": "https://view.tree.news/stories/CXVrEh5VQd2pRii0NgzG1w",
-    "published_at": "2026-12-28T11:01:44.247000+00:00",
-    "source": "view.tree.news",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "cluster": "saylor",
-    "cluster_size": 4,
-    "cluster_latest_at": "2026-12-28T14:22:09.496000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "saylor-neutral",
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
-     "時": "2026-12-28T11:01:44.247000+00:00",
-     "地": null,
-     "物": [
-      "coinbase",
-      "mstr"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -807,7 +800,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.56,
+    "composite_if_scored": -1.55,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -837,7 +830,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.71,
+    "composite_if_scored": 1.7,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1038,7 +1031,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T15:27:30Z"
+  "generated_at_utc": "2026-12-28T15:32:05Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1690,7 +1683,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T15:28:09.172632+00:00",
+  "updated_at_utc": "2026-12-28T15:32:23.823956+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1837,7 +1830,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T15:27:30.486842+00:00",
+  "generated_at_utc": "2026-12-28T15:32:05.359400+00:00",
   "events_total": 485,
   "events_settled": 467,
   "events_pending": 18,
@@ -5752,10 +5745,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T15:11:39.692473+00:00",
-   "last_msg_at_utc": "2026-12-28T15:19:24.582062+00:00",
-   "last_item_at_utc": "2026-12-28T15:19:04.413107+00:00",
-   "msgs_total": 4,
-   "items_total": 3,
+   "last_msg_at_utc": "2026-12-28T15:30:59.917004+00:00",
+   "last_item_at_utc": "2026-12-28T15:30:59.950099+00:00",
+   "msgs_total": 7,
+   "items_total": 7,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5922,7 +5915,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T15:26:52Z"
+  "generated_at_utc": "2026-12-28T15:31:41Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

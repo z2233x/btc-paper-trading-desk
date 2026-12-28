@@ -27,10 +27,10 @@
 - 主要欄位（schema_version 1）：
   - `engine.equity_usdt` / `engine.position`（dir 1多/-1空、entry_px、hard_stop、trail_px=有效出場線、trail_px_base 對照帳、trail_px_news 固定 null（新聞影子）、lock_floor 峰值鎖定下限、peak_profit_px、exit_binding、notional_frac；null=空手）/`engine.peak_lock`（4h 主帳峰值鎖定 1.5ATR/60%：下限=進場+峰值浮盈×60% 只進不退，有效出場線=2.5ATR 移停與鎖定下限取較有利者，硬停損不動）/`engine.archived_1h`（舊 1h 封存摘要）/`engine.interval="4h"`/ `engine.bollinger`（上中下軌、ATR14）/ `engine.stats`
   - `scores.news_smoothed`（-10~+10）、`scores.news_adjustment`（新聞影子假設調整，未套用，`news_adjustment_applied=false`；`hypothetical_adjustment` 相容舊名）、`scores.news_items`（最新 10 則）、`treenews_hard_events`
-  - 影子欄位：`exit_shadow` 為 4h baseline（無鎖定）vs lock_only（1.5ATR/60% 同主帳）對照（2026-12-27 改 4h 口徑自 10000 起算，唯一對照帳；lock4h_shadow 不重複）；`entry_shadow`/`lock4h_shadow`/`scores.news_smoothed_auth_sq` 已於 2026-12-27 停止，固定 `null` + `*_discontinued`，前端勿顯示
+  - 影子欄位：`exit_shadow` 為 4h baseline（無鎖定）vs lock_only（1.5ATR/60% 同主帳）vs lock_news（新聞調控峰值鎖定影子，2026-12-28 新增第 3 欄）對照（2026-12-27 改 4h 口徑自 10000 起算；lock4h_shadow 不重複）；`entry_shadow`/`lock4h_shadow`/`scores.news_smoothed_auth_sq` 已於 2026-12-27 停止，固定 `null` + `*_discontinued`，前端勿顯示
   - `recent_events`（進出場/訊號，非心跳）
 - 已停用欄位（2026-12-24 使用者決定）：`scores.leading_raw` / `leading_smoothed` / `composite` / `agreement` / `leading_detail` 固定 `null`，前端勿顯示；`scores.leading_composite_discontinued: "2026-12-24"`。
-- 影子僅保留 4h baseline vs lock_only 對照與新聞影子（未套用）；其餘影子已停止，前端勿顯示其面板/變體。
+- 影子僅保留 4h baseline vs lock_only vs lock_news 對照與新聞影子（未套用）；其餘影子已停止，前端勿顯示其面板/變體。
 - 完整欄位表以 Muse 端 `FEED_API.md` 為準，欄位增減會先同步本筆記。
 
 ## 3. 部署規則
@@ -121,3 +121,26 @@
 - 每則新聞關鍵字出現後 BTC/ETH 1h/4h 漲跌統計：`quant-backtest/news_shadow/keyword_impact.py`（pool+shadow_log 歷史回填 url 去重、現行 O/P 詞表重算、Binance vision 1m 收盤失敗切 OKX、快取只補缺口）；逐事件帳本 `keyword_impact_log.jsonl`、彙總 `keyword_impact.json`，併入新聞排程每輪（評分輪）執行。
 - 每關鍵字：n、BTC/ETH 1h/4h 平均/中位報酬、方向命中率、signed_mean（方向調整後）、suggested_weight（n>=5 收縮估計 shrink=n/(n+20)、raw=signed_mean_4h_btc/0.5%、clamp ±6，僅參考）。
 - 純影子：不改評分權重、不套用新聞調整、不干擾 4h 主帳；一則多關鍵字/窗重疊，相關非因果。feed 保留 `keyword_impact` 彙總與帳本記錄；網站面板已依使用者要求於 2026-12-28 移除顯示（#keywordImpactPanel 與 renderKeywordImpact 刪除，記錄保留），重新部署後生效，勿未經同意加回顯示。
+
+
+## lock_news 新聞調控峰值鎖定影子（2026-12-28 預先登記，不調參）
+
+- `exit_shadow.summaries.lock_news` 第 3 條純影子對照帳，不動 BTC 4h 主帳、
+  baseline、lock_only，不影響進行中空單；`design.lock_news_start_utc`
+  = 2026-12-28T12:49:51Z，自下一筆新進場訊號起乾淨起算、不回補歷史，
+  比較 lock_only vs lock_news 以同一批交易對齊。
+- 基礎口徑同主帳：4h BB(20,2) 母體 sd 嚴格穿越次根開盤、冷卻訊號根
+  >= 出場根+2、硬停損 2xATR(訊號根) intrabar（永不因新聞放寬/收緊）、
+  2.5xATR 移停收盤確認次根開盤、risk 1%、notional<=1.0、
+  成本 0.07%/0.14% 邊平行記帳、10,000 USDT 起算。
+- 判定僅在 4h 收盤：P 段 `scores.news_smoothed` + 當日活躍 high 硬事件
+  （排除 Twitter/X 與舊案），零未來函數（收盤前最後快照）；
+  favorable_score = dir * news_smoothed；不利/有利 high 並存保守優先視為不利。
+- 不利（favorable<=-2.5 或不利 high）：未鎖 peak>=0.5xATR 早鎖 60%
+  （浮虧不觸發）、已鎖候選 75%。有利（favorable>=+2.5 或有利 high 且
+  無不利 high）：未鎖延後 2.0xATR 鎖 60%、已鎖候選 50%。
+  死區同主帳 1.5xATR/60%。lock_floor 只進不退。
+- 逐筆記錄 news_early_lock/news_tighten/news_relax 與觸發當下
+  news_smoothed；驗收：同批 >=25 筆且配合 P 段新聞閘門，比較
+  lock_news vs lock_only 2x 成本期望值與最大回撤，使用者決定是否採用，
+  驗收前不切主帳。網站顯示第 3 欄需重新部署。

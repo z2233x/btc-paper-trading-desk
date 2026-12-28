@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T12:57:26.559699+00:00",
+ "generated_at_utc": "2026-12-28T13:02:20.696575+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48308.85,
+  "live_at_export": 48318.28,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T12:56:51.464016+00:00",
-  "news_raw": -1.8,
-  "news_raw_uncapped": -1.8,
+  "generated_at_utc": "2026-12-28T13:01:47.051956+00:00",
+  "news_raw": -0.3,
+  "news_raw_uncapped": -0.3,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 160,
+   "pool_items": 161,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -92,7 +92,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
      "cluster": null,
-     "composite_if_scored": -0.3,
+     "composite_if_scored": -0.29,
      "hard_event_match": null
     },
     {
@@ -122,7 +122,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.68,
+     "composite_if_scored": -1.67,
      "hard_event_match": null
     },
     {
@@ -140,7 +140,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.92,
+     "composite_if_scored": -0.91,
      "hard_event_match": null
     },
     {
@@ -154,7 +154,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
-     "composite_if_scored": -0.3,
+     "composite_if_scored": -0.29,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -169,7 +169,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.68,
+     "composite_if_scored": -1.67,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -184,7 +184,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.92,
+     "composite_if_scored": -0.91,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -195,7 +195,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": -1.37,
+  "news_smoothed": -1.32,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -258,7 +258,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.37,
+    "favorable_score": -1.32,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -274,7 +274,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.37,
+    "favorable_score": 1.32,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -307,7 +307,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.37,
+    "favorable_score": 1.32,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -338,7 +338,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.37,
+    "favorable_score": -1.32,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -354,7 +354,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.37,
+    "favorable_score": 1.32,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -387,7 +387,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.37,
+    "favorable_score": 1.32,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -413,6 +413,40 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "ETHGAS (@ETHGasOfficial): From Macro to Micro: Ethereum Transaction Rails with ETHGas in 2026 By early 2026, holding ETH was already a product decision. Funds, brokerage services, and custody platforms made exposure easier to buy and keep. What we kept hearing from institutions was a different quest",
+    "url": "https://x.com/ETHGasOfficial/status/2137534173271540161",
+    "published_at": "2026-12-28T13:00:35.564000+00:00",
+    "source": "x.com",
+    "direction_score": 6,
+    "authenticity": 25,
+    "composite": 1.5,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:00:35.564000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+buy",
+     "eth-neutral",
+     "+eth-sentiment"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "ETHGAS (@ETHGasOfficial): From Macro to Micro: Ethereum Transaction Rails with ETHGas in 2026 By early 2026, holding ETH",
+     "時": "2026-12-28T13:00:35.564000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Turtle (@turtledotxyz): The Turtle Manifesto Finance is moving onto the internet, and issuance is becoming the easy part. The harder work comes after an asset is issued: reaching liquidity providers whose mandate fits it, giving them evidence they can check, and retaining their capital once the ince",
@@ -501,34 +535,6 @@
      "物": [
       "exchange"
      ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Richard Teng (@_RichardTeng): Stablecoins are becoming part of the global payment and settlement layer. For freelancers, small businesses and families sending money home, this means faster transfers, lower costs and better access to the global economy.",
-    "url": "https://x.com/_RichardTeng/status/2137529725635670083",
-    "published_at": "2026-12-28T12:42:54.821000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T12:42:54.821000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Richard Teng (@_RichardTeng): Stablecoins are becoming part of the global payment and settlement layer",
-     "時": "2026-12-28T12:42:54.821000+00:00",
-     "地": null,
-     "物": null
     }
    },
    {
@@ -718,7 +724,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.3,
+    "composite_if_scored": -0.29,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -784,7 +790,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.68,
+    "composite_if_scored": -1.67,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -829,7 +835,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.92,
+    "composite_if_scored": -0.91,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -958,7 +964,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T12:57:07Z"
+  "generated_at_utc": "2026-12-28T13:01:55Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1610,7 +1616,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T12:57:29.331754+00:00",
+  "updated_at_utc": "2026-12-28T13:02:23.161341+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1757,10 +1763,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T12:57:07.481985+00:00",
-  "events_total": 473,
+  "generated_at_utc": "2026-12-28T13:01:55.425415+00:00",
+  "events_total": 474,
   "events_settled": 459,
-  "events_pending": 14,
+  "events_pending": 15,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -1875,7 +1881,7 @@
     "keyword": "eth-sentiment",
     "direction": 1,
     "current_weight": 3,
-    "n_events": 62,
+    "n_events": 63,
     "btc_60m": {
      "n": 62,
      "mean_ret_pct": 0.0576,
@@ -2592,6 +2598,42 @@
     "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=-0.2329%"
    },
    {
+    "keyword": "buy",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 15,
+    "btc_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.2883,
+     "median_ret_pct": 0.3046,
+     "signed_mean_pct": 0.2883,
+     "hit_rate": 0.857
+    },
+    "btc_240m": {
+     "n": 14,
+     "mean_ret_pct": 0.1581,
+     "median_ret_pct": 0.5974,
+     "signed_mean_pct": 0.1581,
+     "hit_rate": 0.571
+    },
+    "eth_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.3881,
+     "median_ret_pct": 0.3405,
+     "signed_mean_pct": 0.3881,
+     "hit_rate": 0.857
+    },
+    "eth_240m": {
+     "n": 14,
+     "mean_ret_pct": 0.3126,
+     "median_ret_pct": 0.5039,
+     "signed_mean_pct": 0.3126,
+     "hit_rate": 0.571
+    },
+    "suggested_weight": 0.13,
+    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=0.1581%"
+   },
+   {
     "keyword": "quantum-resistant",
     "direction": 1,
     "current_weight": 3,
@@ -2698,42 +2740,6 @@
     },
     "suggested_weight": -0.07,
     "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=0.079%"
-   },
-   {
-    "keyword": "buy",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 14,
-    "btc_60m": {
-     "n": 14,
-     "mean_ret_pct": 0.2883,
-     "median_ret_pct": 0.3046,
-     "signed_mean_pct": 0.2883,
-     "hit_rate": 0.857
-    },
-    "btc_240m": {
-     "n": 14,
-     "mean_ret_pct": 0.1581,
-     "median_ret_pct": 0.5974,
-     "signed_mean_pct": 0.1581,
-     "hit_rate": 0.571
-    },
-    "eth_60m": {
-     "n": 14,
-     "mean_ret_pct": 0.3881,
-     "median_ret_pct": 0.3405,
-     "signed_mean_pct": 0.3881,
-     "hit_rate": 0.857
-    },
-    "eth_240m": {
-     "n": 14,
-     "mean_ret_pct": 0.3126,
-     "median_ret_pct": 0.5039,
-     "signed_mean_pct": 0.3126,
-     "hit_rate": 0.571
-    },
-    "suggested_weight": 0.13,
-    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=0.1581%"
    },
    {
     "keyword": "sell",
@@ -4937,10 +4943,10 @@
     "current_weight": -4,
     "n_events": 2,
     "btc_60m": {
-     "n": 1,
-     "mean_ret_pct": 0.4546,
-     "median_ret_pct": 0.4546,
-     "signed_mean_pct": -0.4546,
+     "n": 2,
+     "mean_ret_pct": 0.4105,
+     "median_ret_pct": 0.4105,
+     "signed_mean_pct": -0.4105,
      "hit_rate": 0.0
     },
     "btc_240m": {
@@ -4951,10 +4957,10 @@
      "hit_rate": 1.0
     },
     "eth_60m": {
-     "n": 1,
-     "mean_ret_pct": 0.8092,
-     "median_ret_pct": 0.8092,
-     "signed_mean_pct": -0.8092,
+     "n": 2,
+     "mean_ret_pct": 0.6139,
+     "median_ret_pct": 0.6139,
+     "signed_mean_pct": -0.6139,
      "hit_rate": 0.0
     },
     "eth_240m": {
@@ -5644,11 +5650,11 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-28T11:16:34.039899+00:00",
-   "last_msg_at_utc": "2026-12-28T12:46:33.514897+00:00",
-   "last_item_at_utc": "2026-12-28T12:45:47.221137+00:00",
-   "msgs_total": 32,
-   "items_total": 31,
+   "connected_at_utc": "2026-12-28T13:02:16.404929+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5788,7 +5794,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T12:56:41Z"
+  "generated_at_utc": "2026-12-28T13:01:34Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T12:27:32.803814+00:00",
+ "generated_at_utc": "2026-12-28T12:32:19.688663+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48200.65,
+  "live_at_export": 48242.57,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T12:26:59.201847+00:00",
-  "news_raw": -0.55,
-  "news_raw_uncapped": -0.55,
+  "generated_at_utc": "2026-12-28T12:31:49.383058+00:00",
+  "news_raw": -1.05,
+  "news_raw_uncapped": -1.05,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 153,
+   "pool_items": 154,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -184,7 +184,7 @@
    ],
    "retrospective_old_case_excluded_count": 7
   },
-  "news_smoothed": -1.27,
+  "news_smoothed": -1.26,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -247,7 +247,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.27,
+    "favorable_score": -1.26,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -263,7 +263,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.27,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -296,7 +296,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.27,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -327,7 +327,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.27,
+    "favorable_score": -1.26,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -343,7 +343,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.27,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -376,7 +376,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.27,
+    "favorable_score": 1.26,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -402,6 +402,37 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): BitMart Liquidators Report Unauthorized Asset Transfers as Founder Withholds Wallet Keys BitMart’s court-appointed provisional liquidators reported substantial unauthorized transfers from exchange-linked wallets after taking control of its parent company on December 8.",
+    "url": "https://x.com/WuBlockchain/status/2137526298906116130",
+    "published_at": "2026-12-28T12:29:18.224000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T12:29:18.224000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): BitMart Liquidators Report Unauthorized Asset Transfers as Founder Withholds Wallet Keys ",
+     "時": "2026-12-28T12:29:18.224000+00:00",
+     "地": null,
+     "物": [
+      "wallet",
+      "exchange"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "CHAINWIRE: Crypto Analytics Platform altFINS Extends AI Chart Patterns to US Stocks and Forex",
@@ -675,36 +706,6 @@
       "coinbase"
      ]
     }
-   },
-   {
-    "type": "social",
-    "title": "Metis🌿 (@MetisL2): Metis is upgrading its METIS asset model to a more standardized EVM architecture, improving compatibility and simplifying asset management. What does this mean for communities and ecosystem projects? Read the announcement and learn what to expect. Important Notice: Planned METIS A",
-    "url": "https://x.com/MetisL2/status/2137516782047088962",
-    "published_at": "2026-12-28T11:51:29.270000+00:00",
-    "source": "x.com",
-    "direction_score": 2,
-    "authenticity": 25,
-    "composite": 0.5,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T11:51:29.270000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+upgrade"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Metis🌿 (@MetisL2): Metis is upgrading its METIS asset model to a more standardized EVM architecture, improving compatibi",
-     "時": "2026-12-28T11:51:29.270000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -855,10 +856,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "okx_fallback",
+   "price_source": "binance_vision",
    "sim_last_bar_utc": "2026-12-28T08:00:00Z",
-   "last_close": 48148.6,
-   "bars": 1199
+   "last_close": 48152.4,
+   "bars": 999
   },
   "summaries": {
    "baseline": {
@@ -876,7 +877,7 @@
     "halted": false,
     "open_position": {
      "dir": -1,
-     "entry_px": 48598.9
+     "entry_px": 48596.83
     },
     "pending_entry": null,
     "pending_exit": null
@@ -896,14 +897,14 @@
     "halted": false,
     "open_position": {
      "dir": -1,
-     "entry_px": 48598.9
+     "entry_px": 48596.83
     },
     "pending_entry": null,
     "pending_exit": null
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T12:27:14Z"
+  "generated_at_utc": "2026-12-28T12:32:00Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1555,7 +1556,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T12:27:36.450148+00:00",
+  "updated_at_utc": "2026-12-28T12:32:22.159427+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1702,7 +1703,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T12:27:15.058526+00:00",
+  "generated_at_utc": "2026-12-28T12:32:00.418161+00:00",
   "events_total": 472,
   "events_settled": 459,
   "events_pending": 13,
@@ -5590,10 +5591,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T11:16:34.039899+00:00",
-   "last_msg_at_utc": "2026-12-28T12:23:47.529561+00:00",
-   "last_item_at_utc": "2026-12-28T12:23:47.539762+00:00",
-   "msgs_total": 24,
-   "items_total": 24,
+   "last_msg_at_utc": "2026-12-28T12:29:17.396556+00:00",
+   "last_item_at_utc": "2026-12-28T12:29:17.406031+00:00",
+   "msgs_total": 25,
+   "items_total": 25,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5733,7 +5734,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T12:26:40Z"
+  "generated_at_utc": "2026-12-28T12:31:37Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

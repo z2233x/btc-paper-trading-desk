@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T13:02:20.696575+00:00",
+ "generated_at_utc": "2026-12-28T13:03:03.830833+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48318.28,
+  "live_at_export": 48290.1,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,11 +79,11 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T13:01:47.051956+00:00",
-  "news_raw": -0.3,
-  "news_raw_uncapped": -0.3,
+  "generated_at_utc": "2026-12-28T13:02:42.558128+00:00",
+  "news_raw": 1.5,
+  "news_raw_uncapped": 1.5,
   "dedup_summary": {
-   "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
+   "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
    "pool_items": 161,
    "selected_events": 10,
    "selected_cluster_sizes": {},
@@ -103,15 +103,9 @@
     },
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-     "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -1.3,
-     "hard_event_match": {
-      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-      "entity": "binance",
-      "event_type": "hack_loss",
-      "semantic_key": "semantic:binance:hack_loss:10000m",
-      "detected_at_utc": "2026-12-27T22:39:51.132720+00:00"
-     }
+     "cluster": null,
+     "composite_if_scored": -1.06,
+     "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): NEW: Four South Korean crypto exchanges have received eight hacking threats via email since November, Yonhap News Agency reported Monday. Among them, Gopax halted trading, deposits, and withdrawals on Nov. 6 with no clear timeline for resuming services.",
@@ -163,6 +157,11 @@
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
+     "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
+     "composite_if_scored": -1.06,
+     "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
+    },
+    {
      "title": "The Block (@TheBlockCo): NEW: Four South Korean crypto exchanges have received eight hacking threats via email since November, Yonhap News Agency reported Monday. Among them, Gopax halted trading, deposits, and withdrawals on Nov. 6 with no clear timeline for resuming services.",
      "composite_if_scored": 0.0,
      "excluded_reason": "retrospective_old_case:explicit_past_date_11-06"
@@ -193,9 +192,9 @@
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     }
    ],
-   "retrospective_old_case_excluded_count": 8
+   "retrospective_old_case_excluded_count": 9
   },
-  "news_smoothed": -1.32,
+  "news_smoothed": -0.3,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -206,38 +205,12 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [
-   {
-    "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-    "reason": "被駭大額損失",
-    "hard_event_direction": "bearish",
-    "source": "Blogs",
-    "url": "https://www.crowdfundinsider.com/2026/12/332583-digital-asset-theft-tops-10b-in-2026-as-binance-hack-skews-threat-data-ai-accelerates-cyberattacks-and-crypto-self-custody-breaks",
-    "hard_event_relevance": "high",
-    "detected_at_utc": "2026-12-27T22:39:51.132720+00:00",
-    "published_at_utc": "2026-12-27T22:39:46.845000+00:00",
-    "semantic_key": "semantic:binance:hack_loss:10000m",
-    "entity": "binance",
-    "event_type": "hack_loss",
-    "amount_usd": 10000000000.0,
-    "kind": null,
-    "importance": null,
-    "main_stock": null,
-    "symbols": [
-     "AI_USDT"
-    ],
-    "source_feed": "treenews",
-    "hard_event_source": "treenews_primary",
-    "duplicate_count": 1,
-    "counted_in_score": false,
-    "scoring_note": "硬事件規則計一次，不進 top10 評分（避免重複計分）"
-   }
-  ],
+  "hard_events": [],
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "twitter_hard_event_excluded": true,
   "retrospective_old_case_excluded": true,
-  "segment": "P",
-  "segment_start_utc": "2026-12-27T14:05:00+00:00",
+  "segment": "Q",
+  "segment_start_utc": "2026-12-28T13:02:00+00:00",
   "news_source": "treenews_primary+rss_exchange_gapfill",
   "fetch_status": {
    "treenews": "ok:50",
@@ -258,44 +231,44 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.32,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
+    "favorable_score": -0.3,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
-    "hard_event_adverse": true,
+    "hard_event_bearish": 0,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.32,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
-    "direction": "loosen",
-    "pct": 15,
+    "favorable_score": 0.3,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50388.18,
+    "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T12:06:54.506752+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-28T16:06:54.506752+00:00"
     },
-    "suggested_pct": 15,
+    "suggested_pct": 0,
     "effective_pct": 0
    },
    "current_position": {
@@ -307,28 +280,28 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.32,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
-    "direction": "loosen",
-    "pct": 15,
+    "favorable_score": 0.3,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50388.18,
+    "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T12:06:54.506752+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-28T16:06:54.506752+00:00"
     },
-    "suggested_pct": 15,
+    "suggested_pct": 0,
     "effective_pct": 0
    }
   },
@@ -338,44 +311,44 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.32,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
+    "favorable_score": -0.3,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
-    "hard_event_adverse": true,
+    "hard_event_bearish": 0,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.32,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
-    "direction": "loosen",
-    "pct": 15,
+    "favorable_score": 0.3,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50388.18,
+    "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T12:06:54.506752+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-28T16:06:54.506752+00:00"
     },
-    "suggested_pct": 15,
+    "suggested_pct": 0,
     "effective_pct": 0
    },
    "current_position": {
@@ -387,32 +360,64 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.32,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
-    "direction": "loosen",
-    "pct": 15,
+    "favorable_score": 0.3,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50388.18,
+    "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T12:06:54.506752+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-28T16:06:54.506752+00:00"
     },
-    "suggested_pct": 15,
+    "suggested_pct": 0,
     "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: South Korea plans quantum-risk checks for crypto listings in H2 2027",
+    "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027",
+    "published_at": "2026-12-28T13:02:29.016000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:02:29.016000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "COINTELEGRAPH: South Korea plans quantum-risk checks for crypto listings in H2 2027",
+     "時": "2026-12-28T13:02:29.016000+00:00",
+     "地": [
+      "korea"
+     ],
+     "物": [
+      "quantum"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "ETHGAS (@ETHGasOfficial): From Macro to Micro: Ethereum Transaction Rails with ETHGas in 2026 By early 2026, holding ETH was already a product decision. Funds, brokerage services, and custody platforms made exposure easier to buy and keep. What we kept hearing from institutions was a different quest",
@@ -682,36 +687,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "TASS-RU: In Abkhazia, the ban on cryptocurrency mining has been extended until the end of 2030",
-    "url": "https://tass.ru/ekonomika/28460615",
-    "published_at": "2026-12-28T11:59:19.794000+00:00",
-    "source": "tass.ru",
-    "direction_score": -4,
-    "authenticity": 45,
-    "composite": -1.8,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T11:59:19.794000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-ban"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "TASS-RU: In Abkhazia, the ban on cryptocurrency mining has been extended until the end of 2030",
-     "時": "2026-12-28T11:59:19.794000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -752,19 +727,13 @@
     "published_at": "2026-12-27T22:39:46.845000+00:00",
     "source": "crowdfundinsider.com",
     "direction_score": -3,
-    "authenticity": 55,
+    "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.3,
-    "cluster": "event:binance:hack_loss",
-    "cluster_size": 2,
-    "excluded_from_scoring": "active_hard_event",
-    "hard_event_match": {
-     "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-     "entity": "binance",
-     "event_type": "hack_loss",
-     "semantic_key": "semantic:binance:hack_loss:10000m",
-     "detected_at_utc": "2026-12-27T22:39:51.132720+00:00"
-    }
+    "composite_if_scored": -1.06,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
    },
    {
     "type": "social",
@@ -882,10 +851,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "okx_fallback",
+   "price_source": "binance_vision",
    "sim_last_bar_utc": "2026-12-28T08:00:00Z",
-   "last_close": 48148.6,
-   "bars": 1199
+   "last_close": 48152.4,
+   "bars": 999
   },
   "summaries": {
    "baseline": {
@@ -906,7 +875,7 @@
     "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48598.9,
+     "entry_px": 48596.83,
      "lock_floor": null,
      "news_early_lock": false,
      "news_tighten": false,
@@ -933,7 +902,7 @@
     "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48598.9,
+     "entry_px": 48596.83,
      "lock_floor": null,
      "news_early_lock": false,
      "news_tighten": false,
@@ -964,7 +933,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T13:01:55Z"
+  "generated_at_utc": "2026-12-28T13:02:48Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1616,7 +1585,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T13:02:23.161341+00:00",
+  "updated_at_utc": "2026-12-28T13:03:10.227249+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -5601,10 +5570,10 @@
    "gate_note": "新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock）；驗證照常累積至12/29閘門判讀，永不自動套用、硬停損不動"
   },
   "summary": {
-   "candidates_formal": 2,
-   "candidates_high": 2,
+   "candidates_formal": 1,
+   "candidates_high": 1,
    "candidates_bullish": 0,
-   "candidates_bearish": 2,
+   "candidates_bearish": 1,
    "corroborated": 0,
    "corroboration_source": "rss+exchange_announcement (G段)",
    "lead_samples": 0,
@@ -5613,47 +5582,23 @@
    "matured_24h": 1,
    "uncorroborated_24h": 1,
    "uncorroborated_rate": 1.0,
-   "active_high_today": 1,
-   "active_high_24h": 1,
+   "active_high_today": 0,
+   "active_high_24h": 0,
    "new_notify_this_run": 0,
    "pending_notify": 0
   },
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "primary_since_utc": "2026-12-26T22:40:00+00:00",
-  "hard_events": [
-   {
-    "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-    "reason": "被駭大額損失",
-    "hard_event_direction": "bearish",
-    "source": "Blogs",
-    "url": "https://www.crowdfundinsider.com/2026/12/332583-digital-asset-theft-tops-10b-in-2026-as-binance-hack-skews-threat-data-ai-accelerates-cyberattacks-and-crypto-self-custody-breaks",
-    "hard_event_relevance": "high",
-    "detected_at_utc": "2026-12-27T22:39:51.132720+00:00",
-    "published_at_utc": "2026-12-27T22:39:46.845000+00:00",
-    "semantic_key": "semantic:binance:hack_loss:10000m",
-    "entity": "binance",
-    "event_type": "hack_loss",
-    "amount_usd": 10000000000.0,
-    "kind": null,
-    "importance": null,
-    "main_stock": null,
-    "symbols": [
-     "AI_USDT"
-    ],
-    "source_feed": "treenews",
-    "hard_event_source": "treenews_primary",
-    "duplicate_count": 1
-   }
-  ],
+  "hard_events": [],
   "hard_event_window": "today_taipei_published",
   "hard_events_new": [],
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-28T13:02:16.404929+00:00",
-   "last_msg_at_utc": null,
+   "connected_at_utc": "2026-12-28T13:02:21.145874+00:00",
+   "last_msg_at_utc": "2026-12-28T13:02:33.161642+00:00",
    "last_item_at_utc": null,
-   "msgs_total": 0,
+   "msgs_total": 1,
    "items_total": 0,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
@@ -5761,40 +5706,9 @@
     "backfilled": false,
     "keenable_first_seen_utc": null,
     "lead_vs_keenable_min": null
-   },
-   {
-    "id": "treenews:1798411186844CDATT1i2aBHSTDAACaCSB",
-    "source_feed": "treenews",
-    "detected_at_utc": "2026-12-27T22:39:51.132720+00:00",
-    "published_at_utc": "2026-12-27T22:39:46.845000+00:00",
-    "publish_lag_sec": 4,
-    "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-    "url": "https://www.crowdfundinsider.com/2026/12/332583-digital-asset-theft-tops-10b-in-2026-as-binance-hack-skews-threat-data-ai-accelerates-cyberattacks-and-crypto-self-custody-breaks",
-    "source": "Blogs",
-    "kind": null,
-    "importance": null,
-    "main_stock": null,
-    "symbols": [
-     "AI_USDT"
-    ],
-    "reason": "被駭大額損失",
-    "relevance": "high",
-    "hard_event_direction": "bearish",
-    "detected_via": "ws",
-    "semantic": {
-     "entity": "binance",
-     "event_type": "hack_loss",
-     "amount_usd": 10000000000.0,
-     "direction": "bearish",
-     "key": "semantic:binance:hack_loss:10000m"
-    },
-    "semantic_key": "semantic:binance:hack_loss:10000m",
-    "backfilled": false,
-    "corroboration_first_seen_utc": null,
-    "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T13:01:34Z"
+  "generated_at_utc": "2026-12-28T13:02:42Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

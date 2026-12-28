@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T09:57:02.774995+00:00",
+ "generated_at_utc": "2026-12-28T10:01:57.213781+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48359.29,
+  "live_at_export": 48293.1,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T09:56:48.590580+00:00",
+  "generated_at_utc": "2026-12-28T10:01:44.176265+00:00",
   "news_raw": -1.05,
   "news_raw_uncapped": -1.05,
   "dedup_summary": {
@@ -122,7 +122,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.83,
+     "composite_if_scored": -1.82,
      "hard_event_match": null
     },
     {
@@ -140,7 +140,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -1.09,
+     "composite_if_scored": -1.08,
      "hard_event_match": null
     }
    ],
@@ -163,7 +163,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.83,
+     "composite_if_scored": -1.82,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -178,7 +178,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -1.09,
+     "composite_if_scored": -1.08,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     }
    ],
@@ -791,7 +791,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.83,
+    "composite_if_scored": -1.82,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -836,7 +836,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.09,
+    "composite_if_scored": -1.08,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -911,7 +911,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T09:56:56Z"
+  "generated_at_utc": "2026-12-28T10:01:54Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1517,7 +1517,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T09:57:04.988970+00:00",
+  "updated_at_utc": "2026-12-28T10:01:59.223856+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1720,10 +1720,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T09:52:06.246903+00:00",
-   "last_msg_at_utc": "2026-12-28T09:54:42.099249+00:00",
-   "last_item_at_utc": "2026-12-28T09:54:42.135035+00:00",
-   "msgs_total": 17,
-   "items_total": 17,
+   "last_msg_at_utc": "2026-12-28T10:01:00.908928+00:00",
+   "last_item_at_utc": "2026-12-28T10:00:46.178812+00:00",
+   "msgs_total": 21,
+   "items_total": 20,
    "reconnects": 7,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1863,7 +1863,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T09:56:35Z"
+  "generated_at_utc": "2026-12-28T10:01:35Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T23:02:26.490169+00:00",
+ "generated_at_utc": "2026-12-28T23:07:18.624899+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48668.75,
+  "live_at_export": 48664.76,
   "last_closed_close": 48593.23,
   "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T04:01:58+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T23:01:56.117578+00:00",
+  "generated_at_utc": "2026-12-28T23:06:49.891241+00:00",
   "news_raw": 0.9,
   "news_raw_uncapped": 0.9,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 232,
+   "pool_items": 233,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "saylor": 6
@@ -166,7 +166,7 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -1.2,
+     "composite_if_scored": -1.19,
      "hard_event_match": null
     },
     {
@@ -246,13 +246,13 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -1.2,
+     "composite_if_scored": -1.19,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     }
    ],
    "retrospective_old_case_excluded_count": 13
   },
-  "news_smoothed": -1.01,
+  "news_smoothed": -0.93,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -313,7 +313,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.01,
+    "favorable_score": -0.93,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -329,7 +329,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.01,
+    "favorable_score": 0.93,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -362,7 +362,7 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.01,
+    "favorable_score": 0.93,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -393,7 +393,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.01,
+    "favorable_score": -0.93,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -409,7 +409,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.01,
+    "favorable_score": 0.93,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -442,7 +442,7 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.01,
+    "favorable_score": 0.93,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -468,6 +468,40 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Arbitrum (@arbitrum): Records broken, new primitives built, and TradFi + DeFi coming together on the same rails via Robinhood Chain With Arbitrum under the hood Here’s to making finance more programmable in 2027 🥂",
+    "url": "https://x.com/arbitrum/status/2137685711633482005",
+    "published_at": "2026-12-28T23:02:44.920000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T23:02:44.920000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "robinhood-neutral"
+    ],
+    "decomposition": {
+     "人": [
+      "robinhood"
+     ],
+     "事": "Arbitrum (@arbitrum): Records broken, new primitives built, and TradFi + DeFi coming together on the same rails via Robi",
+     "時": "2026-12-28T23:02:44.920000+00:00",
+     "地": null,
+     "物": [
+      "robinhood"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
@@ -729,38 +763,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Injective 🥷 (@injective): The new home for onchain finance is here. Injective One is officially live! Track your portfolio, onramp $INJ via @Coinbase and @Moonpay, swap, bridge, stake, and join the Community BuyBack. Crypto and tokenized assets, together in one app built for onchain finance.",
-    "url": "https://x.com/injective/status/2137668721653027216",
-    "published_at": "2026-12-28T21:55:14.234000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T21:55:14.234000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Injective 🥷 (@injective): The new home for onchain finance is here",
-     "時": "2026-12-28T21:55:14.234000+00:00",
-     "地": null,
-     "物": [
-      "coinbase"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "UNCHAINED: Lido Lays Out a Plan to Protect 9.6 Million Staked ETH From Quantum Computers",
     "url": "https://unchainedcrypto.com/lido-lays-out-a-plan-to-protect-9-6-million-staked-eth-from-quantum-computers",
@@ -984,7 +986,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.2,
+    "composite_if_scored": -1.19,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1119,7 +1121,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T23:02:07Z"
+  "generated_at_utc": "2026-12-28T23:06:59Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1813,7 +1815,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T23:02:29.034333+00:00",
+  "updated_at_utc": "2026-12-28T23:07:20.332122+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1960,7 +1962,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T23:02:07.573589+00:00",
+  "generated_at_utc": "2026-12-28T23:06:59.895709+00:00",
   "events_total": 503,
   "events_settled": 495,
   "events_pending": 8,
@@ -5882,10 +5884,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T23:01:33.892906+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-28T23:02:44.188822+00:00",
+   "last_item_at_utc": "2026-12-28T23:02:44.211788+00:00",
+   "msgs_total": 1,
+   "items_total": 1,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6081,7 +6083,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T23:01:44Z"
+  "generated_at_utc": "2026-12-28T23:06:38Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

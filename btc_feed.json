@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T19:32:03.076838+00:00",
+ "generated_at_utc": "2026-12-28T19:37:10.221340+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48542.42,
+  "live_at_export": 48543.42,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T19:31:41.091029+00:00",
-  "news_raw": 2.0,
-  "news_raw_uncapped": 2.0,
+  "generated_at_utc": "2026-12-28T19:36:47.166626+00:00",
+  "news_raw": 1.25,
+  "news_raw_uncapped": 1.25,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 218,
+   "pool_items": 220,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -104,7 +104,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.39,
+     "composite_if_scored": -1.38,
      "hard_event_match": null
     },
     {
@@ -116,13 +116,13 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.52,
+     "composite_if_scored": 1.51,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.63,
+     "composite_if_scored": -0.62,
      "hard_event_match": null
     },
     {
@@ -182,7 +182,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.39,
+     "composite_if_scored": -1.38,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -192,12 +192,12 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.52,
+     "composite_if_scored": 1.51,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.63,
+     "composite_if_scored": -0.62,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -238,7 +238,7 @@
    ],
    "retrospective_old_case_excluded_count": 13
   },
-  "news_smoothed": -1.12,
+  "news_smoothed": -1.02,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -275,7 +275,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.12,
+    "favorable_score": -1.02,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -291,7 +291,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.12,
+    "favorable_score": 1.02,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -324,7 +324,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.12,
+    "favorable_score": 1.02,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -355,7 +355,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.12,
+    "favorable_score": -1.02,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -371,7 +371,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.12,
+    "favorable_score": 1.02,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -404,7 +404,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.12,
+    "favorable_score": 1.02,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -430,6 +430,71 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Aave (@aave): New governance forum thread at: @LlamaRisk [ARFC] Frozen LST and LRT Unwind on Aave V3 Core [Governance] Summary LlamaRisk proposes the next step in unwinding frozen LSTs and LRTs on Aave V3 Ethereum Core. This is a follow-up to the ARFC on Repositioning Aave V3 Core Around Established",
+    "url": "https://discord.com/channels/602826299974877205/823583274864607282/1587192446842962069",
+    "published_at": "2026-12-28T19:36:10.464000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T19:36:10.464000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Aave (@aave): New governance forum thread at: @LlamaRisk [ARFC] Frozen LST and LRT Unwind on Aave V3 Core [Governance] S",
+     "時": "2026-12-28T19:36:10.464000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "CoinDesk (@CoinDesk): Bitcoin has gone into year-end down for the month six times in the past 13 years. It finished positive all six times, @Anchorage’s @dlawant tells @HorusHughes. His read on this rally: a relief bounce until volumes and order book depth say otherwise. Plus: why he thinks the quan",
+    "url": "https://x.com/CoinDesk/status/2137632930193158191",
+    "published_at": "2026-12-28T19:33:00.867000+00:00",
+    "source": "x.com",
+    "direction_score": 2,
+    "authenticity": 25,
+    "composite": 0.5,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T19:33:00.867000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+rally"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "CoinDesk (@CoinDesk): Bitcoin has gone into year-end down for the month six times in the past 13 years",
+     "時": "2026-12-28T19:33:00.867000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "quantum"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "THE STREET: Underdog coin outperforms Bitcoin in 2026",
@@ -558,44 +623,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Espresso ☕️ (@EspressoSys): Earlier this month we introduced PQAI Accounts: one quantum-safe setup across Ethereum, Solana & Bitcoin, no protocol upgrades required. Keep your signers. One address, no rotation. Transfers between accounts for a fraction of a cent. Ethereum first, Q1 2027 👇",
-    "url": "https://x.com/EspressoSys/status/2137624812855976056",
-    "published_at": "2026-12-28T19:00:45.707000+00:00",
-    "source": "x.com",
-    "direction_score": 5,
-    "authenticity": 25,
-    "composite": 1.25,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T19:00:45.707000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral",
-     "+eth-sentiment",
-     "sol-neutral",
-     "+sol-sentiment"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Espresso ☕️ (@EspressoSys): Earlier this month we introduced PQAI Accounts: one quantum-safe setup across Ethereum, Sola",
-     "時": "2026-12-28T19:00:45.707000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "quantum",
-      "ethereum",
-      "solana"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "US Military Strikes Havana Port Drone Facility and Naval Shipyard; Trump Warns Cuba Against Retaliation",
     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland?type=content",
@@ -686,34 +713,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "CoinDesk (@CoinDesk): 🏦 \"We wanna abstract away the cryptoness of the experience and just deliver the solution.\" That's how @Nick_van_Eck from Agora (@withAUSD) put it last year at Consensus Hong Kong. 35 DAYS until the next trillion in stablecoins finds its home.",
-    "url": "https://x.com/CoinDesk/status/2137617079104905628",
-    "published_at": "2026-12-28T18:30:01.691000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T18:30:01.691000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "CoinDesk (@CoinDesk): 🏦 \"We wanna abstract away the cryptoness of the experience and just deliver the solution",
-     "時": "2026-12-28T18:30:01.691000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
     "type": "news",
     "title": "THE STREET: Economist who called 2008 crash says 'ride Bitcoin down to zero'",
     "url": "https://www.thestreet.com/crypto/markets/economist-who-called-2008-crash-says-ride-bitcoin-down-to-zero",
@@ -786,7 +785,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.39,
+    "composite_if_scored": -1.38,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -816,7 +815,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.52,
+    "composite_if_scored": 1.51,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -831,7 +830,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.63,
+    "composite_if_scored": -0.62,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1050,7 +1049,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T19:31:50Z"
+  "generated_at_utc": "2026-12-28T19:36:57Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1723,7 +1722,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T19:32:05.247463+00:00",
+  "updated_at_utc": "2026-12-28T19:37:13.548073+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1868,10 +1867,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T19:31:50.307142+00:00",
-  "events_total": 497,
+  "generated_at_utc": "2026-12-28T19:36:57.143374+00:00",
+  "events_total": 498,
   "events_settled": 485,
-  "events_pending": 12,
+  "events_pending": 13,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2022,7 +2021,7 @@
     "keyword": "rally",
     "direction": 1,
     "current_weight": 2,
-    "n_events": 60,
+    "n_events": 61,
     "btc_60m": {
      "n": 60,
      "mean_ret_pct": 0.05,
@@ -5740,10 +5739,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T19:11:31.407618+00:00",
-   "last_msg_at_utc": "2026-12-28T19:29:38.260316+00:00",
-   "last_item_at_utc": "2026-12-28T19:29:38.350830+00:00",
-   "msgs_total": 3,
-   "items_total": 3,
+   "last_msg_at_utc": "2026-12-28T19:36:46.162852+00:00",
+   "last_item_at_utc": "2026-12-28T19:36:46.175441+00:00",
+   "msgs_total": 9,
+   "items_total": 9,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5910,7 +5909,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T19:31:33Z"
+  "generated_at_utc": "2026-12-28T19:36:46Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

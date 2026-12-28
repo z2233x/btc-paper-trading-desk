@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T21:57:25.577740+00:00",
+ "generated_at_utc": "2026-12-28T22:02:14.717074+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48685.31,
+  "live_at_export": 48631.95,
   "last_closed_close": 48593.23,
   "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T04:01:58+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T21:56:52.517121+00:00",
+  "generated_at_utc": "2026-12-28T22:01:48.036702+00:00",
   "news_raw": -1.7,
   "news_raw_uncapped": -1.7,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 227,
+   "pool_items": 229,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -116,19 +116,19 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.42,
+     "composite_if_scored": 1.41,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.55,
+     "composite_if_scored": -0.54,
      "hard_event_match": null
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "cluster": null,
-     "composite_if_scored": -2.05,
+     "composite_if_scored": -2.04,
      "hard_event_match": null
     },
     {
@@ -210,17 +210,17 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.42,
+     "composite_if_scored": 1.41,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.55,
+     "composite_if_scored": -0.54,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
-     "composite_if_scored": -2.05,
+     "composite_if_scored": -2.04,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -261,7 +261,7 @@
    ],
    "retrospective_old_case_excluded_count": 14
   },
-  "news_smoothed": -1.66,
+  "news_smoothed": -1.67,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -322,7 +322,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.66,
+    "favorable_score": -1.67,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -338,7 +338,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.66,
+    "favorable_score": 1.67,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -371,7 +371,7 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.66,
+    "favorable_score": 1.67,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -402,7 +402,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.66,
+    "favorable_score": -1.67,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -418,7 +418,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.66,
+    "favorable_score": 1.67,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -451,7 +451,7 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.66,
+    "favorable_score": 1.67,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -477,6 +477,100 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Coinbase Markets 🛡️ (@CoinbaseMarkets)",
+    "url": "",
+    "published_at": "2026-12-28T22:01:00.642000+00:00",
+    "source": "",
+    "direction_score": 0,
+    "authenticity": 0,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T22:01:00.642000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Coinbase Markets 🛡️ (@CoinbaseMarkets)",
+     "時": "2026-12-28T22:01:00.642000+00:00",
+     "地": null,
+     "物": [
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Coinbase Markets 🛡️ (@CoinbaseMarkets): Gold fell 12% this year. Tokenized gold holdings rose 49% anyway, to 1.21M ounces. In dollars, the price chart looks like a peak and a fade. In ounces, investors kept adding. Which are you watching more: dollars or units?",
+    "url": "https://x.com/CoinbaseMarkets/status/2137670174941597744",
+    "published_at": "2026-12-28T22:01:00.642000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T22:01:00.642000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Coinbase Markets 🛡️ (@CoinbaseMarkets): Gold fell 12% this year",
+     "時": "2026-12-28T22:01:00.642000+00:00",
+     "地": null,
+     "物": [
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "THE STREET: U.S. targets crypto scheme promising 3,000% returns",
+    "url": "https://www.thestreet.com/crypto/markets/us-targets-crypto-scheme-promising-3000-returns",
+    "published_at": "2026-12-28T22:00:23.394000+00:00",
+    "source": "thestreet.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T22:00:23.394000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "THE STREET: U",
+     "時": "2026-12-28T22:00:23.394000+00:00",
+     "地": [
+      "u.s."
+     ],
+     "物": null
+    }
+   },
    {
     "type": "social",
     "title": "Injective 🥷 (@injective): The new home for onchain finance is here. Injective One is officially live! Track your portfolio, onramp $INJ via @Coinbase and @Moonpay, swap, bridge, stake, and join the Community BuyBack. Crypto and tokenized assets, together in one app built for onchain finance.",
@@ -697,96 +791,6 @@
       "bitcoin"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "UNCHAINED: Ethena Adds Tether's USAT to the Assets Backing Its $5 Billion Stablecoin",
-    "url": "https://unchainedcrypto.com/ethena-adds-tethers-usat-to-the-assets-backing-its-5-billion-stablecoin",
-    "published_at": "2026-12-28T20:45:09.761000+00:00",
-    "source": "unchainedcrypto.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T20:45:09.761000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "UNCHAINED: Ethena Adds Tether's USAT to the Assets Backing Its $5 Billion Stablecoin",
-     "時": "2026-12-28T20:45:09.761000+00:00",
-     "地": [
-      "usa"
-     ],
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "COINDESK: Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-    "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
-    "published_at": "2026-12-28T20:36:30.214000+00:00",
-    "source": "coindesk.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T20:36:30.214000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "COINDESK: Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
-     "時": "2026-12-28T20:36:30.214000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "Frax Finance ¤⛓️¤ (@fraxfinance): 1/ Last week, we launched seven new pools on @metricxyz. @xStocksFi tokenized stocks now trade against frxUSD 24/7 on @ethereum, curated by @flowdesk_co. Here's a look at the leading pools👇",
-    "url": "https://x.com/fraxfinance/status/2137647662132609401",
-    "published_at": "2026-12-28T20:31:33.347000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T20:31:33.347000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Frax Finance ¤⛓️¤ (@fraxfinance): 1/ Last week, we launched seven new pools on @metricxyz",
-     "時": "2026-12-28T20:31:33.347000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -859,7 +863,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.42,
+    "composite_if_scored": 1.41,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -874,7 +878,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.55,
+    "composite_if_scored": -0.54,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -889,7 +893,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.05,
+    "composite_if_scored": -2.04,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1129,7 +1133,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T21:57:11Z"
+  "generated_at_utc": "2026-12-28T22:01:56Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1823,7 +1827,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T21:57:28.462856+00:00",
+  "updated_at_utc": "2026-12-28T22:02:16.774206+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1970,7 +1974,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T21:57:11.565881+00:00",
+  "generated_at_utc": "2026-12-28T22:01:56.903632+00:00",
   "events_total": 502,
   "events_settled": 492,
   "events_pending": 10,
@@ -5892,10 +5896,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T21:06:32.794802+00:00",
-   "last_msg_at_utc": "2026-12-28T21:55:13.484964+00:00",
-   "last_item_at_utc": "2026-12-28T21:55:13.501283+00:00",
-   "msgs_total": 7,
-   "items_total": 7,
+   "last_msg_at_utc": "2026-12-28T22:00:59.886701+00:00",
+   "last_item_at_utc": "2026-12-28T22:00:27.700046+00:00",
+   "msgs_total": 9,
+   "items_total": 8,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6091,7 +6095,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T21:56:38Z"
+  "generated_at_utc": "2026-12-28T22:01:37Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

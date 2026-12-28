@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T19:17:07.941859+00:00",
+ "generated_at_utc": "2026-12-28T19:22:10.546738+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48529.1,
+  "live_at_export": 48525.43,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T19:16:43.372980+00:00",
+  "generated_at_utc": "2026-12-28T19:21:41.907911+00:00",
   "news_raw": -0.75,
   "news_raw_uncapped": -0.75,
   "dedup_summary": {
@@ -94,7 +94,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": null,
-     "composite_if_scored": -0.89,
+     "composite_if_scored": -0.88,
      "hard_event_match": null
     },
     {
@@ -106,7 +106,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.4,
+     "composite_if_scored": -1.39,
      "hard_event_match": null
     },
     {
@@ -118,13 +118,13 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.53,
+     "composite_if_scored": 1.52,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.64,
+     "composite_if_scored": -0.63,
      "hard_event_match": null
     },
     {
@@ -162,13 +162,19 @@
      "cluster": null,
      "composite_if_scored": 0.0,
      "hard_event_match": null
+    },
+    {
+     "title": "COINTELEGRAPH: Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+     "cluster": null,
+     "composite_if_scored": 0.0,
+     "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 12,
+   "hard_event_excluded_count": 13,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-     "composite_if_scored": -0.89,
+     "composite_if_scored": -0.88,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -178,7 +184,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.4,
+     "composite_if_scored": -1.39,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -188,12 +194,12 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.53,
+     "composite_if_scored": 1.52,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.64,
+     "composite_if_scored": -0.63,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -225,11 +231,16 @@
      "title": "NYPOST: Coinbase downplays Christmas Day theft as crypto sleuths peg haul at $86M",
      "composite_if_scored": 0.0,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
+    },
+    {
+     "title": "COINTELEGRAPH: Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+     "composite_if_scored": 0.0,
+     "excluded_reason": "retrospective_or_statistics:\\b(total|annual|yearly|year-to-date|ytd)\\b[^.]{0,40}\\b(theft|stolen|hacks?|losses)\\b"
     }
    ],
-   "retrospective_old_case_excluded_count": 12
+   "retrospective_old_case_excluded_count": 13
   },
-  "news_smoothed": -1.3,
+  "news_smoothed": -1.27,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -266,7 +277,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.3,
+    "favorable_score": -1.27,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -282,7 +293,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.3,
+    "favorable_score": 1.27,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -315,7 +326,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.3,
+    "favorable_score": 1.27,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -346,7 +357,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.3,
+    "favorable_score": -1.27,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -362,7 +373,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.3,
+    "favorable_score": 1.27,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -395,7 +406,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.3,
+    "favorable_score": 1.27,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -751,7 +762,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -0.89,
+    "composite_if_scored": -0.88,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -781,7 +792,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.4,
+    "composite_if_scored": -1.39,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -811,7 +822,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.53,
+    "composite_if_scored": 1.52,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -826,7 +837,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.64,
+    "composite_if_scored": -0.63,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -915,6 +926,21 @@
     "source": "nypost.com",
     "direction_score": 0,
     "authenticity": 45,
+    "composite": 0.0,
+    "composite_if_scored": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
+   },
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+    "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
+    "published_at": "2026-12-28T19:17:41.181000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
     "composite": 0.0,
     "composite_if_scored": 0.0,
     "cluster": null,
@@ -1030,7 +1056,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T19:16:53Z"
+  "generated_at_utc": "2026-12-28T19:21:51Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1703,7 +1729,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T19:17:10.089439+00:00",
+  "updated_at_utc": "2026-12-28T19:22:13.199817+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1848,10 +1874,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T19:16:51.120689+00:00",
+  "generated_at_utc": "2026-12-28T19:21:53.294562+00:00",
   "events_total": 497,
-  "events_settled": 483,
-  "events_pending": 14,
+  "events_settled": 485,
+  "events_pending": 12,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2335,11 +2361,11 @@
      "hit_rate": 0.652
     },
     "btc_240m": {
-     "n": 18,
-     "mean_ret_pct": -0.248,
-     "median_ret_pct": 0.0198,
-     "signed_mean_pct": 0.248,
-     "hit_rate": 0.444
+     "n": 19,
+     "mean_ret_pct": -0.2449,
+     "median_ret_pct": 0.0136,
+     "signed_mean_pct": 0.2449,
+     "hit_rate": 0.474
     },
     "eth_60m": {
      "n": 23,
@@ -2349,14 +2375,14 @@
      "hit_rate": 0.652
     },
     "eth_240m": {
-     "n": 18,
-     "mean_ret_pct": -0.2794,
-     "median_ret_pct": 0.091,
-     "signed_mean_pct": 0.2794,
-     "hit_rate": 0.444
+     "n": 19,
+     "mean_ret_pct": -0.2515,
+     "median_ret_pct": 0.1256,
+     "signed_mean_pct": 0.2515,
+     "hit_rate": 0.421
     },
-    "suggested_weight": -0.23,
-    "suggested_basis": "n=18 shrink=0.47 signed_mean_4h=0.248%"
+    "suggested_weight": -0.24,
+    "suggested_basis": "n=19 shrink=0.49 signed_mean_4h=0.2449%"
    },
    {
     "keyword": "support",
@@ -2839,11 +2865,11 @@
      "hit_rate": 0.615
     },
     "btc_240m": {
-     "n": 11,
-     "mean_ret_pct": 0.0872,
-     "median_ret_pct": 0.0192,
-     "signed_mean_pct": 0.0872,
-     "hit_rate": 0.636
+     "n": 12,
+     "mean_ret_pct": 0.0815,
+     "median_ret_pct": 0.0191,
+     "signed_mean_pct": 0.0815,
+     "hit_rate": 0.667
     },
     "eth_60m": {
      "n": 13,
@@ -2853,14 +2879,14 @@
      "hit_rate": 0.462
     },
     "eth_240m": {
-     "n": 11,
-     "mean_ret_pct": -0.1719,
-     "median_ret_pct": -0.2984,
-     "signed_mean_pct": -0.1719,
-     "hit_rate": 0.455
+     "n": 12,
+     "mean_ret_pct": -0.1193,
+     "median_ret_pct": -0.0565,
+     "signed_mean_pct": -0.1193,
+     "hit_rate": 0.5
     },
     "suggested_weight": 0.06,
-    "suggested_basis": "n=11 shrink=0.35 signed_mean_4h=0.0872%"
+    "suggested_basis": "n=12 shrink=0.38 signed_mean_4h=0.0815%"
    },
    {
     "keyword": "sell",
@@ -4495,11 +4521,11 @@
      "hit_rate": 0.667
     },
     "btc_240m": {
-     "n": 2,
-     "mean_ret_pct": 0.0776,
-     "median_ret_pct": 0.0776,
-     "signed_mean_pct": -0.0776,
-     "hit_rate": 0.5
+     "n": 3,
+     "mean_ret_pct": 0.058,
+     "median_ret_pct": 0.019,
+     "signed_mean_pct": -0.058,
+     "hit_rate": 0.333
     },
     "eth_60m": {
      "n": 3,
@@ -4509,11 +4535,11 @@
      "hit_rate": 0.667
     },
     "eth_240m": {
-     "n": 2,
-     "mean_ret_pct": 0.2036,
-     "median_ret_pct": 0.2036,
-     "signed_mean_pct": -0.2036,
-     "hit_rate": 0.5
+     "n": 3,
+     "mean_ret_pct": 0.2886,
+     "median_ret_pct": 0.4587,
+     "signed_mean_pct": -0.2886,
+     "hit_rate": 0.333
     },
     "suggested_weight": null,
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
@@ -5720,10 +5746,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T19:11:31.407618+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-28T19:17:45.396454+00:00",
+   "last_item_at_utc": "2026-12-28T19:17:45.433952+00:00",
+   "msgs_total": 1,
+   "items_total": 1,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5890,7 +5916,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T19:16:34Z"
+  "generated_at_utc": "2026-12-28T19:21:34Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

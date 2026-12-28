@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T18:22:30.812368+00:00",
+ "generated_at_utc": "2026-12-28T18:27:56.997891+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48545.83,
+  "live_at_export": 48578.0,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T18:21:54.622389+00:00",
+  "generated_at_utc": "2026-12-28T18:27:26.354046+00:00",
   "news_raw": -3.8,
   "news_raw_uncapped": -3.8,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 217,
+   "pool_items": 218,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 3
@@ -218,7 +218,7 @@
    ],
    "retrospective_old_case_excluded_count": 11
   },
-  "news_smoothed": -0.27,
+  "news_smoothed": -0.43,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -255,7 +255,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.27,
+    "favorable_score": -0.43,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -271,7 +271,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 0.27,
+    "favorable_score": 0.43,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -304,7 +304,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.27,
+    "favorable_score": 0.43,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -335,7 +335,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.27,
+    "favorable_score": -0.43,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -351,7 +351,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 0.27,
+    "favorable_score": 0.43,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -384,7 +384,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.27,
+    "favorable_score": 0.43,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -410,6 +410,36 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Donald J. Trump (@realDonaldTrump): The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would Franc",
+    "url": "https://truthsocial.com/@realDonaldTrump/117865331131693890",
+    "published_at": "2026-12-28T18:23:46.196000+00:00",
+    "source": "truthsocial.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T18:23:46.196000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "Donald J",
+     "時": "2026-12-28T18:23:46.196000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "social",
     "title": "Defi App (@defiapp): You can move millions across the world in seconds. But buying a coffee with crypto still feels complicated. The Defi App Card changes that. Spend directly from your wallet with automatic conversion at checkout. No pre-loading. No manual off-ramping. Coming soon.",
@@ -535,38 +565,6 @@
      "物": [
       "bitcoin",
       "coinbase"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): Dragonfly’s Haseeb Qureshi Predicts $80K Bitcoin by End of 2027, With Altcoins Outperforming BTC Dragonfly managing partner Haseeb Qureshi predicts that the post-quantum transition will force the crypto industry to make difficult trade-offs between security and decentr",
-    "url": "https://x.com/WuBlockchain/status/2137607308398252321",
-    "published_at": "2026-12-28T17:51:12.480000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T17:51:12.480000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Wu Blockchain (@WuBlockchain): Dragonfly’s Haseeb Qureshi Predicts $80K Bitcoin by End of 2027, With Altcoins Outperform",
-     "時": "2026-12-28T17:51:12.480000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "btc",
-      "quantum"
      ]
     }
    },
@@ -997,7 +995,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T18:22:05Z"
+  "generated_at_utc": "2026-12-28T18:27:37Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1670,7 +1668,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T18:22:33.506223+00:00",
+  "updated_at_utc": "2026-12-28T18:27:59.946646+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1815,7 +1813,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T18:22:05.567577+00:00",
+  "generated_at_utc": "2026-12-28T18:27:37.441953+00:00",
   "events_total": 495,
   "events_settled": 481,
   "events_pending": 14,
@@ -5687,10 +5685,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T17:35:54.648323+00:00",
-   "last_msg_at_utc": "2026-12-28T18:14:55.876497+00:00",
-   "last_item_at_utc": "2026-12-28T18:14:55.919117+00:00",
-   "msgs_total": 22,
-   "items_total": 22,
+   "last_msg_at_utc": "2026-12-28T18:23:45.390094+00:00",
+   "last_item_at_utc": "2026-12-28T18:23:45.428200+00:00",
+   "msgs_total": 23,
+   "items_total": 23,
    "reconnects": 7,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5857,7 +5855,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T18:21:38Z"
+  "generated_at_utc": "2026-12-28T18:26:51Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

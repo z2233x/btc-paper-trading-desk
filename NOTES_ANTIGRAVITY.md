@@ -116,3 +116,8 @@
 - `server.js` 改授權抓取：部署環境變數 `BTC_FEED_TOKEN`（或 `GITHUB_TOKEN`）有值時，帶 `Authorization: Bearer` 呼叫 GitHub Contents API（`application/vnd.github.raw+json`）讀 `feed` 分支 `btc_feed.json`；無 token 退回 raw 公開連結。token 只送 `api.github.com`/`raw.githubusercontent.com`，不進前端、不進回應、不進 log；`/api/health` 只回 `feedAuthConfigured` 布林與 `feedError` 摘要供部署驗證。
 - **重新部署時必做**：在 Cloud Run 設定 `BTC_FEED_TOKEN`＝fine-grained PAT、只限本 repo、Contents 唯讀（不要拿有寫入權限的 token 放網站；建議 Secret Manager 掛載）。沒設 token 網站仍抓不到 feed。部署後驗證 `/api/health`：`feedAuthConfigured: true`、`feedError: null`、`hasFeed: true`，且 `/api/btc-feed` 的 `generated_at_utc` 為近期。
 - token 絕不寫進程式碼/repo/前端/聊天；改 `server.js` 前一樣先拉遠端 main 最新版。
+
+## 關鍵字影響記錄（2026-12-28 使用者同意，影子校準參考）
+- 每則新聞關鍵字出現後 BTC/ETH 1h/4h 漲跌統計：`quant-backtest/news_shadow/keyword_impact.py`（pool+shadow_log 歷史回填 url 去重、現行 O/P 詞表重算、Binance vision 1m 收盤失敗切 OKX、快取只補缺口）；逐事件帳本 `keyword_impact_log.jsonl`、彙總 `keyword_impact.json`，併入新聞排程每輪（評分輪）執行。
+- 每關鍵字：n、BTC/ETH 1h/4h 平均/中位報酬、方向命中率、signed_mean（方向調整後）、suggested_weight（n>=5 收縮估計 shrink=n/(n+20)、raw=signed_mean_4h_btc/0.5%、clamp ±6，僅參考）。
+- 純影子：不改評分權重、不套用新聞調整、不干擾 4h 主帳；一則多關鍵字/窗重疊，相關非因果。feed 新增 `keyword_impact` 彙總；網站新增 #keywordImpactPanel（樣本前 15），需重新部署才顯示。

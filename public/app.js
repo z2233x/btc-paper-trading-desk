@@ -219,6 +219,8 @@ function connectBinanceWs() {
         if (state.feed) {
           renderPositionPanel();
           renderBollingerBar();
+          renderTriggerDistance();
+          drawBtcChart(); // 內部 1 秒節流
         }
       }
     } catch {
@@ -841,6 +843,196 @@ function renderBollingerBar() {
   `;
 }
 
+// =========================================================================
+// 首屏 BTC 圖表（2026-12-28 修空白）＋距觸發距離列
+// - K線/布林軌來自 /api/quant chart 序列（公開 4h K 線，最新軌道與 feed 對帳）
+// - quant 未到/失敗時以 feed 布林軌道＋現價畫水平線兜底，永不空白
+// - 距觸發：feed.engine.bollinger 上/下軌、atr14 與現價（WS 優先，
+//   否則 feed.live_at_export）；下一根 4h 收盤為 UTC 4 小時邊界
+// =========================================================================
+let lastChartDrawMs = 0;
+function next4hCloseMs(nowMs = Date.now()) {
+  const BAR = 4 * 3600 * 1000;
+  return Math.ceil((nowMs + 1) / BAR) * BAR;
+}
+function fmtCountdown(ms) {
+  const s = Math.max(0, Math.floor(ms / 1000));
+  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+  return `${h}:${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function renderTriggerDistance() {
+  const box = document.getElementById("triggerDistance");
+  if (!box) return;
+  const bb = state.feed?.engine?.bollinger;
+  const livePx = state.livePrice ?? state.feed?.price?.live_at_export ?? state.feed?.price?.last_closed_close;
+  const nextClose = next4hCloseMs();
+  const cd = fmtCountdown(nextClose - Date.now());
+  if (!bb || !Number.isFinite(Number(bb.upper)) || !Number.isFinite(Number(livePx))) {
+    box.innerHTML = `<div class="kv-box"><div class="kv-label">距觸發距離</div>
+      <div class="text-xs muted" style="margin-top:4px;">等待 feed 布林軌道…下一根 4h 收盤 ${fmtTpeMdHm(nextClose)} TPE（倒數 <span id="triggerCountdown">${cd}</span>）</div></div>`;
+    return;
+  }
+  const upper = Number(bb.upper), lower = Number(bb.lower), atr = Number(bb.atr14);
+  const px = Number(livePx);
+  const longDist = upper - px;   // >0 還差多少到做多觸發上軌；<0 已在上軌上方
+  const shortDist = px - lower;  // >0 還差多少到做空觸發下軌；<0 已在下軌下方
+  const cell = (title, dist, band, cls) => {
+    const pct = (dist / px) * 100;
+    const atrMult = Number.isFinite(atr) && atr > 0 ? dist / atr : null;
+    const beyond = dist < 0;
+    return `<div class="kv-box">
+      <div class="kv-label">${title}（軌道 ${fmtUsd(band, 2)}）</div>
+      <div class="kv-val ${beyond ? "txt-amber" : cls}" style="font-size:16px;">${beyond ? "已越軌 " : "還差 "}${fmtUsd(Math.abs(dist), 2)}</div>
+      <div class="text-xs muted">${fmtPct(pct, 2)} · ${atrMult == null ? "ATR —" : `${Math.abs(atrMult).toFixed(2)}×ATR`}${beyond ? " · 待 4h 收盤確認嚴格穿越" : ""}</div>
+    </div>`;
+  };
+  box.innerHTML = `
+    ${cell("距做多觸發（上軌）", longDist, upper, "txt-green")}
+    ${cell("距做空觸發（下軌）", shortDist, lower, "txt-red")}
+    <div class="kv-box">
+      <div class="kv-label">下一根 4h 收盤（台北時間）</div>
+      <div class="kv-val txt-sky" style="font-size:16px;">${fmtTpeMdHm(nextClose)}</div>
+      <div class="text-xs muted">倒數 <span id="triggerCountdown">${cd}</span> · 現價 ${fmtUsd(px, 2)} · ATR14 ${fmtUsd(atr, 2)}</div>
+    </div>`;
+}
+
+function drawBtcChart(force = false) {
+  const canvas = document.getElementById("btcChart");
+  const metaEl = document.getElementById("chartMeta");
+  const legendEl = document.getElementById("chartLegend");
+  if (!canvas) return;
+  const now = Date.now();
+  if (!force && now - lastChartDrawMs < 1000) return; // WS tick 節流重繪
+  lastChartDrawMs = now;
+
+  const wrap = canvas.parentElement;
+  const W = wrap?.clientWidth || 800;
+  const H = wrap?.clientHeight || 280;
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  if (canvas.width !== Math.round(W * dpr) || canvas.height !== Math.round(H * dpr)) {
+    canvas.width = Math.round(W * dpr);
+    canvas.height = Math.round(H * dpr);
+  }
+  const ctx = canvas.getContext("2d");
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  ctx.fillStyle = "#060a12";
+  ctx.fillRect(0, 0, W, H);
+
+  const bars = quantState.data?.chart?.bars || [];
+  const bb = state.feed?.engine?.bollinger || {};
+  const pos = state.feed?.engine?.position;
+  const livePx = state.livePrice ?? state.feed?.price?.live_at_export ?? state.feed?.price?.last_closed_close;
+
+  const padR = 74, padL = 8, padT = 10, padB = 22;
+  const plotW = Math.max(50, W - padL - padR);
+  const plotH = Math.max(50, H - padT - padB);
+
+  // 價格範圍：K線/軌道/持倉線/現價全納入，上下留 6% 邊距，標籤不截斷
+  const vals = [];
+  for (const b of bars) vals.push(b.h, b.l, b.upper, b.lower);
+  for (const v of [bb.upper, bb.mid, bb.lower, livePx, pos?.entry_px, pos?.hard_stop, pos?.trail_px]) {
+    if (Number.isFinite(Number(v))) vals.push(Number(v));
+  }
+  if (!vals.length) {
+    ctx.fillStyle = "#94a3b8";
+    ctx.font = "13px sans-serif";
+    ctx.fillText("圖表資料載入中（等待 feed / quant）…", padL + 8, padT + 24);
+    if (metaEl) metaEl.textContent = "圖表載入中…";
+    return;
+  }
+  let lo = Math.min(...vals), hi = Math.max(...vals);
+  const span = Math.max(1e-6, hi - lo);
+  lo -= span * 0.06; hi += span * 0.06;
+  const y = (px) => padT + (1 - (px - lo) / (hi - lo)) * plotH;
+  const x = (i) => padL + (bars.length <= 1 ? plotW / 2 : (i / (bars.length - 1)) * plotW);
+
+  // 價格軸（右側）＋水平格線
+  ctx.font = "11px ui-monospace, monospace";
+  ctx.textBaseline = "middle";
+  for (let g = 0; g <= 4; g++) {
+    const px = lo + ((hi - lo) * g) / 4;
+    const yy = y(px);
+    ctx.strokeStyle = "rgba(51,65,85,0.45)";
+    ctx.beginPath(); ctx.moveTo(padL, yy); ctx.lineTo(padL + plotW, yy); ctx.stroke();
+    ctx.fillStyle = "#94a3b8";
+    ctx.fillText(fmtUsd(px, 0), padL + plotW + 6, yy);
+  }
+
+  const line = (pts, color, width = 1.2, dash = []) => {
+    ctx.strokeStyle = color; ctx.lineWidth = width; ctx.setLineDash(dash);
+    ctx.beginPath();
+    pts.forEach(([xx, yy], i) => (i === 0 ? ctx.moveTo(xx, yy) : ctx.lineTo(xx, yy)));
+    ctx.stroke(); ctx.setLineDash([]);
+  };
+  const hline = (px, color, label, dash = [5, 4]) => {
+    if (!Number.isFinite(Number(px))) return;
+    const yy = y(Number(px));
+    line([[padL, yy], [padL + plotW, yy]], color, 1.1, dash);
+    ctx.fillStyle = color;
+    ctx.font = "bold 11px sans-serif";
+    ctx.fillText(`${label} ${fmtUsd(px, 0)}`, padL + 4, Math.max(padT + 7, Math.min(padT + plotH - 7, yy - 8)));
+    ctx.font = "11px ui-monospace, monospace";
+  };
+
+  if (bars.length) {
+    // 布林軌道
+    line(bars.map((b, i) => [x(i), y(b.upper)]), "#34d399");
+    line(bars.map((b, i) => [x(i), y(b.mid)]), "#38bdf8");
+    line(bars.map((b, i) => [x(i), y(b.lower)]), "#fb7185");
+    // K線
+    const cw = Math.max(2, Math.min(9, (plotW / bars.length) * 0.62));
+    bars.forEach((b, i) => {
+      const up = b.c >= b.o;
+      const color = up ? "#10b981" : "#f43f5e";
+      ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(x(i), y(b.h)); ctx.lineTo(x(i), y(b.l)); ctx.stroke();
+      const top = y(Math.max(b.o, b.c)), bot = y(Math.min(b.o, b.c));
+      ctx.fillRect(x(i) - cw / 2, top, cw, Math.max(1, bot - top));
+    });
+    // 時間軸（台北時間，約 5 個刻度）
+    ctx.fillStyle = "#94a3b8";
+    const step = Math.max(1, Math.floor(bars.length / 5));
+    for (let i = 0; i < bars.length; i += step) {
+      const label = fmtTpeMdHm(bars[i].t_utc);
+      ctx.fillText(label, Math.min(padL + plotW - 52, Math.max(padL, x(i) - 24)), padT + plotH + 11);
+    }
+    if (metaEl) {
+      metaEl.textContent = `最近 ${bars.length} 根已收盤 4h · ${quantState.data?.data_source === "okx_fallback" ? "OKX 備援" : "Binance"} · 最新收盤 ${fmtTpeMdHm(bars[bars.length - 1].t_utc)} TPE`;
+    }
+  } else {
+    // 兜底：feed 軌道水平線（quant 未到時不空白）
+    hline(bb.upper, "#34d399", "上軌", []);
+    hline(bb.mid, "#38bdf8", "中軌", []);
+    hline(bb.lower, "#fb7185", "下軌", []);
+    ctx.fillStyle = "#94a3b8";
+    ctx.font = "12px sans-serif";
+    ctx.fillText("K線載入中，先顯示 feed 布林軌道…", padL + 8, padT + plotH - 10);
+    if (metaEl) metaEl.textContent = "K線載入中 · feed 軌道先行顯示";
+  }
+
+  if (pos?.dir) {
+    hline(pos.entry_px, "#e2e8f0", "進場點");
+    hline(pos.hard_stop, "#f43f5e", "硬停損");
+    hline(pos.trail_px, "#f59e0b", pos.exit_binding === "peak_lock" ? "峰值鎖定" : "移動停利");
+  }
+  if (Number.isFinite(Number(livePx))) hline(Number(livePx), "#ffffff", "現價", [2, 3]);
+
+  if (legendEl) {
+    const items = [
+      ["#10b981", "陽線"], ["#f43f5e", "陰線"],
+      ["#34d399", `上軌 ${fmtUsd(bb.upper, 2)}`],
+      ["#38bdf8", `中軌 ${fmtUsd(bb.mid, 2)}`],
+      ["#fb7185", `下軌 ${fmtUsd(bb.lower, 2)}`],
+      ["#ffffff", `現價 ${fmtUsd(livePx, 2)}`],
+    ];
+    if (pos?.dir) items.push(["#e2e8f0", `進場 ${fmtUsd(pos.entry_px, 2)}`], ["#f43f5e", `硬停損 ${fmtUsd(pos.hard_stop, 2)}`], ["#f59e0b", `有效出場線 ${fmtUsd(pos.trail_px, 2)}`]);
+    legendEl.innerHTML = items.map(([c, t]) =>
+      `<span class="chart-legend-item"><i style="background:${c};"></i>${esc(t)}</span>`).join("");
+  }
+}
+
 function renderNewsList() {
   const box = document.getElementById("newsList");
   const countEl = document.getElementById("newsCountBadge");
@@ -1148,9 +1340,55 @@ function renderQuantPanel() {
       </div>
     </details>`;
 
+  // 反事實帳本（2026-12-28）：被風控閘門/訊號過濾擋下的假設訊號影子結果
+  const cf = fw.counterfactual;
+  const cfCatLabel = { filter_rejected: "訊號過濾淘汰", risk_blocked: "風控禁開（硬事件）", risk_reduced: "風控縮倉（連虧/波動）" };
+  let cfHtml = "";
+  if (cf) {
+    const s = cf.summary || {};
+    const ref = cf.taken_reference || {};
+    const archived = state.feed?.counterfactual_ledger;
+    const catCard = (key) => {
+      const c = cf.by_category?.[key] || {};
+      return `<div class="kv-box flex-col gap-1">
+        <div class="flex flex-wrap items-center justify-between gap-1">
+          <span class="font-bold text-xs">${cfCatLabel[key]}</span>
+          <span class="pill ${c.ready ? "pill-green" : "pill-muted"}">${c.ready ? "可比較期望值" : `累積 ${c.progress || "0/10"}`}</span>
+        </div>
+        <div class="mono font-bold ${pnlTone(c.sum_blocked_pnl_usdt)}" style="font-size:16px;">${fmtSignedUsd(c.sum_blocked_pnl_usdt, 2)}</div>
+        <div class="mono text-2xs muted">完成 ${c.n_closed ?? 0} 筆${c.n_open ? ` · 進行中 ${c.n_open}` : ""} · 勝率 ${fmtRatioPct(c.win_rate)} · 期望值 ${c.expectancy_usdt == null ? "—" : fmtSignedUsd(c.expectancy_usdt, 2) + "/筆"} · 捕捉率 ${fmtRatioPct(c.avg_capture)}</div>
+      </div>`;
+    };
+    const cfRows = (cf.entries || []).map((e) => `<tr>
+      <td>${fmtTpeMdHm(e.signal_bar_utc)}</td>
+      <td><span class="${e.dir === 1 ? "txt-green" : "txt-red"}">${e.dir === 1 ? "多" : "空"}</span></td>
+      <td style="white-space:normal;min-width:150px;">${(e.categories || []).map((c) => esc(cfCatLabel[c] || c)).join("＋")}</td>
+      <td>${e.entry_px == null ? "待進場" : fmtUsd(e.entry_px, 0)}</td>
+      <td>${e.status === "closed" ? `${fmtUsd(e.exit_px, 0)}（${esc(EXIT_LABEL[e.exit_reason] || e.exit_reason)}）` : e.status === "open" ? `持倉中 ${fmtUsd(e.mark_px, 0)}` : "—"}</td>
+      <td class="${pnlTone(e.net_ret)}">${e.net_ret == null ? (e.unreal_ret == null ? "—" : fmtPct(e.unreal_ret, 2, true) + " 未實現") : fmtPct(e.net_ret, 2, true)}</td>
+      <td class="${pnlTone(e.blocked_pnl_usdt)}">${e.blocked_pnl_usdt == null ? "—" : fmtSignedUsd(e.blocked_pnl_usdt, 0)}</td>
+      <td>${e.capture == null ? "—" : fmtRatioPct(e.capture, 0)}</td>
+    </tr>`).join("");
+    cfHtml = `<div class="subcard flex-col gap-2">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="q-sub-title">反事實帳本（被擋訊號的假設結果）</span>
+        <span class="pill ${s.ready ? "pill-green" : "pill-amber"}">${s.ready ? "已達 10 筆，可比較期望值" : `累積中 ${s.progress || "0/10"} 筆，未滿不下結論`}</span>
+      </div>
+      <div class="text-2xs muted break-any">主帳規則訊號若被訊號品質過濾淘汰、硬事件禁開或連虧/波動縮倉，記錄假設進出場、淨報酬與峰值捕獲率（與主帳同口徑）；類別可重疊、縮倉只計被縮掉份額。純影子記錄，不干擾主帳。${cf.hard_event_unknown_signals ? `硬事件快照缺失 ${cf.hard_event_unknown_signals} 筆訊號標 unknown、不臆測擋下。` : ""}${archived ? `feed 歸檔 ${archived.archived_entries ?? 0} 條（${esc(archived.updated_at_utc ? fmtTpeMdHm(archived.updated_at_utc) : "—")}）。` : ""}</div>
+      <div class="q-cmp-grid">
+        ${catCard("filter_rejected")}${catCard("risk_blocked")}${catCard("risk_reduced")}
+      </div>
+      <div class="mono text-2xs muted">不重複合計：完成 ${s.n_closed ?? 0} 筆 · 勝率 ${fmtRatioPct(s.win_rate)} · 期望值 ${s.expectancy_usdt == null ? "—" : fmtSignedUsd(s.expectancy_usdt, 2) + "/筆"} · 捕捉率 ${fmtRatioPct(s.avg_capture)}；對照組（未被擋）：${ref.n_closed ?? 0} 筆 · 期望值 ${ref.expectancy_usdt == null ? "—" : fmtSignedUsd(ref.expectancy_usdt, 2) + "/筆"}</div>
+      ${cf.entries?.length
+        ? `<div class="q-table-wrap"><table class="q-table mono"><thead><tr><th>訊號根(TPE)</th><th>方向</th><th>被擋原因</th><th>假設進場</th><th>假設出場</th><th>淨報酬</th><th>被擋份額損益</th><th>捕捉率</th></tr></thead><tbody>${cfRows}</tbody></table></div>`
+        : `<div class="text-xs muted">尚無被擋訊號入帳（前瞻累積中）；出現主帳訊號且影子閘門/過濾會擋下時自動記錄。</div>`}
+    </div>`;
+  }
+
   box.innerHTML = `
     <div class="subcard flex-col gap-2">${gateHtml}</div>
     <div class="subcard flex-col gap-2">${fwHtml}</div>
+    ${cfHtml}
     ${hiHtml}
     ${ruleHtml}`;
 }
@@ -1169,6 +1407,7 @@ async function fetchQuant(force = false) {
     quantState.error = err?.message || String(err);
   }
   renderQuantPanel();
+  drawBtcChart(true); // K線序列到達後重繪首屏圖表
 }
 
 
@@ -1209,6 +1448,8 @@ function renderAll() {
   renderAgentCards();
   renderPositionPanel();
   renderBollingerBar();
+  renderTriggerDistance();
+  drawBtcChart(true);
   renderNewsList();
   renderEventTerminal();
   renderEthShadow();
@@ -1253,9 +1494,14 @@ fetchQuant();
 setInterval(fetchQuant, QUANT_POLL_MS);
 
 // 1s tick for Taipei clock + 60s auto-refresh countdown
+window.addEventListener("resize", () => drawBtcChart(true));
+
 setInterval(() => {
   updateTaipeiClock();
   renderTopStatus(); // 每秒刷新價格/分數新鮮度燈與數據年齡
+  const cdSpan = document.getElementById("triggerCountdown");
+  if (cdSpan) cdSpan.textContent = fmtCountdown(next4hCloseMs() - Date.now());
+  else renderTriggerDistance();
   state.countdown--;
   if (state.countdown <= 0) {
     state.countdown = POLL_SECONDS;

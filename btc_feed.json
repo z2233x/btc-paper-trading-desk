@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T12:42:23.890353+00:00",
+ "generated_at_utc": "2026-12-28T12:47:24.546282+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48368.0,
+  "live_at_export": 48298.94,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T12:41:51.344077+00:00",
+  "generated_at_utc": "2026-12-28T12:46:54.801230+00:00",
   "news_raw": -1.8,
   "news_raw_uncapped": -1.8,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 156,
+   "pool_items": 160,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -122,7 +122,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.69,
+     "composite_if_scored": -1.68,
      "hard_event_match": null
     },
     {
@@ -134,7 +134,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.85,
+     "composite_if_scored": 1.84,
      "hard_event_match": null
     },
     {
@@ -169,7 +169,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.69,
+     "composite_if_scored": -1.68,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -179,7 +179,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.85,
+     "composite_if_scored": 1.84,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -195,7 +195,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": -1.31,
+  "news_smoothed": -1.33,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -258,7 +258,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.31,
+    "favorable_score": -1.33,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -274,7 +274,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.31,
+    "favorable_score": 1.33,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -307,7 +307,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.31,
+    "favorable_score": 1.33,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -338,7 +338,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.31,
+    "favorable_score": -1.33,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -354,7 +354,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.31,
+    "favorable_score": 1.33,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -387,7 +387,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.31,
+    "favorable_score": 1.33,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -415,16 +415,16 @@
   "news_items": [
    {
     "type": "social",
-    "title": "Maple (@maplefinance): Maple Embed brings yield to dormant stablecoins in fintechs, wallets, and exchanges How it works: → The partner integrates Maple through our SDK or its own smart contracts. → It agrees with us which strategies its users' capital goes to, within risk limits our credit team sets",
-    "url": "https://x.com/maplefinance/status/2137527345175269565",
-    "published_at": "2026-12-28T12:33:27.565000+00:00",
+    "title": "Turtle (@turtledotxyz): The Turtle Manifesto Finance is moving onto the internet, and issuance is becoming the easy part. The harder work comes after an asset is issued: reaching liquidity providers whose mandate fits it, giving them evidence they can check, and retaining their capital once the ince",
+    "url": "https://x.com/turtledotxyz/status/2137530644863631513",
+    "published_at": "2026-12-28T12:46:34.308000+00:00",
     "source": "x.com",
     "direction_score": 0,
     "authenticity": 25,
     "composite": 0.0,
     "cluster": null,
     "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T12:33:27.565000+00:00",
+    "cluster_latest_at": "2026-12-28T12:46:34.308000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -435,27 +435,86 @@
     "keyword_hits": [],
     "decomposition": {
      "人": null,
-     "事": "Maple (@maplefinance): Maple Embed brings yield to dormant stablecoins in fintechs, wallets, and exchanges How it works:",
-     "時": "2026-12-28T12:33:27.565000+00:00",
+     "事": "Turtle (@turtledotxyz): The Turtle Manifesto Finance is moving onto the internet, and issuance is becoming the easy part",
+     "時": "2026-12-28T12:46:34.308000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "AltLayer (@alt_layer): Introducing eth-rattle, ETH2030’s Ethereum Execution Client ETH2030 is building Ethereum clients in Rattle, a new Rust-like programming language from Anthropic. Rattle lets developers write machine-checked proofs about the software they build. We started ETH2030 with an experi",
+    "url": "https://x.com/alt_layer/status/2137530450818298194",
+    "published_at": "2026-12-28T12:45:48.025000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T12:45:48.025000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "AltLayer (@alt_layer): Introducing eth-rattle, ETH2030’s Ethereum Execution Client ETH2030 is building Ethereum clients ",
+     "時": "2026-12-28T12:45:48.025000+00:00",
      "地": null,
      "物": [
-      "wallet",
+      "ethereum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "BUSINESS TIMES SG: Vietnam licenses first crypto exchange, sets 6-month deadline for investors",
+    "url": "https://www.businesstimes.com.sg/international/asean/vietnam-licenses-first-crypto-exchange-sets-6-month-deadline-investors",
+    "published_at": "2026-12-28T12:45:40.995000+00:00",
+    "source": "businesstimes.com.sg",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T12:45:40.995000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "BUSINESS TIMES SG: Vietnam licenses first crypto exchange, sets 6-month deadline for investors",
+     "時": "2026-12-28T12:45:40.995000+00:00",
+     "地": null,
+     "物": [
       "exchange"
      ]
     }
    },
    {
     "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): BitMart Liquidators Report Unauthorized Asset Transfers as Founder Withholds Wallet Keys BitMart’s court-appointed provisional liquidators reported substantial unauthorized transfers from exchange-linked wallets after taking control of its parent company on December 8.",
-    "url": "https://x.com/WuBlockchain/status/2137526298906116130",
-    "published_at": "2026-12-28T12:29:18.224000+00:00",
+    "title": "Richard Teng (@_RichardTeng): Stablecoins are becoming part of the global payment and settlement layer. For freelancers, small businesses and families sending money home, this means faster transfers, lower costs and better access to the global economy.",
+    "url": "https://x.com/_RichardTeng/status/2137529725635670083",
+    "published_at": "2026-12-28T12:42:54.821000+00:00",
     "source": "x.com",
     "direction_score": 0,
     "authenticity": 25,
     "composite": 0.0,
     "cluster": null,
     "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T12:29:18.224000+00:00",
+    "cluster_latest_at": "2026-12-28T12:42:54.821000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -466,13 +525,10 @@
     "keyword_hits": [],
     "decomposition": {
      "人": null,
-     "事": "Wu Blockchain (@WuBlockchain): BitMart Liquidators Report Unauthorized Asset Transfers as Founder Withholds Wallet Keys ",
-     "時": "2026-12-28T12:29:18.224000+00:00",
+     "事": "Richard Teng (@_RichardTeng): Stablecoins are becoming part of the global payment and settlement layer",
+     "時": "2026-12-28T12:42:54.821000+00:00",
      "地": null,
-     "物": [
-      "wallet",
-      "exchange"
-     ]
+     "物": null
     }
    },
    {
@@ -501,41 +557,6 @@
      "時": "2026-12-28T12:11:49.018000+00:00",
      "地": null,
      "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "Lookonchain (@lookonchain): Whale 0xB096 deposited 5,312 $ETH ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $ETH ($7.76M) back from #Kraken today at $1,538. https://arkm.com/explorer/address/0xB096269d0CB8F5e2AbFF0565Af58B021eCF64f9D",
-    "url": "https://x.com/lookonchain/status/2137520795677348110",
-    "published_at": "2026-12-28T12:07:26.150000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T12:07:26.150000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+exchange-withdrawal",
-     "-exchange-deposit",
-     "eth-neutral",
-     "kraken-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Lookonchain (@lookonchain): Whale 0xB096 deposited 5,312 $ETH ($12",
-     "時": "2026-12-28T12:07:26.150000+00:00",
-     "地": null,
-     "物": [
-      "kraken"
-     ]
     }
    },
    {
@@ -685,36 +706,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "UNCHAINED: $1.66 Billion Bitcoin Transfer Tied to Mt. Gox Shows No Sign of a Sale So Far",
-    "url": "https://unchainedcrypto.com/1-66-billion-bitcoin-transfer-tied-to-mt-gox-shows-no-sign-of-a-sale-so-far",
-    "published_at": "2026-12-28T11:52:08.403000+00:00",
-    "source": "unchainedcrypto.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T11:52:08.403000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "UNCHAINED: $1",
-     "時": "2026-12-28T11:52:08.403000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -793,7 +784,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.69,
+    "composite_if_scored": -1.68,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -823,7 +814,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.85,
+    "composite_if_scored": 1.84,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -928,7 +919,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T12:42:07Z"
+  "generated_at_utc": "2026-12-28T12:47:10Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1580,7 +1571,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T12:42:27.676625+00:00",
+  "updated_at_utc": "2026-12-28T12:47:26.467056+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1727,7 +1718,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T12:42:07.558652+00:00",
+  "generated_at_utc": "2026-12-28T12:47:10.873990+00:00",
   "events_total": 473,
   "events_settled": 459,
   "events_pending": 14,
@@ -5615,10 +5606,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T11:16:34.039899+00:00",
-   "last_msg_at_utc": "2026-12-28T12:33:26.736904+00:00",
-   "last_item_at_utc": "2026-12-28T12:33:26.746015+00:00",
-   "msgs_total": 26,
-   "items_total": 26,
+   "last_msg_at_utc": "2026-12-28T12:46:33.514897+00:00",
+   "last_item_at_utc": "2026-12-28T12:45:47.221137+00:00",
+   "msgs_total": 32,
+   "items_total": 31,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5758,7 +5749,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T12:41:39Z"
+  "generated_at_utc": "2026-12-28T12:46:41Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

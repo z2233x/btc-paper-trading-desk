@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T16:42:24.136226+00:00",
+ "generated_at_utc": "2026-12-28T16:47:20.852694+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48382.5,
+  "live_at_export": 48480.88,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T16:41:54.385252+00:00",
+  "generated_at_utc": "2026-12-28T16:46:51.577440+00:00",
   "news_raw": 6.75,
   "news_raw_uncapped": 6.75,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 200,
+   "pool_items": 201,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:strategy:large_buy": 4,
@@ -119,13 +119,13 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.65,
+     "composite_if_scored": 1.64,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.74,
+     "composite_if_scored": -0.73,
      "hard_event_match": null
     },
     {
@@ -165,12 +165,12 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.65,
+     "composite_if_scored": 1.64,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.74,
+     "composite_if_scored": -0.73,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -186,7 +186,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": 1.32,
+  "news_smoothed": 1.54,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -223,7 +223,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.32,
+    "favorable_score": 1.54,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 2,
@@ -239,13 +239,13 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.32,
+    "favorable_score": -1.54,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 3,
+    "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50015.7,
+    "hypothetical_trail_px": 49995.0,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": false,
     "hard_event_bullish": 0,
@@ -260,7 +260,7 @@
      "last_pct": 1,
      "next_allowed_at_utc": "2026-12-28T20:26:57.856277+00:00"
     },
-    "suggested_pct": 3,
+    "suggested_pct": 4,
     "effective_pct": 0
    },
    "current_position": {
@@ -272,13 +272,13 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.32,
+    "favorable_score": -1.54,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 3,
+    "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50015.7,
+    "hypothetical_trail_px": 49995.0,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": false,
     "hard_event_bullish": 0,
@@ -293,7 +293,7 @@
      "last_pct": 1,
      "next_allowed_at_utc": "2026-12-28T20:26:57.856277+00:00"
     },
-    "suggested_pct": 3,
+    "suggested_pct": 4,
     "effective_pct": 0
    }
   },
@@ -303,7 +303,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.32,
+    "favorable_score": 1.54,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 2,
@@ -319,13 +319,13 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.32,
+    "favorable_score": -1.54,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 3,
+    "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50015.7,
+    "hypothetical_trail_px": 49995.0,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": false,
     "hard_event_bullish": 0,
@@ -340,7 +340,7 @@
      "last_pct": 1,
      "next_allowed_at_utc": "2026-12-28T20:26:57.856277+00:00"
     },
-    "suggested_pct": 3,
+    "suggested_pct": 4,
     "effective_pct": 0
    },
    "current_position": {
@@ -352,13 +352,13 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.32,
+    "favorable_score": -1.54,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 3,
+    "pct": 4,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50015.7,
+    "hypothetical_trail_px": 49995.0,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": false,
     "hard_event_bullish": 0,
@@ -373,11 +373,41 @@
      "last_pct": 1,
      "next_allowed_at_utc": "2026-12-28T20:26:57.856277+00:00"
     },
-    "suggested_pct": 3,
+    "suggested_pct": 4,
     "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+    "url": "https://cointelegraph.com/news/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks",
+    "published_at": "2026-12-28T16:43:52.635000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T16:43:52.635000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "COINTELEGRAPH: Bitcoin holds near $48",
+     "時": "2026-12-28T16:43:52.635000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "COINTELEGRAPH: Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
@@ -666,34 +696,6 @@
       "ethereum"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "WSJ: Crypto Stocks Lower Amid Fears From Chips Bill",
-    "url": "https://www.wsj.com/articles/crypto-stocks-lower-amid-fears-from-chips-bill-310830f8",
-    "published_at": "2026-12-28T15:29:25.917000+00:00",
-    "source": "wsj.com",
-    "direction_score": 0,
-    "authenticity": 85,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T15:29:25.917000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "WSJ: Crypto Stocks Lower Amid Fears From Chips Bill",
-     "時": "2026-12-28T15:29:25.917000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -766,7 +768,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.65,
+    "composite_if_scored": 1.64,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -781,7 +783,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.74,
+    "composite_if_scored": -0.73,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -925,7 +927,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T16:42:08Z"
+  "generated_at_utc": "2026-12-28T16:47:03Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1598,7 +1600,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T16:42:26.288751+00:00",
+  "updated_at_utc": "2026-12-28T16:47:23.549704+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1743,7 +1745,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T16:42:08.348534+00:00",
+  "generated_at_utc": "2026-12-28T16:47:03.291009+00:00",
   "events_total": 489,
   "events_settled": 473,
   "events_pending": 16,
@@ -3231,11 +3233,11 @@
     "current_weight": -3,
     "n_events": 8,
     "btc_60m": {
-     "n": 7,
-     "mean_ret_pct": 0.1146,
-     "median_ret_pct": 0.0513,
-     "signed_mean_pct": -0.1146,
-     "hit_rate": 0.429
+     "n": 8,
+     "mean_ret_pct": 0.0463,
+     "median_ret_pct": 0.0044,
+     "signed_mean_pct": -0.0463,
+     "hit_rate": 0.5
     },
     "btc_240m": {
      "n": 6,
@@ -3245,11 +3247,11 @@
      "hit_rate": 0.5
     },
     "eth_60m": {
-     "n": 7,
-     "mean_ret_pct": 0.0384,
-     "median_ret_pct": 0.0709,
-     "signed_mean_pct": -0.0384,
-     "hit_rate": 0.286
+     "n": 8,
+     "mean_ret_pct": 0.0347,
+     "median_ret_pct": 0.0488,
+     "signed_mean_pct": -0.0347,
+     "hit_rate": 0.25
     },
     "eth_240m": {
      "n": 6,
@@ -5615,10 +5617,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T15:11:39.692473+00:00",
-   "last_msg_at_utc": "2026-12-28T16:41:15.625092+00:00",
-   "last_item_at_utc": "2026-12-28T16:41:15.657912+00:00",
-   "msgs_total": 31,
-   "items_total": 31,
+   "last_msg_at_utc": "2026-12-28T16:43:56.755539+00:00",
+   "last_item_at_utc": "2026-12-28T16:43:56.804946+00:00",
+   "msgs_total": 32,
+   "items_total": 32,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5785,7 +5787,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T16:41:37Z"
+  "generated_at_utc": "2026-12-28T16:46:37Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

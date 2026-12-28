@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T00:37:05.790930+00:00",
+ "generated_at_utc": "2026-12-28T00:41:09.361023+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49147.6,
+  "live_at_export": 49108.79,
   "last_closed_close": 49282.2,
   "snapshot_as_of_tpe": "2026-12-28T08:01:57+08:00"
  },
@@ -1277,6 +1277,84 @@
    }
   ]
  },
+ "counterfactual_ledger": {
+  "design": "反事實帳本（影子記錄、不干擾主帳）：主帳規則前瞻訊號若被訊號品質過濾淘汰、風控硬事件禁開或連虧/波動縮倉，記錄其假設進出場、淨報酬與峰值捕獲率（與主帳同口徑：次根開盤、2ATR硬停損盤中、2.5ATR移停+1.5ATR/60%鎖定、成本0.07%/邊）；類別可重疊；硬事件需訊號時快照，缺失標unknown不臆測；完成≥10筆才比較期望值",
+  "since": "2026-12-28",
+  "mode": "shadow_record_only",
+  "min_n": 10,
+  "sync_status": "quant_api_no_counterfactual_yet",
+  "updated_at_utc": "2026-12-28T00:41:11.377690+00:00",
+  "archived_entries": 0,
+  "summary": {
+   "n_closed": 0,
+   "n_open": 0,
+   "wins": 0,
+   "win_rate": null,
+   "expectancy_usdt": null,
+   "expectancy_net_ret": null,
+   "sum_pnl_usdt": 0,
+   "sum_blocked_pnl_usdt": 0,
+   "avg_capture": null,
+   "ready": false,
+   "progress": "0/10"
+  },
+  "by_category": {
+   "filter_rejected": {
+    "n_closed": 0,
+    "n_open": 0,
+    "wins": 0,
+    "win_rate": null,
+    "expectancy_usdt": null,
+    "expectancy_net_ret": null,
+    "sum_pnl_usdt": 0,
+    "sum_blocked_pnl_usdt": 0,
+    "avg_capture": null,
+    "ready": false,
+    "progress": "0/10"
+   },
+   "risk_blocked": {
+    "n_closed": 0,
+    "n_open": 0,
+    "wins": 0,
+    "win_rate": null,
+    "expectancy_usdt": null,
+    "expectancy_net_ret": null,
+    "sum_pnl_usdt": 0,
+    "sum_blocked_pnl_usdt": 0,
+    "avg_capture": null,
+    "ready": false,
+    "progress": "0/10"
+   },
+   "risk_reduced": {
+    "n_closed": 0,
+    "n_open": 0,
+    "wins": 0,
+    "win_rate": null,
+    "expectancy_usdt": null,
+    "expectancy_net_ret": null,
+    "sum_pnl_usdt": 0,
+    "sum_blocked_pnl_usdt": 0,
+    "avg_capture": null,
+    "ready": false,
+    "progress": "0/10"
+   }
+  },
+  "taken_reference": {
+   "n_closed": 0,
+   "n_open": 0,
+   "wins": 0,
+   "win_rate": null,
+   "expectancy_usdt": null,
+   "expectancy_net_ret": null,
+   "sum_pnl_usdt": 0,
+   "sum_blocked_pnl_usdt": 0,
+   "avg_capture": null,
+   "ready": false,
+   "progress": "0/10"
+  },
+  "hard_event_unknown_signals": 0,
+  "entries": []
+ },
  "exit_shadow_tf": "4h",
  "hard_exit_shadow": null,
  "hard_exit_shadow_discontinued": "2026-12-27",
@@ -1552,6 +1630,7 @@
   "entry_shadow/lock4h_shadow": "已於2026-12-27停止，固定 null（歷史保留）",
   "eth_forward_shadow": "ETH前瞻影子帳（2026-12-27使用者同意，同4h+lock口徑10000起算，只記錄不下單、不干擾BTC主帳；position.dir 1多/-1空/null空手）",
   "exit_shadow": "4h baseline（無鎖定）vs lock_only（1.5ATR/60%同主帳）對照，2026-12-27改4h口徑自10000起算；舊1h封存、lock4h_shadow不重複",
+  "counterfactual_ledger": "反事實帳本（2026-12-28使用者同意，影子記錄不干擾主帳）：主帳訊號被訊號品質過濾淘汰/硬事件禁開/連虧波動縮倉時的假設進出場、淨報酬、峰值捕獲率（同主帳口徑），類別可重疊、縮倉只計被縮份額，硬事件快照缺失標unknown；完成>=10筆才比較期望值；quant重播重建+feed_export歸檔counterfactual_archive.json",
   "hard_exit_shadow": "硬事件提前出場影子已於 2026-12-27 取消，固定 null（歷史保留）",
   "scores.hard_events": "TreeNews主源+公告/RSS補漏活躍high硬事件（只留當日台北日期發布，舊的移除；hard_event_direction=bullish利多/bearish利空，舊資料無欄位=bearish；counted_in_score=false，同一事件不進top10評分，只由影子假設調整計一次（未套用）；Twitter/X來源不判硬事件，M段2026-12-27，普通評分社群保留；回顧/調查報導舊案不算新硬事件，N段2026-12-27；跨日重報7天去重+日曆舊案排除，P段2026-12-27）",
   "scores.news_source": "新聞評分來源：TreeNews主源+Binance公告/RSS補漏（I段2026-12-27 07:50起硬事件只計一次，閘門重新累積）",

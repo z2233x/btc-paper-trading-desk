@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T20:22:28.970688+00:00",
+ "generated_at_utc": "2026-12-28T20:27:52.062989+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48678.98,
+  "live_at_export": 48729.13,
   "last_closed_close": 48593.23,
   "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T04:01:58+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T20:21:58.105813+00:00",
-  "news_raw": -0.85,
-  "news_raw_uncapped": -0.85,
+  "generated_at_utc": "2026-12-28T20:27:17.962441+00:00",
+  "news_raw": -0.84,
+  "news_raw_uncapped": -0.84,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 222,
+   "pool_items": 224,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:binance:hack_loss": 3
@@ -124,7 +124,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.6,
+     "composite_if_scored": -0.59,
      "hard_event_match": null
     },
     {
@@ -205,7 +205,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.6,
+     "composite_if_scored": -0.59,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -444,6 +444,69 @@
   },
   "news_items": [
    {
+    "type": "social",
+    "title": "Centrifuge (@centrifuge): The case for tokenization has never been stronger. In 2026, onchain investors gained access to more asset classes, asset managers reached entirely new audiences and tokenized funds backed stablecoins and secured loans across DeFi.",
+    "url": "https://x.com/centrifuge/status/2137646520262598712",
+    "published_at": "2026-12-28T20:27:01.228000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T20:27:01.228000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Centrifuge (@centrifuge): The case for tokenization has never been stronger",
+     "時": "2026-12-28T20:27:01.228000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "UNCHAINED: Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt",
+    "url": "https://unchainedcrypto.com/binance-owned-korean-exchange-gopax-reopens-after-a-52-day-trading-halt",
+    "published_at": "2026-12-28T20:25:08.578000+00:00",
+    "source": "unchainedcrypto.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T20:25:08.578000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "binance-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "UNCHAINED: Binance-Owned Korean Exchange GOPAX Reopens After a 52-Day Trading Halt",
+     "時": "2026-12-28T20:25:08.578000+00:00",
+     "地": [
+      "korea"
+     ],
+     "物": [
+      "exchange",
+      "binance"
+     ]
+    }
+   },
+   {
     "type": "news",
     "title": "UNCHAINED: Espresso CEO Says Bitcoin Should Not Rush a Quantum Soft Fork Without Consensus",
     "url": "https://unchainedcrypto.com/espresso-ceo-says-bitcoin-should-not-rush-a-quantum-soft-fork-without-consensus",
@@ -482,7 +545,7 @@
     "source": "unchainedcrypto.com",
     "direction_score": -8,
     "authenticity": 55,
-    "composite": -3.9,
+    "composite": -3.89,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 3,
     "cluster_latest_at": "2026-12-28T19:45:09.882000+00:00",
@@ -670,38 +733,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Coinbase Markets 🛡️ (@CoinbaseMarkets): One more macro event before the year is out ↓ December’s FOMC minutes drop Wednesday at 19:00 UTC, offering a closer look at the Fed’s thinking on inflation and interest rates heading into 2027.",
-    "url": "https://x.com/CoinbaseMarkets/status/2137626715698696507",
-    "published_at": "2026-12-28T19:08:19.378000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T19:08:19.378000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Coinbase Markets 🛡️ (@CoinbaseMarkets): One more macro event before the year is out ↓ December’s FOMC minutes drop Wedne",
-     "時": "2026-12-28T19:08:19.378000+00:00",
-     "地": null,
-     "物": [
-      "coinbase"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "UNCHAINED: South Korea Wants Quantum Threats Considered When Crypto Exchanges Pick Coins to List",
     "url": "https://unchainedcrypto.com/south-korea-wants-quantum-threats-considered-when-crypto-exchanges-pick-coins-to-list",
@@ -732,36 +763,6 @@
       "quantum",
       "exchange"
      ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "US Military Strikes Havana Port Drone Facility and Naval Shipyard; Trump Warns Cuba Against Retaliation",
-    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland?type=content",
-    "published_at": "2026-12-28T18:54:35.747000+00:00",
-    "source": "whitehouse.gov",
-    "direction_score": 0,
-    "authenticity": 85,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T18:54:35.747000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "US Military Strikes Havana Port Drone Facility and Naval Shipyard; Trump Warns Cuba Against Retaliation",
-     "時": "2026-12-28T18:54:35.747000+00:00",
-     "地": null,
-     "物": null
     }
    }
   ],
@@ -850,7 +851,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.6,
+    "composite_if_scored": -0.59,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1084,7 +1085,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T20:22:15Z"
+  "generated_at_utc": "2026-12-28T20:27:32Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1778,7 +1779,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T20:22:31.918456+00:00",
+  "updated_at_utc": "2026-12-28T20:27:54.144699+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1923,7 +1924,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T20:22:15.600471+00:00",
+  "generated_at_utc": "2026-12-28T20:27:32.618192+00:00",
   "events_total": 500,
   "events_settled": 489,
   "events_pending": 11,
@@ -5795,10 +5796,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T20:02:43.318898+00:00",
-   "last_msg_at_utc": "2026-12-28T20:22:02.919439+00:00",
-   "last_item_at_utc": "2026-12-28T20:21:42.915019+00:00",
-   "msgs_total": 20,
-   "items_total": 19,
+   "last_msg_at_utc": "2026-12-28T20:27:00.476666+00:00",
+   "last_item_at_utc": "2026-12-28T20:27:00.485694+00:00",
+   "msgs_total": 22,
+   "items_total": 22,
    "reconnects": 1,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5965,7 +5966,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T20:22:02Z"
+  "generated_at_utc": "2026-12-28T20:27:00Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

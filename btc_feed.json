@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T13:27:41.227649+00:00",
+ "generated_at_utc": "2026-12-28T13:33:02.274507+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48546.8,
+  "live_at_export": 48695.97,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T13:27:03.601504+00:00",
-  "news_raw": 0.94,
-  "news_raw_uncapped": 0.94,
+  "generated_at_utc": "2026-12-28T13:32:19.159687+00:00",
+  "news_raw": -0.57,
+  "news_raw_uncapped": -0.57,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 166,
+   "pool_items": 170,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "saylor-buying": 2,
@@ -107,7 +107,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": null,
-     "composite_if_scored": -1.05,
+     "composite_if_scored": -1.04,
      "hard_event_match": null
     },
     {
@@ -131,7 +131,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.81,
+     "composite_if_scored": 1.8,
      "hard_event_match": null
     },
     {
@@ -161,7 +161,7 @@
     },
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-     "composite_if_scored": -1.05,
+     "composite_if_scored": -1.04,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -181,7 +181,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.81,
+     "composite_if_scored": 1.8,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -197,7 +197,7 @@
    ],
    "retrospective_old_case_excluded_count": 9
   },
-  "news_smoothed": -0.06,
+  "news_smoothed": -0.09,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -234,7 +234,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.06,
+    "favorable_score": -0.09,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -250,7 +250,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 0.06,
+    "favorable_score": 0.09,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -283,7 +283,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.06,
+    "favorable_score": 0.09,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -314,7 +314,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.06,
+    "favorable_score": -0.09,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -330,7 +330,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 0.06,
+    "favorable_score": 0.09,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -363,7 +363,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.06,
+    "favorable_score": 0.09,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -389,6 +389,126 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "WSJ: (CNW) Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion",
+    "url": "https://www.wsj.com/articles/cnw-bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash-marketable-securities-holdings-of-10-1-billion-53b53225",
+    "published_at": "2026-12-28T13:30:15.229000+00:00",
+    "source": "wsj.com",
+    "direction_score": 0,
+    "authenticity": 85,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:30:15.229000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "WSJ: (CNW) Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6",
+     "時": "2026-12-28T13:30:15.229000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Injective 🥷 (@injective): <https://twitter.com/injective/status/2137538996788183355> Injective 🥷 (@injective) Brand new quantum site for Injective. Now live. Together, we are engineering the post-quantum transition for finance across tokenized RWAs, perpetuals, payments and institutional settlement.",
+    "url": "https://discord.com/channels/739552603322450092/751021588962344992/1587100346034167992",
+    "published_at": "2026-12-28T13:30:11.481000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:30:11.481000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Injective 🥷 (@injective): <https://twitter",
+     "時": "2026-12-28T13:30:11.481000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "PRN: Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion",
+    "url": "https://www.prnewswire.co.uk/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975142.html",
+    "published_at": "2026-12-28T13:30:02.794000+00:00",
+    "source": "prnewswire.co.uk",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:30:02.794000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "PRN: Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6",
+     "時": "2026-12-28T13:30:02.794000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Donald J. Trump (@realDonaldTrump): Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
+    "url": "https://truthsocial.com/@realDonaldTrump/117864172960691863",
+    "published_at": "2026-12-28T13:29:13.882000+00:00",
+    "source": "truthsocial.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:29:13.882000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "Donald J",
+     "時": "2026-12-28T13:29:13.882000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "THE STREET: Before the bell: Bitcoin's big weekend didn't make it to Monday",
@@ -427,7 +547,7 @@
     "source": "x.com",
     "direction_score": 9,
     "authenticity": 25,
-    "composite": 0.79,
+    "composite": 0.78,
     "cluster": "saylor-buying",
     "cluster_size": 2,
     "cluster_latest_at": "2026-12-28T13:06:10.320000+00:00",
@@ -585,126 +705,6 @@
       "quantum"
      ]
     }
-   },
-   {
-    "type": "social",
-    "title": "ETHGAS (@ETHGasOfficial): From Macro to Micro: Ethereum Transaction Rails with ETHGas in 2026 By early 2026, holding ETH was already a product decision. Funds, brokerage services, and custody platforms made exposure easier to buy and keep. What we kept hearing from institutions was a different quest",
-    "url": "https://x.com/ETHGasOfficial/status/2137534173271540161",
-    "published_at": "2026-12-28T13:00:35.564000+00:00",
-    "source": "x.com",
-    "direction_score": 6,
-    "authenticity": 25,
-    "composite": 1.5,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T13:00:35.564000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+buy",
-     "eth-neutral",
-     "+eth-sentiment"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "ETHGAS (@ETHGasOfficial): From Macro to Micro: Ethereum Transaction Rails with ETHGas in 2026 By early 2026, holding ETH",
-     "時": "2026-12-28T13:00:35.564000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Turtle (@turtledotxyz): The Turtle Manifesto Finance is moving onto the internet, and issuance is becoming the easy part. The harder work comes after an asset is issued: reaching liquidity providers whose mandate fits it, giving them evidence they can check, and retaining their capital once the ince",
-    "url": "https://x.com/turtledotxyz/status/2137530644863631513",
-    "published_at": "2026-12-28T12:46:34.308000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T12:46:34.308000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Turtle (@turtledotxyz): The Turtle Manifesto Finance is moving onto the internet, and issuance is becoming the easy part",
-     "時": "2026-12-28T12:46:34.308000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "BUSINESS TIMES SG: Vietnam licenses first crypto exchange, sets 6-month deadline for investors",
-    "url": "https://www.businesstimes.com.sg/international/asean/vietnam-licenses-first-crypto-exchange-sets-6-month-deadline-investors",
-    "published_at": "2026-12-28T12:45:40.995000+00:00",
-    "source": "businesstimes.com.sg",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T12:45:40.995000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "BUSINESS TIMES SG: Vietnam licenses first crypto exchange, sets 6-month deadline for investors",
-     "時": "2026-12-28T12:45:40.995000+00:00",
-     "地": null,
-     "物": [
-      "exchange"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "CHAINWIRE: Crypto Analytics Platform altFINS Extends AI Chart Patterns to US Stocks and Forex",
-    "url": "https://chainwire.org/2026/12/28/crypto-analytics-platform-altfins-extends-ai-chart-patterns-to-us-stocks-and-forex",
-    "published_at": "2026-12-28T12:11:49.018000+00:00",
-    "source": "chainwire.org",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T12:11:49.018000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "CHAINWIRE: Crypto Analytics Platform altFINS Extends AI Chart Patterns to US Stocks and Forex",
-     "時": "2026-12-28T12:11:49.018000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -747,7 +747,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.05,
+    "composite_if_scored": -1.04,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -807,7 +807,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.81,
+    "composite_if_scored": 1.8,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -951,7 +951,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T13:27:18Z"
+  "generated_at_utc": "2026-12-28T13:32:38Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1603,7 +1603,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T13:27:44.085776+00:00",
+  "updated_at_utc": "2026-12-28T13:33:04.960572+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1748,10 +1748,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T13:27:18.682205+00:00",
+  "generated_at_utc": "2026-12-28T13:32:38.708537+00:00",
   "events_total": 476,
-  "events_settled": 459,
-  "events_pending": 17,
+  "events_settled": 460,
+  "events_pending": 16,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2739,11 +2739,11 @@
      "hit_rate": 0.385
     },
     "btc_240m": {
-     "n": 10,
-     "mean_ret_pct": 0.2477,
-     "median_ret_pct": 0.1081,
-     "signed_mean_pct": -0.2477,
-     "hit_rate": 0.5
+     "n": 11,
+     "mean_ret_pct": 0.2593,
+     "median_ret_pct": 0.2364,
+     "signed_mean_pct": -0.2593,
+     "hit_rate": 0.455
     },
     "eth_60m": {
      "n": 13,
@@ -2753,14 +2753,14 @@
      "hit_rate": 0.538
     },
     "eth_240m": {
-     "n": 10,
-     "mean_ret_pct": 0.1772,
-     "median_ret_pct": 0.0003,
-     "signed_mean_pct": -0.1772,
-     "hit_rate": 0.5
+     "n": 11,
+     "mean_ret_pct": 0.1742,
+     "median_ret_pct": 0.1223,
+     "signed_mean_pct": -0.1742,
+     "hit_rate": 0.455
     },
-    "suggested_weight": 0.17,
-    "suggested_basis": "n=10 shrink=0.33 signed_mean_4h=-0.2477%"
+    "suggested_weight": 0.18,
+    "suggested_basis": "n=11 shrink=0.35 signed_mean_4h=-0.2593%"
    },
    {
     "keyword": "xrp-sentiment",
@@ -5612,10 +5612,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T13:16:37.537892+00:00",
-   "last_msg_at_utc": "2026-12-28T13:24:08.339824+00:00",
-   "last_item_at_utc": "2026-12-28T13:24:08.369866+00:00",
-   "msgs_total": 3,
-   "items_total": 3,
+   "last_msg_at_utc": "2026-12-28T13:32:40.375883+00:00",
+   "last_item_at_utc": "2026-12-28T13:32:40.406215+00:00",
+   "msgs_total": 11,
+   "items_total": 11,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5724,7 +5724,7 @@
     "lead_vs_keenable_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T13:26:45Z"
+  "generated_at_utc": "2026-12-28T13:32:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

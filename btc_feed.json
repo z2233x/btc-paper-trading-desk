@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T17:47:23.323024+00:00",
+ "generated_at_utc": "2026-12-28T17:52:16.788099+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48624.85,
+  "live_at_export": 48574.08,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,15 +79,17 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T17:46:55.335055+00:00",
-  "news_raw": 0.0,
-  "news_raw_uncapped": 0.0,
+  "generated_at_utc": "2026-12-28T17:51:48.046209+00:00",
+  "news_raw": -2.75,
+  "news_raw_uncapped": -2.75,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 210,
+   "pool_items": 216,
    "selected_events": 10,
-   "selected_cluster_sizes": {},
-   "duplicates_suppressed_in_selected_clusters": 0,
+   "selected_cluster_sizes": {
+    "event:coinbase:hack_loss": 3
+   },
+   "duplicates_suppressed_in_selected_clusters": 2,
    "hard_event_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
@@ -104,7 +106,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.46,
+     "composite_if_scored": -1.45,
      "hard_event_match": null
     },
     {
@@ -116,7 +118,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.6,
+     "composite_if_scored": 1.59,
      "hard_event_match": null
     },
     {
@@ -170,7 +172,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.46,
+     "composite_if_scored": -1.45,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -180,7 +182,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.6,
+     "composite_if_scored": 1.59,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -216,7 +218,7 @@
    ],
    "retrospective_old_case_excluded_count": 11
   },
-  "news_smoothed": 0.8,
+  "news_smoothed": 0.66,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -253,7 +255,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.8,
+    "favorable_score": 0.66,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 1,
@@ -269,7 +271,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -0.8,
+    "favorable_score": -0.66,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 2,
@@ -302,7 +304,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.8,
+    "favorable_score": -0.66,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 2,
@@ -333,7 +335,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.8,
+    "favorable_score": 0.66,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 1,
@@ -349,7 +351,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -0.8,
+    "favorable_score": -0.66,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 2,
@@ -382,7 +384,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.8,
+    "favorable_score": -0.66,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 2,
@@ -408,6 +410,192 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "BARRONS: Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
+    "url": "https://view.tree.news/stories/zNwNg1WuTryfK8l_iEAlFA",
+    "published_at": "2026-12-28T15:21:02.442000+00:00",
+    "source": "view.tree.news",
+    "direction_score": -5,
+    "authenticity": 55,
+    "composite": -2.75,
+    "cluster": "event:coinbase:hack_loss",
+    "cluster_size": 3,
+    "cluster_latest_at": "2026-12-28T17:51:39.666000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-hack",
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "BARRONS: Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
+     "時": "2026-12-28T15:21:02.442000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): Dragonfly’s Haseeb Qureshi Predicts $80K Bitcoin by End of 2027, With Altcoins Outperforming BTC Dragonfly managing partner Haseeb Qureshi predicts that the post-quantum transition will force the crypto industry to make difficult trade-offs between security and decentr",
+    "url": "https://x.com/WuBlockchain/status/2137607308398252321",
+    "published_at": "2026-12-28T17:51:12.480000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T17:51:12.480000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): Dragonfly’s Haseeb Qureshi Predicts $80K Bitcoin by End of 2027, With Altcoins Outperform",
+     "時": "2026-12-28T17:51:12.480000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "btc",
+      "quantum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "WSJ: Stronger Dollar Pressures Commodities and Crypto",
+    "url": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed",
+    "published_at": "2026-12-28T17:51:08.836000+00:00",
+    "source": "wsj.com",
+    "direction_score": 0,
+    "authenticity": 85,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T17:51:08.836000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "WSJ: Stronger Dollar Pressures Commodities and Crypto",
+     "時": "2026-12-28T17:51:08.836000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "DECRYPT: Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+    "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+    "published_at": "2026-12-28T17:50:53.144000+00:00",
+    "source": "decrypt.co",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T17:50:53.144000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "DECRYPT: Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+     "時": "2026-12-28T17:50:53.144000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "CROWDFUNDINSIDER: New York Fed Signals Additional Interest Rate Hikes as 2% Inflation Target Shifts to 2029, Reshaping Stocks, Equities, and Bitcoin Price Outlook",
+    "url": "https://www.crowdfundinsider.com/2026/12/332283-new-york-fed-signals-additional-interest-rate-hikes-as-2-inflation-target-shifts-to-2029-reshaping-stocks-equities-and-bitcoin-price-outlook",
+    "published_at": "2026-12-28T17:50:09.040000+00:00",
+    "source": "crowdfundinsider.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T17:50:09.040000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "CROWDFUNDINSIDER: New York Fed Signals Additional Interest Rate Hikes as 2% Inflation Target Shifts to 2029, Reshaping S",
+     "時": "2026-12-28T17:50:09.040000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Katana ⚔️ (@katana): A Blast Homecoming wallet just won a Tesla Cyberquad. Congrats 0x4403...ddc9 🏆 Everyone else still got paid: 12% APY, first 30 days up front. Round two is open now. Deposits close Dec 29 👇",
+    "url": "https://x.com/katana/status/2137606253446594714",
+    "published_at": "2026-12-28T17:47:00.795000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T17:47:00.795000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Katana ⚔️ (@katana): A Blast Homecoming wallet just won a Tesla Cyberquad",
+     "時": "2026-12-28T17:47:00.795000+00:00",
+     "地": null,
+     "物": [
+      "wallet"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "BARRONS: Nvidia, Critical Metals, Moderna, Coinbase, Carnival, and More Stocks That Explain Today's Market",
@@ -499,36 +687,6 @@
     }
    },
    {
-    "type": "news",
-    "title": "WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
-    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act",
-    "published_at": "2026-12-28T17:19:18.096000+00:00",
-    "source": "whitehouse.gov",
-    "direction_score": 0,
-    "authenticity": 85,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T17:19:18.096000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "WHITEHOUSE: President Trump Delivers for Our Nations Heroes by Signing the Historic Take Care of Americas Veterans Act",
-     "時": "2026-12-28T17:19:18.096000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
     "type": "social",
     "title": "Canton Network (@CantonNetwork): Institutional finance shapes how Canton is built. Smart contracts can streamline legacy products using stablecoins and tokenized deposits while keeping apps connected. @YuvalRooz discusses with @BitcoinNews why designing for institutional clients from the start matte",
     "url": "https://x.com/CantonNetwork/status/2137597445148459460",
@@ -555,164 +713,6 @@
      "地": null,
      "物": [
       "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "Coinbase Wallet (@CoinbaseWallet)",
-    "url": "",
-    "published_at": "2026-12-28T17:01:06.201000+00:00",
-    "source": "",
-    "direction_score": 0,
-    "authenticity": 0,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T17:01:06.201000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Coinbase Wallet (@CoinbaseWallet)",
-     "時": "2026-12-28T17:01:06.201000+00:00",
-     "地": null,
-     "物": [
-      "wallet",
-      "coinbase"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Coinbase Wallet (@CoinbaseWallet): I should probably start trading on Coinbase Wallet.",
-    "url": "https://x.com/CoinbaseWallet/status/2137594699938721893",
-    "published_at": "2026-12-28T17:01:06.201000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T17:01:06.201000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Coinbase Wallet (@CoinbaseWallet): I should probably start trading on Coinbase Wallet",
-     "時": "2026-12-28T17:01:06.201000+00:00",
-     "地": null,
-     "物": [
-      "wallet",
-      "coinbase"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Jupiter (@JupiterExchange): JUPITER COMMUNITY TOWNHALL IS LIVE! Agenda for today: - The DAO vote on Active Staking Rewards has passed, with 83% backing rewards through 2027 at 25M JUP a quarter: https://vote.jup.ag/proposal/FutRaq3grC2b5dEeMUS9PwMxXS5S6NFfpmnjTcgZz2xr - Jupiter Portfolio Wrapped is ",
-    "url": "https://discord.com/channels/897540204506775583/903114583126974494/1587153309784088719",
-    "published_at": "2026-12-28T17:00:38.987000+00:00",
-    "source": "discord.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T17:00:38.987000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Jupiter (@JupiterExchange): JUPITER COMMUNITY TOWNHALL IS LIVE",
-     "時": "2026-12-28T17:00:38.987000+00:00",
-     "地": null,
-     "物": [
-      "exchange"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "US Strikes Port of Havana, Destroying Cuban Drone Weapons Targets; Forces Braced for Response, Trump Says",
-    "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat?type=content",
-    "published_at": "2026-12-28T17:00:09.530000+00:00",
-    "source": "war.gov",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T17:00:09.530000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "US Strikes Port of Havana, Destroying Cuban Drone Weapons Targets; Forces Braced for Response, Trump Says",
-     "時": "2026-12-28T17:00:09.530000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "DECRYPT: Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-    "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-    "published_at": "2026-12-28T16:58:07.272000+00:00",
-    "source": "decrypt.co",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T16:58:07.272000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "DECRYPT: Mt",
-     "時": "2026-12-28T16:58:07.272000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "wallet",
-      "exchange"
      ]
     }
    }
@@ -757,7 +757,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.46,
+    "composite_if_scored": -1.45,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -787,7 +787,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.6,
+    "composite_if_scored": 1.59,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -991,7 +991,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T17:47:07Z"
+  "generated_at_utc": "2026-12-28T17:52:00Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1664,7 +1664,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T17:47:25.488616+00:00",
+  "updated_at_utc": "2026-12-28T17:52:19.519001+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1809,7 +1809,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T17:47:07.554304+00:00",
+  "generated_at_utc": "2026-12-28T17:52:00.674477+00:00",
   "events_total": 493,
   "events_settled": 479,
   "events_pending": 14,
@@ -2253,11 +2253,11 @@
     "current_weight": -5,
     "n_events": 23,
     "btc_60m": {
-     "n": 19,
-     "mean_ret_pct": -0.0771,
-     "median_ret_pct": -0.2054,
-     "signed_mean_pct": 0.0771,
-     "hit_rate": 0.579
+     "n": 20,
+     "mean_ret_pct": -0.0742,
+     "median_ret_pct": -0.185,
+     "signed_mean_pct": 0.0742,
+     "hit_rate": 0.6
     },
     "btc_240m": {
      "n": 17,
@@ -2267,11 +2267,11 @@
      "hit_rate": 0.471
     },
     "eth_60m": {
-     "n": 19,
-     "mean_ret_pct": -0.0931,
-     "median_ret_pct": -0.1404,
-     "signed_mean_pct": 0.0931,
-     "hit_rate": 0.579
+     "n": 20,
+     "mean_ret_pct": -0.093,
+     "median_ret_pct": -0.1159,
+     "signed_mean_pct": 0.093,
+     "hit_rate": 0.6
     },
     "eth_240m": {
      "n": 17,
@@ -5681,10 +5681,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T17:35:54.648323+00:00",
-   "last_msg_at_utc": "2026-12-28T17:47:00.059182+00:00",
-   "last_item_at_utc": "2026-12-28T17:47:00.068152+00:00",
-   "msgs_total": 8,
-   "items_total": 8,
+   "last_msg_at_utc": "2026-12-28T17:51:56.566102+00:00",
+   "last_item_at_utc": "2026-12-28T17:51:43.917122+00:00",
+   "msgs_total": 15,
+   "items_total": 14,
    "reconnects": 7,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5851,7 +5851,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T17:47:00Z"
+  "generated_at_utc": "2026-12-28T17:51:56Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

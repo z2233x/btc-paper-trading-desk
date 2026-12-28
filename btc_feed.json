@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T09:52:06.375086+00:00",
+ "generated_at_utc": "2026-12-28T09:57:02.774995+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48348.06,
+  "live_at_export": 48359.29,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T09:51:56.301342+00:00",
-  "news_raw": -3.3,
-  "news_raw_uncapped": -3.3,
+  "generated_at_utc": "2026-12-28T09:56:48.590580+00:00",
+  "news_raw": -1.05,
+  "news_raw_uncapped": -1.05,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 123,
+   "pool_items": 125,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -184,7 +184,7 @@
    ],
    "retrospective_old_case_excluded_count": 7
   },
-  "news_smoothed": -1.12,
+  "news_smoothed": -1.11,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -247,7 +247,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.12,
+    "favorable_score": -1.11,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -263,7 +263,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.12,
+    "favorable_score": 1.11,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -296,7 +296,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.12,
+    "favorable_score": 1.11,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -327,7 +327,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.12,
+    "favorable_score": -1.11,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -343,7 +343,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.12,
+    "favorable_score": 1.11,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -376,7 +376,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.12,
+    "favorable_score": 1.11,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -402,6 +402,71 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "TASS-RU: Bitcoin accelerated decline amid reports of US strike on Cuba",
+    "url": "https://tass.ru/ekonomika/28459519",
+    "published_at": "2026-12-28T09:54:37.852000+00:00",
+    "source": "tass.ru",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T09:54:37.852000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "TASS-RU: Bitcoin accelerated decline amid reports of US strike on Cuba",
+     "時": "2026-12-28T09:54:37.852000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "UNCHAINED: Ripple Moves Up XRP Ledger's Quantum Defense, Aiming for Validator Proposal by End of March",
+    "url": "https://unchainedcrypto.com/ripple-moves-up-xrp-ledgers-quantum-defense-aiming-for-validator-proposal-by-end-of-march",
+    "published_at": "2026-12-28T09:52:12.109000+00:00",
+    "source": "unchainedcrypto.com",
+    "direction_score": 2,
+    "authenticity": 45,
+    "composite": 0.9,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T09:52:12.109000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+defense",
+     "xrp-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "UNCHAINED: Ripple Moves Up XRP Ledger's Quantum Defense, Aiming for Validator Proposal by End of March",
+     "時": "2026-12-28T09:52:12.109000+00:00",
+     "地": null,
+     "物": [
+      "quantum",
+      "ripple",
+      "xrp"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "THE BLOCK: South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
@@ -619,38 +684,6 @@
     }
    },
    {
-    "type": "news",
-    "title": "JAPAN TIMES: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses",
-    "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit",
-    "published_at": "2026-12-28T09:29:27.527000+00:00",
-    "source": "japantimes.co.jp",
-    "direction_score": -3,
-    "authenticity": 45,
-    "composite": -1.35,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T09:29:27.527000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-sell"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "JAPAN TIMES: Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses",
-     "時": "2026-12-28T09:29:27.527000+00:00",
-     "地": [
-      "japan"
-     ],
-     "物": null
-    }
-   },
-   {
     "type": "social",
     "title": "JUST DAO (@DeFi_JUST): 🥂TRON DeFi Summer Year-End Yield Festival - Wave 3 | New Year Rewards Relay is officially LIVE! 2026 is coming to a close, and 2027 is just around the corner! The exclusive APR boosts across all four S4 asset pools are still live, with the #JustLend × @BinanceWallet #TRONDeFiS",
     "url": "https://x.com/DeFi_JUST/status/2137473636424630517",
@@ -679,36 +712,6 @@
       "wallet",
       "binance"
      ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: China warns of crypto mining malware targeting AI developers",
-    "url": "https://cointelegraph.com/news/china-ai-malware-mine-30-cryptocurrencies",
-    "published_at": "2026-12-28T08:33:53.032000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T08:33:53.032000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: China warns of crypto mining malware targeting AI developers",
-     "時": "2026-12-28T08:33:53.032000+00:00",
-     "地": [
-      "china"
-     ],
-     "物": null
     }
    }
   ],
@@ -908,7 +911,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T09:52:03Z"
+  "generated_at_utc": "2026-12-28T09:56:56Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1514,7 +1517,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T09:52:09.096217+00:00",
+  "updated_at_utc": "2026-12-28T09:57:04.988970+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1717,10 +1720,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T09:52:06.246903+00:00",
-   "last_msg_at_utc": "2026-12-28T09:50:32.999046+00:00",
-   "last_item_at_utc": "2026-12-28T09:50:33.035142+00:00",
-   "msgs_total": 14,
-   "items_total": 14,
+   "last_msg_at_utc": "2026-12-28T09:54:42.099249+00:00",
+   "last_item_at_utc": "2026-12-28T09:54:42.135035+00:00",
+   "msgs_total": 17,
+   "items_total": 17,
    "reconnects": 7,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1860,7 +1863,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T09:51:34Z"
+  "generated_at_utc": "2026-12-28T09:56:35Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

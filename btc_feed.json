@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T16:02:15.048532+00:00",
+ "generated_at_utc": "2026-12-28T16:07:22.012557+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48509.97,
+  "live_at_export": 48528.72,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T16:01:48.231334+00:00",
+  "generated_at_utc": "2026-12-28T16:06:56.553294+00:00",
   "news_raw": 4.5,
   "news_raw_uncapped": 4.5,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 200,
+   "pool_items": 201,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:strategy:large_buy": 3,
@@ -125,7 +125,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.77,
+     "composite_if_scored": -0.76,
      "hard_event_match": null
     },
     {
@@ -170,7 +170,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.77,
+     "composite_if_scored": -0.76,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -186,7 +186,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": -0.59,
+  "news_smoothed": -0.37,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -223,10 +223,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.59,
-    "action": "收緊移動停利",
-    "direction": "tighten",
-    "pct": 1,
+    "favorable_score": -0.37,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
     "hypothetical_trail_px": null,
@@ -239,13 +239,13 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 0.59,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 1,
+    "favorable_score": 0.37,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50098.47,
+    "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": false,
     "hard_event_bullish": 0,
@@ -255,13 +255,13 @@
     "exit_evaluation": false,
     "cooldown": {
      "active": false,
-     "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:56:48.848428+00:00",
-     "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:56:48.848428+00:00"
+     "last_direction": "loosen",
+     "last_at_utc": "2026-12-28T16:01:48.231334+00:00",
+     "last_pct": 1,
+     "next_allowed_at_utc": "2026-12-28T20:01:48.231334+00:00"
     },
-    "suggested_pct": 1,
-    "effective_pct": 1
+    "suggested_pct": 0,
+    "effective_pct": 0
    },
    "current_position": {
     "dir": -1,
@@ -269,16 +269,16 @@
     "hard_stop": 50285.298491169844,
     "trail_px": 50077.77902428382,
     "extreme_close": 48008.42,
-    "state_updated_at": "2026-12-28T20:01:59+08:00"
+    "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.59,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 1,
+    "favorable_score": 0.37,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50098.47,
+    "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": false,
     "hard_event_bullish": 0,
@@ -288,13 +288,13 @@
     "exit_evaluation": false,
     "cooldown": {
      "active": false,
-     "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:56:48.848428+00:00",
-     "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:56:48.848428+00:00"
+     "last_direction": "loosen",
+     "last_at_utc": "2026-12-28T16:01:48.231334+00:00",
+     "last_pct": 1,
+     "next_allowed_at_utc": "2026-12-28T20:01:48.231334+00:00"
     },
-    "suggested_pct": 1,
-    "effective_pct": 1
+    "suggested_pct": 0,
+    "effective_pct": 0
    }
   },
   "hypothetical_adjustment": {
@@ -303,10 +303,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.59,
-    "action": "收緊移動停利",
-    "direction": "tighten",
-    "pct": 1,
+    "favorable_score": -0.37,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
     "hypothetical_trail_px": null,
@@ -319,13 +319,13 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 0.59,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 1,
+    "favorable_score": 0.37,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50098.47,
+    "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": false,
     "hard_event_bullish": 0,
@@ -335,13 +335,13 @@
     "exit_evaluation": false,
     "cooldown": {
      "active": false,
-     "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:56:48.848428+00:00",
-     "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:56:48.848428+00:00"
+     "last_direction": "loosen",
+     "last_at_utc": "2026-12-28T16:01:48.231334+00:00",
+     "last_pct": 1,
+     "next_allowed_at_utc": "2026-12-28T20:01:48.231334+00:00"
     },
-    "suggested_pct": 1,
-    "effective_pct": 1
+    "suggested_pct": 0,
+    "effective_pct": 0
    },
    "current_position": {
     "dir": -1,
@@ -349,16 +349,16 @@
     "hard_stop": 50285.298491169844,
     "trail_px": 50077.77902428382,
     "extreme_close": 48008.42,
-    "state_updated_at": "2026-12-28T20:01:59+08:00"
+    "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.59,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 1,
+    "favorable_score": 0.37,
+    "action": "不調整",
+    "direction": null,
+    "pct": 0,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": 50098.47,
+    "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": false,
     "hard_event_bullish": 0,
@@ -368,16 +368,48 @@
     "exit_evaluation": false,
     "cooldown": {
      "active": false,
-     "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:56:48.848428+00:00",
-     "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:56:48.848428+00:00"
+     "last_direction": "loosen",
+     "last_at_utc": "2026-12-28T16:01:48.231334+00:00",
+     "last_pct": 1,
+     "next_allowed_at_utc": "2026-12-28T20:01:48.231334+00:00"
     },
-    "suggested_pct": 1,
-    "effective_pct": 1
+    "suggested_pct": 0,
+    "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Common Knowledge Base Association (CKBA) (@ckba_build): Ethereum keeps a record of every account's ETH balance, who holds which tokens, and the on-chain data its apps rely on. This snapshot of the network at any given moment is called its state. Every full node needs it to check new transactions. At",
+    "url": "https://x.com/ckba_build/status/2137580471118626851",
+    "published_at": "2026-12-28T16:04:33.778000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T16:04:33.778000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Common Knowledge Base Association (CKBA) (@ckba_build): Ethereum keeps a record of every account's ETH balance, who hold",
+     "時": "2026-12-28T16:04:33.778000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Grayscale (@Grayscale): Agents can't use traditional banking systems, but they can use blockchains. Grayscale's Zach Pandl @LowBeta explains why AI agents could become major users of public blockchains: blockchains may power agentic commerce since agents can hold digital wallets and use stablecoins.",
@@ -571,38 +603,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Kamino (@kamino): The SMB Market on Kamino has crossed $45M+ in deposits SMB introduces a new yield primitive to @solana, driven by US small business credit Here's how SMB's credit yield works, and how the market scaled with Fixed Rates 🧵",
-    "url": "https://x.com/kamino/status/2137576892471316721",
-    "published_at": "2026-12-28T15:50:20.465000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T15:50:20.465000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "sol-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Kamino (@kamino): The SMB Market on Kamino has crossed $45M+ in deposits SMB introduces a new yield primitive to @solana",
-     "時": "2026-12-28T15:50:20.465000+00:00",
-     "地": null,
-     "物": [
-      "solana"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "LDO: Lido contributors outline post-quantum migration plan for Core Staking validators ahead of Ethereum's Izar fork",
     "url": "https://research.lido.fi/t/12348",
@@ -783,7 +783,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.77,
+    "composite_if_scored": -0.76,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -927,7 +927,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T16:01:58Z"
+  "generated_at_utc": "2026-12-28T16:07:06Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1600,7 +1600,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T16:02:17.228539+00:00",
+  "updated_at_utc": "2026-12-28T16:07:25.506585+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1745,10 +1745,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T16:01:58.358526+00:00",
+  "generated_at_utc": "2026-12-28T16:07:06.482593+00:00",
   "events_total": 487,
-  "events_settled": 471,
-  "events_pending": 16,
+  "events_settled": 472,
+  "events_pending": 15,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -3924,10 +3924,10 @@
      "hit_rate": 0.75
     },
     "btc_240m": {
-     "n": 3,
-     "mean_ret_pct": 0.5258,
-     "median_ret_pct": 0.5055,
-     "signed_mean_pct": -0.5258,
+     "n": 4,
+     "mean_ret_pct": 0.5724,
+     "median_ret_pct": 0.6087,
+     "signed_mean_pct": -0.5724,
      "hit_rate": 0.0
     },
     "eth_60m": {
@@ -3938,10 +3938,10 @@
      "hit_rate": 0.5
     },
     "eth_240m": {
-     "n": 3,
-     "mean_ret_pct": 0.5811,
-     "median_ret_pct": 0.4621,
-     "signed_mean_pct": -0.5811,
+     "n": 4,
+     "mean_ret_pct": 0.5786,
+     "median_ret_pct": 0.5167,
+     "signed_mean_pct": -0.5786,
      "hit_rate": 0.0
     },
     "suggested_weight": null,
@@ -4068,10 +4068,10 @@
      "hit_rate": 1.0
     },
     "btc_240m": {
-     "n": 3,
-     "mean_ret_pct": 0.8364,
-     "median_ret_pct": 0.9316,
-     "signed_mean_pct": 0.8364,
+     "n": 4,
+     "mean_ret_pct": 0.8053,
+     "median_ret_pct": 0.8218,
+     "signed_mean_pct": 0.8053,
      "hit_rate": 1.0
     },
     "eth_60m": {
@@ -4082,10 +4082,10 @@
      "hit_rate": 1.0
     },
     "eth_240m": {
-     "n": 3,
-     "mean_ret_pct": 0.8316,
-     "median_ret_pct": 0.6629,
-     "signed_mean_pct": 0.8316,
+     "n": 4,
+     "mean_ret_pct": 0.7665,
+     "median_ret_pct": 0.6171,
+     "signed_mean_pct": 0.7665,
      "hit_rate": 1.0
     },
     "suggested_weight": null,
@@ -5617,10 +5617,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T15:11:39.692473+00:00",
-   "last_msg_at_utc": "2026-12-28T16:01:16.034970+00:00",
-   "last_item_at_utc": "2026-12-28T16:01:16.053491+00:00",
-   "msgs_total": 22,
-   "items_total": 22,
+   "last_msg_at_utc": "2026-12-28T16:04:32.958906+00:00",
+   "last_item_at_utc": "2026-12-28T16:04:32.973340+00:00",
+   "msgs_total": 23,
+   "items_total": 23,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5787,7 +5787,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T16:01:36Z"
+  "generated_at_utc": "2026-12-28T16:06:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

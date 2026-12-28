@@ -144,3 +144,10 @@
   news_smoothed；驗收：同批 >=25 筆且配合 P 段新聞閘門，比較
   lock_news vs lock_only 2x 成本期望值與最大回撤，使用者決定是否採用，
   驗收前不切主帳。網站顯示第 3 欄需重新部署。
+
+## Q 段年度總結排除（2026-12-28 21:02 CST，使用者指出年度統計文誤判）
+- 「Digital Asset Theft Tops $10B in 2026 as Binance Hack...」年度統計文被誤判活躍硬事件：年度累計/總結文不是新事件。
+- 修正（`news_shadow.py`）：新增年度總結排除 patterns——theft/hack tops/exceeds/reaches ... in YYYY、annual/YTD、中文今年/全年突破/累計，須竊盜語境才排除，避免誤殺真新事件；命中者不判硬事件、不進活躍清單。
+- fixture `test_annual_summary_fixture.py` 14 項全過；實跑 hard_events 1→0、平滑分數 -0.3。
+- 閘門自 Q 段重新累積（672 筆+7 天、+4h>55%、corr>0.15），F–P 不計入，EMA 重播種。lock_news 判定與驗收改配合 Q 段 `scores.news_smoothed` 與 Q 段新聞閘門（原 P 段文字同步更新）。
+- 新聞影子未套用、不干擾 4h 主帳（進行中空單未動）。網站讀 feed 即顯示 Q 段與空硬事件清單；前端寫死「P 段新聞閘門」已改「Q 段」，重新部署後生效。

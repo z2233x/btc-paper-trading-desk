@@ -149,6 +149,9 @@ function attribute(trades, ledgerMain, ledgerRisk, opts) {
       exit_bar_utc: t.exit_bar_utc,
       entry_px: t.entry_px,
       exit_px: t.exit_px,
+      exit_bar_utc: t.exit_bar_utc,
+      hard_stop: t.hard_stop,
+      atr_signal: t.atr_signal,
       exit_reason: t.exit_reason,
       bars_held: t.bars_held,
       notional_frac: t.notional_frac,
@@ -222,6 +225,146 @@ function riskMultFactory({ useHardEvents }) {
   };
 }
 
+// ---------------------------------------------------------------------------
+// 反事實帳本（2026-12-28 使用者同意改善提案 3；純記錄、不干擾主帳）
+// 訊號母體 = 主帳規則（複製引擎）實際產生的前瞻訊號；逐筆判定影子風控閘門
+// 與訊號品質過濾「若已套用」會不會擋下／縮減它，被擋訊號的假設結果即該筆
+// 主帳規則的進出場（次根開盤、2ATR 硬停損盤中、2.5ATR 移停＋1.5ATR/60%
+// 鎖定、成本 0.07%/邊、risk 1% notional≤1，與主帳同口徑）。
+// 類別可重疊（一筆可同時被過濾淘汰又被硬事件禁開），各類別分別計數，
+// 另計不重複總數。硬事件判定需訊號根收盤時的伺服器快照；快照缺失（伺服器
+// 重啟前）標 unknown、不臆測為擋下。累積 ≥10 筆（完成交易）才標 ready
+// 可比較期望值；未滿只顯示累積進度、不下結論。
+// 本帳本由 K 線重播確定性重建（重啟不遺失，窗口 1000 根 4h）；Muse 端
+// feed_export 另將條目歸檔至 counterfactual_archive.json 長期保存。
+// ---------------------------------------------------------------------------
+export const COUNTERFACTUAL_MIN_N = 10;
+
+function cfSummary(entries) {
+  const done = entries.filter((e) => e.status === "closed");
+  const n = done.length;
+  const wins = done.filter((e) => e.net_ret > 0).length;
+  const sumPnl = done.reduce((a, e) => a + (e.pnl_usdt ?? 0), 0);
+  const sumBlocked = done.reduce((a, e) => a + (e.blocked_pnl_usdt ?? e.pnl_usdt ?? 0), 0);
+  const caps = done.filter((e) => e.capture != null);
+  return {
+    n_closed: n,
+    n_open: entries.length - n,
+    wins,
+    win_rate: n ? round(wins / n, 3) : null,
+    expectancy_usdt: n ? round(sumPnl / n, 2) : null, // 每筆平均假設損益（主帳倉位）
+    expectancy_net_ret: n ? round(done.reduce((a, e) => a + e.net_ret, 0) / n, 5) : null,
+    sum_pnl_usdt: round(sumPnl, 2),
+    sum_blocked_pnl_usdt: round(sumBlocked, 2), // 被擋份額的假設損益（縮倉只計被縮掉的部分）
+    avg_capture: caps.length ? round(caps.reduce((a, e) => a + e.capture, 0) / caps.length, 3) : null,
+    ready: n >= COUNTERFACTUAL_MIN_N,
+    progress: `${Math.min(n, COUNTERFACTUAL_MIN_N)}/${COUNTERFACTUAL_MIN_N}`,
+  };
+}
+
+export function buildCounterfactual(rows, open, pendingEntry, opts = {}) {
+  const entries = [];
+  let hardUnknown = 0;
+  const classify = (quality, riskMult, riskReasons) => {
+    const cats = [];
+    if (quality && quality.filter_pass === false) cats.push("filter_rejected");
+    if (riskMult === 0) cats.push("risk_blocked");
+    else if (riskMult != null && riskMult < 1) cats.push("risk_reduced");
+    return cats;
+  };
+  for (const r of rows) {
+    const cats = classify(r.quality, r.risk_mult, r.risk_reasons);
+    if (opts.useHardEvents && !(r.risk_reasons || []).some((x) => x.includes("硬事件"))) {
+      // 無快照時 riskMultFactory 不會加硬事件理由；以 snapshot 存在與否區分 unknown
+      if (!snapshotAt(Date.parse(r.signal_bar_utc) + BAR_MS)) hardUnknown++;
+    }
+    if (!cats.length) continue;
+    entries.push({
+      id: `${r.signal_bar_utc}|${r.dir}`,
+      status: "closed",
+      categories: cats,
+      reasons: [
+        ...(r.quality?.filter_pass === false
+          ? [`訊號過濾淘汰（量能 ${r.quality.vol_ratio ?? "—"}x、寬度百分位 ${r.quality.bw_pct ?? "—"}，需 ≥1.2x 且 ≤80%）`]
+          : []),
+        ...(r.risk_reasons || []),
+      ],
+      dir: r.dir,
+      signal_bar_utc: r.signal_bar_utc,
+      entry_bar_utc: r.entry_bar_utc,
+      exit_bar_utc: r.exit_bar_utc,
+      entry_px: r.entry_px,
+      exit_px: r.exit_px,
+      exit_reason: r.exit_reason,
+      bars_held: r.bars_held,
+      notional_frac: r.notional_frac,
+      risk_mult: r.risk_mult,
+      gross_ret: r.gross_ret,
+      net_ret: r.net_ret,
+      pnl_usdt: r.pnl_usdt,
+      // 被擋份額：全擋=全部；縮倉=被縮掉的 (1-mult) 份額
+      blocked_pnl_usdt: round((r.pnl_usdt ?? 0) * (1 - (r.risk_mult ?? 1) * (cats.includes("filter_rejected") ? 0 : 1)), 2),
+      r_mult: r.r_mult,
+      mfe_ret: r.mfe_ret,
+      capture: r.capture,
+      quality: r.quality,
+      news_at_signal: r.news_at_signal,
+    });
+  }
+  // 持倉中／待進場訊號若會被擋，先入帳（status open/pending，結算後轉 closed）
+  const live = open
+    ? { status: "open", dir: open.dir, quality: open.quality, entry_px: open.entry_px, mark_px: open.mark_px, unreal_ret: round(open.unreal_ret, 5), signal_bar_utc: null }
+    : pendingEntry
+      ? { status: "pending_entry", dir: pendingEntry.dir, quality: pendingEntry.quality, entry_px: null, mark_px: null, unreal_ret: null, signal_bar_utc: opts.lastBarUtc || null }
+      : null;
+  if (live) {
+    const streak = rows.length && rows[rows.length - 1].net_ret <= 0
+      ? (() => { let s = 0; for (let i = rows.length - 1; i >= 0 && rows[i].net_ret <= 0; i--) s++; return s; })()
+      : 0;
+    let mult = streakScale(streak) * volScale(live.quality?.atr_ratio);
+    const reasons = [];
+    if (streakScale(streak) < 1) reasons.push(`連虧${streak}筆×${streakScale(streak)}`);
+    if (volScale(live.quality?.atr_ratio) < 1) reasons.push(`波動ATR%比${live.quality.atr_ratio}×${round(volScale(live.quality.atr_ratio), 2)}`);
+    if (opts.useHardEvents && opts.hardActiveNow) { mult = 0; reasons.push("硬事件禁開新倉（目前活躍）"); }
+    const cats = classify(live.quality, round(mult, 3), reasons);
+    if (cats.length) {
+      entries.push({
+        id: `live|${live.status}|${live.dir}|${live.entry_px ?? live.signal_bar_utc ?? ""}`,
+        status: live.status,
+        categories: cats,
+        reasons: [
+          ...(live.quality?.filter_pass === false ? ["訊號過濾淘汰"] : []),
+          ...reasons,
+        ],
+        dir: live.dir,
+        signal_bar_utc: live.signal_bar_utc,
+        entry_px: live.entry_px,
+        mark_px: live.mark_px,
+        unreal_ret: live.unreal_ret,
+        risk_mult: round(mult, 3),
+        quality: live.quality,
+      });
+    }
+  }
+  const byCat = {};
+  for (const c of ["filter_rejected", "risk_blocked", "risk_reduced"]) {
+    byCat[c] = cfSummary(entries.filter((e) => e.categories.includes(c)));
+  }
+  const taken = rows.filter((r) => r.quality?.filter_pass && (r.risk_mult ?? 1) >= 1);
+  return {
+    design:
+      "反事實帳本（影子記錄、不干擾主帳）：主帳規則前瞻訊號若被訊號品質過濾淘汰、風控硬事件禁開或連虧/波動縮倉，記錄其假設進出場、淨報酬與峰值捕獲率（與主帳同口徑：次根開盤、2ATR硬停損盤中、2.5ATR移停+1.5ATR/60%鎖定、成本0.07%/邊）；類別可重疊；硬事件需訊號時快照，缺失標unknown不臆測；完成≥10筆才比較期望值",
+    since: "2026-12-28",
+    min_n: COUNTERFACTUAL_MIN_N,
+    hard_event_unknown_signals: hardUnknown,
+    summary: cfSummary(entries),
+    by_category: byCat,
+    // 對照組：未被擋（過濾通過且風控未縮減）的主帳完成交易期望值
+    taken_reference: cfSummary(taken.map((r) => ({ status: "closed", net_ret: r.net_ret, pnl_usdt: r.pnl_usdt, capture: r.capture }))),
+    entries: [...entries].reverse(),
+  };
+}
+
 function section(bars, ind, startIdx, opts) {
   const main = replay(bars, ind, { startIdx });
   const filt = replay(bars, ind, { startIdx, entryFilter: (q) => q.filter_pass });
@@ -253,6 +396,13 @@ function section(bars, ind, startIdx, opts) {
     open: main.open ? { ...main.open, _sigIdx: undefined } : null,
     pending_entry: main.pending_entry,
     recent_signals: main.signals.slice(-10).reverse(),
+    counterfactual: opts.counterfactual
+      ? buildCounterfactual(rows, main.open, main.pending_entry, {
+          useHardEvents: opts.useHardEvents,
+          hardActiveNow: Boolean(opts.hardActiveNow),
+          lastBarUtc: iso(bars[bars.length - 1].t),
+        })
+      : null,
   };
 }
 
@@ -266,7 +416,10 @@ async function build(feed) {
   const initBarMs = Date.parse(initEv?.bar_open_utc || DEFAULT_FORWARD_INIT_BAR);
   let fwdStart = bars.findIndex((b) => b.t > initBarMs);
   if (fwdStart < 0) fwdStart = bars.length;
-  const forward = section(bars, ind, fwdStart, { feed, useSnapshots: true, useHardEvents: true, maxRows: 50 });
+  const forward = section(bars, ind, fwdStart, {
+    feed, useSnapshots: true, useHardEvents: true, maxRows: 50,
+    counterfactual: true, hardActiveNow: activeHardEvents(feed).length > 0,
+  });
   const feedTrades = Number(feed?.engine?.stats?.trades);
   forward.reconcile = {
     replica_trades: forward.trades_total,
@@ -323,6 +476,19 @@ async function build(feed) {
     filter_rule: FILTER_RULE,
     risk_rule: RISK_RULE,
     indicator_check: indicatorCheck,
+    // 首屏圖表序列：最近 72 根已收盤 4h K 棒＋布林軌（與複製引擎同口徑；
+    // 最新一根軌道應與 feed.engine.bollinger 一致，indicator_check 對帳）
+    chart: {
+      interval: "4h",
+      source,
+      bars: bars.slice(-72).map((b, k) => {
+        const i = bars.length - 72 + k;
+        return {
+          t_utc: iso(b.t), o: round(b.o, 2), h: round(b.h, 2), l: round(b.l, 2), c: round(b.c, 2),
+          upper: round(ind.upper[i], 2), mid: round(ind.mid[i], 2), lower: round(ind.lower[i], 2),
+        };
+      }),
+    },
     live_gate: liveGate,
     forward,
     history,

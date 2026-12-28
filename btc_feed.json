@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T20:47:41.904136+00:00",
+ "generated_at_utc": "2026-12-28T20:52:28.153374+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48656.98,
+  "live_at_export": 48560.6,
   "last_closed_close": 48593.23,
   "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-29T04:01:58+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T20:46:55.631745+00:00",
+  "generated_at_utc": "2026-12-28T20:51:53.022086+00:00",
   "news_raw": -3.85,
   "news_raw_uncapped": -3.85,
   "dedup_summary": {
@@ -106,7 +106,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.34,
+     "composite_if_scored": -1.33,
      "hard_event_match": null
     },
     {
@@ -136,7 +136,7 @@
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
      "cluster": null,
-     "composite_if_scored": -2.25,
+     "composite_if_scored": -2.24,
      "hard_event_match": null
     },
     {
@@ -190,7 +190,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.34,
+     "composite_if_scored": -1.33,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -215,7 +215,7 @@
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
-     "composite_if_scored": -2.25,
+     "composite_if_scored": -2.24,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -251,7 +251,7 @@
    ],
    "retrospective_old_case_excluded_count": 14
   },
-  "news_smoothed": -1.03,
+  "news_smoothed": -1.15,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -288,7 +288,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.03,
+    "favorable_score": -1.15,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -304,7 +304,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.03,
+    "favorable_score": 1.15,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -337,7 +337,7 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.03,
+    "favorable_score": 1.15,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -368,7 +368,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.03,
+    "favorable_score": -1.15,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -384,7 +384,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.03,
+    "favorable_score": 1.15,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -417,7 +417,7 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.03,
+    "favorable_score": 1.15,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -798,7 +798,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.34,
+    "composite_if_scored": -1.33,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -873,7 +873,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.25,
+    "composite_if_scored": -2.24,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1077,7 +1077,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T20:47:22Z"
+  "generated_at_utc": "2026-12-28T20:52:03Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1771,7 +1771,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T20:47:44.310647+00:00",
+  "updated_at_utc": "2026-12-28T20:52:31.006091+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1916,10 +1916,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T20:47:22.685001+00:00",
+  "generated_at_utc": "2026-12-28T20:52:03.681808+00:00",
   "events_total": 500,
-  "events_settled": 489,
-  "events_pending": 11,
+  "events_settled": 490,
+  "events_pending": 10,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2331,11 +2331,11 @@
      "hit_rate": 0.625
     },
     "btc_240m": {
-     "n": 19,
-     "mean_ret_pct": -0.2449,
-     "median_ret_pct": 0.0136,
-     "signed_mean_pct": 0.2449,
-     "hit_rate": 0.474
+     "n": 20,
+     "mean_ret_pct": -0.2257,
+     "median_ret_pct": 0.0198,
+     "signed_mean_pct": 0.2257,
+     "hit_rate": 0.45
     },
     "eth_60m": {
      "n": 24,
@@ -2345,14 +2345,14 @@
      "hit_rate": 0.625
     },
     "eth_240m": {
-     "n": 19,
-     "mean_ret_pct": -0.2515,
-     "median_ret_pct": 0.1256,
-     "signed_mean_pct": 0.2515,
-     "hit_rate": 0.421
+     "n": 20,
+     "mean_ret_pct": -0.2092,
+     "median_ret_pct": 0.1295,
+     "signed_mean_pct": 0.2092,
+     "hit_rate": 0.4
     },
-    "suggested_weight": -0.24,
-    "suggested_basis": "n=19 shrink=0.49 signed_mean_4h=0.2449%"
+    "suggested_weight": -0.23,
+    "suggested_basis": "n=20 shrink=0.50 signed_mean_4h=0.2257%"
    },
    {
     "keyword": "sol-sentiment",
@@ -5958,7 +5958,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T20:46:41Z"
+  "generated_at_utc": "2026-12-28T20:51:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

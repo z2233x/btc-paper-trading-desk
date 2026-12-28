@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T11:12:06.326350+00:00",
+ "generated_at_utc": "2026-12-28T11:17:26.927233+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48353.37,
+  "live_at_export": 48356.01,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T11:11:55.758256+00:00",
-  "news_raw": -0.5,
-  "news_raw_uncapped": -0.5,
+  "generated_at_utc": "2026-12-28T11:16:57.612957+00:00",
+  "news_raw": -1.3,
+  "news_raw_uncapped": -1.3,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 140,
+   "pool_items": 143,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "saylor": 1
@@ -106,7 +106,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -1.37,
+     "composite_if_scored": -1.36,
      "hard_event_match": {
       "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
       "entity": "binance",
@@ -136,7 +136,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.93,
+     "composite_if_scored": 1.92,
      "hard_event_match": null
     },
     {
@@ -175,7 +175,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.93,
+     "composite_if_scored": 1.92,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -186,7 +186,7 @@
    ],
    "retrospective_old_case_excluded_count": 7
   },
-  "news_smoothed": -0.89,
+  "news_smoothed": -0.9,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -249,7 +249,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.89,
+    "favorable_score": -0.9,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -265,7 +265,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.89,
+    "favorable_score": 0.9,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -298,7 +298,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.89,
+    "favorable_score": 0.9,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -329,7 +329,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.89,
+    "favorable_score": -0.9,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -345,7 +345,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.89,
+    "favorable_score": 0.9,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -378,7 +378,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.89,
+    "favorable_score": 0.9,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -404,6 +404,100 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "CHAINWIRE: GoMining Research: Most countries cracking down on Bitcoin miners have not banned mining",
+    "url": "https://chainwire.org/2026/12/28/gomining-research-most-countries-cracking-down-on-bitcoin-miners-have-not-banned-mining",
+    "published_at": "2026-12-28T11:12:55.946000+00:00",
+    "source": "chainwire.org",
+    "direction_score": -4,
+    "authenticity": 45,
+    "composite": -1.8,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T11:12:55.946000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-banned"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "CHAINWIRE: GoMining Research: Most countries cracking down on Bitcoin miners have not banned mining",
+     "時": "2026-12-28T11:12:55.946000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): Vietnam Grants First-Ever Crypto Exchange License Under New Regulatory Framework According to VietnamNet, Vietnam’s Ministry of Finance granted Sacom Crypto Asset Exchange (SCEX) the country’s first crypto exchange license under its pilot regulatory framework on Decemb",
+    "url": "https://x.com/WuBlockchain/status/2137507059025461490",
+    "published_at": "2026-12-28T11:12:50.996000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T11:12:50.996000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): Vietnam Grants First-Ever Crypto Exchange License Under New Regulatory Framework Accordin",
+     "時": "2026-12-28T11:12:50.996000+00:00",
+     "地": null,
+     "物": [
+      "exchange"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "FORBES: 'Global Anarchy'—Trump's Cuba Strike Fuels Massive 2027 Bitcoin Price Predictions As War Fears Hit Gold",
+    "url": "https://www.forbes.com/sites/digital-assets/2026/12/28/global-anarchy-trumps-cuba-strike-fuels-massive-2027-bitcoin-price-predictions-as-war-fears-hit-gold",
+    "published_at": "2026-12-28T11:12:23.473000+00:00",
+    "source": "forbes.com",
+    "direction_score": 0,
+    "authenticity": 85,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T11:12:23.473000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "FORBES: 'Global Anarchy'—Trump's Cuba Strike Fuels Massive 2027 Bitcoin Price Predictions As War Fears Hit Gold",
+     "時": "2026-12-28T11:12:23.473000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "UNCHAINED: Trump Family Loses Emirati Partners in Its Planned Crypto Bank, Report Says",
@@ -564,38 +658,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "GoPlus Security 🚦 (@GoPlusSecurity): 🚨 Saying “Hi” Just Drained Your Wallet? DeBank Hi Bug Hits 1,511 Addresses DeBank’s paid messaging feature “DeBank Hi” had a nasty glitch. Official numbers: 1,511 addresses affected, ~$21,128 drained from L2 balances. All impacted users have been fully refunded, ",
-    "url": "https://x.com/GoPlusSecurity/status/2137499326910013619",
-    "published_at": "2026-12-28T10:42:07.412000+00:00",
-    "source": "x.com",
-    "direction_score": -4,
-    "authenticity": 25,
-    "composite": -1.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T10:42:07.412000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-drained"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "GoPlus Security 🚦 (@GoPlusSecurity): 🚨 Saying “Hi” Just Drained Your Wallet",
-     "時": "2026-12-28T10:42:07.412000+00:00",
-     "地": null,
-     "物": [
-      "wallet"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "COINTELEGRAPH: Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
     "url": "https://cointelegraph.com/news/cuba-strike-btc-price-three-things-bitcoin-this-week",
@@ -655,64 +717,6 @@
       "wallet"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "BARRONS: Bitcoin's 2027 Recovery Might Hinge on One Government Rule",
-    "url": "https://view.tree.news/stories/iO4VWiFST7m0j4aipLE3hQ",
-    "published_at": "2026-12-28T10:30:06.910000+00:00",
-    "source": "view.tree.news",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T10:30:06.910000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "BARRONS: Bitcoin's 2027 Recovery Might Hinge on One Government Rule",
-     "時": "2026-12-28T10:30:06.910000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-    "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day",
-    "published_at": "2026-12-28T10:02:20.229000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T10:02:20.229000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
-     "時": "2026-12-28T10:02:20.229000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -755,7 +759,7 @@
     "direction_score": -3,
     "authenticity": 55,
     "composite": 0.0,
-    "composite_if_scored": -1.37,
+    "composite_if_scored": -1.36,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -821,7 +825,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.93,
+    "composite_if_scored": 1.92,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -911,7 +915,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T11:12:06Z"
+  "generated_at_utc": "2026-12-28T11:17:20Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1517,7 +1521,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T11:12:08.213085+00:00",
+  "updated_at_utc": "2026-12-28T11:17:29.496294+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1719,12 +1723,12 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-28T10:13:13.833226+00:00",
-   "last_msg_at_utc": "2026-12-28T11:02:12.730369+00:00",
-   "last_item_at_utc": "2026-12-28T11:02:12.749833+00:00",
-   "msgs_total": 38,
-   "items_total": 38,
-   "reconnects": 11,
+   "connected_at_utc": "2026-12-28T11:16:34.039899+00:00",
+   "last_msg_at_utc": "2026-12-28T11:17:24.606097+00:00",
+   "last_item_at_utc": null,
+   "msgs_total": 1,
+   "items_total": 0,
+   "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
@@ -1863,7 +1867,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T11:11:42Z"
+  "generated_at_utc": "2026-12-28T11:17:24Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

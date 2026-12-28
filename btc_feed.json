@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T05:31:55.370420+00:00",
+ "generated_at_utc": "2026-12-28T05:37:14.360722+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48303.59,
+  "live_at_export": 48274.74,
   "last_closed_close": 48596.84,
   "snapshot_as_of_tpe": "2026-12-28T12:01:57+08:00"
  },
@@ -67,12 +67,12 @@
   "updated_at": "2026-12-28T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T05:31:47.445660+00:00",
+  "generated_at_utc": "2026-12-28T05:36:51.077304+00:00",
   "news_raw": 0.85,
   "news_raw_uncapped": 0.85,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 92,
+   "pool_items": 94,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -86,7 +86,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
      "cluster": null,
-     "composite_if_scored": -0.46,
+     "composite_if_scored": -0.45,
      "hard_event_match": null
     },
     {
@@ -98,7 +98,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -1.32,
+     "composite_if_scored": -1.31,
      "hard_event_match": {
       "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
       "entity": "binance",
@@ -130,9 +130,15 @@
      "cluster": null,
      "composite_if_scored": 1.95,
      "hard_event_match": null
+    },
+    {
+     "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
+     "cluster": null,
+     "composite_if_scored": -1.25,
+     "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 8,
+   "hard_event_excluded_count": 9,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
@@ -141,7 +147,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
-     "composite_if_scored": -0.46,
+     "composite_if_scored": -0.45,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -168,11 +174,16 @@
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "composite_if_scored": 1.95,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
+    },
+    {
+     "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
+     "composite_if_scored": -1.25,
+     "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     }
    ],
-   "retrospective_old_case_excluded_count": 7
+   "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": 1.33,
+  "news_smoothed": 1.31,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -235,7 +246,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.33,
+    "favorable_score": 1.31,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -251,7 +262,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.33,
+    "favorable_score": -1.31,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -275,7 +286,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.33,
+    "favorable_score": 1.31,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -291,7 +302,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.33,
+    "favorable_score": -1.31,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -310,6 +321,36 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "The Block (@TheBlockCo): THE BLOCK: Mt. Gox has moved 34,358 BTC (worth $1.66 billion) to several unmarked addresses in the past hour, according to Arkham Intelligence data. $BTC",
+    "url": "https://x.com/TheBlockCo/status/2137421629827530790",
+    "published_at": "2026-12-28T05:33:22.966000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T05:33:22.966000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "The Block (@TheBlockCo): THE BLOCK: Mt",
+     "時": "2026-12-28T05:33:22.966000+00:00",
+     "地": null,
+     "物": [
+      "btc"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Donald J. Trump (@realDonaldTrump): Trump Scores Legal Victory Against New York Times, Judge Allows Key Defamation Claims to Proceed",
@@ -366,36 +407,6 @@
      ],
      "事": "Donald J",
      "時": "2026-12-28T05:30:50.516000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): Trump Hits 17 Major Accomplishments in 2026: newsmax.com/newsfront/donald-t rump-congress-economy/2026/12/25/id/1280734",
-    "url": "https://truthsocial.com/@realDonaldTrump/117862290112322521",
-    "published_at": "2026-12-28T05:30:24.241000+00:00",
-    "source": "truthsocial.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T05:30:24.241000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Donald J",
-     "時": "2026-12-28T05:30:24.241000+00:00",
      "地": null,
      "物": null
     }
@@ -644,7 +655,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.46,
+    "composite_if_scored": -0.45,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -674,7 +685,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.32,
+    "composite_if_scored": -1.31,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -741,6 +752,21 @@
     "authenticity": 65,
     "composite": 0.0,
     "composite_if_scored": 1.95,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
+   },
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
+    "url": "https://x.com/WuBlockchain/status/2137421886246318540",
+    "published_at": "2026-12-28T05:34:24.181000+00:00",
+    "source": "x.com",
+    "direction_score": -5,
+    "authenticity": 25,
+    "composite": 0.0,
+    "composite_if_scored": -1.25,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -817,7 +843,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T05:31:55Z"
+  "generated_at_utc": "2026-12-28T05:37:09Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1403,7 +1429,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T05:31:57.805143+00:00",
+  "updated_at_utc": "2026-12-28T05:37:16.976214+00:00",
   "archived_entries": 1,
   "summary": {
    "n_closed": 0,
@@ -1577,10 +1603,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T05:06:32.965320+00:00",
-   "last_msg_at_utc": "2026-12-28T05:31:20.769753+00:00",
-   "last_item_at_utc": "2026-12-28T05:31:20.419227+00:00",
-   "msgs_total": 8,
-   "items_total": 7,
+   "last_msg_at_utc": "2026-12-28T05:34:23.230696+00:00",
+   "last_item_at_utc": "2026-12-28T05:34:23.273087+00:00",
+   "msgs_total": 10,
+   "items_total": 10,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1720,7 +1746,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T05:31:37Z"
+  "generated_at_utc": "2026-12-28T05:36:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

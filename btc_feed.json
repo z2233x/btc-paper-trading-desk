@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T07:07:04.068031+00:00",
+ "generated_at_utc": "2026-12-28T07:12:00.761331+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48382.84,
+  "live_at_export": 48003.29,
   "last_closed_close": 48596.84,
   "snapshot_as_of_tpe": "2026-12-28T12:01:57+08:00"
  },
@@ -67,12 +67,12 @@
   "updated_at": "2026-12-28T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T07:06:48.806049+00:00",
-  "news_raw": -1.35,
-  "news_raw_uncapped": -1.35,
+  "generated_at_utc": "2026-12-28T07:11:51.370203+00:00",
+  "news_raw": 0.0,
+  "news_raw_uncapped": 0.0,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 103,
+   "pool_items": 110,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -92,7 +92,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -1.26,
+     "composite_if_scored": -1.25,
      "hard_event_match": {
       "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
       "entity": "binance",
@@ -172,7 +172,7 @@
    ],
    "retrospective_old_case_excluded_count": 7
   },
-  "news_smoothed": 0.62,
+  "news_smoothed": 0.6,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -235,7 +235,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.62,
+    "favorable_score": 0.6,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -251,7 +251,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.62,
+    "favorable_score": -0.6,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 2,
@@ -275,7 +275,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.62,
+    "favorable_score": 0.6,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -291,7 +291,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.62,
+    "favorable_score": -0.6,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 2,
@@ -311,17 +311,109 @@
   },
   "news_items": [
    {
+    "type": "news",
+    "title": "TRUMP - OUR STRIKE ON CUBA WAS COMPLETELY SUCCESSFUL, AND ALL OFFENSIVE WEAPONS, OF WHICH THERE WERE MANY, HAVE BEEN ELIMINATED AND DESTROYED",
+    "url": "",
+    "published_at": "2026-12-28T07:08:59.321000+00:00",
+    "source": "terminal",
+    "direction_score": 0,
+    "authenticity": 0,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T07:08:59.321000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "TRUMP - OUR STRIKE ON CUBA WAS COMPLETELY SUCCESSFUL, AND ALL OFFENSIVE WEAPONS, OF WHICH THERE WERE MANY, HAVE BEEN ELI",
+     "時": "2026-12-28T07:08:59.321000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "TRUMP: UNITED STATES MILITARY AND UNITED STATES SOUTHERN COMMAND HAVE LAUNCHED A PRECISION STRIKE AGAINST CUBA",
+    "url": "",
+    "published_at": "2026-12-28T07:08:41.795000+00:00",
+    "source": "terminal",
+    "direction_score": 0,
+    "authenticity": 0,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T07:08:41.795000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "TRUMP: UNITED STATES MILITARY AND UNITED STATES SOUTHERN COMMAND HAVE LAUNCHED A PRECISION STRIKE AGAINST CUBA",
+     "時": "2026-12-28T07:08:41.795000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "TRUMP: U.S. MILITARY HAS LAUNCHED PRECISION STRIKE AGAINST CUBA",
+    "url": "",
+    "published_at": "2026-12-28T07:08:16.189000+00:00",
+    "source": "bloomberg",
+    "direction_score": 0,
+    "authenticity": 0,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T07:08:16.189000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "TRUMP: U",
+     "時": "2026-12-28T07:08:16.189000+00:00",
+     "地": [
+      "u.s."
+     ],
+     "物": null
+    }
+   },
+   {
     "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/862/667/536/604/562/original/caee1f4bc46fda92.jpg",
-    "url": "https://truthsocial.com/@realDonaldTrump/117862667677288296",
-    "published_at": "2026-12-28T07:06:25.205000+00:00",
+    "title": "Donald J. Trump (@realDonaldTrump): A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant.",
+    "url": "https://truthsocial.com/@realDonaldTrump/117862674195337436",
+    "published_at": "2026-12-28T07:08:05.025000+00:00",
     "source": "truthsocial.com",
     "direction_score": 0,
     "authenticity": 25,
     "composite": 0.0,
     "cluster": null,
     "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T07:06:25.205000+00:00",
+    "cluster_latest_at": "2026-12-28T07:08:05.025000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -335,23 +427,23 @@
       "trump"
      ],
      "事": "Donald J",
-     "時": "2026-12-28T07:06:25.205000+00:00",
+     "時": "2026-12-28T07:08:05.025000+00:00",
      "地": null,
      "物": null
     }
    },
    {
     "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/862/667/036/511/161/original/18737b566f1b037b.jpg",
-    "url": "https://truthsocial.com/@realDonaldTrump/117862667190548396",
-    "published_at": "2026-12-28T07:06:18.157000+00:00",
+    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/862/670/082/281/716/original/1abff4520e9b788d.jpg",
+    "url": "https://truthsocial.com/@realDonaldTrump/117862670278092375",
+    "published_at": "2026-12-28T07:07:04.889000+00:00",
     "source": "truthsocial.com",
     "direction_score": 0,
     "authenticity": 25,
     "composite": 0.0,
     "cluster": null,
     "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T07:06:18.157000+00:00",
+    "cluster_latest_at": "2026-12-28T07:07:04.889000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -365,23 +457,23 @@
       "trump"
      ],
      "事": "Donald J",
-     "時": "2026-12-28T07:06:18.157000+00:00",
+     "時": "2026-12-28T07:07:04.889000+00:00",
      "地": null,
      "物": null
     }
    },
    {
     "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/862/666/297/743/159/original/3c89135157bec33f.jpg",
-    "url": "https://truthsocial.com/@realDonaldTrump/117862666468979481",
-    "published_at": "2026-12-28T07:06:07.524000+00:00",
+    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/862/669/534/123/795/original/db46f720102a4519.jpg",
+    "url": "https://truthsocial.com/@realDonaldTrump/117862669715462754",
+    "published_at": "2026-12-28T07:06:56.403000+00:00",
     "source": "truthsocial.com",
     "direction_score": 0,
     "authenticity": 25,
     "composite": 0.0,
     "cluster": null,
     "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T07:06:07.524000+00:00",
+    "cluster_latest_at": "2026-12-28T07:06:56.403000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -395,7 +487,7 @@
       "trump"
      ],
      "事": "Donald J",
-     "時": "2026-12-28T07:06:07.524000+00:00",
+     "時": "2026-12-28T07:06:56.403000+00:00",
      "地": null,
      "物": null
     }
@@ -522,98 +614,6 @@
      ],
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "Here’s what happened in crypto today",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-28T06:00:00+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T06:00:00+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Need to know what happened in crypto today",
-     "時": "2026-12-28T06:00:00+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "Donald J. Trump (@realDonaldTrump)",
-    "url": "",
-    "published_at": "2026-12-28T05:30:24.099000+00:00",
-    "source": "",
-    "direction_score": 0,
-    "authenticity": 0,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T05:30:24.099000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Donald J",
-     "時": "2026-12-28T05:30:24.099000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "NIKKEI: Nomura to sell European crypto asset core company to UK company due to heavy financial burden and unprofitability",
-    "url": "https://www.nikkei.com/article/DGXZQOUB240RZ0U6A221C2000000",
-    "published_at": "2026-12-28T05:00:09.733000+00:00",
-    "source": "nikkei.com",
-    "direction_score": -3,
-    "authenticity": 45,
-    "composite": -1.35,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T05:00:09.733000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-sell"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "NIKKEI: Nomura to sell European crypto asset core company to UK company due to heavy financial burden and unprofitabilit",
-     "時": "2026-12-28T05:00:09.733000+00:00",
-     "地": [
-      "europe"
-     ],
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -656,7 +656,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.26,
+    "composite_if_scored": -1.25,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -814,7 +814,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T07:06:59Z"
+  "generated_at_utc": "2026-12-28T07:12:00Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1400,7 +1400,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T07:07:07.091611+00:00",
+  "updated_at_utc": "2026-12-28T07:12:02.908874+00:00",
   "archived_entries": 1,
   "summary": {
    "n_closed": 0,
@@ -1574,10 +1574,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T06:56:41.988988+00:00",
-   "last_msg_at_utc": "2026-12-28T07:06:55.658571+00:00",
-   "last_item_at_utc": "2026-12-28T07:06:46.673548+00:00",
-   "msgs_total": 15,
-   "items_total": 14,
+   "last_msg_at_utc": "2026-12-28T07:08:04.283980+00:00",
+   "last_item_at_utc": "2026-12-28T07:08:04.023164+00:00",
+   "msgs_total": 18,
+   "items_total": 17,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1717,7 +1717,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T07:06:55Z"
+  "generated_at_utc": "2026-12-28T07:11:38Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

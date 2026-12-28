@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T19:42:30.038291+00:00",
+ "generated_at_utc": "2026-12-28T19:47:23.745485+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48550.85,
+  "live_at_export": 48497.8,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,15 +79,17 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T19:41:56.673833+00:00",
-  "news_raw": 3.05,
-  "news_raw_uncapped": 3.05,
+  "generated_at_utc": "2026-12-28T19:46:52.738237+00:00",
+  "news_raw": -0.92,
+  "news_raw_uncapped": -0.92,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 221,
+   "pool_items": 222,
    "selected_events": 10,
-   "selected_cluster_sizes": {},
-   "duplicates_suppressed_in_selected_clusters": 0,
+   "selected_cluster_sizes": {
+    "event:binance:hack_loss": 3
+   },
+   "duplicates_suppressed_in_selected_clusters": 2,
    "hard_event_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
@@ -104,7 +106,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.38,
+     "composite_if_scored": -1.37,
      "hard_event_match": null
     },
     {
@@ -182,7 +184,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.38,
+     "composite_if_scored": -1.37,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -238,7 +240,7 @@
    ],
    "retrospective_old_case_excluded_count": 13
   },
-  "news_smoothed": -0.84,
+  "news_smoothed": -0.85,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -275,7 +277,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.84,
+    "favorable_score": -0.85,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 2,
@@ -291,7 +293,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 0.84,
+    "favorable_score": 0.85,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 1,
@@ -324,7 +326,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.84,
+    "favorable_score": 0.85,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 1,
@@ -355,7 +357,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.84,
+    "favorable_score": -0.85,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 2,
@@ -371,7 +373,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 0.84,
+    "favorable_score": 0.85,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 1,
@@ -404,7 +406,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.84,
+    "favorable_score": 0.85,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 1,
@@ -430,6 +432,42 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "UNCHAINED: Separate North Korean Group Hacked at Least Five Binance Workers Before October Heist",
+    "url": "https://unchainedcrypto.com/separate-north-korean-group-hacked-at-least-five-binance-workers-before-october-heist-wsj",
+    "published_at": "2026-12-28T10:12:14.150000+00:00",
+    "source": "unchainedcrypto.com",
+    "direction_score": -8,
+    "authenticity": 55,
+    "composite": -3.97,
+    "cluster": "event:binance:hack_loss",
+    "cluster_size": 3,
+    "cluster_latest_at": "2026-12-28T19:45:09.882000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-hacked",
+     "binance-neutral",
+     "-exchange-event"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "UNCHAINED: Separate North Korean Group Hacked at Least Five Binance Workers Before October Heist",
+     "時": "2026-12-28T10:12:14.150000+00:00",
+     "地": [
+      "korea"
+     ],
+     "物": [
+      "binance"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "COINTELEGRAPH: Ethereum L2 HPP to shut down mainnet, migrate to Base",
@@ -713,36 +751,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "THE BLOCK: Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-    "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-    "published_at": "2026-12-28T18:44:31.781000+00:00",
-    "source": "theblock.co",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T18:44:31.781000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "THE BLOCK: Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-     "時": "2026-12-28T18:44:31.781000+00:00",
-     "地": null,
-     "物": [
-      "exchange"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -785,7 +793,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.38,
+    "composite_if_scored": -1.37,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1049,7 +1057,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T19:42:08Z"
+  "generated_at_utc": "2026-12-28T19:47:05Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1722,7 +1730,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T19:42:33.273045+00:00",
+  "updated_at_utc": "2026-12-28T19:47:25.886689+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1867,9 +1875,9 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T19:42:08.346758+00:00",
-  "events_total": 498,
-  "events_settled": 485,
+  "generated_at_utc": "2026-12-28T19:47:05.509239+00:00",
+  "events_total": 499,
+  "events_settled": 486,
   "events_pending": 13,
   "keywords_tracked": 106,
   "keywords": [
@@ -2270,6 +2278,42 @@
     "suggested_basis": "n=31 shrink=0.61 signed_mean_4h=0.6065%"
    },
    {
+    "keyword": "hack",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 24,
+    "btc_60m": {
+     "n": 23,
+     "mean_ret_pct": -0.0758,
+     "median_ret_pct": -0.1284,
+     "signed_mean_pct": 0.0758,
+     "hit_rate": 0.652
+    },
+    "btc_240m": {
+     "n": 19,
+     "mean_ret_pct": -0.2449,
+     "median_ret_pct": 0.0136,
+     "signed_mean_pct": 0.2449,
+     "hit_rate": 0.474
+    },
+    "eth_60m": {
+     "n": 23,
+     "mean_ret_pct": -0.0994,
+     "median_ret_pct": -0.1404,
+     "signed_mean_pct": 0.0994,
+     "hit_rate": 0.652
+    },
+    "eth_240m": {
+     "n": 19,
+     "mean_ret_pct": -0.2515,
+     "median_ret_pct": 0.1256,
+     "signed_mean_pct": 0.2515,
+     "hit_rate": 0.421
+    },
+    "suggested_weight": -0.24,
+    "suggested_basis": "n=19 shrink=0.49 signed_mean_4h=0.2449%"
+   },
+   {
     "keyword": "sol-sentiment",
     "direction": 1,
     "current_weight": 2,
@@ -2340,42 +2384,6 @@
     },
     "suggested_weight": -0.03,
     "suggested_basis": "n=24 shrink=0.55 signed_mean_4h=-0.0272%"
-   },
-   {
-    "keyword": "hack",
-    "direction": -1,
-    "current_weight": -5,
-    "n_events": 23,
-    "btc_60m": {
-     "n": 23,
-     "mean_ret_pct": -0.0758,
-     "median_ret_pct": -0.1284,
-     "signed_mean_pct": 0.0758,
-     "hit_rate": 0.652
-    },
-    "btc_240m": {
-     "n": 19,
-     "mean_ret_pct": -0.2449,
-     "median_ret_pct": 0.0136,
-     "signed_mean_pct": 0.2449,
-     "hit_rate": 0.474
-    },
-    "eth_60m": {
-     "n": 23,
-     "mean_ret_pct": -0.0994,
-     "median_ret_pct": -0.1404,
-     "signed_mean_pct": 0.0994,
-     "hit_rate": 0.652
-    },
-    "eth_240m": {
-     "n": 19,
-     "mean_ret_pct": -0.2515,
-     "median_ret_pct": 0.1256,
-     "signed_mean_pct": 0.2515,
-     "hit_rate": 0.421
-    },
-    "suggested_weight": -0.24,
-    "suggested_basis": "n=19 shrink=0.49 signed_mean_4h=0.2449%"
    },
    {
     "keyword": "support",
@@ -3362,11 +3370,11 @@
      "hit_rate": 0.5
     },
     "btc_240m": {
-     "n": 7,
-     "mean_ret_pct": 0.4597,
-     "median_ret_pct": 0.2149,
-     "signed_mean_pct": -0.4597,
-     "hit_rate": 0.429
+     "n": 8,
+     "mean_ret_pct": 0.3795,
+     "median_ret_pct": 0.0776,
+     "signed_mean_pct": -0.3795,
+     "hit_rate": 0.5
     },
     "eth_60m": {
      "n": 8,
@@ -3376,14 +3384,14 @@
      "hit_rate": 0.25
     },
     "eth_240m": {
-     "n": 7,
-     "mean_ret_pct": 0.1955,
-     "median_ret_pct": 0.4061,
-     "signed_mean_pct": -0.1955,
-     "hit_rate": 0.429
+     "n": 8,
+     "mean_ret_pct": 0.2311,
+     "median_ret_pct": 0.4432,
+     "signed_mean_pct": -0.2311,
+     "hit_rate": 0.375
     },
-    "suggested_weight": 0.24,
-    "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=-0.4597%"
+    "suggested_weight": 0.22,
+    "suggested_basis": "n=8 shrink=0.29 signed_mean_4h=-0.3795%"
    },
    {
     "keyword": "surge",
@@ -5739,10 +5747,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T19:11:31.407618+00:00",
-   "last_msg_at_utc": "2026-12-28T19:40:40.361733+00:00",
-   "last_item_at_utc": "2026-12-28T19:40:26.609820+00:00",
-   "msgs_total": 11,
-   "items_total": 10,
+   "last_msg_at_utc": "2026-12-28T19:45:59.834804+00:00",
+   "last_item_at_utc": "2026-12-28T19:45:14.101351+00:00",
+   "msgs_total": 13,
+   "items_total": 12,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5909,7 +5917,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T19:41:47Z"
+  "generated_at_utc": "2026-12-28T19:46:38Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

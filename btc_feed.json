@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T06:06:56.415409+00:00",
+ "generated_at_utc": "2026-12-28T06:12:06.790733+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48409.72,
+  "live_at_export": 48382.01,
   "last_closed_close": 48596.84,
   "snapshot_as_of_tpe": "2026-12-28T12:01:57+08:00"
  },
@@ -67,12 +67,12 @@
   "updated_at": "2026-12-28T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T06:06:46.398387+00:00",
+  "generated_at_utc": "2026-12-28T06:11:52.353826+00:00",
   "news_raw": 0.85,
   "news_raw_uncapped": 0.85,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 93,
+   "pool_items": 94,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -80,7 +80,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
      "cluster": null,
-     "composite_if_scored": -0.54,
+     "composite_if_scored": -0.53,
      "hard_event_match": null
     },
     {
@@ -142,7 +142,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
-     "composite_if_scored": -0.54,
+     "composite_if_scored": -0.53,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-22"
     },
     {
@@ -183,7 +183,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": 1.21,
+  "news_smoothed": 1.19,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -246,7 +246,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.21,
+    "favorable_score": 1.19,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -262,7 +262,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.21,
+    "favorable_score": -1.19,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -286,7 +286,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.21,
+    "favorable_score": 1.19,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -302,7 +302,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.21,
+    "favorable_score": -1.19,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -321,6 +321,36 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Here’s what happened in crypto today",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-28T06:00:00+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T06:00:00+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Need to know what happened in crypto today",
+     "時": "2026-12-28T06:00:00+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "The Block (@TheBlockCo): THE BLOCK: South Korea’s Kyobo Life has completed verification of the safety and internal control framework for stablecoin-based insurance payouts, the insurer said Monday. The project simulated pension claim payments using Solana- and Ethereum-linked wallets. Repeated tests",
@@ -605,36 +635,6 @@
       "wallet"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "BLOOMBERG: Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-    "published_at": "2026-12-27T22:16:09.566000+00:00",
-    "source": "bloomberg.com",
-    "direction_score": 0,
-    "authenticity": 85,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T22:16:09.566000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "BLOOMBERG: Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
-     "時": "2026-12-27T22:16:09.566000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -647,7 +647,7 @@
     "direction_score": -10,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.54,
+    "composite_if_scored": -0.53,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -850,7 +850,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T06:06:56Z"
+  "generated_at_utc": "2026-12-28T06:12:06Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1436,7 +1436,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T06:06:58.265095+00:00",
+  "updated_at_utc": "2026-12-28T06:12:09.901382+00:00",
   "archived_entries": 1,
   "summary": {
    "n_closed": 0,
@@ -1753,7 +1753,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T06:06:37Z"
+  "generated_at_utc": "2026-12-28T06:11:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

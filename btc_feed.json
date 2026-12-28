@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T10:01:57.213781+00:00",
+ "generated_at_utc": "2026-12-28T10:07:03.676544+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48293.1,
+  "live_at_export": 48320.01,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T10:01:44.176265+00:00",
+  "generated_at_utc": "2026-12-28T10:06:52.551930+00:00",
   "news_raw": -1.05,
   "news_raw_uncapped": -1.05,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 125,
+   "pool_items": 126,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -104,7 +104,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -1.16,
+     "composite_if_scored": -1.15,
      "hard_event_match": {
       "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
       "entity": "binance",
@@ -404,6 +404,34 @@
   "news_items": [
    {
     "type": "news",
+    "title": "COINTELEGRAPH: GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+    "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day",
+    "published_at": "2026-12-28T10:02:20.229000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T10:02:20.229000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "COINTELEGRAPH: GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+     "時": "2026-12-28T10:02:20.229000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
     "title": "TASS-RU: Bitcoin accelerated decline amid reports of US strike on Cuba",
     "url": "https://tass.ru/ekonomika/28459519",
     "published_at": "2026-12-28T09:54:37.852000+00:00",
@@ -652,38 +680,6 @@
     }
    },
    {
-    "type": "news",
-    "title": "UNCHAINED: Coinbase Patches Deposit Bug After Theft Estimated at About 1% of Its Corporate Cash",
-    "url": "https://unchainedcrypto.com/coinbase-patches-deposit-bug-after-theft-estimated-at-about-1-of-its-corporate-cash",
-    "published_at": "2026-12-28T09:30:10.829000+00:00",
-    "source": "unchainedcrypto.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T09:30:10.829000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "UNCHAINED: Coinbase Patches Deposit Bug After Theft Estimated at About 1% of Its Corporate Cash",
-     "時": "2026-12-28T09:30:10.829000+00:00",
-     "地": null,
-     "物": [
-      "coinbase"
-     ]
-    }
-   },
-   {
     "type": "social",
     "title": "JUST DAO (@DeFi_JUST): 🥂TRON DeFi Summer Year-End Yield Festival - Wave 3 | New Year Rewards Relay is officially LIVE! 2026 is coming to a close, and 2027 is just around the corner! The exclusive APR boosts across all four S4 asset pools are still live, with the #JustLend × @BinanceWallet #TRONDeFiS",
     "url": "https://x.com/DeFi_JUST/status/2137473636424630517",
@@ -755,7 +751,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.16,
+    "composite_if_scored": -1.15,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -911,7 +907,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T10:01:54Z"
+  "generated_at_utc": "2026-12-28T10:07:03Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1517,7 +1513,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T10:01:59.223856+00:00",
+  "updated_at_utc": "2026-12-28T10:07:05.529732+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1720,10 +1716,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T09:52:06.246903+00:00",
-   "last_msg_at_utc": "2026-12-28T10:01:00.908928+00:00",
-   "last_item_at_utc": "2026-12-28T10:00:46.178812+00:00",
-   "msgs_total": 21,
-   "items_total": 20,
+   "last_msg_at_utc": "2026-12-28T10:02:24.472606+00:00",
+   "last_item_at_utc": "2026-12-28T10:02:24.490438+00:00",
+   "msgs_total": 22,
+   "items_total": 22,
    "reconnects": 7,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1863,7 +1859,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T10:01:35Z"
+  "generated_at_utc": "2026-12-28T10:06:37Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

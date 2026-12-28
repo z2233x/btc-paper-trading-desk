@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T21:12:26.956648+00:00",
+ "generated_at_utc": "2026-12-28T21:17:19.655038+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48682.72,
+  "live_at_export": 48782.96,
   "last_closed_close": 48593.23,
   "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
  },
@@ -79,17 +79,15 @@
   "updated_at": "2026-12-29T04:01:58+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T21:11:54.400017+00:00",
-  "news_raw": -3.81,
-  "news_raw_uncapped": -3.81,
+  "generated_at_utc": "2026-12-28T21:16:55.203308+00:00",
+  "news_raw": -2.6,
+  "news_raw_uncapped": -2.6,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 230,
+   "pool_items": 231,
    "selected_events": 10,
-   "selected_cluster_sizes": {
-    "event:binance:hack_loss": 3
-   },
-   "duplicates_suppressed_in_selected_clusters": 2,
+   "selected_cluster_sizes": {},
+   "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
@@ -136,7 +134,7 @@
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
      "cluster": null,
-     "composite_if_scored": -2.22,
+     "composite_if_scored": -2.21,
      "hard_event_match": null
     },
     {
@@ -227,7 +225,7 @@
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
-     "composite_if_scored": -2.22,
+     "composite_if_scored": -2.21,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -263,7 +261,7 @@
    ],
    "retrospective_old_case_excluded_count": 14
   },
-  "news_smoothed": -1.57,
+  "news_smoothed": -1.61,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -324,7 +322,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.57,
+    "favorable_score": -1.61,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -340,7 +338,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.57,
+    "favorable_score": 1.61,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -373,7 +371,7 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.57,
+    "favorable_score": 1.61,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -404,7 +402,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.57,
+    "favorable_score": -1.61,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -420,7 +418,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.57,
+    "favorable_score": 1.61,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -453,7 +451,7 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.57,
+    "favorable_score": 1.61,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -479,6 +477,38 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: Bitget Wallet denies breach after discovery of fake AI agent tools",
+    "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools",
+    "published_at": "2026-12-28T21:15:02.909000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": -4,
+    "authenticity": 65,
+    "composite": -2.6,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T21:15:02.909000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-breach"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "COINTELEGRAPH: Bitget Wallet denies breach after discovery of fake AI agent tools",
+     "時": "2026-12-28T21:15:02.909000+00:00",
+     "地": null,
+     "物": [
+      "wallet"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "UNCHAINED: Crypto Payments Project Velo Says 220 Million of Its Tokens Were Taken From Users' Wallets",
@@ -724,42 +754,6 @@
     }
    },
    {
-    "type": "news",
-    "title": "UNCHAINED: Separate North Korean Group Hacked at Least Five Binance Workers Before October Heist",
-    "url": "https://unchainedcrypto.com/separate-north-korean-group-hacked-at-least-five-binance-workers-before-october-heist-wsj",
-    "published_at": "2026-12-28T10:12:14.150000+00:00",
-    "source": "unchainedcrypto.com",
-    "direction_score": -8,
-    "authenticity": 55,
-    "composite": -3.81,
-    "cluster": "event:binance:hack_loss",
-    "cluster_size": 3,
-    "cluster_latest_at": "2026-12-28T19:45:09.882000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-hacked",
-     "binance-neutral",
-     "-exchange-event"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "UNCHAINED: Separate North Korean Group Hacked at Least Five Binance Workers Before October Heist",
-     "時": "2026-12-28T10:12:14.150000+00:00",
-     "地": [
-      "korea"
-     ],
-     "物": [
-      "binance"
-     ]
-    }
-   },
-   {
     "type": "social",
     "title": "Aave (@aave): New governance forum thread at: @LlamaRisk [ARFC] Frozen LST and LRT Unwind on Aave V3 Core [Governance] Summary LlamaRisk proposes the next step in unwinding frozen LSTs and LRTs on Aave V3 Ethereum Core. This is a follow-up to the ARFC on Repositioning Aave V3 Core Around Established",
     "url": "https://discord.com/channels/602826299974877205/823583274864607282/1587192446842962069",
@@ -907,7 +901,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.22,
+    "composite_if_scored": -2.21,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1132,7 +1126,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T21:12:04Z"
+  "generated_at_utc": "2026-12-28T21:17:06Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1826,7 +1820,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T21:12:29.866201+00:00",
+  "updated_at_utc": "2026-12-28T21:17:22.088024+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1973,10 +1967,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T21:12:04.940736+00:00",
-  "events_total": 501,
+  "generated_at_utc": "2026-12-28T21:17:06.494744+00:00",
+  "events_total": 502,
   "events_settled": 492,
-  "events_pending": 9,
+  "events_pending": 10,
   "keywords_tracked": 107,
   "keywords": [
    {
@@ -3276,6 +3270,42 @@
     "suggested_basis": "n=10 shrink=0.33 signed_mean_4h=0.4583%"
    },
    {
+    "keyword": "breach",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 10,
+    "btc_60m": {
+     "n": 9,
+     "mean_ret_pct": -0.1469,
+     "median_ret_pct": 0.1176,
+     "signed_mean_pct": 0.1469,
+     "hit_rate": 0.444
+    },
+    "btc_240m": {
+     "n": 9,
+     "mean_ret_pct": -0.3785,
+     "median_ret_pct": 0.0008,
+     "signed_mean_pct": 0.3785,
+     "hit_rate": 0.444
+    },
+    "eth_60m": {
+     "n": 9,
+     "mean_ret_pct": -0.1266,
+     "median_ret_pct": 0.0488,
+     "signed_mean_pct": 0.1266,
+     "hit_rate": 0.333
+    },
+    "eth_240m": {
+     "n": 9,
+     "mean_ret_pct": -0.3974,
+     "median_ret_pct": 0.0748,
+     "signed_mean_pct": 0.3974,
+     "hit_rate": 0.444
+    },
+    "suggested_weight": -0.23,
+    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=0.3785%"
+   },
+   {
     "keyword": "purchase",
     "direction": 1,
     "current_weight": 3,
@@ -3418,42 +3448,6 @@
     },
     "suggested_weight": -0.36,
     "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=0.5824%"
-   },
-   {
-    "keyword": "breach",
-    "direction": -1,
-    "current_weight": -4,
-    "n_events": 9,
-    "btc_60m": {
-     "n": 9,
-     "mean_ret_pct": -0.1469,
-     "median_ret_pct": 0.1176,
-     "signed_mean_pct": 0.1469,
-     "hit_rate": 0.444
-    },
-    "btc_240m": {
-     "n": 9,
-     "mean_ret_pct": -0.3785,
-     "median_ret_pct": 0.0008,
-     "signed_mean_pct": 0.3785,
-     "hit_rate": 0.444
-    },
-    "eth_60m": {
-     "n": 9,
-     "mean_ret_pct": -0.1266,
-     "median_ret_pct": 0.0488,
-     "signed_mean_pct": 0.1266,
-     "hit_rate": 0.333
-    },
-    "eth_240m": {
-     "n": 9,
-     "mean_ret_pct": -0.3974,
-     "median_ret_pct": 0.0748,
-     "signed_mean_pct": 0.3974,
-     "hit_rate": 0.444
-    },
-    "suggested_weight": -0.23,
-    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=0.3785%"
    },
    {
     "keyword": "sold",
@@ -5887,10 +5881,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T21:06:32.794802+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-28T21:15:07.181445+00:00",
+   "last_item_at_utc": "2026-12-28T21:15:07.247610+00:00",
+   "msgs_total": 2,
+   "items_total": 2,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6086,7 +6080,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T21:11:38Z"
+  "generated_at_utc": "2026-12-28T21:16:42Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

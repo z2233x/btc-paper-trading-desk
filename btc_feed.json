@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T19:07:12.018862+00:00",
+ "generated_at_utc": "2026-12-28T19:12:09.833296+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48498.28,
+  "live_at_export": 48426.0,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T19:06:41.323974+00:00",
-  "news_raw": -3.3,
-  "news_raw_uncapped": -3.3,
+  "generated_at_utc": "2026-12-28T19:11:45.571775+00:00",
+  "news_raw": -0.75,
+  "news_raw_uncapped": -0.75,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 217,
+   "pool_items": 219,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 3
@@ -118,7 +118,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.54,
+     "composite_if_scored": 1.53,
      "hard_event_match": null
     },
     {
@@ -130,7 +130,7 @@
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "cluster": null,
-     "composite_if_scored": -2.22,
+     "composite_if_scored": -2.21,
      "hard_event_match": null
     },
     {
@@ -188,7 +188,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.54,
+     "composite_if_scored": 1.53,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -198,7 +198,7 @@
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
-     "composite_if_scored": -2.22,
+     "composite_if_scored": -2.21,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -229,7 +229,7 @@
    ],
    "retrospective_old_case_excluded_count": 12
   },
-  "news_smoothed": -1.35,
+  "news_smoothed": -1.32,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -266,7 +266,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.35,
+    "favorable_score": -1.32,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -282,7 +282,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.35,
+    "favorable_score": 1.32,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -315,7 +315,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.35,
+    "favorable_score": 1.32,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -346,7 +346,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.35,
+    "favorable_score": -1.32,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -362,7 +362,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.35,
+    "favorable_score": 1.32,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -395,7 +395,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.35,
+    "favorable_score": 1.32,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -421,6 +421,70 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "FORBES: Bitcoin Treasury Companies Shift From Buying To Managing Debt",
+    "url": "https://www.forbes.com/sites/digital-assets/2026/12/28/bitcoin-treasury-companies-shift-from-buying-to-managing-debt",
+    "published_at": "2026-12-28T19:11:20.903000+00:00",
+    "source": "forbes.com",
+    "direction_score": 3,
+    "authenticity": 85,
+    "composite": 2.55,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T19:11:20.903000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+buying"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "FORBES: Bitcoin Treasury Companies Shift From Buying To Managing Debt",
+     "時": "2026-12-28T19:11:20.903000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Coinbase Markets 🛡️ (@CoinbaseMarkets): One more macro event before the year is out ↓ December’s FOMC minutes drop Wednesday at 19:00 UTC, offering a closer look at the Fed’s thinking on inflation and interest rates heading into 2027.",
+    "url": "https://x.com/CoinbaseMarkets/status/2137626715698696507",
+    "published_at": "2026-12-28T19:08:19.378000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T19:08:19.378000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Coinbase Markets 🛡️ (@CoinbaseMarkets): One more macro event before the year is out ↓ December’s FOMC minutes drop Wedne",
+     "時": "2026-12-28T19:08:19.378000+00:00",
+     "地": null,
+     "物": [
+      "coinbase"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "UNCHAINED: South Korea Wants Quantum Threats Considered When Crypto Exchanges Pick Coins to List",
@@ -611,36 +675,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would Franc",
-    "url": "https://truthsocial.com/@realDonaldTrump/117865331131693890",
-    "published_at": "2026-12-28T18:23:46.196000+00:00",
-    "source": "truthsocial.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T18:23:46.196000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Donald J",
-     "時": "2026-12-28T18:23:46.196000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
     "type": "news",
     "title": "THE STREET: Economist who called 2008 crash says 'ride Bitcoin down to zero'",
     "url": "https://www.thestreet.com/crypto/markets/economist-who-called-2008-crash-says-ride-bitcoin-down-to-zero",
@@ -704,34 +738,6 @@
       "bitcoin",
       "coinbase"
      ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "WSJ: Stronger Dollar Pressures Commodities and Crypto",
-    "url": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed",
-    "published_at": "2026-12-28T17:51:08.836000+00:00",
-    "source": "wsj.com",
-    "direction_score": 0,
-    "authenticity": 85,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T17:51:08.836000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "WSJ: Stronger Dollar Pressures Commodities and Crypto",
-     "時": "2026-12-28T17:51:08.836000+00:00",
-     "地": null,
-     "物": null
     }
    }
   ],
@@ -805,7 +811,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.54,
+    "composite_if_scored": 1.53,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -835,7 +841,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.22,
+    "composite_if_scored": -2.21,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1024,7 +1030,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T19:06:53Z"
+  "generated_at_utc": "2026-12-28T19:11:53Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1697,7 +1703,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T19:07:15.376461+00:00",
+  "updated_at_utc": "2026-12-28T19:12:11.745049+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1842,10 +1848,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T19:06:55.542284+00:00",
-  "events_total": 496,
+  "generated_at_utc": "2026-12-28T19:11:53.822367+00:00",
+  "events_total": 497,
   "events_settled": 483,
-  "events_pending": 13,
+  "events_pending": 14,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2137,6 +2143,42 @@
     "suggested_basis": "n=35 shrink=0.64 signed_mean_4h=0.1286%"
    },
    {
+    "keyword": "buying",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 32,
+    "btc_60m": {
+     "n": 30,
+     "mean_ret_pct": 0.0021,
+     "median_ret_pct": 0.008,
+     "signed_mean_pct": 0.0021,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 30,
+     "mean_ret_pct": 0.0426,
+     "median_ret_pct": 0.1822,
+     "signed_mean_pct": 0.0426,
+     "hit_rate": 0.7
+    },
+    "eth_60m": {
+     "n": 30,
+     "mean_ret_pct": 0.0361,
+     "median_ret_pct": 0.1049,
+     "signed_mean_pct": 0.0361,
+     "hit_rate": 0.533
+    },
+    "eth_240m": {
+     "n": 30,
+     "mean_ret_pct": -0.069,
+     "median_ret_pct": 0.277,
+     "signed_mean_pct": -0.069,
+     "hit_rate": 0.633
+    },
+    "suggested_weight": 0.05,
+    "suggested_basis": "n=30 shrink=0.60 signed_mean_4h=0.0426%"
+   },
+   {
     "keyword": "saylor-buying",
     "direction": 1,
     "current_weight": 3,
@@ -2171,42 +2213,6 @@
     },
     "suggested_weight": 0.23,
     "suggested_basis": "n=30 shrink=0.60 signed_mean_4h=0.1893%"
-   },
-   {
-    "keyword": "buying",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 31,
-    "btc_60m": {
-     "n": 30,
-     "mean_ret_pct": 0.0021,
-     "median_ret_pct": 0.008,
-     "signed_mean_pct": 0.0021,
-     "hit_rate": 0.5
-    },
-    "btc_240m": {
-     "n": 30,
-     "mean_ret_pct": 0.0426,
-     "median_ret_pct": 0.1822,
-     "signed_mean_pct": 0.0426,
-     "hit_rate": 0.7
-    },
-    "eth_60m": {
-     "n": 30,
-     "mean_ret_pct": 0.0361,
-     "median_ret_pct": 0.1049,
-     "signed_mean_pct": 0.0361,
-     "hit_rate": 0.533
-    },
-    "eth_240m": {
-     "n": 30,
-     "mean_ret_pct": -0.069,
-     "median_ret_pct": 0.277,
-     "signed_mean_pct": -0.069,
-     "hit_rate": 0.633
-    },
-    "suggested_weight": 0.05,
-    "suggested_basis": "n=30 shrink=0.60 signed_mean_4h=0.0426%"
    },
    {
     "keyword": "fidelity-buying",
@@ -3474,11 +3480,11 @@
     "current_weight": -4,
     "n_events": 6,
     "btc_60m": {
-     "n": 5,
-     "mean_ret_pct": 0.0696,
-     "median_ret_pct": 0.1223,
-     "signed_mean_pct": -0.0696,
-     "hit_rate": 0.4
+     "n": 6,
+     "mean_ret_pct": 0.0246,
+     "median_ret_pct": -0.039,
+     "signed_mean_pct": -0.0246,
+     "hit_rate": 0.5
     },
     "btc_240m": {
      "n": 5,
@@ -3488,11 +3494,11 @@
      "hit_rate": 0.2
     },
     "eth_60m": {
-     "n": 5,
-     "mean_ret_pct": -0.0768,
-     "median_ret_pct": 0.0422,
-     "signed_mean_pct": 0.0768,
-     "hit_rate": 0.4
+     "n": 6,
+     "mean_ret_pct": -0.0821,
+     "median_ret_pct": -0.0333,
+     "signed_mean_pct": 0.0821,
+     "hit_rate": 0.5
     },
     "eth_240m": {
      "n": 5,
@@ -5713,12 +5719,12 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-28T17:35:54.648323+00:00",
-   "last_msg_at_utc": "2026-12-28T19:05:14.682237+00:00",
-   "last_item_at_utc": "2026-12-28T19:05:14.754017+00:00",
-   "msgs_total": 34,
-   "items_total": 34,
-   "reconnects": 7,
+   "connected_at_utc": "2026-12-28T19:11:31.407618+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
+   "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
@@ -5884,7 +5890,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T19:06:34Z"
+  "generated_at_utc": "2026-12-28T19:11:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

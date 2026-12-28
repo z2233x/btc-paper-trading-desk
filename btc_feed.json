@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T10:27:02.608906+00:00",
+ "generated_at_utc": "2026-12-28T10:32:20.710419+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48260.67,
+  "live_at_export": 48268.45,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T10:26:52.360604+00:00",
-  "news_raw": -1.05,
-  "news_raw_uncapped": -1.05,
+  "generated_at_utc": "2026-12-28T10:31:56.627507+00:00",
+  "news_raw": -2.3,
+  "news_raw_uncapped": -2.3,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 130,
+   "pool_items": 133,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -104,7 +104,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -1.4,
+     "composite_if_scored": -1.39,
      "hard_event_match": {
       "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
       "entity": "binance",
@@ -140,7 +140,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -1.06,
+     "composite_if_scored": -1.05,
      "hard_event_match": null
     }
    ],
@@ -178,13 +178,13 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -1.06,
+     "composite_if_scored": -1.05,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     }
    ],
    "retrospective_old_case_excluded_count": 7
   },
-  "news_smoothed": -1.1,
+  "news_smoothed": -1.15,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -247,7 +247,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.1,
+    "favorable_score": -1.15,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -263,7 +263,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.1,
+    "favorable_score": 1.15,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -296,7 +296,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.1,
+    "favorable_score": 1.15,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -327,7 +327,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.1,
+    "favorable_score": -1.15,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -343,7 +343,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.1,
+    "favorable_score": 1.15,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -376,7 +376,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.1,
+    "favorable_score": 1.15,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -403,6 +403,100 @@
   },
   "news_items": [
    {
+    "type": "news",
+    "title": "BARRONS: Bitcoin's 2027 Recovery Might Hinge on One Government Rule",
+    "url": "https://view.tree.news/stories/iO4VWiFST7m0j4aipLE3hQ",
+    "published_at": "2026-12-28T10:30:06.910000+00:00",
+    "source": "view.tree.news",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T10:30:06.910000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "BARRONS: Bitcoin's 2027 Recovery Might Hinge on One Government Rule",
+     "時": "2026-12-28T10:30:06.910000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956) RI details:: 🟡 Stuck Transactions for more than 600 blocks Detected! Tx: DF8E\\.\\.3EB9 (https://runescan.io/tx/DF8EC9FB515B67634380CA5B232109272BBA2599F83F72919150FFDBA3943EB9) OU",
+    "url": "https://discord.com/channels/838986635756044328/1305970141808295976/1587054820089536533",
+    "published_at": "2026-12-28T10:29:17.420000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T10:29:17.420000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956",
+     "時": "2026-12-28T10:29:17.420000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "StarkWare (@StarkWareLtd): Structure is what an attacker can exploit. Hash functions offer far less mathematical structure to exploit than other cryptographic schemes. That's why we call them the high ground of cryptography against quantum and AI-powered attacks.",
+    "url": "https://x.com/StarkWareLtd/status/2137495839681781922",
+    "published_at": "2026-12-28T10:28:15.969000+00:00",
+    "source": "x.com",
+    "direction_score": -5,
+    "authenticity": 25,
+    "composite": -1.25,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T10:28:15.969000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-exploit"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "StarkWare (@StarkWareLtd): Structure is what an attacker can exploit",
+     "時": "2026-12-28T10:28:15.969000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
+   {
     "type": "social",
     "title": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956) RI details:: 🟡 Stuck Transactions for more than 600 blocks Detected! Tx: 2355\\.\\.4415 (https://runescan.io/tx/2355EA65AE2755F02C28B9DF555D980FAE03F412D09CC5B5EB933068D5FB4415) OU",
     "url": "https://discord.com/channels/838986635756044328/1305970141808295976/1587053281291804716",
@@ -428,66 +522,6 @@
      "人": null,
      "事": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956",
      "時": "2026-12-28T10:23:10.863000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "0G Foundation (@0G_Foundation): Most AI networks spent 2026 talking about what they might build. Across the 0G ecosystem, builders shipped an open economy you can actually use: - 0G Chain live with 100+ models and 1,105.61B tokens served - USDZ launched as a 1:1 PYUSD-backed stablecoin on 0G Chain -",
-    "url": "https://x.com/0G_Foundation/status/2137492287546331634",
-    "published_at": "2026-12-28T10:14:09.238000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T10:14:09.238000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "0G Foundation (@0G_Foundation): Most AI networks spent 2026 talking about what they might build",
-     "時": "2026-12-28T10:14:09.238000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956) RI details:: 🟡 Stuck Transactions for more than 600 blocks Detected! Tx: 6F32\\.\\.35A9 (https://runescan.io/tx/6F327F1F1B65B8F312F7CB5CE67B13ED599901BA1251A8306A6895FCBF9535A9) OU",
-    "url": "https://discord.com/channels/838986635756044328/1305970141808295976/1587049733682233418",
-    "published_at": "2026-12-28T10:09:04.536000+00:00",
-    "source": "discord.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T10:09:04.536000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956",
-     "時": "2026-12-28T10:09:04.536000+00:00",
      "地": null,
      "物": [
       "ethereum"
@@ -678,36 +712,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "AAVE: Aave risk steward LlamaRisk raises cbBTC supply cap to 32,500 on V3 Core, cuts USD₮0 cap to 75M on Arbitrum",
-    "url": "https://governance.aave.com/t/26859",
-    "published_at": "2026-12-28T09:42:31.207000+00:00",
-    "source": "governance.aave.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T09:42:31.207000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "AAVE: Aave risk steward LlamaRisk raises cbBTC supply cap to 32,500 on V3 Core, cuts USD₮0 cap to 75M on Arbitrum",
-     "時": "2026-12-28T09:42:31.207000+00:00",
-     "地": null,
-     "物": [
-      "btc"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -750,7 +754,7 @@
     "direction_score": -3,
     "authenticity": 55,
     "composite": 0.0,
-    "composite_if_scored": -1.4,
+    "composite_if_scored": -1.39,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
@@ -831,7 +835,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.06,
+    "composite_if_scored": -1.05,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -906,7 +910,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T10:27:02Z"
+  "generated_at_utc": "2026-12-28T10:32:20Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1512,7 +1516,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T10:27:05.354314+00:00",
+  "updated_at_utc": "2026-12-28T10:32:23.483506+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1715,10 +1719,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T10:13:13.833226+00:00",
-   "last_msg_at_utc": "2026-12-28T10:23:10.088455+00:00",
-   "last_item_at_utc": "2026-12-28T10:23:10.103425+00:00",
-   "msgs_total": 26,
-   "items_total": 26,
+   "last_msg_at_utc": "2026-12-28T10:32:12.733071+00:00",
+   "last_item_at_utc": "2026-12-28T10:32:12.762103+00:00",
+   "msgs_total": 29,
+   "items_total": 29,
    "reconnects": 11,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1858,7 +1862,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T10:26:37Z"
+  "generated_at_utc": "2026-12-28T10:32:12Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

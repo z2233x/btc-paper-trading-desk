@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T06:17:01.986686+00:00",
+ "generated_at_utc": "2026-12-28T06:22:09.943466+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48440.71,
+  "live_at_export": 48428.03,
   "last_closed_close": 48596.84,
   "snapshot_as_of_tpe": "2026-12-28T12:01:57+08:00"
  },
@@ -67,7 +67,7 @@
   "updated_at": "2026-12-28T12:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T06:16:50.726531+00:00",
+  "generated_at_utc": "2026-12-28T06:21:53.268965+00:00",
   "news_raw": -0.05,
   "news_raw_uncapped": -0.05,
   "dedup_summary": {
@@ -86,7 +86,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
      "cluster": null,
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.43,
      "hard_event_match": null
     },
     {
@@ -147,7 +147,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.43,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -183,7 +183,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": 1.14,
+  "news_smoothed": 1.09,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -246,7 +246,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.14,
+    "favorable_score": 1.09,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -262,7 +262,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.14,
+    "favorable_score": -1.09,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -286,7 +286,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.14,
+    "favorable_score": 1.09,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -302,7 +302,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.14,
+    "favorable_score": -1.09,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -660,7 +660,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.44,
+    "composite_if_scored": -0.43,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -848,7 +848,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T06:17:01Z"
+  "generated_at_utc": "2026-12-28T06:22:04Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1434,7 +1434,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T06:17:04.313205+00:00",
+  "updated_at_utc": "2026-12-28T06:22:12.809416+00:00",
   "archived_entries": 1,
   "summary": {
    "n_closed": 0,
@@ -1751,7 +1751,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T06:16:42Z"
+  "generated_at_utc": "2026-12-28T06:21:41Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

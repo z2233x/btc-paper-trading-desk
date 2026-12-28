@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T20:17:46.243118+00:00",
+ "generated_at_utc": "2026-12-28T20:22:28.970688+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48689.35,
+  "live_at_export": 48678.98,
   "last_closed_close": 48593.23,
   "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T04:01:58+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T20:17:12.916217+00:00",
-  "news_raw": -0.86,
-  "news_raw_uncapped": -0.86,
+  "generated_at_utc": "2026-12-28T20:21:58.105813+00:00",
+  "news_raw": -0.85,
+  "news_raw_uncapped": -0.85,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 221,
+   "pool_items": 222,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:binance:hack_loss": 3
@@ -106,7 +106,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.36,
+     "composite_if_scored": -1.35,
      "hard_event_match": null
     },
     {
@@ -130,7 +130,7 @@
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "cluster": null,
-     "composite_if_scored": -2.15,
+     "composite_if_scored": -2.14,
      "hard_event_match": null
     },
     {
@@ -168,9 +168,15 @@
      "cluster": null,
      "composite_if_scored": 0.0,
      "hard_event_match": null
+    },
+    {
+     "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
+     "cluster": null,
+     "composite_if_scored": -1.25,
+     "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 13,
+   "hard_event_excluded_count": 14,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
@@ -184,7 +190,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.36,
+     "composite_if_scored": -1.35,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -204,7 +210,7 @@
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
-     "composite_if_scored": -2.15,
+     "composite_if_scored": -2.14,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -236,9 +242,14 @@
      "title": "COINTELEGRAPH: Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
      "composite_if_scored": 0.0,
      "excluded_reason": "retrospective_or_statistics:\\b(total|annual|yearly|year-to-date|ytd)\\b[^.]{0,40}\\b(theft|stolen|hacks?|losses)\\b"
+    },
+    {
+     "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
+     "composite_if_scored": -1.25,
+     "excluded_reason": "retrospective_old_case:christmas_reference_past"
     }
    ],
-   "retrospective_old_case_excluded_count": 13
+   "retrospective_old_case_excluded_count": 14
   },
   "news_smoothed": -0.85,
   "news_raw_auth_sq": null,
@@ -471,7 +482,7 @@
     "source": "unchainedcrypto.com",
     "direction_score": -8,
     "authenticity": 55,
-    "composite": -3.91,
+    "composite": -3.9,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 3,
     "cluster_latest_at": "2026-12-28T19:45:09.882000+00:00",
@@ -794,7 +805,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.36,
+    "composite_if_scored": -1.35,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -854,7 +865,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.15,
+    "composite_if_scored": -2.14,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -945,6 +956,21 @@
     "authenticity": 65,
     "composite": 0.0,
     "composite_if_scored": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
+   },
+   {
+    "type": "social",
+    "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
+    "url": "https://x.com/CoinDesk/status/2137644505385877889",
+    "published_at": "2026-12-28T20:19:00.609000+00:00",
+    "source": "x.com",
+    "direction_score": -5,
+    "authenticity": 25,
+    "composite": 0.0,
+    "composite_if_scored": -1.25,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1058,7 +1084,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T20:17:25Z"
+  "generated_at_utc": "2026-12-28T20:22:15Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1752,7 +1778,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T20:17:48.582099+00:00",
+  "updated_at_utc": "2026-12-28T20:22:31.918456+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1897,9 +1923,9 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T20:17:25.542556+00:00",
-  "events_total": 499,
-  "events_settled": 488,
+  "generated_at_utc": "2026-12-28T20:22:15.600471+00:00",
+  "events_total": 500,
+  "events_settled": 489,
   "events_pending": 11,
   "keywords_tracked": 106,
   "keywords": [
@@ -2240,11 +2266,11 @@
      "hit_rate": 0.613
     },
     "btc_240m": {
-     "n": 30,
-     "mean_ret_pct": 0.1893,
-     "median_ret_pct": 0.2534,
-     "signed_mean_pct": 0.1893,
-     "hit_rate": 0.667
+     "n": 31,
+     "mean_ret_pct": 0.2054,
+     "median_ret_pct": 0.3618,
+     "signed_mean_pct": 0.2054,
+     "hit_rate": 0.677
     },
     "eth_60m": {
      "n": 31,
@@ -2254,14 +2280,14 @@
      "hit_rate": 0.548
     },
     "eth_240m": {
-     "n": 30,
-     "mean_ret_pct": 0.1328,
-     "median_ret_pct": 0.2739,
-     "signed_mean_pct": 0.1328,
-     "hit_rate": 0.6
+     "n": 31,
+     "mean_ret_pct": 0.1646,
+     "median_ret_pct": 0.2809,
+     "signed_mean_pct": 0.1646,
+     "hit_rate": 0.613
     },
-    "suggested_weight": 0.23,
-    "suggested_basis": "n=30 shrink=0.60 signed_mean_4h=0.1893%"
+    "suggested_weight": 0.25,
+    "suggested_basis": "n=31 shrink=0.61 signed_mean_4h=0.2054%"
    },
    {
     "keyword": "fidelity-buying",
@@ -2624,6 +2650,42 @@
     "suggested_basis": "n=17 shrink=0.46 signed_mean_4h=0.1803%"
    },
    {
+    "keyword": "exploit",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 17,
+    "btc_60m": {
+     "n": 16,
+     "mean_ret_pct": -0.0341,
+     "median_ret_pct": 0.1176,
+     "signed_mean_pct": 0.0341,
+     "hit_rate": 0.438
+    },
+    "btc_240m": {
+     "n": 16,
+     "mean_ret_pct": 0.1295,
+     "median_ret_pct": 0.0815,
+     "signed_mean_pct": -0.1295,
+     "hit_rate": 0.375
+    },
+    "eth_60m": {
+     "n": 16,
+     "mean_ret_pct": 0.0069,
+     "median_ret_pct": 0.065,
+     "signed_mean_pct": -0.0069,
+     "hit_rate": 0.438
+    },
+    "eth_240m": {
+     "n": 16,
+     "mean_ret_pct": 0.1914,
+     "median_ret_pct": 0.2479,
+     "signed_mean_pct": -0.1914,
+     "hit_rate": 0.312
+    },
+    "suggested_weight": 0.12,
+    "suggested_basis": "n=16 shrink=0.44 signed_mean_4h=-0.1295%"
+   },
+   {
     "keyword": "fidelity-selling",
     "direction": -1,
     "current_weight": -3,
@@ -2658,42 +2720,6 @@
     },
     "suggested_weight": 1.09,
     "suggested_basis": "n=16 shrink=0.44 signed_mean_4h=-1.228%"
-   },
-   {
-    "keyword": "exploit",
-    "direction": -1,
-    "current_weight": -5,
-    "n_events": 16,
-    "btc_60m": {
-     "n": 16,
-     "mean_ret_pct": -0.0341,
-     "median_ret_pct": 0.1176,
-     "signed_mean_pct": 0.0341,
-     "hit_rate": 0.438
-    },
-    "btc_240m": {
-     "n": 16,
-     "mean_ret_pct": 0.1295,
-     "median_ret_pct": 0.0815,
-     "signed_mean_pct": -0.1295,
-     "hit_rate": 0.375
-    },
-    "eth_60m": {
-     "n": 16,
-     "mean_ret_pct": 0.0069,
-     "median_ret_pct": 0.065,
-     "signed_mean_pct": -0.0069,
-     "hit_rate": 0.438
-    },
-    "eth_240m": {
-     "n": 16,
-     "mean_ret_pct": 0.1914,
-     "median_ret_pct": 0.2479,
-     "signed_mean_pct": -0.1914,
-     "hit_rate": 0.312
-    },
-    "suggested_weight": 0.12,
-    "suggested_basis": "n=16 shrink=0.44 signed_mean_4h=-0.1295%"
    },
    {
     "keyword": "surges",
@@ -2888,11 +2914,11 @@
      "hit_rate": 0.615
     },
     "btc_240m": {
-     "n": 12,
-     "mean_ret_pct": 0.0815,
-     "median_ret_pct": 0.0191,
-     "signed_mean_pct": 0.0815,
-     "hit_rate": 0.667
+     "n": 13,
+     "mean_ret_pct": 0.1282,
+     "median_ret_pct": 0.0192,
+     "signed_mean_pct": 0.1282,
+     "hit_rate": 0.692
     },
     "eth_60m": {
      "n": 13,
@@ -2902,14 +2928,14 @@
      "hit_rate": 0.462
     },
     "eth_240m": {
-     "n": 12,
-     "mean_ret_pct": -0.1193,
-     "median_ret_pct": -0.0565,
-     "signed_mean_pct": -0.1193,
-     "hit_rate": 0.5
+     "n": 13,
+     "mean_ret_pct": -0.024,
+     "median_ret_pct": 0.1855,
+     "signed_mean_pct": -0.024,
+     "hit_rate": 0.538
     },
-    "suggested_weight": 0.06,
-    "suggested_basis": "n=12 shrink=0.38 signed_mean_4h=0.0815%"
+    "suggested_weight": 0.1,
+    "suggested_basis": "n=13 shrink=0.39 signed_mean_4h=0.1282%"
    },
    {
     "keyword": "sell",
@@ -5769,10 +5795,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T20:02:43.318898+00:00",
-   "last_msg_at_utc": "2026-12-28T20:11:04.108612+00:00",
-   "last_item_at_utc": "2026-12-28T20:11:04.123100+00:00",
-   "msgs_total": 17,
-   "items_total": 17,
+   "last_msg_at_utc": "2026-12-28T20:22:02.919439+00:00",
+   "last_item_at_utc": "2026-12-28T20:21:42.915019+00:00",
+   "msgs_total": 20,
+   "items_total": 19,
    "reconnects": 1,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5939,7 +5965,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T20:16:55Z"
+  "generated_at_utc": "2026-12-28T20:22:02Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

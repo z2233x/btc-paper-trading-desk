@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T20:07:56.481005+00:00",
+ "generated_at_utc": "2026-12-28T20:13:17.396668+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48691.97,
+  "live_at_export": 48709.11,
   "last_closed_close": 48593.23,
   "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
  },
@@ -79,9 +79,9 @@
   "updated_at": "2026-12-29T04:01:58+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T20:07:09.482937+00:00",
-  "news_raw": -0.88,
-  "news_raw_uncapped": -0.88,
+  "generated_at_utc": "2026-12-28T20:12:29.811268+00:00",
+  "news_raw": -0.87,
+  "news_raw_uncapped": -0.87,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
    "pool_items": 221,
@@ -130,7 +130,7 @@
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "cluster": null,
-     "composite_if_scored": -2.16,
+     "composite_if_scored": -2.15,
      "hard_event_match": null
     },
     {
@@ -204,7 +204,7 @@
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
-     "composite_if_scored": -2.16,
+     "composite_if_scored": -2.15,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -471,7 +471,7 @@
     "source": "unchainedcrypto.com",
     "direction_score": -8,
     "authenticity": 55,
-    "composite": -3.93,
+    "composite": -3.92,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 3,
     "cluster_latest_at": "2026-12-28T19:45:09.882000+00:00",
@@ -854,7 +854,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.16,
+    "composite_if_scored": -2.15,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1058,7 +1058,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T20:07:26Z"
+  "generated_at_utc": "2026-12-28T20:12:45Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1752,7 +1752,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T20:07:59.081773+00:00",
+  "updated_at_utc": "2026-12-28T20:13:19.911612+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1897,7 +1897,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T20:07:27.071312+00:00",
+  "generated_at_utc": "2026-12-28T20:12:56.694010+00:00",
   "events_total": 499,
   "events_settled": 487,
   "events_pending": 12,
@@ -2197,11 +2197,11 @@
     "current_weight": 3,
     "n_events": 32,
     "btc_60m": {
-     "n": 31,
-     "mean_ret_pct": -0.0075,
-     "median_ret_pct": -0.0284,
-     "signed_mean_pct": -0.0075,
-     "hit_rate": 0.484
+     "n": 32,
+     "mean_ret_pct": 0.0089,
+     "median_ret_pct": 0.008,
+     "signed_mean_pct": 0.0089,
+     "hit_rate": 0.5
     },
     "btc_240m": {
      "n": 30,
@@ -2211,11 +2211,11 @@
      "hit_rate": 0.7
     },
     "eth_60m": {
-     "n": 31,
-     "mean_ret_pct": 0.0292,
-     "median_ret_pct": 0.0846,
-     "signed_mean_pct": 0.0292,
-     "hit_rate": 0.516
+     "n": 32,
+     "mean_ret_pct": 0.0548,
+     "median_ret_pct": 0.1049,
+     "signed_mean_pct": 0.0548,
+     "hit_rate": 0.531
     },
     "eth_240m": {
      "n": 30,
@@ -5769,10 +5769,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T20:02:43.318898+00:00",
-   "last_msg_at_utc": "2026-12-28T20:05:13.955445+00:00",
-   "last_item_at_utc": "2026-12-28T20:05:14.081017+00:00",
-   "msgs_total": 16,
-   "items_total": 16,
+   "last_msg_at_utc": "2026-12-28T20:11:04.108612+00:00",
+   "last_item_at_utc": "2026-12-28T20:11:04.123100+00:00",
+   "msgs_total": 17,
+   "items_total": 17,
    "reconnects": 1,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5939,7 +5939,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T20:06:54Z"
+  "generated_at_utc": "2026-12-28T20:12:05Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T15:17:22.805058+00:00",
+ "generated_at_utc": "2026-12-28T15:22:33.458953+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48552.48,
+  "live_at_export": 48615.97,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,14 +79,15 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T15:17:00.626450+00:00",
-  "news_raw": 0.0,
-  "news_raw_uncapped": 0.0,
+  "generated_at_utc": "2026-12-28T15:22:04.543754+00:00",
+  "news_raw": -2.25,
+  "news_raw_uncapped": -2.25,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 187,
+   "pool_items": 191,
    "selected_events": 10,
    "selected_cluster_sizes": {
+    "event:coinbase:hack_loss": 1,
     "saylor": 4
    },
    "duplicates_suppressed_in_selected_clusters": 3,
@@ -106,7 +107,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.57,
+     "composite_if_scored": -1.56,
      "hard_event_match": null
     },
     {
@@ -118,7 +119,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.72,
+     "composite_if_scored": 1.71,
      "hard_event_match": null
     },
     {
@@ -178,7 +179,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.57,
+     "composite_if_scored": -1.56,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -188,7 +189,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.72,
+     "composite_if_scored": 1.71,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -209,7 +210,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": -0.11,
+  "news_smoothed": -0.2,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -293,7 +294,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.11,
+    "favorable_score": -0.2,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -309,7 +310,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.11,
+    "favorable_score": 0.2,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -326,9 +327,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:12:08.702297+00:00",
+     "last_at_utc": "2026-12-28T15:17:00.626450+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:12:08.702297+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:17:00.626450+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -342,7 +343,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.11,
+    "favorable_score": 0.2,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -359,9 +360,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:12:08.702297+00:00",
+     "last_at_utc": "2026-12-28T15:17:00.626450+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:12:08.702297+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:17:00.626450+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -373,7 +374,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.11,
+    "favorable_score": -0.2,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -389,7 +390,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.11,
+    "favorable_score": 0.2,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -406,9 +407,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:12:08.702297+00:00",
+     "last_at_utc": "2026-12-28T15:17:00.626450+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:12:08.702297+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:17:00.626450+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -422,7 +423,7 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.11,
+    "favorable_score": 0.2,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -439,15 +440,142 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T15:12:08.702297+00:00",
+     "last_at_utc": "2026-12-28T15:17:00.626450+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T19:12:08.702297+00:00"
+     "next_allowed_at_utc": "2026-12-28T19:17:00.626450+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "BARRONS: Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
+    "url": "https://view.tree.news/stories/zNwNg1WuTryfK8l_iEAlFA",
+    "published_at": "2026-12-28T15:21:02.442000+00:00",
+    "source": "view.tree.news",
+    "direction_score": -5,
+    "authenticity": 45,
+    "composite": -2.25,
+    "cluster": "event:coinbase:hack_loss",
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T15:21:02.442000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-hack",
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "BARRONS: Bitcoin Falls After Coinbase Hack, Pushing Crypto Toward Historic Loss",
+     "時": "2026-12-28T15:21:02.442000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "Strive Buys 94 BTC, Sells Over 2 Million Class A Shares",
+    "url": "",
+    "published_at": "2026-12-28T15:19:41.794000+00:00",
+    "source": "bloomberg",
+    "direction_score": 0,
+    "authenticity": 0,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T15:19:41.794000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+buys",
+     "-sells"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Strive Buys 94 BTC, Sells Over 2 Million Class A Shares",
+     "時": "2026-12-28T15:19:41.794000+00:00",
+     "地": null,
+     "物": [
+      "btc"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "WalletConnect (@WalletConnect)",
+    "url": "",
+    "published_at": "2026-12-28T15:19:25.352000+00:00",
+    "source": "",
+    "direction_score": 0,
+    "authenticity": 0,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T15:19:25.352000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "WalletConnect (@WalletConnect)",
+     "時": "2026-12-28T15:19:25.352000+00:00",
+     "地": null,
+     "物": [
+      "wallet"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "WalletConnect (@WalletConnect): Following our December 24 statement on unauthorized access to certain internal WalletConnect systems and data, all impacted parties have received notifications via email. The WalletConnect Network continues to remain fully operational, and users can safely continue to",
+    "url": "https://x.com/WalletConnect/status/2137569111890669860",
+    "published_at": "2026-12-28T15:19:25.352000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T15:19:25.352000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "WalletConnect (@WalletConnect): Following our December 24 statement on unauthorized access to certain internal WalletCon",
+     "時": "2026-12-28T15:19:25.352000+00:00",
+     "地": null,
+     "物": [
+      "wallet"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "ZEC: Zcash grant application: $20,000 to add shielded ZEC, Unified Addresses and Orchard proving to Fluid web wallet",
@@ -537,36 +665,6 @@
      "地": null,
      "物": [
       "robinhood"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Lisk (@Lisk): A frequently asked question about OUSD: who holds my money? Balances on Lisk are held as stablecoins in your own wallet, which Lisk never controls. While money moves on bank rails, like an incoming transfer or an outgoing payout, it is handled by Bridge, a Stripe company.",
-    "url": "https://x.com/Lisk/status/2137566455096827921",
-    "published_at": "2026-12-28T15:08:51.966000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T15:08:51.966000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Lisk (@Lisk): A frequently asked question about OUSD: who holds my money",
-     "時": "2026-12-28T15:08:51.966000+00:00",
-     "地": null,
-     "物": [
-      "wallet"
      ]
     }
    },
@@ -667,97 +765,6 @@
       "mstr"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "THE GUARDIAN: Was 2026 the year that bitcoin ran out of hype?",
-    "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-    "published_at": "2026-12-28T14:15:22.784000+00:00",
-    "source": "theguardian.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T14:15:22.784000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "THE GUARDIAN: Was 2026 the year that bitcoin ran out of hype",
-     "時": "2026-12-28T14:15:22.784000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "UNCHAINED: Strive Lifts Bitcoin Treasury to 44,444 BTC as Stock Sales Raise $26.7 Million",
-    "url": "https://unchainedcrypto.com/strive-lifts-bitcoin-treasury-to-44444-btc-as-stock-sales-raise-26-7-million",
-    "published_at": "2026-12-28T14:02:06.643000+00:00",
-    "source": "unchainedcrypto.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T14:02:06.643000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "UNCHAINED: Strive Lifts Bitcoin Treasury to 44,444 BTC as Stock Sales Raise $26",
-     "時": "2026-12-28T14:02:06.643000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "btc"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: Vietnam grants first crypto exchange license to SCEX",
-    "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex",
-    "published_at": "2026-12-28T13:49:10.822000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T13:49:10.822000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: Vietnam grants first crypto exchange license to SCEX",
-     "時": "2026-12-28T13:49:10.822000+00:00",
-     "地": null,
-     "物": [
-      "exchange"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -800,7 +807,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.57,
+    "composite_if_scored": -1.56,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -830,7 +837,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.72,
+    "composite_if_scored": 1.71,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1031,7 +1038,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T15:17:10Z"
+  "generated_at_utc": "2026-12-28T15:22:15Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1683,7 +1690,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T15:17:25.700453+00:00",
+  "updated_at_utc": "2026-12-28T15:22:36.277917+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1830,10 +1837,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T15:17:10.869369+00:00",
-  "events_total": 483,
+  "generated_at_utc": "2026-12-28T15:22:15.279779+00:00",
+  "events_total": 485,
   "events_settled": 467,
-  "events_pending": 16,
+  "events_pending": 18,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2166,11 +2173,11 @@
     "current_weight": 3,
     "n_events": 30,
     "btc_60m": {
-     "n": 28,
-     "mean_ret_pct": 0.0912,
-     "median_ret_pct": 0.0866,
-     "signed_mean_pct": 0.0912,
-     "hit_rate": 0.571
+     "n": 29,
+     "mean_ret_pct": 0.0891,
+     "median_ret_pct": 0.0444,
+     "signed_mean_pct": 0.0891,
+     "hit_rate": 0.586
     },
     "btc_240m": {
      "n": 27,
@@ -2180,11 +2187,11 @@
      "hit_rate": 0.63
     },
     "eth_60m": {
-     "n": 28,
-     "mean_ret_pct": 0.1181,
-     "median_ret_pct": 0.0323,
-     "signed_mean_pct": 0.1181,
-     "hit_rate": 0.536
+     "n": 29,
+     "mean_ret_pct": 0.1125,
+     "median_ret_pct": 0.0114,
+     "signed_mean_pct": 0.1125,
+     "hit_rate": 0.517
     },
     "eth_240m": {
      "n": 27,
@@ -2202,11 +2209,11 @@
     "current_weight": 3,
     "n_events": 30,
     "btc_60m": {
-     "n": 28,
-     "mean_ret_pct": -0.022,
-     "median_ret_pct": -0.0382,
-     "signed_mean_pct": -0.022,
-     "hit_rate": 0.464
+     "n": 29,
+     "mean_ret_pct": -0.0084,
+     "median_ret_pct": -0.0284,
+     "signed_mean_pct": -0.0084,
+     "hit_rate": 0.483
     },
     "btc_240m": {
      "n": 28,
@@ -2216,11 +2223,11 @@
      "hit_rate": 0.679
     },
     "eth_60m": {
-     "n": 28,
-     "mean_ret_pct": 0.018,
-     "median_ret_pct": 0.04,
-     "signed_mean_pct": 0.018,
-     "hit_rate": 0.5
+     "n": 29,
+     "mean_ret_pct": 0.0288,
+     "median_ret_pct": 0.0846,
+     "signed_mean_pct": 0.0288,
+     "hit_rate": 0.517
     },
     "eth_240m": {
      "n": 28,
@@ -2452,7 +2459,7 @@
     "keyword": "hack",
     "direction": -1,
     "current_weight": -5,
-    "n_events": 18,
+    "n_events": 19,
     "btc_60m": {
      "n": 17,
      "mean_ret_pct": -0.0837,
@@ -2845,6 +2852,42 @@
     "suggested_basis": "n=12 shrink=0.38 signed_mean_4h=-0.3227%"
    },
    {
+    "keyword": "buys",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 12,
+    "btc_60m": {
+     "n": 11,
+     "mean_ret_pct": 0.1708,
+     "median_ret_pct": 0.0444,
+     "signed_mean_pct": 0.1708,
+     "hit_rate": 0.636
+    },
+    "btc_240m": {
+     "n": 10,
+     "mean_ret_pct": 0.0814,
+     "median_ret_pct": 0.0143,
+     "signed_mean_pct": 0.0814,
+     "hit_rate": 0.6
+    },
+    "eth_60m": {
+     "n": 11,
+     "mean_ret_pct": 0.1337,
+     "median_ret_pct": -0.0168,
+     "signed_mean_pct": 0.1337,
+     "hit_rate": 0.455
+    },
+    "eth_240m": {
+     "n": 10,
+     "mean_ret_pct": -0.2157,
+     "median_ret_pct": -0.3303,
+     "signed_mean_pct": -0.2157,
+     "hit_rate": 0.4
+    },
+    "suggested_weight": 0.05,
+    "suggested_basis": "n=10 shrink=0.33 signed_mean_4h=0.0814%"
+   },
+   {
     "keyword": "xrp-sentiment",
     "direction": -1,
     "current_weight": -2,
@@ -2915,42 +2958,6 @@
     },
     "suggested_weight": -0.04,
     "suggested_basis": "n=12 shrink=0.38 signed_mean_4h=-0.0498%"
-   },
-   {
-    "keyword": "buys",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 11,
-    "btc_60m": {
-     "n": 10,
-     "mean_ret_pct": 0.185,
-     "median_ret_pct": 0.1157,
-     "signed_mean_pct": 0.185,
-     "hit_rate": 0.6
-    },
-    "btc_240m": {
-     "n": 10,
-     "mean_ret_pct": 0.0814,
-     "median_ret_pct": 0.0143,
-     "signed_mean_pct": 0.0814,
-     "hit_rate": 0.6
-    },
-    "eth_60m": {
-     "n": 10,
-     "mean_ret_pct": 0.1514,
-     "median_ret_pct": 0.0339,
-     "signed_mean_pct": 0.1514,
-     "hit_rate": 0.5
-    },
-    "eth_240m": {
-     "n": 10,
-     "mean_ret_pct": -0.2157,
-     "median_ret_pct": -0.3303,
-     "signed_mean_pct": -0.2157,
-     "hit_rate": 0.4
-    },
-    "suggested_weight": 0.05,
-    "suggested_basis": "n=10 shrink=0.33 signed_mean_4h=0.0814%"
    },
    {
     "keyword": "liquidated",
@@ -3282,11 +3289,11 @@
     "current_weight": 3,
     "n_events": 8,
     "btc_60m": {
-     "n": 7,
-     "mean_ret_pct": 0.291,
-     "median_ret_pct": 0.5094,
-     "signed_mean_pct": 0.291,
-     "hit_rate": 0.714
+     "n": 8,
+     "mean_ret_pct": 0.2583,
+     "median_ret_pct": 0.3125,
+     "signed_mean_pct": 0.2583,
+     "hit_rate": 0.75
     },
     "btc_240m": {
      "n": 6,
@@ -3296,11 +3303,11 @@
      "hit_rate": 0.667
     },
     "eth_60m": {
-     "n": 7,
-     "mean_ret_pct": 0.2659,
-     "median_ret_pct": 0.4367,
-     "signed_mean_pct": 0.2659,
-     "hit_rate": 0.714
+     "n": 8,
+     "mean_ret_pct": 0.2272,
+     "median_ret_pct": 0.3236,
+     "signed_mean_pct": 0.2272,
+     "hit_rate": 0.625
     },
     "eth_240m": {
      "n": 6,
@@ -4465,6 +4472,42 @@
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
+    "keyword": "sells",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": -0.0369,
+     "median_ret_pct": -0.0369,
+     "signed_mean_pct": 0.0369,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.0776,
+     "median_ret_pct": 0.0776,
+     "signed_mean_pct": -0.0776,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": -0.0696,
+     "median_ret_pct": -0.0696,
+     "signed_mean_pct": 0.0696,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.2036,
+     "median_ret_pct": 0.2036,
+     "signed_mean_pct": -0.2036,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
     "keyword": "approved",
     "direction": 1,
     "current_weight": 3,
@@ -4748,42 +4791,6 @@
      "median_ret_pct": 0.6904,
      "signed_mean_pct": 0.6904,
      "hit_rate": 1.0
-    },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
-   },
-   {
-    "keyword": "sells",
-    "direction": -1,
-    "current_weight": -3,
-    "n_events": 2,
-    "btc_60m": {
-     "n": 2,
-     "mean_ret_pct": -0.0369,
-     "median_ret_pct": -0.0369,
-     "signed_mean_pct": 0.0369,
-     "hit_rate": 0.5
-    },
-    "btc_240m": {
-     "n": 2,
-     "mean_ret_pct": 0.0776,
-     "median_ret_pct": 0.0776,
-     "signed_mean_pct": -0.0776,
-     "hit_rate": 0.5
-    },
-    "eth_60m": {
-     "n": 2,
-     "mean_ret_pct": -0.0696,
-     "median_ret_pct": -0.0696,
-     "signed_mean_pct": 0.0696,
-     "hit_rate": 0.5
-    },
-    "eth_240m": {
-     "n": 2,
-     "mean_ret_pct": 0.2036,
-     "median_ret_pct": 0.2036,
-     "signed_mean_pct": -0.2036,
-     "hit_rate": 0.5
     },
     "suggested_weight": null,
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
@@ -5745,10 +5752,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T15:11:39.692473+00:00",
-   "last_msg_at_utc": "2026-12-28T15:16:22.445160+00:00",
-   "last_item_at_utc": "2026-12-28T15:16:22.487535+00:00",
-   "msgs_total": 2,
-   "items_total": 2,
+   "last_msg_at_utc": "2026-12-28T15:19:24.582062+00:00",
+   "last_item_at_utc": "2026-12-28T15:19:04.413107+00:00",
+   "msgs_total": 4,
+   "items_total": 3,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5915,7 +5922,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T15:16:38Z"
+  "generated_at_utc": "2026-12-28T15:21:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

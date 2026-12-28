@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T22:22:18.604389+00:00",
+ "generated_at_utc": "2026-12-28T22:27:17.703953+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48618.06,
+  "live_at_export": 48621.27,
   "last_closed_close": 48593.23,
   "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T04:01:58+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T22:21:48.383850+00:00",
+  "generated_at_utc": "2026-12-28T22:26:49.349586+00:00",
   "news_raw": -1.7,
   "news_raw_uncapped": -1.7,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 230,
+   "pool_items": 231,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -104,7 +104,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.28,
+     "composite_if_scored": -1.27,
      "hard_event_match": null
     },
     {
@@ -116,7 +116,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.4,
+     "composite_if_scored": 1.39,
      "hard_event_match": null
     },
     {
@@ -134,7 +134,7 @@
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
      "cluster": null,
-     "composite_if_scored": -2.15,
+     "composite_if_scored": -2.14,
      "hard_event_match": null
     },
     {
@@ -170,7 +170,7 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -1.25,
+     "composite_if_scored": -1.24,
      "hard_event_match": null
     },
     {
@@ -200,7 +200,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.28,
+     "composite_if_scored": -1.27,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -210,7 +210,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.4,
+     "composite_if_scored": 1.39,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -225,7 +225,7 @@
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
-     "composite_if_scored": -2.15,
+     "composite_if_scored": -2.14,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -255,7 +255,7 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -1.25,
+     "composite_if_scored": -1.24,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     }
    ],
@@ -478,6 +478,38 @@
   },
   "news_items": [
    {
+    "type": "social",
+    "title": "The White House (@WhiteHouse): Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland ELIMINATING A DIRECT THREAT TO THE AMERICAN HOMELAND: President Trump will never allow a hostile communist regime to develop and deploy lethal weapons capable of threateni",
+    "url": "https://x.com/WhiteHouse/status/2137675730158813626",
+    "published_at": "2026-12-28T22:23:05.399000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T22:23:05.399000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "The White House (@WhiteHouse): Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American ",
+     "時": "2026-12-28T22:23:05.399000+00:00",
+     "地": [
+      "u.s."
+     ],
+     "物": null
+    }
+   },
+   {
     "type": "news",
     "title": "CROWDFUNDINSIDER: Mt. Gox Moves $1.66B in Bitcoin : What the Sudden BTC Transfer Means for Creditors and Crypto Markets",
     "url": "https://www.crowdfundinsider.com/2026/12/332727-mt-gox-moves-1-66b-in-bitcoin-what-the-sudden-btc-transfer-means-for-creditors-and-crypto-markets",
@@ -674,36 +706,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/864/377/995/170/739/original/850fbfab3488d0c1.mp4",
-    "url": "https://truthsocial.com/@realDonaldTrump/117866137126861663",
-    "published_at": "2026-12-28T21:48:44.673000+00:00",
-    "source": "truthsocial.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T21:48:44.673000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Donald J",
-     "時": "2026-12-28T21:48:44.673000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
     "type": "news",
     "title": "UNCHAINED: Lido Lays Out a Plan to Protect 9.6 Million Staked ETH From Quantum Computers",
     "url": "https://unchainedcrypto.com/lido-lays-out-a-plan-to-protect-9-6-million-staked-eth-from-quantum-computers",
@@ -843,7 +845,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.28,
+    "composite_if_scored": -1.27,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -873,7 +875,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.4,
+    "composite_if_scored": 1.39,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -918,7 +920,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.15,
+    "composite_if_scored": -2.14,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1008,7 +1010,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.25,
+    "composite_if_scored": -1.24,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1143,7 +1145,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T22:22:01Z"
+  "generated_at_utc": "2026-12-28T22:27:04Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1837,7 +1839,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T22:22:21.837948+00:00",
+  "updated_at_utc": "2026-12-28T22:27:19.509604+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1984,7 +1986,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T22:22:01.785457+00:00",
+  "generated_at_utc": "2026-12-28T22:27:04.146729+00:00",
   "events_total": 502,
   "events_settled": 494,
   "events_pending": 8,
@@ -4192,11 +4194,11 @@
     "current_weight": 2,
     "n_events": 4,
     "btc_60m": {
-     "n": 3,
-     "mean_ret_pct": 0.1042,
-     "median_ret_pct": 0.2495,
-     "signed_mean_pct": 0.1042,
-     "hit_rate": 0.667
+     "n": 4,
+     "mean_ret_pct": -0.0332,
+     "median_ret_pct": -0.071,
+     "signed_mean_pct": -0.0332,
+     "hit_rate": 0.5
     },
     "btc_240m": {
      "n": 3,
@@ -4206,11 +4208,11 @@
      "hit_rate": 0.333
     },
     "eth_60m": {
-     "n": 3,
-     "mean_ret_pct": 0.2566,
-     "median_ret_pct": 0.2233,
-     "signed_mean_pct": 0.2566,
-     "hit_rate": 0.667
+     "n": 4,
+     "mean_ret_pct": 0.085,
+     "median_ret_pct": -0.0197,
+     "signed_mean_pct": 0.085,
+     "hit_rate": 0.5
     },
     "eth_240m": {
      "n": 3,
@@ -5906,10 +5908,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T21:06:32.794802+00:00",
-   "last_msg_at_utc": "2026-12-28T22:19:05.361107+00:00",
-   "last_item_at_utc": "2026-12-28T22:19:05.383392+00:00",
-   "msgs_total": 13,
-   "items_total": 13,
+   "last_msg_at_utc": "2026-12-28T22:23:04.669483+00:00",
+   "last_item_at_utc": "2026-12-28T22:23:04.680021+00:00",
+   "msgs_total": 14,
+   "items_total": 14,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6105,7 +6107,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T22:21:37Z"
+  "generated_at_utc": "2026-12-28T22:26:38Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

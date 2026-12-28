@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T16:37:24.844035+00:00",
+ "generated_at_utc": "2026-12-28T16:42:24.136226+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48380.09,
+  "live_at_export": 48382.5,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T16:36:52.188088+00:00",
+  "generated_at_utc": "2026-12-28T16:41:54.385252+00:00",
   "news_raw": 6.75,
   "news_raw_uncapped": 6.75,
   "dedup_summary": {
@@ -95,7 +95,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": null,
-     "composite_if_scored": -0.96,
+     "composite_if_scored": -0.95,
      "hard_event_match": null
     },
     {
@@ -107,7 +107,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.51,
+     "composite_if_scored": -1.5,
      "hard_event_match": null
     },
     {
@@ -145,7 +145,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-     "composite_if_scored": -0.96,
+     "composite_if_scored": -0.95,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -155,7 +155,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.51,
+     "composite_if_scored": -1.5,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -186,7 +186,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": 1.08,
+  "news_smoothed": 1.32,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -223,7 +223,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.08,
+    "favorable_score": 1.32,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 2,
@@ -239,7 +239,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.08,
+    "favorable_score": -1.32,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -272,7 +272,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.08,
+    "favorable_score": -1.32,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -303,7 +303,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.08,
+    "favorable_score": 1.32,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 2,
@@ -319,7 +319,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.08,
+    "favorable_score": -1.32,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -352,7 +352,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.08,
+    "favorable_score": -1.32,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -706,7 +706,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -0.96,
+    "composite_if_scored": -0.95,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -736,7 +736,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.51,
+    "composite_if_scored": -1.5,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -925,7 +925,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T16:37:06Z"
+  "generated_at_utc": "2026-12-28T16:42:08Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1598,7 +1598,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T16:37:27.268508+00:00",
+  "updated_at_utc": "2026-12-28T16:42:26.288751+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1743,10 +1743,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T16:37:06.596868+00:00",
+  "generated_at_utc": "2026-12-28T16:42:08.348534+00:00",
   "events_total": 489,
-  "events_settled": 472,
-  "events_pending": 17,
+  "events_settled": 473,
+  "events_pending": 16,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2374,11 +2374,11 @@
      "hit_rate": 0.579
     },
     "btc_240m": {
-     "n": 15,
-     "mean_ret_pct": -0.2907,
-     "median_ret_pct": 0.0136,
-     "signed_mean_pct": 0.2907,
-     "hit_rate": 0.467
+     "n": 16,
+     "mean_ret_pct": -0.2696,
+     "median_ret_pct": 0.0198,
+     "signed_mean_pct": 0.2696,
+     "hit_rate": 0.438
     },
     "eth_60m": {
      "n": 19,
@@ -2388,14 +2388,14 @@
      "hit_rate": 0.579
     },
     "eth_240m": {
-     "n": 15,
-     "mean_ret_pct": -0.3708,
-     "median_ret_pct": -0.4942,
-     "signed_mean_pct": 0.3708,
-     "hit_rate": 0.533
+     "n": 16,
+     "mean_ret_pct": -0.3398,
+     "median_ret_pct": -0.1843,
+     "signed_mean_pct": 0.3398,
+     "hit_rate": 0.5
     },
-    "suggested_weight": -0.25,
-    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=0.2907%"
+    "suggested_weight": -0.24,
+    "suggested_basis": "n=16 shrink=0.44 signed_mean_4h=0.2696%"
    },
    {
     "keyword": "sol-sentiment",
@@ -5615,10 +5615,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T15:11:39.692473+00:00",
-   "last_msg_at_utc": "2026-12-28T16:29:32.604062+00:00",
-   "last_item_at_utc": "2026-12-28T16:29:32.644514+00:00",
-   "msgs_total": 30,
-   "items_total": 30,
+   "last_msg_at_utc": "2026-12-28T16:41:15.625092+00:00",
+   "last_item_at_utc": "2026-12-28T16:41:15.657912+00:00",
+   "msgs_total": 31,
+   "items_total": 31,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5785,7 +5785,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T16:36:39Z"
+  "generated_at_utc": "2026-12-28T16:41:37Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

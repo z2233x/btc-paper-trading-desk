@@ -110,3 +110,9 @@
 
 - **首屏圖表修復＋距觸發距離列（2026-12-28 使用者同意改善提案 1）**：首屏新增 BTC 4h K線 canvas 圖（`/api/quant` 新增 `chart.bars` 最近 72 根已收盤 K 棒＋布林上/中/下軌，價格軸右側、時間軸台北時間、每線圖例標價格；持倉時加進場/硬停損/有效出場線，現價虛線）；quant 未到/失敗時以 feed 布林軌道水平線＋現價兜底，永不空白（原首屏無 K 線圖、只有價格與薄布林條，看似空白；另補 `score-track` 缺失 CSS）。策略文字改整行換行不截斷。距觸發列：距做多觸發上軌/做空觸發下軌的金額、%、ATR 倍數（feed `engine.bollinger`＋`atr14`＋現價 WS 優先、否則 feed 快照）＋下一根 4h 收盤台北時間與秒倒數；已越軌標「待收盤確認嚴格穿越」；軌道收盤重算，距離僅供參考。
 - **反事實帳本（2026-12-28 使用者同意改善提案 3，純記錄不干擾主帳）**：`quant/service.js buildCounterfactual` 以主帳規則前瞻訊號為母體，逐筆判定訊號品質過濾（量能≥1.2x 且布林寬度百分位≤80%）/風控閘門（硬事件禁開、連虧/波動縮倉）若套用是否擋下，記錄假設進出場、淨報酬、被擋份額損益、峰值捕獲率（同主帳口徑：次根開盤、2ATR 硬停損盤中、2.5ATR 移停＋1.5ATR/60% 鎖定、成本 0.07%/邊、risk 1% notional≤1）。類別可重疊分別計數＋不重複合計，縮倉只計被縮掉份額；持倉/待進場先入帳 open/pending；硬事件需訊號根收盤時伺服器快照，缺失標 unknown 不臆測。完成 ≥10 筆才標 ready 比較期望值（附未被擋對照組），未滿只顯示累積進度。網站量化面板顯示；Muse 端 `feed_export.py` 每輪向站上 `/api/quant` 同步條目歸檔至 `counterfactual_archive.json`（id 去重、open 結算後覆寫）並嵌入 feed `counterfactual_ledger`，抓取失敗不阻擋 feed。需重新部署後網站才開始產生條目、歸檔才有資料。
+
+## repo 改私人：feed 改授權抓取（2026-12-28，使用者同意）
+- 使用者將 GitHub repo 改私人後，公開 raw feed 連結回 404，網站只能顯示舊快取；feed 推送端（Muse 授權通道）不受影響，授權 API 讀 feed 分支正常。
+- `server.js` 改授權抓取：部署環境變數 `BTC_FEED_TOKEN`（或 `GITHUB_TOKEN`）有值時，帶 `Authorization: Bearer` 呼叫 GitHub Contents API（`application/vnd.github.raw+json`）讀 `feed` 分支 `btc_feed.json`；無 token 退回 raw 公開連結。token 只送 `api.github.com`/`raw.githubusercontent.com`，不進前端、不進回應、不進 log；`/api/health` 只回 `feedAuthConfigured` 布林與 `feedError` 摘要供部署驗證。
+- **重新部署時必做**：在 Cloud Run 設定 `BTC_FEED_TOKEN`＝fine-grained PAT、只限本 repo、Contents 唯讀（不要拿有寫入權限的 token 放網站；建議 Secret Manager 掛載）。沒設 token 網站仍抓不到 feed。部署後驗證 `/api/health`：`feedAuthConfigured: true`、`feedError: null`、`hasFeed: true`，且 `/api/btc-feed` 的 `generated_at_utc` 為近期。
+- token 絕不寫進程式碼/repo/前端/聊天；改 `server.js` 前一樣先拉遠端 main 最新版。

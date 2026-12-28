@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T08:02:30.512653+00:00",
+ "generated_at_utc": "2026-12-28T08:08:17.440913+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 47962.2,
+  "live_at_export": 47985.94,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T08:02:12.927814+00:00",
+  "generated_at_utc": "2026-12-28T08:07:50.389944+00:00",
   "news_raw": -0.9,
   "news_raw_uncapped": -0.9,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 113,
+   "pool_items": 114,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -122,7 +122,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.93,
+     "composite_if_scored": -1.92,
      "hard_event_match": null
     },
     {
@@ -140,7 +140,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -1.22,
+     "composite_if_scored": -1.21,
      "hard_event_match": null
     }
    ],
@@ -163,7 +163,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.93,
+     "composite_if_scored": -1.92,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -178,13 +178,13 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -1.22,
+     "composite_if_scored": -1.21,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     }
    ],
    "retrospective_old_case_excluded_count": 7
   },
-  "news_smoothed": 0.28,
+  "news_smoothed": 0.23,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -247,7 +247,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.28,
+    "favorable_score": 0.23,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -263,8 +263,8 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.28,
-    "action": "放寬移動停利（硬事件有利）",
+    "favorable_score": -0.23,
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -278,14 +278,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
-     "last_direction": "tighten",
-     "last_at_utc": "2026-12-25T13:21:53.188506+00:00",
-     "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-25T17:21:53.188506+00:00"
+     "active": true,
+     "last_direction": "loosen",
+     "last_at_utc": "2026-12-28T08:02:12.927814+00:00",
+     "last_pct": 15,
+     "next_allowed_at_utc": "2026-12-28T12:02:12.927814+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 15
+    "effective_pct": 0
    },
    "current_position": {
     "dir": -1,
@@ -296,8 +296,8 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.28,
-    "action": "放寬移動停利（硬事件有利）",
+    "favorable_score": -0.23,
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -311,14 +311,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
-     "last_direction": "tighten",
-     "last_at_utc": "2026-12-25T13:21:53.188506+00:00",
-     "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-25T17:21:53.188506+00:00"
+     "active": true,
+     "last_direction": "loosen",
+     "last_at_utc": "2026-12-28T08:02:12.927814+00:00",
+     "last_pct": 15,
+     "next_allowed_at_utc": "2026-12-28T12:02:12.927814+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 15
+    "effective_pct": 0
    }
   },
   "hypothetical_adjustment": {
@@ -327,7 +327,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.28,
+    "favorable_score": 0.23,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -343,8 +343,8 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.28,
-    "action": "放寬移動停利（硬事件有利）",
+    "favorable_score": -0.23,
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -358,14 +358,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
-     "last_direction": "tighten",
-     "last_at_utc": "2026-12-25T13:21:53.188506+00:00",
-     "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-25T17:21:53.188506+00:00"
+     "active": true,
+     "last_direction": "loosen",
+     "last_at_utc": "2026-12-28T08:02:12.927814+00:00",
+     "last_pct": 15,
+     "next_allowed_at_utc": "2026-12-28T12:02:12.927814+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 15
+    "effective_pct": 0
    },
    "current_position": {
     "dir": -1,
@@ -376,8 +376,8 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.28,
-    "action": "放寬移動停利（硬事件有利）",
+    "favorable_score": -0.23,
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -391,17 +391,47 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
-     "last_direction": "tighten",
-     "last_at_utc": "2026-12-25T13:21:53.188506+00:00",
-     "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-25T17:21:53.188506+00:00"
+     "active": true,
+     "last_direction": "loosen",
+     "last_at_utc": "2026-12-28T08:02:12.927814+00:00",
+     "last_pct": 15,
+     "next_allowed_at_utc": "2026-12-28T12:02:12.927814+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 15
+    "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Orochi Network (@OrochiNetwork): Orochi Network 2026 Recap: Built for Verifiable Data Verifiable Data will become the default expectation in every industry. Long before privacy and post-quantum security became urgent industry topics, Orochi Network committed to one thesis: Verifiable Data is the fou",
+    "url": "https://x.com/OrochiNetwork/status/2137459242676400212",
+    "published_at": "2026-12-28T08:02:50.655000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T08:02:50.655000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Orochi Network (@OrochiNetwork): Orochi Network 2026 Recap: Built for Verifiable Data Verifiable Data will become the de",
+     "時": "2026-12-28T08:02:50.655000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "Binance Will Cease Support for Deposits and Withdrawals of Tokens on Selected Networks - 2027-01-03",
@@ -529,38 +559,6 @@
       "bitcoin",
       "btc"
      ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): Trump Says US Launched Precision Strike on Cuba, Destroying Military Facility and Naval Shipyard in Havana U.S. President Donald Trump said in a Truth Social post that the U.S. had launched a precision strike against Cuba aimed at eliminating its offensive drone and mi",
-    "url": "https://x.com/WuBlockchain/status/2137451020666245127",
-    "published_at": "2026-12-28T07:30:10.332000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T07:30:10.332000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Wu Blockchain (@WuBlockchain): Trump Says US Launched Precision Strike on Cuba, Destroying Military Facility and Naval S",
-     "時": "2026-12-28T07:30:10.332000+00:00",
-     "地": [
-      "u.s."
-     ],
-     "物": null
     }
    },
    {
@@ -794,7 +792,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.93,
+    "composite_if_scored": -1.92,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -839,7 +837,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.22,
+    "composite_if_scored": -1.21,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -914,7 +912,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T08:02:30Z"
+  "generated_at_utc": "2026-12-28T08:08:17Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1520,7 +1518,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T08:02:32.869020+00:00",
+  "updated_at_utc": "2026-12-28T08:08:20.613005+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1723,10 +1721,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T06:56:41.988988+00:00",
-   "last_msg_at_utc": "2026-12-28T08:00:10.769058+00:00",
-   "last_item_at_utc": "2026-12-28T08:00:01.430939+00:00",
-   "msgs_total": 29,
-   "items_total": 28,
+   "last_msg_at_utc": "2026-12-28T08:02:49.937920+00:00",
+   "last_item_at_utc": "2026-12-28T08:02:49.945645+00:00",
+   "msgs_total": 30,
+   "items_total": 30,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1866,7 +1864,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T08:01:49Z"
+  "generated_at_utc": "2026-12-28T08:07:11Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T14:27:36.603300+00:00",
+ "generated_at_utc": "2026-12-28T14:32:43.795073+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48441.38,
+  "live_at_export": null,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T14:26:58.482360+00:00",
+  "generated_at_utc": "2026-12-28T14:32:16.531843+00:00",
   "news_raw": 0.0,
   "news_raw_uncapped": 0.0,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 180,
+   "pool_items": 178,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "saylor": 4
@@ -118,7 +118,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.76,
+     "composite_if_scored": 1.75,
      "hard_event_match": null
     },
     {
@@ -182,7 +182,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.76,
+     "composite_if_scored": 1.75,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -315,9 +315,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T14:21:59.525064+00:00",
+     "last_at_utc": "2026-12-28T14:26:58.482360+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T18:21:59.525064+00:00"
+     "next_allowed_at_utc": "2026-12-28T18:26:58.482360+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -348,9 +348,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T14:21:59.525064+00:00",
+     "last_at_utc": "2026-12-28T14:26:58.482360+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T18:21:59.525064+00:00"
+     "next_allowed_at_utc": "2026-12-28T18:26:58.482360+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -395,9 +395,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T14:21:59.525064+00:00",
+     "last_at_utc": "2026-12-28T14:26:58.482360+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T18:21:59.525064+00:00"
+     "next_allowed_at_utc": "2026-12-28T18:26:58.482360+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -428,9 +428,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-28T14:21:59.525064+00:00",
+     "last_at_utc": "2026-12-28T14:26:58.482360+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-28T18:21:59.525064+00:00"
+     "next_allowed_at_utc": "2026-12-28T18:26:58.482360+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -821,7 +821,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.76,
+    "composite_if_scored": 1.75,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -925,10 +925,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "okx_fallback",
+   "price_source": "binance_vision",
    "sim_last_bar_utc": "2026-12-28T08:00:00Z",
-   "last_close": 48148.6,
-   "bars": 1199
+   "last_close": 48152.4,
+   "bars": 999
   },
   "summaries": {
    "baseline": {
@@ -949,7 +949,7 @@
     "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48598.9,
+     "entry_px": 48596.83,
      "lock_floor": null,
      "news_early_lock": false,
      "news_tighten": false,
@@ -976,7 +976,7 @@
     "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48598.9,
+     "entry_px": 48596.83,
      "lock_floor": null,
      "news_early_lock": false,
      "news_tighten": false,
@@ -1007,7 +1007,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T14:27:19Z"
+  "generated_at_utc": "2026-12-28T14:32:31Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1659,7 +1659,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T14:27:39.829843+00:00",
+  "updated_at_utc": "2026-12-28T14:32:47.192203+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1806,10 +1806,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T14:27:20.122402+00:00",
+  "generated_at_utc": "2026-12-28T14:32:31.472225+00:00",
   "events_total": 481,
-  "events_settled": 463,
-  "events_pending": 18,
+  "events_settled": 464,
+  "events_pending": 17,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2581,11 +2581,11 @@
      "hit_rate": 0.438
     },
     "btc_240m": {
-     "n": 15,
-     "mean_ret_pct": 0.1193,
-     "median_ret_pct": 0.0446,
-     "signed_mean_pct": -0.1193,
-     "hit_rate": 0.4
+     "n": 16,
+     "mean_ret_pct": 0.1295,
+     "median_ret_pct": 0.0815,
+     "signed_mean_pct": -0.1295,
+     "hit_rate": 0.375
     },
     "eth_60m": {
      "n": 16,
@@ -2595,14 +2595,14 @@
      "hit_rate": 0.438
     },
     "eth_240m": {
-     "n": 15,
-     "mean_ret_pct": 0.2017,
-     "median_ret_pct": 0.2873,
-     "signed_mean_pct": -0.2017,
-     "hit_rate": 0.333
+     "n": 16,
+     "mean_ret_pct": 0.1914,
+     "median_ret_pct": 0.2479,
+     "signed_mean_pct": -0.1914,
+     "hit_rate": 0.312
     },
-    "suggested_weight": 0.1,
-    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=-0.1193%"
+    "suggested_weight": 0.12,
+    "suggested_basis": "n=16 shrink=0.44 signed_mean_4h=-0.1295%"
    },
    {
     "keyword": "surges",
@@ -5713,10 +5713,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T13:16:37.537892+00:00",
-   "last_msg_at_utc": "2026-12-28T14:24:01.461860+00:00",
-   "last_item_at_utc": "2026-12-28T14:24:01.471212+00:00",
-   "msgs_total": 33,
-   "items_total": 33,
+   "last_msg_at_utc": "2026-12-28T14:30:53.085954+00:00",
+   "last_item_at_utc": "2026-12-28T14:30:53.102426+00:00",
+   "msgs_total": 34,
+   "items_total": 34,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5883,7 +5883,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T14:26:41Z"
+  "generated_at_utc": "2026-12-28T14:31:58Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

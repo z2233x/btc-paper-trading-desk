@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T10:16:59.209172+00:00",
+ "generated_at_utc": "2026-12-28T10:22:01.454482+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48304.34,
+  "live_at_export": 48323.64,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T10:16:48.703305+00:00",
+  "generated_at_utc": "2026-12-28T10:21:51.168800+00:00",
   "news_raw": -1.05,
   "news_raw_uncapped": -1.05,
   "dedup_summary": {
@@ -92,7 +92,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
      "cluster": null,
-     "composite_if_scored": -0.35,
+     "composite_if_scored": -0.34,
      "hard_event_match": null
     },
     {
@@ -140,7 +140,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -1.07,
+     "composite_if_scored": -1.06,
      "hard_event_match": null
     }
    ],
@@ -148,7 +148,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
-     "composite_if_scored": -0.35,
+     "composite_if_scored": -0.34,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -178,7 +178,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -1.07,
+     "composite_if_scored": -1.06,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     }
    ],
@@ -720,7 +720,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.35,
+    "composite_if_scored": -0.34,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -831,7 +831,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.07,
+    "composite_if_scored": -1.06,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -906,7 +906,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T10:16:59Z"
+  "generated_at_utc": "2026-12-28T10:22:01Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1512,7 +1512,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T10:17:00.912195+00:00",
+  "updated_at_utc": "2026-12-28T10:22:04.059188+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1858,7 +1858,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T10:16:39Z"
+  "generated_at_utc": "2026-12-28T10:21:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

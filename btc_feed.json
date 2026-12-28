@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T18:07:22.678493+00:00",
+ "generated_at_utc": "2026-12-28T18:12:30.093524+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48520.18,
+  "live_at_export": 48552.26,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T18:06:51.367071+00:00",
-  "news_raw": -2.75,
-  "news_raw_uncapped": -2.75,
+  "generated_at_utc": "2026-12-28T18:11:55.646429+00:00",
+  "news_raw": -4.55,
+  "news_raw_uncapped": -4.55,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 216,
+   "pool_items": 217,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 3
@@ -94,7 +94,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": null,
-     "composite_if_scored": -0.92,
+     "composite_if_scored": -0.91,
      "hard_event_match": null
     },
     {
@@ -162,7 +162,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-     "composite_if_scored": -0.92,
+     "composite_if_scored": -0.91,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -218,7 +218,7 @@
    ],
    "retrospective_old_case_excluded_count": 11
   },
-  "news_smoothed": 0.25,
+  "news_smoothed": 0.05,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -255,7 +255,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.25,
+    "favorable_score": 0.05,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -271,7 +271,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -0.25,
+    "favorable_score": -0.05,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -304,7 +304,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.25,
+    "favorable_score": -0.05,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -335,7 +335,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.25,
+    "favorable_score": 0.05,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -351,7 +351,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -0.25,
+    "favorable_score": -0.05,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -384,7 +384,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.25,
+    "favorable_score": -0.05,
     "action": "不調整",
     "direction": null,
     "pct": 0,
@@ -410,6 +410,38 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "THE STREET: Economist who called 2008 crash says 'ride Bitcoin down to zero'",
+    "url": "https://www.thestreet.com/crypto/markets/economist-who-called-2008-crash-says-ride-bitcoin-down-to-zero",
+    "published_at": "2026-12-28T18:10:08.026000+00:00",
+    "source": "thestreet.com",
+    "direction_score": -4,
+    "authenticity": 45,
+    "composite": -1.8,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T18:10:08.026000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-crash"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "THE STREET: Economist who called 2008 crash says 'ride Bitcoin down to zero'",
+     "時": "2026-12-28T18:10:08.026000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "AltLayer (@alt_layer): .@Starknet targets a PQ L1 testnet for mid-January. @injective voters back a PQ testnet. Today’s PQ Brief also covers @kaspaunchained's Testnet 14 release, Bitcoin’s RegScript draft and @Zcash recovery testing on private networks. Listen ↓ https://pqbrief.com/episodes/2026-12-",
@@ -687,34 +719,6 @@
       "quantum"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "HOOD: This Year in Crypto: 2026",
-    "url": "https://robinhood.com/us/en/newsroom/this-year-in-crypto-2026",
-    "published_at": "2026-12-28T17:20:45.506000+00:00",
-    "source": "robinhood.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T17:20:45.506000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "HOOD: This Year in Crypto: 2026",
-     "時": "2026-12-28T17:20:45.506000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -727,7 +731,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -0.92,
+    "composite_if_scored": -0.91,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -991,7 +995,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T18:07:03Z"
+  "generated_at_utc": "2026-12-28T18:12:08Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1664,7 +1668,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T18:07:25.332622+00:00",
+  "updated_at_utc": "2026-12-28T18:12:33.009520+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1809,10 +1813,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T18:07:04.059264+00:00",
-  "events_total": 493,
+  "generated_at_utc": "2026-12-28T18:12:13.103325+00:00",
+  "events_total": 494,
   "events_settled": 479,
-  "events_pending": 14,
+  "events_pending": 15,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2253,11 +2257,11 @@
     "current_weight": -5,
     "n_events": 23,
     "btc_60m": {
-     "n": 21,
-     "mean_ret_pct": -0.0768,
-     "median_ret_pct": -0.1647,
-     "signed_mean_pct": 0.0768,
-     "hit_rate": 0.619
+     "n": 22,
+     "mean_ret_pct": -0.077,
+     "median_ret_pct": -0.1466,
+     "signed_mean_pct": 0.077,
+     "hit_rate": 0.636
     },
     "btc_240m": {
      "n": 17,
@@ -2267,11 +2271,11 @@
      "hit_rate": 0.471
     },
     "eth_60m": {
-     "n": 21,
-     "mean_ret_pct": -0.098,
-     "median_ret_pct": -0.1404,
-     "signed_mean_pct": 0.098,
-     "hit_rate": 0.619
+     "n": 22,
+     "mean_ret_pct": -0.1007,
+     "median_ret_pct": -0.1485,
+     "signed_mean_pct": 0.1007,
+     "hit_rate": 0.636
     },
     "eth_240m": {
      "n": 17,
@@ -3436,6 +3440,42 @@
     "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=0.1192%"
    },
    {
+    "keyword": "crash",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.0696,
+     "median_ret_pct": 0.1223,
+     "signed_mean_pct": -0.0696,
+     "hit_rate": 0.4
+    },
+    "btc_240m": {
+     "n": 5,
+     "mean_ret_pct": 0.6823,
+     "median_ret_pct": 0.4659,
+     "signed_mean_pct": -0.6823,
+     "hit_rate": 0.2
+    },
+    "eth_60m": {
+     "n": 5,
+     "mean_ret_pct": -0.0768,
+     "median_ret_pct": 0.0422,
+     "signed_mean_pct": 0.0768,
+     "hit_rate": 0.4
+    },
+    "eth_240m": {
+     "n": 5,
+     "mean_ret_pct": 1.0974,
+     "median_ret_pct": 1.9319,
+     "signed_mean_pct": -1.0974,
+     "hit_rate": 0.2
+    },
+    "suggested_weight": 0.27,
+    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.6823%"
+   },
+   {
     "keyword": "compromised",
     "direction": -1,
     "current_weight": -4,
@@ -3794,42 +3834,6 @@
     },
     "suggested_weight": 0.33,
     "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.8368%"
-   },
-   {
-    "keyword": "crash",
-    "direction": -1,
-    "current_weight": -4,
-    "n_events": 5,
-    "btc_60m": {
-     "n": 5,
-     "mean_ret_pct": 0.0696,
-     "median_ret_pct": 0.1223,
-     "signed_mean_pct": -0.0696,
-     "hit_rate": 0.4
-    },
-    "btc_240m": {
-     "n": 5,
-     "mean_ret_pct": 0.6823,
-     "median_ret_pct": 0.4659,
-     "signed_mean_pct": -0.6823,
-     "hit_rate": 0.2
-    },
-    "eth_60m": {
-     "n": 5,
-     "mean_ret_pct": -0.0768,
-     "median_ret_pct": 0.0422,
-     "signed_mean_pct": 0.0768,
-     "hit_rate": 0.4
-    },
-    "eth_240m": {
-     "n": 5,
-     "mean_ret_pct": 1.0974,
-     "median_ret_pct": 1.9319,
-     "signed_mean_pct": -1.0974,
-     "hit_rate": 0.2
-    },
-    "suggested_weight": 0.27,
-    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.6823%"
    },
    {
     "keyword": "accumulation",
@@ -5681,10 +5685,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T17:35:54.648323+00:00",
-   "last_msg_at_utc": "2026-12-28T18:00:59.996353+00:00",
-   "last_item_at_utc": "2026-12-28T18:01:00.023438+00:00",
-   "msgs_total": 18,
-   "items_total": 18,
+   "last_msg_at_utc": "2026-12-28T18:10:12.824489+00:00",
+   "last_item_at_utc": "2026-12-28T18:10:12.277155+00:00",
+   "msgs_total": 20,
+   "items_total": 19,
    "reconnects": 7,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5851,7 +5855,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T18:06:37Z"
+  "generated_at_utc": "2026-12-28T18:11:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

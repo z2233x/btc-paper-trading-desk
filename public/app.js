@@ -1442,6 +1442,42 @@ function renderEthShadow() {
     <div class="text-xs muted">布林上軌 ${fmtUsd(bb.upper)} · 中軌 ${fmtUsd(bb.mid)} · 下軌 ${fmtUsd(bb.lower)} · ATR14 ${bb.atr14 ?? "—"} · ${esc(bbText)}。同 BTC 4h BB20,2 穿越＋2ATR 硬停損＋2.5ATR 移停＋峰值鎖定 1.5ATR/60%，2026-12-27 起 10,000 USDT 前瞻起算；歷史回測非前瞻證明，套用與否待樣本與使用者決定。</div>`;
 }
 
+// 關鍵字影響記錄（2026-12-28 使用者同意）：讀 feed.keyword_impact，
+// 每關鍵字出現後 BTC/ETH 1h/4h 漲跌與平均影響，影子校準參考，
+// 不改評分權重、不套用新聞調整、不干擾 4h 主帳。
+function renderKeywordImpact() {
+  const box = document.getElementById("keywordImpactPanel");
+  const tsEl = document.getElementById("keywordImpactTimestamp");
+  if (!box) return;
+  const k = state.feed?.keyword_impact;
+  if (!k || !Array.isArray(k.keywords)) {
+    if (tsEl) tsEl.textContent = "—";
+    box.innerHTML = `<div class="muted text-xs">feed 尚未包含關鍵字影響統計（keyword_impact），不影響主帳顯示。</div>`;
+    return;
+  }
+  if (tsEl) tsEl.textContent = `更新 ${esc(k.generated_at_utc || "—")}`;
+  const pct = (v) => v == null ? "—" : `${v > 0 ? "+" : ""}${Number(v).toFixed(2)}%`;
+  const rows = k.keywords.slice(0, 15).map((r) => {
+    const b1 = r.btc_60m || {}, b4 = r.btc_240m || {}, e4 = r.eth_240m || {};
+    return `<tr>
+      <td>${r.direction === 1 ? "多" : "空"} ${esc(r.keyword)}</td>
+      <td class="mono">${r.n_events ?? 0}</td>
+      <td class="mono">${pct(b1.signed_mean_pct)}</td>
+      <td class="mono">${pct(b4.signed_mean_pct)}</td>
+      <td class="mono">${b4.hit_rate == null ? "—" : Math.round(b4.hit_rate * 100) + "%"}</td>
+      <td class="mono">${pct(e4.signed_mean_pct)}</td>
+      <td class="mono">${r.current_weight ?? "—"}</td>
+      <td class="mono">${r.suggested_weight ?? "樣本不足"}</td>
+    </tr>`;
+  }).join("");
+  box.innerHTML = `
+    <div class="text-xs muted">事件 ${k.events_total ?? 0} 則（已結算 ${k.events_settled ?? 0}、待結算 ${k.events_pending ?? 0}），追蹤關鍵字 ${k.keywords_tracked ?? 0} 個。下表為樣本數前 15；signed 平均為方向調整後報酬（正＝關鍵字方向正確），建議權重為收縮估計、僅供校準參考未套用。一則多關鍵字、事件窗重疊，相關非因果。</div>
+    <div style="overflow-x:auto;"><table class="q-table mono" style="width:100%;font-size:12px;">
+      <thead><tr><th>關鍵字</th><th>n</th><th>BTC 1h</th><th>BTC 4h</th><th>4h 命中</th><th>ETH 4h</th><th>現權重</th><th>建議權重</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table></div>`;
+}
+
 function renderAll() {
   renderTopStatus();
   renderLivePrice();
@@ -1453,6 +1489,7 @@ function renderAll() {
   renderNewsList();
   renderEventTerminal();
   renderEthShadow();
+  renderKeywordImpact();
 }
 
 // =========================================================================

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T16:57:18.079925+00:00",
+ "generated_at_utc": "2026-12-28T17:02:32.030887+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48528.58,
+  "live_at_export": 48607.1,
   "last_closed_close": 48553.92,
   "snapshot_as_of_tpe": "2026-12-29T00:01:57+08:00"
  },
@@ -79,24 +79,22 @@
   "updated_at": "2026-12-29T00:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T16:56:50.702568+00:00",
-  "news_raw": 4.0,
-  "news_raw_uncapped": 4.0,
+  "generated_at_utc": "2026-12-28T17:01:54.167264+00:00",
+  "news_raw": -2.75,
+  "news_raw_uncapped": -2.75,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 201,
+   "pool_items": 206,
    "selected_events": 10,
    "selected_cluster_sizes": {
-    "event:coinbase:hack_loss": 2,
-    "event:strategy:large_buy": 4,
-    "saylor": 5
+    "event:coinbase:hack_loss": 2
    },
-   "duplicates_suppressed_in_selected_clusters": 8,
+   "duplicates_suppressed_in_selected_clusters": 1,
    "hard_event_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": null,
-     "composite_if_scored": -0.95,
+     "composite_if_scored": -0.94,
      "hard_event_match": null
     },
     {
@@ -126,7 +124,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.73,
+     "composite_if_scored": -0.72,
      "hard_event_match": null
     },
     {
@@ -146,7 +144,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
-     "composite_if_scored": -0.95,
+     "composite_if_scored": -0.94,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -171,7 +169,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.73,
+     "composite_if_scored": -0.72,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -187,7 +185,7 @@
    ],
    "retrospective_old_case_excluded_count": 8
   },
-  "news_smoothed": 1.74,
+  "news_smoothed": 1.55,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -224,10 +222,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.74,
+    "favorable_score": 1.55,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 3,
+    "pct": 2,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
     "hypothetical_trail_px": null,
@@ -240,7 +238,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.74,
+    "favorable_score": -1.55,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 4,
@@ -273,7 +271,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.74,
+    "favorable_score": -1.55,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 4,
@@ -304,10 +302,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.74,
+    "favorable_score": 1.55,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 3,
+    "pct": 2,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
     "hypothetical_trail_px": null,
@@ -320,7 +318,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -1.74,
+    "favorable_score": -1.55,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 4,
@@ -353,7 +351,7 @@
     "state_updated_at": "2026-12-29T00:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.74,
+    "favorable_score": -1.55,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 4,
@@ -379,6 +377,224 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "Coinbase Wallet (@CoinbaseWallet)",
+    "url": "",
+    "published_at": "2026-12-28T17:01:06.201000+00:00",
+    "source": "",
+    "direction_score": 0,
+    "authenticity": 0,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T17:01:06.201000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Coinbase Wallet (@CoinbaseWallet)",
+     "時": "2026-12-28T17:01:06.201000+00:00",
+     "地": null,
+     "物": [
+      "wallet",
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Coinbase Wallet (@CoinbaseWallet): I should probably start trading on Coinbase Wallet.",
+    "url": "https://x.com/CoinbaseWallet/status/2137594699938721893",
+    "published_at": "2026-12-28T17:01:06.201000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T17:01:06.201000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Coinbase Wallet (@CoinbaseWallet): I should probably start trading on Coinbase Wallet",
+     "時": "2026-12-28T17:01:06.201000+00:00",
+     "地": null,
+     "物": [
+      "wallet",
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Jupiter (@JupiterExchange): JUPITER COMMUNITY TOWNHALL IS LIVE! Agenda for today: - The DAO vote on Active Staking Rewards has passed, with 83% backing rewards through 2027 at 25M JUP a quarter: https://vote.jup.ag/proposal/FutRaq3grC2b5dEeMUS9PwMxXS5S6NFfpmnjTcgZz2xr - Jupiter Portfolio Wrapped is ",
+    "url": "https://discord.com/channels/897540204506775583/903114583126974494/1587153309784088719",
+    "published_at": "2026-12-28T17:00:38.987000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T17:00:38.987000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Jupiter (@JupiterExchange): JUPITER COMMUNITY TOWNHALL IS LIVE",
+     "時": "2026-12-28T17:00:38.987000+00:00",
+     "地": null,
+     "物": [
+      "exchange"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "US Strikes Port of Havana, Destroying Cuban Drone Weapons Targets; Forces Braced for Response, Trump Says",
+    "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat?type=content",
+    "published_at": "2026-12-28T17:00:09.530000+00:00",
+    "source": "war.gov",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T17:00:09.530000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "US Strikes Port of Havana, Destroying Cuban Drone Weapons Targets; Forces Braced for Response, Trump Says",
+     "時": "2026-12-28T17:00:09.530000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "DECRYPT: Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+    "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+    "published_at": "2026-12-28T16:58:07.272000+00:00",
+    "source": "decrypt.co",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T16:58:07.272000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "DECRYPT: Mt",
+     "時": "2026-12-28T16:58:07.272000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "wallet",
+      "exchange"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "WHITEHOUSE: Fact Sheet President Donald J Trump Signs Kayleighs Law",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law",
+    "published_at": "2026-12-28T16:57:54.827000+00:00",
+    "source": "whitehouse.gov",
+    "direction_score": 0,
+    "authenticity": 85,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T16:57:54.827000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "WHITEHOUSE: Fact Sheet President Donald J Trump Signs Kayleighs Law",
+     "時": "2026-12-28T16:57:54.827000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "WHITEHOUSE: Fact Sheet President Donald J Trump Signs the Major Richard Star Take Care of Americas Veterans Act into Law",
+    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law",
+    "published_at": "2026-12-28T16:57:52.415000+00:00",
+    "source": "whitehouse.gov",
+    "direction_score": 0,
+    "authenticity": 85,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T16:57:52.415000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "WHITEHOUSE: Fact Sheet President Donald J Trump Signs the Major Richard Star Take Care of Americas Veterans Act into Law",
+     "時": "2026-12-28T16:57:52.415000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "social",
     "title": "The Block (@TheBlockCo): THE BLOCK: Vietnam has licensed its first crypto exchange, SCEX, as the country begins rolling out its regulated digital asset market. The exchange has met the country's $381 million minimum charter capital requirement and plans to store most customer assets in cold wallets.",
@@ -473,227 +689,6 @@
       "bitcoin"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-    "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase",
-    "published_at": "2026-12-28T14:18:06.467000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 9,
-    "authenticity": 75,
-    "composite": 6.75,
-    "cluster": "event:strategy:large_buy",
-    "cluster_size": 4,
-    "cluster_latest_at": "2026-12-28T16:22:21.994000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+buys",
-     "+purchases",
-     "saylor-neutral",
-     "+saylor-buying"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-     "時": "2026-12-28T14:18:06.467000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
-    "url": "https://view.tree.news/stories/CXVrEh5VQd2pRii0NgzG1w",
-    "published_at": "2026-12-28T11:01:44.247000+00:00",
-    "source": "view.tree.news",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "cluster": "saylor",
-    "cluster_size": 5,
-    "cluster_latest_at": "2026-12-28T16:17:59.320000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "saylor-neutral",
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
-     "時": "2026-12-28T11:01:44.247000+00:00",
-     "地": null,
-     "物": [
-      "coinbase",
-      "mstr"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Frax Finance ¤⛓️¤ (@fraxfinance): When Latin America's largest stablecoin looked for a trusted digital dollar to pair with for onchain FX, it chose frxUSD 🇺🇸 Proud to partner with @BrzToken to bring 24/7 dollar liquidity to the Brazilian real 🇧🇷 frxUSD is becoming the default dollar behind global on",
-    "url": "https://x.com/fraxfinance/status/2137583310775910530",
-    "published_at": "2026-12-28T16:15:50.663000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T16:15:50.663000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Frax Finance ¤⛓️¤ (@fraxfinance): When Latin America's largest stablecoin looked for a trusted digital dollar to pair wi",
-     "時": "2026-12-28T16:15:50.663000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "Common Knowledge Base Association (CKBA) (@ckba_build): Ethereum keeps a record of every account's ETH balance, who holds which tokens, and the on-chain data its apps rely on. This snapshot of the network at any given moment is called its state. Every full node needs it to check new transactions. At",
-    "url": "https://x.com/ckba_build/status/2137580471118626851",
-    "published_at": "2026-12-28T16:04:33.778000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T16:04:33.778000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Common Knowledge Base Association (CKBA) (@ckba_build): Ethereum keeps a record of every account's ETH balance, who hold",
-     "時": "2026-12-28T16:04:33.778000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: Changelly launches DeFi swaps by deposit: No wallet connection needed",
-    "url": "https://cointelegraph.com/news/changelly-launches-defi-swaps-by-deposit-no-wallet-connection-needed",
-    "published_at": "2026-12-28T15:59:31.015000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T15:59:31.015000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: Changelly launches DeFi swaps by deposit: No wallet connection needed",
-     "時": "2026-12-28T15:59:31.015000+00:00",
-     "地": null,
-     "物": [
-      "wallet"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "Trump Orders Airstrike on Havana Port, Warns of Larger Attack if Cuba Retaliates; Cuba Cuts US Ties",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169081?type=content",
-    "published_at": "2026-12-28T15:58:04.670000+00:00",
-    "source": "news.un.org",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T15:58:04.670000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Trump Orders Airstrike on Havana Port, Warns of Larger Attack if Cuba Retaliates; Cuba Cuts US Ties",
-     "時": "2026-12-28T15:58:04.670000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "THE STREET: Donald Trump bombed Cuba, Bitcoin and gold both fell",
-    "url": "https://www.thestreet.com/crypto/markets/donald-trump-bombed-cuba-bitcoin-and-gold-both-fell",
-    "published_at": "2026-12-28T15:56:34.113000+00:00",
-    "source": "thestreet.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T15:56:34.113000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "THE STREET: Donald Trump bombed Cuba, Bitcoin and gold both fell",
-     "時": "2026-12-28T15:56:34.113000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -706,7 +701,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -0.95,
+    "composite_if_scored": -0.94,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -781,7 +776,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.73,
+    "composite_if_scored": -0.72,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -925,7 +920,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T16:57:01Z"
+  "generated_at_utc": "2026-12-28T17:02:11Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1598,7 +1593,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T16:57:21.124843+00:00",
+  "updated_at_utc": "2026-12-28T17:02:35.135971+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1743,10 +1738,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T16:57:01.543132+00:00",
+  "generated_at_utc": "2026-12-28T17:02:09.192615+00:00",
   "events_total": 490,
-  "events_settled": 473,
-  "events_pending": 17,
+  "events_settled": 474,
+  "events_pending": 16,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -1870,11 +1865,11 @@
      "hit_rate": 0.556
     },
     "btc_240m": {
-     "n": 62,
-     "mean_ret_pct": 0.3066,
-     "median_ret_pct": 0.2716,
-     "signed_mean_pct": 0.3066,
-     "hit_rate": 0.613
+     "n": 63,
+     "mean_ret_pct": 0.313,
+     "median_ret_pct": 0.3064,
+     "signed_mean_pct": 0.313,
+     "hit_rate": 0.619
     },
     "eth_60m": {
      "n": 63,
@@ -1884,14 +1879,14 @@
      "hit_rate": 0.571
     },
     "eth_240m": {
-     "n": 62,
-     "mean_ret_pct": 0.3896,
-     "median_ret_pct": 0.2366,
-     "signed_mean_pct": 0.3896,
-     "hit_rate": 0.613
+     "n": 63,
+     "mean_ret_pct": 0.3975,
+     "median_ret_pct": 0.2749,
+     "signed_mean_pct": 0.3975,
+     "hit_rate": 0.619
     },
-    "suggested_weight": 0.46,
-    "suggested_basis": "n=62 shrink=0.76 signed_mean_4h=0.3066%"
+    "suggested_weight": 0.48,
+    "suggested_basis": "n=63 shrink=0.76 signed_mean_4h=0.313%"
    },
    {
     "keyword": "rally",
@@ -2590,11 +2585,11 @@
      "hit_rate": 0.867
     },
     "btc_240m": {
-     "n": 14,
-     "mean_ret_pct": 0.1581,
-     "median_ret_pct": 0.5974,
-     "signed_mean_pct": 0.1581,
-     "hit_rate": 0.571
+     "n": 15,
+     "mean_ret_pct": 0.1946,
+     "median_ret_pct": 0.7058,
+     "signed_mean_pct": 0.1946,
+     "hit_rate": 0.6
     },
     "eth_60m": {
      "n": 15,
@@ -2604,14 +2599,14 @@
      "hit_rate": 0.867
     },
     "eth_240m": {
-     "n": 14,
-     "mean_ret_pct": 0.3126,
-     "median_ret_pct": 0.5039,
-     "signed_mean_pct": 0.3126,
-     "hit_rate": 0.571
+     "n": 15,
+     "mean_ret_pct": 0.3508,
+     "median_ret_pct": 0.6366,
+     "signed_mean_pct": 0.3508,
+     "hit_rate": 0.6
     },
-    "suggested_weight": 0.13,
-    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=0.1581%"
+    "suggested_weight": 0.17,
+    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=0.1946%"
    },
    {
     "keyword": "quantum-resistant",
@@ -5615,10 +5610,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T15:11:39.692473+00:00",
-   "last_msg_at_utc": "2026-12-28T16:52:00.868554+00:00",
-   "last_item_at_utc": "2026-12-28T16:52:00.878051+00:00",
-   "msgs_total": 36,
-   "items_total": 36,
+   "last_msg_at_utc": "2026-12-28T17:02:00.850717+00:00",
+   "last_item_at_utc": "2026-12-28T17:02:00.859862+00:00",
+   "msgs_total": 43,
+   "items_total": 43,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5785,7 +5780,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T16:56:39Z"
+  "generated_at_utc": "2026-12-28T17:02:00Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

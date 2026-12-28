@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T13:33:02.274507+00:00",
+ "generated_at_utc": "2026-12-28T13:37:26.010110+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48695.97,
+  "live_at_export": 48775.05,
   "last_closed_close": 48152.4,
   "snapshot_as_of_tpe": "2026-12-28T20:01:59+08:00"
  },
@@ -79,23 +79,20 @@
   "updated_at": "2026-12-28T20:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T13:32:19.159687+00:00",
-  "news_raw": -0.57,
-  "news_raw_uncapped": -0.57,
+  "generated_at_utc": "2026-12-28T13:36:54.819329+00:00",
+  "news_raw": -1.35,
+  "news_raw_uncapped": -1.35,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 170,
+   "pool_items": 175,
    "selected_events": 10,
-   "selected_cluster_sizes": {
-    "saylor-buying": 2,
-    "saylor": 2
-   },
-   "duplicates_suppressed_in_selected_clusters": 2,
+   "selected_cluster_sizes": {},
+   "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
      "cluster": null,
-     "composite_if_scored": -0.29,
+     "composite_if_scored": -0.28,
      "hard_event_match": null
     },
     {
@@ -119,7 +116,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.65,
+     "composite_if_scored": -1.64,
      "hard_event_match": null
     },
     {
@@ -137,8 +134,20 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.89,
+     "composite_if_scored": -0.88,
      "hard_event_match": null
+    },
+    {
+     "title": "UNCHAINED: Separate North Korean Group Hacked at Least Five Binance Workers Before October Heist",
+     "cluster": "event:binance:hack_loss",
+     "composite_if_scored": -4.4,
+     "hard_event_match": {
+      "title": "CROWDFUNDINSIDER: Undisclosed Binance Employee Breached by North Korean Hackers Reportedly Exposed Ahead of Record $6.3 Billion Hack",
+      "entity": "binance",
+      "event_type": "hack_loss",
+      "semantic_key": "semantic:binance:hack_loss:6300m",
+      "detected_at_utc": "2026-12-28T13:36:09.355794+00:00"
+     }
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
@@ -147,11 +156,11 @@
      "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 9,
+   "hard_event_excluded_count": 10,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
-     "composite_if_scored": -0.29,
+     "composite_if_scored": -0.28,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -171,7 +180,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.65,
+     "composite_if_scored": -1.64,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -186,7 +195,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.89,
+     "composite_if_scored": -0.88,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -197,7 +206,7 @@
    ],
    "retrospective_old_case_excluded_count": 9
   },
-  "news_smoothed": -0.09,
+  "news_smoothed": -0.13,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -208,7 +217,31 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "CROWDFUNDINSIDER: Undisclosed Binance Employee Breached by North Korean Hackers Reportedly Exposed Ahead of Record $6.3 Billion Hack",
+    "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
+    "source": "Blogs",
+    "url": "https://www.crowdfundinsider.com/2026/12/332604-undisclosed-binance-employee-breached-by-north-korean-hackers-reportedly-exposed-ahead-of-record-6-3-billion-hack",
+    "hard_event_relevance": "high",
+    "detected_at_utc": "2026-12-28T13:36:09.355794+00:00",
+    "published_at_utc": "2026-12-28T13:36:05.091000+00:00",
+    "semantic_key": "semantic:binance:hack_loss:6300m",
+    "entity": "binance",
+    "event_type": "hack_loss",
+    "amount_usd": 6300000000.0,
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [],
+    "source_feed": "treenews",
+    "hard_event_source": "treenews_primary",
+    "duplicate_count": 1,
+    "counted_in_score": false,
+    "scoring_note": "硬事件規則計一次，不進 top10 評分（避免重複計分）"
+   }
+  ],
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "twitter_hard_event_excluded": true,
   "retrospective_old_case_excluded": true,
@@ -234,44 +267,44 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.09,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": -0.13,
+    "action": "大幅收緊移動停利＋出場評估",
+    "direction": "tighten",
+    "pct": 50,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
-    "hard_event_adverse": false,
+    "hard_event_bearish": 1,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.09,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": 0.13,
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "direction": "loosen",
+    "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": null,
+    "hypothetical_trail_px": 50388.18,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
+    "hard_event_bearish": 1,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T12:06:54.506752+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-28T16:06:54.506752+00:00"
     },
-    "suggested_pct": 0,
+    "suggested_pct": 15,
     "effective_pct": 0
    },
    "current_position": {
@@ -283,28 +316,28 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.09,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": 0.13,
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "direction": "loosen",
+    "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": null,
+    "hypothetical_trail_px": 50388.18,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
+    "hard_event_bearish": 1,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T12:06:54.506752+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-28T16:06:54.506752+00:00"
     },
-    "suggested_pct": 0,
+    "suggested_pct": 15,
     "effective_pct": 0
    }
   },
@@ -314,44 +347,44 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.09,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": -0.13,
+    "action": "大幅收緊移動停利＋出場評估",
+    "direction": "tighten",
+    "pct": 50,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
-    "hard_event_adverse": false,
+    "hard_event_bearish": 1,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.09,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": 0.13,
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "direction": "loosen",
+    "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": null,
+    "hypothetical_trail_px": 50388.18,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
+    "hard_event_bearish": 1,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T12:06:54.506752+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-28T16:06:54.506752+00:00"
     },
-    "suggested_pct": 0,
+    "suggested_pct": 15,
     "effective_pct": 0
    },
    "current_position": {
@@ -363,32 +396,153 @@
     "state_updated_at": "2026-12-28T20:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.09,
-    "action": "不調整",
-    "direction": null,
-    "pct": 0,
+    "favorable_score": 0.13,
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "direction": "loosen",
+    "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 2069.36,
-    "hypothetical_trail_px": null,
+    "hypothetical_trail_px": 50388.18,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
+    "hard_event_bearish": 1,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-28T12:06:54.506752+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-28T16:06:54.506752+00:00"
     },
-    "suggested_pct": 0,
+    "suggested_pct": 15,
     "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "CROWDFUNDINSIDER: Chinese Authorities Alert AI Devs to New Crypto Mining Malware Targeting Claude Code and Cursor",
+    "url": "https://www.crowdfundinsider.com/2026/12/332759-chinese-authorities-alert-ai-devs-to-new-crypto-mining-malware-targeting-claude-code-and-cursor",
+    "published_at": "2026-12-28T13:34:10.839000+00:00",
+    "source": "crowdfundinsider.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:34:10.839000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "CROWDFUNDINSIDER: Chinese Authorities Alert AI Devs to New Crypto Mining Malware Targeting Claude Code and Cursor",
+     "時": "2026-12-28T13:34:10.839000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Lookonchain (@lookonchain): AguilaTrades(@AguilaTrades) is back after a series of liquidations! He deposited 172,980 $USDC into Hyperliquid and opened a 40x long on 100 $BTC ($4.85M). Entry price: $48,249.6 Liq. price: $47,110.39 https://x.com/lookonchain/status/2134874230542205214",
+    "url": "https://x.com/lookonchain/status/2137542577503281249",
+    "published_at": "2026-12-28T13:33:59.314000+00:00",
+    "source": "x.com",
+    "direction_score": -3,
+    "authenticity": 25,
+    "composite": -0.75,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:33:59.314000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-liquidations"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Lookonchain (@lookonchain): AguilaTrades(@AguilaTrades) is back after a series of liquidations",
+     "時": "2026-12-28T13:33:59.314000+00:00",
+     "地": null,
+     "物": [
+      "btc"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): BitMine Reaches 5% of Ethereum Supply, Repurchases $27M in Shares BitMine announced that its ETH holdings reached 6.117 million tokens as of December 27, representing 5% of Ethereum’s total supply and achieving its accumulation target. The company repurchased approxima",
+    "url": "https://x.com/WuBlockchain/status/2137542568095408455",
+    "published_at": "2026-12-28T13:33:56.971000+00:00",
+    "source": "x.com",
+    "direction_score": 3,
+    "authenticity": 25,
+    "composite": 0.75,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:33:56.971000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+accumulation",
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): BitMine Reaches 5% of Ethereum Supply, Repurchases $27M in Shares BitMine announced that ",
+     "時": "2026-12-28T13:33:56.971000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "TASNIM: Dealing with illegal cryptocurrency mining in East Azerbaijan is intensifying",
+    "url": "https://www.tasnimnews.ir/fa/news/1405/10/07/3783335/%D9%85%D9%82%D8%A7%D8%A8%D9%84%D9%87-%D8%A8%D8%A7-%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D8%B1%D9%85%D8%B2%D8%A7%D8%B1%D8%B2-%D8%AF%D8%B1-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%B4%D8%B1%D9%82%DB%8C-%D8%AA%D8%B4%D8%AF%DB%8C%D8%AF-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+    "published_at": "2026-12-28T13:32:36.113000+00:00",
+    "source": "tasnimnews.ir",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T13:32:36.113000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "TASNIM: Dealing with illegal cryptocurrency mining in East Azerbaijan is intensifying",
+     "時": "2026-12-28T13:32:36.113000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "WSJ: (CNW) Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion",
@@ -480,36 +634,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
-    "url": "https://truthsocial.com/@realDonaldTrump/117864172960691863",
-    "published_at": "2026-12-28T13:29:13.882000+00:00",
-    "source": "truthsocial.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T13:29:13.882000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Donald J",
-     "時": "2026-12-28T13:29:13.882000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
     "type": "news",
     "title": "THE STREET: Before the bell: Bitcoin's big weekend didn't make it to Monday",
     "url": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoins-big-weekend-didnt-make-it-to-monday",
@@ -536,45 +660,6 @@
      "地": null,
      "物": [
       "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "The Block (@TheBlockCo): THE BLOCK: No Strategy bitcoin buy this week? Michael Saylor has not posted his customary chart teaser on X yet today, missing his typical window by hours. The last time he skipped a chart post, on Oct. 25, Strategy didn't make a BTC purchase that week.",
-    "url": "https://x.com/TheBlockCo/status/2137235691692310576",
-    "published_at": "2026-12-27T17:14:31.903000+00:00",
-    "source": "x.com",
-    "direction_score": 9,
-    "authenticity": 25,
-    "composite": 0.78,
-    "cluster": "saylor-buying",
-    "cluster_size": 2,
-    "cluster_latest_at": "2026-12-28T13:06:10.320000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+buy",
-     "+purchase",
-     "saylor-neutral",
-     "+saylor-buying"
-    ],
-    "decomposition": {
-     "人": [
-      "saylor"
-     ],
-     "事": "The Block (@TheBlockCo): THE BLOCK: No Strategy bitcoin buy this week",
-     "時": "2026-12-27T17:14:31.903000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "btc",
-      "saylor"
      ]
     }
    },
@@ -639,72 +724,6 @@
       "coinbase"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
-    "url": "https://view.tree.news/stories/CXVrEh5VQd2pRii0NgzG1w",
-    "published_at": "2026-12-28T11:01:44.247000+00:00",
-    "source": "view.tree.news",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "cluster": "saylor",
-    "cluster_size": 2,
-    "cluster_latest_at": "2026-12-28T13:03:30.826000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "saylor-neutral",
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
-     "時": "2026-12-28T11:01:44.247000+00:00",
-     "地": null,
-     "物": [
-      "coinbase",
-      "mstr"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: South Korea plans quantum-risk checks for crypto listings in H2 2027",
-    "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027",
-    "published_at": "2026-12-28T13:02:29.016000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T13:02:29.016000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: South Korea plans quantum-risk checks for crypto listings in H2 2027",
-     "時": "2026-12-28T13:02:29.016000+00:00",
-     "地": [
-      "korea"
-     ],
-     "物": [
-      "quantum"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -717,7 +736,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.29,
+    "composite_if_scored": -0.28,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -777,7 +796,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.65,
+    "composite_if_scored": -1.64,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -822,11 +841,32 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.89,
+    "composite_if_scored": -0.88,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
     "hard_event_match": null
+   },
+   {
+    "type": "news",
+    "title": "UNCHAINED: Separate North Korean Group Hacked at Least Five Binance Workers Before October Heist",
+    "url": "https://unchainedcrypto.com/separate-north-korean-group-hacked-at-least-five-binance-workers-before-october-heist-wsj",
+    "published_at": "2026-12-28T10:12:14.150000+00:00",
+    "source": "unchainedcrypto.com",
+    "direction_score": -8,
+    "authenticity": 55,
+    "composite": 0.0,
+    "composite_if_scored": -4.4,
+    "cluster": "event:binance:hack_loss",
+    "cluster_size": 2,
+    "excluded_from_scoring": "active_hard_event",
+    "hard_event_match": {
+     "title": "CROWDFUNDINSIDER: Undisclosed Binance Employee Breached by North Korean Hackers Reportedly Exposed Ahead of Record $6.3 Billion Hack",
+     "entity": "binance",
+     "event_type": "hack_loss",
+     "semantic_key": "semantic:binance:hack_loss:6300m",
+     "detected_at_utc": "2026-12-28T13:36:09.355794+00:00"
+    }
    },
    {
     "type": "news",
@@ -951,7 +991,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T13:32:38Z"
+  "generated_at_utc": "2026-12-28T13:37:09Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1603,7 +1643,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T13:33:04.960572+00:00",
+  "updated_at_utc": "2026-12-28T13:37:28.409394+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1748,10 +1788,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T13:32:38.708537+00:00",
-  "events_total": 476,
+  "generated_at_utc": "2026-12-28T13:37:09.156922+00:00",
+  "events_total": 479,
   "events_settled": 460,
-  "events_pending": 16,
+  "events_pending": 19,
   "keywords_tracked": 106,
   "keywords": [
    {
@@ -2010,7 +2050,7 @@
     "keyword": "liquidations",
     "direction": -1,
     "current_weight": -3,
-    "n_events": 34,
+    "n_events": 35,
     "btc_60m": {
      "n": 34,
      "mean_ret_pct": -0.0492,
@@ -2367,6 +2407,42 @@
     "suggested_basis": "n=18 shrink=0.47 signed_mean_4h=0.0993%"
    },
    {
+    "keyword": "hack",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 17,
+    "btc_60m": {
+     "n": 15,
+     "mean_ret_pct": -0.1174,
+     "median_ret_pct": -0.2054,
+     "signed_mean_pct": 0.1174,
+     "hit_rate": 0.6
+    },
+    "btc_240m": {
+     "n": 15,
+     "mean_ret_pct": -0.2907,
+     "median_ret_pct": 0.0136,
+     "signed_mean_pct": 0.2907,
+     "hit_rate": 0.467
+    },
+    "eth_60m": {
+     "n": 15,
+     "mean_ret_pct": -0.1491,
+     "median_ret_pct": -0.1404,
+     "signed_mean_pct": 0.1491,
+     "hit_rate": 0.6
+    },
+    "eth_240m": {
+     "n": 15,
+     "mean_ret_pct": -0.3708,
+     "median_ret_pct": -0.4942,
+     "signed_mean_pct": 0.3708,
+     "hit_rate": 0.533
+    },
+    "suggested_weight": -0.25,
+    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=0.2907%"
+   },
+   {
     "keyword": "sol-sentiment",
     "direction": -1,
     "current_weight": -2,
@@ -2401,42 +2477,6 @@
     },
     "suggested_weight": 0.17,
     "suggested_basis": "n=17 shrink=0.46 signed_mean_4h=-0.1838%"
-   },
-   {
-    "keyword": "hack",
-    "direction": -1,
-    "current_weight": -5,
-    "n_events": 16,
-    "btc_60m": {
-     "n": 15,
-     "mean_ret_pct": -0.1174,
-     "median_ret_pct": -0.2054,
-     "signed_mean_pct": 0.1174,
-     "hit_rate": 0.6
-    },
-    "btc_240m": {
-     "n": 15,
-     "mean_ret_pct": -0.2907,
-     "median_ret_pct": 0.0136,
-     "signed_mean_pct": 0.2907,
-     "hit_rate": 0.467
-    },
-    "eth_60m": {
-     "n": 15,
-     "mean_ret_pct": -0.1491,
-     "median_ret_pct": -0.1404,
-     "signed_mean_pct": 0.1491,
-     "hit_rate": 0.6
-    },
-    "eth_240m": {
-     "n": 15,
-     "mean_ret_pct": -0.3708,
-     "median_ret_pct": -0.4942,
-     "signed_mean_pct": 0.3708,
-     "hit_rate": 0.533
-    },
-    "suggested_weight": -0.25,
-    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=0.2907%"
    },
    {
     "keyword": "fidelity-selling",
@@ -3771,6 +3811,42 @@
     "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.6823%"
    },
    {
+    "keyword": "accumulation",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 5,
+    "btc_60m": {
+     "n": 4,
+     "mean_ret_pct": -0.0711,
+     "median_ret_pct": -0.1069,
+     "signed_mean_pct": -0.0711,
+     "hit_rate": 0.25
+    },
+    "btc_240m": {
+     "n": 4,
+     "mean_ret_pct": -0.8442,
+     "median_ret_pct": -0.7507,
+     "signed_mean_pct": -0.8442,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 4,
+     "mean_ret_pct": 0.0263,
+     "median_ret_pct": 0.0292,
+     "signed_mean_pct": 0.0263,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 4,
+     "mean_ret_pct": -0.6777,
+     "median_ret_pct": -0.7775,
+     "signed_mean_pct": -0.6777,
+     "hit_rate": 0.25
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
     "keyword": "exchange-event",
     "direction": 1,
     "current_weight": 3,
@@ -3910,42 +3986,6 @@
      "median_ret_pct": 0.4621,
      "signed_mean_pct": -0.5811,
      "hit_rate": 0.0
-    },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
-   },
-   {
-    "keyword": "accumulation",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 4,
-    "btc_60m": {
-     "n": 4,
-     "mean_ret_pct": -0.0711,
-     "median_ret_pct": -0.1069,
-     "signed_mean_pct": -0.0711,
-     "hit_rate": 0.25
-    },
-    "btc_240m": {
-     "n": 4,
-     "mean_ret_pct": -0.8442,
-     "median_ret_pct": -0.7507,
-     "signed_mean_pct": -0.8442,
-     "hit_rate": 0.5
-    },
-    "eth_60m": {
-     "n": 4,
-     "mean_ret_pct": 0.0263,
-     "median_ret_pct": 0.0292,
-     "signed_mean_pct": 0.0263,
-     "hit_rate": 0.5
-    },
-    "eth_240m": {
-     "n": 4,
-     "mean_ret_pct": -0.6777,
-     "median_ret_pct": -0.7775,
-     "signed_mean_pct": -0.6777,
-     "hit_rate": 0.25
     },
     "suggested_weight": null,
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
@@ -5586,10 +5626,10 @@
    "gate_note": "新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock）；驗證照常累積至12/29閘門判讀，永不自動套用、硬停損不動"
   },
   "summary": {
-   "candidates_formal": 1,
-   "candidates_high": 1,
+   "candidates_formal": 2,
+   "candidates_high": 2,
    "candidates_bullish": 0,
-   "candidates_bearish": 1,
+   "candidates_bearish": 2,
    "corroborated": 0,
    "corroboration_source": "rss+exchange_announcement (G段)",
    "lead_samples": 0,
@@ -5598,24 +5638,46 @@
    "matured_24h": 1,
    "uncorroborated_24h": 1,
    "uncorroborated_rate": 1.0,
-   "active_high_today": 0,
-   "active_high_24h": 0,
+   "active_high_today": 1,
+   "active_high_24h": 1,
    "new_notify_this_run": 0,
    "pending_notify": 0
   },
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "primary_since_utc": "2026-12-26T22:40:00+00:00",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "CROWDFUNDINSIDER: Undisclosed Binance Employee Breached by North Korean Hackers Reportedly Exposed Ahead of Record $6.3 Billion Hack",
+    "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
+    "source": "Blogs",
+    "url": "https://www.crowdfundinsider.com/2026/12/332604-undisclosed-binance-employee-breached-by-north-korean-hackers-reportedly-exposed-ahead-of-record-6-3-billion-hack",
+    "hard_event_relevance": "high",
+    "detected_at_utc": "2026-12-28T13:36:09.355794+00:00",
+    "published_at_utc": "2026-12-28T13:36:05.091000+00:00",
+    "semantic_key": "semantic:binance:hack_loss:6300m",
+    "entity": "binance",
+    "event_type": "hack_loss",
+    "amount_usd": 6300000000.0,
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [],
+    "source_feed": "treenews",
+    "hard_event_source": "treenews_primary",
+    "duplicate_count": 1
+   }
+  ],
   "hard_event_window": "today_taipei_published",
   "hard_events_new": [],
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T13:16:37.537892+00:00",
-   "last_msg_at_utc": "2026-12-28T13:32:40.375883+00:00",
-   "last_item_at_utc": "2026-12-28T13:32:40.406215+00:00",
-   "msgs_total": 11,
-   "items_total": 11,
+   "last_msg_at_utc": "2026-12-28T13:36:59.795448+00:00",
+   "last_item_at_utc": "2026-12-28T13:36:09.438982+00:00",
+   "msgs_total": 16,
+   "items_total": 15,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -5722,9 +5784,38 @@
     "backfilled": false,
     "keenable_first_seen_utc": null,
     "lead_vs_keenable_min": null
+   },
+   {
+    "id": "treenews:1798464965091CUBEBbNKHREAoR6BH",
+    "source_feed": "treenews",
+    "detected_at_utc": "2026-12-28T13:36:09.355794+00:00",
+    "published_at_utc": "2026-12-28T13:36:05.091000+00:00",
+    "publish_lag_sec": 4,
+    "title": "CROWDFUNDINSIDER: Undisclosed Binance Employee Breached by North Korean Hackers Reportedly Exposed Ahead of Record $6.3 Billion Hack",
+    "url": "https://www.crowdfundinsider.com/2026/12/332604-undisclosed-binance-employee-breached-by-north-korean-hackers-reportedly-exposed-ahead-of-record-6-3-billion-hack",
+    "source": "Blogs",
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [],
+    "reason": "被駭大額損失",
+    "relevance": "high",
+    "hard_event_direction": "bearish",
+    "detected_via": "ws",
+    "semantic": {
+     "entity": "binance",
+     "event_type": "hack_loss",
+     "amount_usd": 6300000000.0,
+     "direction": "bearish",
+     "key": "semantic:binance:hack_loss:6300m"
+    },
+    "semantic_key": "semantic:binance:hack_loss:6300m",
+    "backfilled": false,
+    "corroboration_first_seen_utc": null,
+    "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T13:32:40Z"
+  "generated_at_utc": "2026-12-28T13:36:59Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

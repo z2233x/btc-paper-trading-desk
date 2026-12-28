@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T00:52:03.218072+00:00",
+ "generated_at_utc": "2026-12-28T01:07:16.316169+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49093.2,
+  "live_at_export": 49322.38,
   "last_closed_close": 49282.2,
   "snapshot_as_of_tpe": "2026-12-28T08:01:57+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2026-12-28T08:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T00:51:44.561950+00:00",
+  "generated_at_utc": "2026-12-28T01:07:00.683208+00:00",
   "news_raw": 0.9,
   "news_raw_uncapped": 0.9,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 82,
+   "pool_items": 84,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -76,13 +76,13 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
      "cluster": null,
-     "composite_if_scored": -0.73,
+     "composite_if_scored": -0.72,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
      "cluster": null,
-     "composite_if_scored": -0.6,
+     "composite_if_scored": -0.59,
      "hard_event_match": null
     },
     {
@@ -102,29 +102,40 @@
       "semantic_key": "semantic:binance:hack_loss:10000m",
       "detected_at_utc": "2026-12-27T22:39:51.132720+00:00"
      }
+    },
+    {
+     "title": "The Block (@TheBlockCo): NEW: Four South Korean crypto exchanges have received eight hacking threats via email since November, Yonhap News Agency reported Monday. Among them, Gopax halted trading, deposits, and withdrawals on Nov. 6 with no clear timeline for resuming services.",
+     "cluster": null,
+     "composite_if_scored": 0.0,
+     "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 4,
+   "hard_event_excluded_count": 5,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "Wu Blockchain (@WuBlockchain): Turkish Crypto Exchange Paribu Releases Hack Investigation Report: Attackers Used Advanced AI to Cut Months of Testing and Analysis to Minutes Turkish crypto exchange Paribu released its preliminary investigation report on the December 22 hot wallet exploit. Founder an",
-     "composite_if_scored": -0.73,
+     "composite_if_scored": -0.72,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-22"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker May Have Tested 99% Withdrawal Script Before $86M Exploit Onchain analysis by The Block shows 43 wallets withdrew about $81.4 million in USDC and $5 million in cbBTC across Ethereum, Base, Arbitrum and Optimism during Coinbase’s Christmas Day deposit-bu",
-     "composite_if_scored": -0.6,
+     "composite_if_scored": -0.59,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "JUST THE NEWS: Hackers fleece $80 million from crypto company Coinbase over Christmas",
      "composite_if_scored": 0.0,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
+    },
+    {
+     "title": "The Block (@TheBlockCo): NEW: Four South Korean crypto exchanges have received eight hacking threats via email since November, Yonhap News Agency reported Monday. Among them, Gopax halted trading, deposits, and withdrawals on Nov. 6 with no clear timeline for resuming services.",
+     "composite_if_scored": 0.0,
+     "excluded_reason": "retrospective_old_case:explicit_past_date_11-06"
     }
    ],
-   "retrospective_old_case_excluded_count": 3
+   "retrospective_old_case_excluded_count": 4
   },
-  "news_smoothed": -1.82,
+  "news_smoothed": -1.49,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -187,7 +198,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.82,
+    "favorable_score": -1.49,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -203,7 +214,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.82,
+    "favorable_score": 1.49,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -227,7 +238,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.82,
+    "favorable_score": -1.49,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -243,7 +254,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.82,
+    "favorable_score": 1.49,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -262,6 +273,36 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "WSJ: Bitcoin Well Explores Strategic Alternatives To Strengthen Its Financial Position",
+    "url": "https://www.wsj.com/articles/bitcoin-well-explores-strategic-alternatives-to-strengthen-its-financial-position-b49dd8cd",
+    "published_at": "2026-12-28T01:05:10.706000+00:00",
+    "source": "wsj.com",
+    "direction_score": 0,
+    "authenticity": 85,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T01:05:10.706000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "WSJ: Bitcoin Well Explores Strategic Alternatives To Strengthen Its Financial Position",
+     "時": "2026-12-28T01:05:10.706000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Wu Blockchain (@WuBlockchain): El Salvador Plans to End $1M Crypto Citizenship Program, With Fewer Than 10 Passports Initially Issue According to a European Commission report released on December 23, El Salvador informed the Commission in July that it intended to terminate its Freedom Visa citizensh",
@@ -533,38 +574,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "CROWDFUNDINSIDER: SOL Strategies Cuts Solana Treasury by 35% to Service Debt Following C$102 Million Annual Loss",
-    "url": "https://www.crowdfundinsider.com/2026/12/332267-sol-strategies-cuts-solana-treasury-by-35-to-service-debt-following-c102-million-annual-loss",
-    "published_at": "2026-12-27T19:27:32.951000+00:00",
-    "source": "crowdfundinsider.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-27T19:27:32.951000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "sol-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "CROWDFUNDINSIDER: SOL Strategies Cuts Solana Treasury by 35% to Service Debt Following C$102 Million Annual Loss",
-     "時": "2026-12-27T19:27:32.951000+00:00",
-     "地": null,
-     "物": [
-      "solana"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -577,7 +586,7 @@
     "direction_score": -10,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.73,
+    "composite_if_scored": -0.72,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -592,7 +601,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.6,
+    "composite_if_scored": -0.59,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -633,6 +642,21 @@
      "semantic_key": "semantic:binance:hack_loss:10000m",
      "detected_at_utc": "2026-12-27T22:39:51.132720+00:00"
     }
+   },
+   {
+    "type": "social",
+    "title": "The Block (@TheBlockCo): NEW: Four South Korean crypto exchanges have received eight hacking threats via email since November, Yonhap News Agency reported Monday. Among them, Gopax halted trading, deposits, and withdrawals on Nov. 6 with no clear timeline for resuming services.",
+    "url": "https://x.com/TheBlockCo/status/2137354201546277074",
+    "published_at": "2026-12-28T01:05:26.982000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "composite_if_scored": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
    }
   ]
  },
@@ -697,7 +721,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T00:52:03Z"
+  "generated_at_utc": "2026-12-28T01:07:13Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1283,7 +1307,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "quant_api_no_counterfactual_yet",
-  "updated_at_utc": "2026-12-28T00:52:05.917330+00:00",
+  "updated_at_utc": "2026-12-28T01:07:21.223670+00:00",
   "archived_entries": 0,
   "summary": {
    "n_closed": 0,
@@ -1427,10 +1451,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T00:09:20.454396+00:00",
-   "last_msg_at_utc": "2026-12-28T00:31:10.109760+00:00",
-   "last_item_at_utc": "2026-12-28T00:31:10.170896+00:00",
-   "msgs_total": 8,
-   "items_total": 8,
+   "last_msg_at_utc": "2026-12-28T01:05:26.089548+00:00",
+   "last_item_at_utc": "2026-12-28T01:05:14.863297+00:00",
+   "msgs_total": 11,
+   "items_total": 10,
    "reconnects": 9,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1570,7 +1594,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T00:51:35Z"
+  "generated_at_utc": "2026-12-28T01:06:42Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T10:12:01.108377+00:00",
+ "generated_at_utc": "2026-12-28T10:16:59.209172+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48285.15,
+  "live_at_export": 48304.34,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T10:11:50.604556+00:00",
+  "generated_at_utc": "2026-12-28T10:16:48.703305+00:00",
   "news_raw": -1.05,
   "news_raw_uncapped": -1.05,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 127,
+   "pool_items": 129,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -104,7 +104,7 @@
     {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
      "cluster": "event:binance:hack_loss",
-     "composite_if_scored": -1.15,
+     "composite_if_scored": -1.4,
      "hard_event_match": {
       "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
       "entity": "binance",
@@ -404,6 +404,34 @@
   "news_items": [
    {
     "type": "social",
+    "title": "0G Foundation (@0G_Foundation): Most AI networks spent 2026 talking about what they might build. Across the 0G ecosystem, builders shipped an open economy you can actually use: - 0G Chain live with 100+ models and 1,105.61B tokens served - USDZ launched as a 1:1 PYUSD-backed stablecoin on 0G Chain -",
+    "url": "https://x.com/0G_Foundation/status/2137492287546331634",
+    "published_at": "2026-12-28T10:14:09.238000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T10:14:09.238000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "0G Foundation (@0G_Foundation): Most AI networks spent 2026 talking about what they might build",
+     "時": "2026-12-28T10:14:09.238000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
     "title": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956) RI details:: 🟡 Stuck Transactions for more than 600 blocks Detected! Tx: 6F32\\.\\.35A9 (https://runescan.io/tx/6F327F1F1B65B8F312F7CB5CE67B13ED599901BA1251A8306A6895FCBF9535A9) OU",
     "url": "https://discord.com/channels/838986635756044328/1305970141808295976/1587049733682233418",
     "published_at": "2026-12-28T10:09:04.536000+00:00",
@@ -652,36 +680,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Aave (@aave): New governance forum thread at: @LlamaRisk Risk Stewards: Supply Cap Changes on Aave V3 / 2026.12.28 [Risk] Summary LlamaRisk recommends the following parameter changes based on user behavior, on-chain liquidity, and position health observed in the latest review of Aave V3 reserves. Aa",
-    "url": "https://discord.com/channels/602826299974877205/823583274864607282/1587043136952074252",
-    "published_at": "2026-12-28T09:42:52.120000+00:00",
-    "source": "discord.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T09:42:52.120000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Aave (@aave): New governance forum thread at: @LlamaRisk Risk Stewards: Supply Cap Changes on Aave V3 / 2026",
-     "時": "2026-12-28T09:42:52.120000+00:00",
-     "地": null,
-     "物": [
-      "btc"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "AAVE: Aave risk steward LlamaRisk raises cbBTC supply cap to 32,500 on V3 Core, cuts USD₮0 cap to 75M on Arbitrum",
     "url": "https://governance.aave.com/t/26859",
@@ -750,11 +748,11 @@
     "published_at": "2026-12-27T22:39:46.845000+00:00",
     "source": "crowdfundinsider.com",
     "direction_score": -3,
-    "authenticity": 45,
+    "authenticity": 55,
     "composite": 0.0,
-    "composite_if_scored": -1.15,
+    "composite_if_scored": -1.4,
     "cluster": "event:binance:hack_loss",
-    "cluster_size": 1,
+    "cluster_size": 2,
     "excluded_from_scoring": "active_hard_event",
     "hard_event_match": {
      "title": "CROWDFUNDINSIDER: Digital Asset Theft Tops $10B in 2026 as Binance Hack Skews Threat Data, AI Accelerates Cyberattacks, and Crypto Self-Custody Breaks",
@@ -908,7 +906,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T10:12:01Z"
+  "generated_at_utc": "2026-12-28T10:16:59Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1514,7 +1512,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T10:12:03.309993+00:00",
+  "updated_at_utc": "2026-12-28T10:17:00.912195+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1716,12 +1714,12 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-28T09:52:06.246903+00:00",
-   "last_msg_at_utc": "2026-12-28T10:09:03.823115+00:00",
-   "last_item_at_utc": "2026-12-28T10:09:03.831050+00:00",
-   "msgs_total": 23,
-   "items_total": 23,
-   "reconnects": 7,
+   "connected_at_utc": "2026-12-28T10:13:13.833226+00:00",
+   "last_msg_at_utc": "2026-12-28T10:14:08.470020+00:00",
+   "last_item_at_utc": "2026-12-28T10:12:18.413425+00:00",
+   "msgs_total": 25,
+   "items_total": 24,
+   "reconnects": 11,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
@@ -1860,7 +1858,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T10:11:38Z"
+  "generated_at_utc": "2026-12-28T10:16:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T10:52:33.909231+00:00",
+ "generated_at_utc": "2026-12-28T10:57:17.352922+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48190.3,
+  "live_at_export": 48233.23,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-28T16:02:11+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T10:52:13.525920+00:00",
+  "generated_at_utc": "2026-12-28T10:57:07.654516+00:00",
   "news_raw": 0.4,
   "news_raw_uncapped": 0.4,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (P segment, bullish+bearish)",
-   "pool_items": 137,
+   "pool_items": 139,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -122,7 +122,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.78,
+     "composite_if_scored": -1.77,
      "hard_event_match": null
     },
     {
@@ -134,7 +134,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.95,
+     "composite_if_scored": 1.94,
      "hard_event_match": null
     },
     {
@@ -163,7 +163,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.78,
+     "composite_if_scored": -1.77,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -173,7 +173,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.95,
+     "composite_if_scored": 1.94,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -184,7 +184,7 @@
    ],
    "retrospective_old_case_excluded_count": 7
   },
-  "news_smoothed": -1.04,
+  "news_smoothed": -0.98,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -247,7 +247,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.04,
+    "favorable_score": -0.98,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -263,7 +263,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.04,
+    "favorable_score": 0.98,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -296,7 +296,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.04,
+    "favorable_score": 0.98,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -327,7 +327,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.04,
+    "favorable_score": -0.98,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -343,7 +343,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.04,
+    "favorable_score": 0.98,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -376,7 +376,7 @@
     "state_updated_at": "2026-12-28T16:02:11+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.04,
+    "favorable_score": 0.98,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -402,6 +402,66 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "SAFE: The Best Crypto Wallets for Institutions",
+    "url": "https://safe.global/blog/the-best-crypto-wallets-for-institutions",
+    "published_at": "2026-12-28T10:56:30.383000+00:00",
+    "source": "safe.global",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T10:56:30.383000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "SAFE: The Best Crypto Wallets for Institutions",
+     "時": "2026-12-28T10:56:30.383000+00:00",
+     "地": null,
+     "物": [
+      "wallet"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Grvt (@grvt_io): JUST IN: S&P 500 futures fall 0.6% after President Donald Trump announces US strikes on Cuba's drone and missile program, AP reports. Dow futures fell 0.3%.",
+    "url": "https://x.com/grvt_io/status/2137502606108836146",
+    "published_at": "2026-12-28T10:55:09.311000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-28T10:55:09.311000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "Grvt (@grvt_io): JUST IN: S&P 500 futures fall 0",
+     "時": "2026-12-28T10:55:09.311000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "social",
     "title": "SUN.io (@OfficialSUNio): 📢 TRON Eco Weekly Recap (Dec 21 – Dec 27) Heading into 2027, #TRONDeFiSummer S4 continues its Year-End Yield Festival, with boosted APR across four pools and a total campaign reward pool of $1.5M. On Dec 22, http://SUN.io recorded $521.75M in 7-day trading volume (+33.22%) a",
@@ -561,38 +621,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956) RI details:: 🟡 Stuck Transactions for more than 600 blocks Detected! Tx: DF8E\\.\\.3EB9 (https://runescan.io/tx/DF8EC9FB515B67634380CA5B232109272BBA2599F83F72919150FFDBA3943EB9) OU",
-    "url": "https://discord.com/channels/838986635756044328/1305970141808295976/1587054820089536533",
-    "published_at": "2026-12-28T10:29:17.420000+00:00",
-    "source": "discord.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T10:29:17.420000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956",
-     "時": "2026-12-28T10:29:17.420000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "COINTELEGRAPH: GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
     "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day",
@@ -684,38 +712,6 @@
       "xrp"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "THE BLOCK: South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-    "url": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910",
-    "published_at": "2026-12-28T09:50:28.756000+00:00",
-    "source": "theblock.co",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T09:50:28.756000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "THE BLOCK: South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
-     "時": "2026-12-28T09:50:28.756000+00:00",
-     "地": [
-      "korea"
-     ],
-     "物": [
-      "quantum"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -794,7 +790,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.78,
+    "composite_if_scored": -1.77,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -824,7 +820,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.95,
+    "composite_if_scored": 1.94,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -914,7 +910,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T10:52:26Z"
+  "generated_at_utc": "2026-12-28T10:57:17Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1520,7 +1516,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T10:52:36.775151+00:00",
+  "updated_at_utc": "2026-12-28T10:57:19.328341+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1723,10 +1719,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T10:13:13.833226+00:00",
-   "last_msg_at_utc": "2026-12-28T10:45:09.830445+00:00",
-   "last_item_at_utc": "2026-12-28T10:45:04.018841+00:00",
-   "msgs_total": 34,
-   "items_total": 33,
+   "last_msg_at_utc": "2026-12-28T10:56:34.593515+00:00",
+   "last_item_at_utc": "2026-12-28T10:56:34.624299+00:00",
+   "msgs_total": 36,
+   "items_total": 36,
    "reconnects": 11,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -1866,7 +1862,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T10:51:41Z"
+  "generated_at_utc": "2026-12-28T10:56:42Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

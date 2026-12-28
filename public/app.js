@@ -589,7 +589,7 @@ function renderAgentCards() {
         </div>
         <details class="info-fold" ${foldAttr("shadow-note")}>
           <summary class="info-fold-sum"><span class="info-fold-label">對照帳說明</span></summary>
-          <div class="info-fold-body">4h baseline（無鎖定）vs lock_only（1.5ATR/60% 同主帳）vs lock_news（新聞調控峰值鎖定影子：不利早鎖 0.5ATR/60% 已鎖 75%、有利延後 2.0ATR/60% 已鎖 50%、死區 1.5ATR/60%，只進不退、硬停損不動）對照，各自 10,000 USDT 起算；lock_news 自 2026-12-28 下一筆訊號起算不回補，同批 ≥25 筆+P 段新聞閘門驗收；舊 1h 紀錄已封存。</div>
+          <div class="info-fold-body">4h baseline（無鎖定）vs lock_only（1.5ATR/60% 同主帳）vs lock_news（新聞調控峰值鎖定影子：不利早鎖 0.5ATR/60% 已鎖 75%、有利延後 2.0ATR/60% 已鎖 50%、死區 1.5ATR/60%，只進不退、硬停損不動）對照，各自 10,000 USDT 起算；lock_news 自 2026-12-28 下一筆訊號起算不回補，同批 ≥25 筆+Q 段新聞閘門驗收；舊 1h 紀錄已封存。</div>
         </details>
       </div>
     `;

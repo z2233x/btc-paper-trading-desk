@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T11:27:17.653719+00:00",
+ "generated_at_utc": "2026-12-28T11:30:19.498958+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48350.96,
+  "live_at_export": 48332.12,
   "last_closed_close": 48008.42,
   "snapshot_as_of_tpe": "2026-12-28T16:02:11+08:00"
  },
@@ -1521,8 +1521,8 @@
   "since": "2026-12-28",
   "mode": "shadow_record_only",
   "min_n": 10,
-  "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T11:27:20.567247+00:00",
+  "sync_status": "quant_api_unreachable:TimeoutError",
+  "updated_at_utc": "2026-12-28T11:30:30.889932+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1650,6 +1650,3830 @@
      "filter_pass": false,
      "grade": "B"
     }
+   }
+  ]
+ },
+ "keyword_impact": {
+  "mode": "shadow_only",
+  "since": "2026-12-28",
+  "design": "每則新聞關鍵字出現後 BTC/ETH 1h/4h 漲跌統計，平均影響分數供校準參考；影子記錄不改權重、不套用新聞調整、不干擾 4h 主帳",
+  "methodology": {
+   "event_source": "pool.json + shadow_log.jsonl 回填（url 去重）",
+   "keyword_basis": "現行 news_shadow.direction_score（O/P 段詞表）重算",
+   "event_time": "published_at（缺失用 first_seen_at）",
+   "price": "Binance vision 1m 收盤（失敗切 OKX），事件分鐘為基準",
+   "horizons_min": [
+    60,
+    240
+   ],
+   "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
+   "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
+  },
+  "generated_at_utc": "2026-12-28T11:30:14.146150+00:00",
+  "events_total": 467,
+  "events_settled": 456,
+  "events_pending": 11,
+  "keywords_tracked": 106,
+  "keywords": [
+   {
+    "keyword": "inflows",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 93,
+    "btc_60m": {
+     "n": 93,
+     "mean_ret_pct": 0.2349,
+     "median_ret_pct": 0.1516,
+     "signed_mean_pct": 0.2349,
+     "hit_rate": 0.624
+    },
+    "btc_240m": {
+     "n": 93,
+     "mean_ret_pct": 0.4605,
+     "median_ret_pct": 0.4166,
+     "signed_mean_pct": 0.4605,
+     "hit_rate": 0.71
+    },
+    "eth_60m": {
+     "n": 93,
+     "mean_ret_pct": 0.2265,
+     "median_ret_pct": 0.1296,
+     "signed_mean_pct": 0.2265,
+     "hit_rate": 0.645
+    },
+    "eth_240m": {
+     "n": 93,
+     "mean_ret_pct": 0.4124,
+     "median_ret_pct": 0.3559,
+     "signed_mean_pct": 0.4124,
+     "hit_rate": 0.677
+    },
+    "suggested_weight": 0.76,
+    "suggested_basis": "n=93 shrink=0.82 signed_mean_4h=0.4605%"
+   },
+   {
+    "keyword": "outflows",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 85,
+    "btc_60m": {
+     "n": 85,
+     "mean_ret_pct": 0.0944,
+     "median_ret_pct": 0.0104,
+     "signed_mean_pct": -0.0944,
+     "hit_rate": 0.482
+    },
+    "btc_240m": {
+     "n": 85,
+     "mean_ret_pct": 0.3454,
+     "median_ret_pct": 0.2778,
+     "signed_mean_pct": -0.3454,
+     "hit_rate": 0.329
+    },
+    "eth_60m": {
+     "n": 85,
+     "mean_ret_pct": 0.0352,
+     "median_ret_pct": -0.012,
+     "signed_mean_pct": -0.0352,
+     "hit_rate": 0.506
+    },
+    "eth_240m": {
+     "n": 85,
+     "mean_ret_pct": 0.2786,
+     "median_ret_pct": 0.146,
+     "signed_mean_pct": -0.2786,
+     "hit_rate": 0.365
+    },
+    "suggested_weight": 0.56,
+    "suggested_basis": "n=85 shrink=0.81 signed_mean_4h=-0.3454%"
+   },
+   {
+    "keyword": "blackrock-buying",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 63,
+    "btc_60m": {
+     "n": 63,
+     "mean_ret_pct": 0.2191,
+     "median_ret_pct": 0.183,
+     "signed_mean_pct": 0.2191,
+     "hit_rate": 0.619
+    },
+    "btc_240m": {
+     "n": 63,
+     "mean_ret_pct": 0.4578,
+     "median_ret_pct": 0.6671,
+     "signed_mean_pct": 0.4578,
+     "hit_rate": 0.746
+    },
+    "eth_60m": {
+     "n": 63,
+     "mean_ret_pct": 0.164,
+     "median_ret_pct": 0.092,
+     "signed_mean_pct": 0.164,
+     "hit_rate": 0.619
+    },
+    "eth_240m": {
+     "n": 63,
+     "mean_ret_pct": 0.3283,
+     "median_ret_pct": 0.2084,
+     "signed_mean_pct": 0.3283,
+     "hit_rate": 0.651
+    },
+    "suggested_weight": 0.69,
+    "suggested_basis": "n=63 shrink=0.76 signed_mean_4h=0.4578%"
+   },
+   {
+    "keyword": "eth-sentiment",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 62,
+    "btc_60m": {
+     "n": 62,
+     "mean_ret_pct": 0.0576,
+     "median_ret_pct": 0.0456,
+     "signed_mean_pct": 0.0576,
+     "hit_rate": 0.548
+    },
+    "btc_240m": {
+     "n": 62,
+     "mean_ret_pct": 0.3066,
+     "median_ret_pct": 0.2716,
+     "signed_mean_pct": 0.3066,
+     "hit_rate": 0.613
+    },
+    "eth_60m": {
+     "n": 62,
+     "mean_ret_pct": 0.0786,
+     "median_ret_pct": 0.0485,
+     "signed_mean_pct": 0.0786,
+     "hit_rate": 0.565
+    },
+    "eth_240m": {
+     "n": 62,
+     "mean_ret_pct": 0.3896,
+     "median_ret_pct": 0.2366,
+     "signed_mean_pct": 0.3896,
+     "hit_rate": 0.613
+    },
+    "suggested_weight": 0.46,
+    "suggested_basis": "n=62 shrink=0.76 signed_mean_4h=0.3066%"
+   },
+   {
+    "keyword": "rally",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 60,
+    "btc_60m": {
+     "n": 60,
+     "mean_ret_pct": 0.05,
+     "median_ret_pct": 0.1172,
+     "signed_mean_pct": 0.05,
+     "hit_rate": 0.617
+    },
+    "btc_240m": {
+     "n": 60,
+     "mean_ret_pct": 0.0443,
+     "median_ret_pct": 0.2849,
+     "signed_mean_pct": 0.0443,
+     "hit_rate": 0.55
+    },
+    "eth_60m": {
+     "n": 60,
+     "mean_ret_pct": 0.0511,
+     "median_ret_pct": 0.0481,
+     "signed_mean_pct": 0.0511,
+     "hit_rate": 0.567
+    },
+    "eth_240m": {
+     "n": 60,
+     "mean_ret_pct": -0.0038,
+     "median_ret_pct": 0.1782,
+     "signed_mean_pct": -0.0038,
+     "hit_rate": 0.517
+    },
+    "suggested_weight": 0.07,
+    "suggested_basis": "n=60 shrink=0.75 signed_mean_4h=0.0443%"
+   },
+   {
+    "keyword": "blackrock-selling",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 46,
+    "btc_60m": {
+     "n": 46,
+     "mean_ret_pct": 0.2348,
+     "median_ret_pct": 0.1167,
+     "signed_mean_pct": -0.2348,
+     "hit_rate": 0.413
+    },
+    "btc_240m": {
+     "n": 46,
+     "mean_ret_pct": 0.868,
+     "median_ret_pct": 0.7567,
+     "signed_mean_pct": -0.868,
+     "hit_rate": 0.152
+    },
+    "eth_60m": {
+     "n": 46,
+     "mean_ret_pct": 0.2022,
+     "median_ret_pct": 0.1748,
+     "signed_mean_pct": -0.2022,
+     "hit_rate": 0.413
+    },
+    "eth_240m": {
+     "n": 46,
+     "mean_ret_pct": 0.7664,
+     "median_ret_pct": 0.5635,
+     "signed_mean_pct": -0.7664,
+     "hit_rate": 0.217
+    },
+    "suggested_weight": 1.21,
+    "suggested_basis": "n=46 shrink=0.70 signed_mean_4h=-0.868%"
+   },
+   {
+    "keyword": "eth-sentiment",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 40,
+    "btc_60m": {
+     "n": 40,
+     "mean_ret_pct": 0.1245,
+     "median_ret_pct": -0.0175,
+     "signed_mean_pct": -0.1245,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 40,
+     "mean_ret_pct": 0.4658,
+     "median_ret_pct": 0.4318,
+     "signed_mean_pct": -0.4658,
+     "hit_rate": 0.325
+    },
+    "eth_60m": {
+     "n": 40,
+     "mean_ret_pct": 0.0962,
+     "median_ret_pct": 0.045,
+     "signed_mean_pct": -0.0962,
+     "hit_rate": 0.475
+    },
+    "eth_240m": {
+     "n": 40,
+     "mean_ret_pct": 0.5135,
+     "median_ret_pct": 0.3629,
+     "signed_mean_pct": -0.5135,
+     "hit_rate": 0.375
+    },
+    "suggested_weight": 0.62,
+    "suggested_basis": "n=40 shrink=0.67 signed_mean_4h=-0.4658%"
+   },
+   {
+    "keyword": "liquidations",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 34,
+    "btc_60m": {
+     "n": 34,
+     "mean_ret_pct": -0.0492,
+     "median_ret_pct": 0.0345,
+     "signed_mean_pct": 0.0492,
+     "hit_rate": 0.441
+    },
+    "btc_240m": {
+     "n": 34,
+     "mean_ret_pct": -0.128,
+     "median_ret_pct": -0.064,
+     "signed_mean_pct": 0.128,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 34,
+     "mean_ret_pct": -0.0973,
+     "median_ret_pct": 0.0691,
+     "signed_mean_pct": 0.0973,
+     "hit_rate": 0.441
+    },
+    "eth_240m": {
+     "n": 34,
+     "mean_ret_pct": -0.068,
+     "median_ret_pct": -0.0965,
+     "signed_mean_pct": 0.068,
+     "hit_rate": 0.559
+    },
+    "suggested_weight": -0.16,
+    "suggested_basis": "n=34 shrink=0.63 signed_mean_4h=0.128%"
+   },
+   {
+    "keyword": "fidelity-buying",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 31,
+    "btc_60m": {
+     "n": 31,
+     "mean_ret_pct": 0.0957,
+     "median_ret_pct": 0.1741,
+     "signed_mean_pct": 0.0957,
+     "hit_rate": 0.581
+    },
+    "btc_240m": {
+     "n": 31,
+     "mean_ret_pct": 0.6065,
+     "median_ret_pct": 0.7307,
+     "signed_mean_pct": 0.6065,
+     "hit_rate": 0.839
+    },
+    "eth_60m": {
+     "n": 31,
+     "mean_ret_pct": 0.1463,
+     "median_ret_pct": 0.0388,
+     "signed_mean_pct": 0.1463,
+     "hit_rate": 0.613
+    },
+    "eth_240m": {
+     "n": 31,
+     "mean_ret_pct": 0.7715,
+     "median_ret_pct": 0.6808,
+     "signed_mean_pct": 0.7715,
+     "hit_rate": 0.742
+    },
+    "suggested_weight": 0.74,
+    "suggested_basis": "n=31 shrink=0.61 signed_mean_4h=0.6065%"
+   },
+   {
+    "keyword": "buying",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 28,
+    "btc_60m": {
+     "n": 28,
+     "mean_ret_pct": -0.022,
+     "median_ret_pct": -0.0382,
+     "signed_mean_pct": -0.022,
+     "hit_rate": 0.464
+    },
+    "btc_240m": {
+     "n": 28,
+     "mean_ret_pct": 0.036,
+     "median_ret_pct": 0.243,
+     "signed_mean_pct": 0.036,
+     "hit_rate": 0.679
+    },
+    "eth_60m": {
+     "n": 28,
+     "mean_ret_pct": 0.018,
+     "median_ret_pct": 0.04,
+     "signed_mean_pct": 0.018,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 28,
+     "mean_ret_pct": -0.0998,
+     "median_ret_pct": 0.2615,
+     "signed_mean_pct": -0.0998,
+     "hit_rate": 0.607
+    },
+    "suggested_weight": 0.04,
+    "suggested_basis": "n=28 shrink=0.58 signed_mean_4h=0.036%"
+   },
+   {
+    "keyword": "saylor-buying",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 27,
+    "btc_60m": {
+     "n": 27,
+     "mean_ret_pct": 0.0739,
+     "median_ret_pct": 0.0444,
+     "signed_mean_pct": 0.0739,
+     "hit_rate": 0.556
+    },
+    "btc_240m": {
+     "n": 27,
+     "mean_ret_pct": 0.1841,
+     "median_ret_pct": 0.3618,
+     "signed_mean_pct": 0.1841,
+     "hit_rate": 0.63
+    },
+    "eth_60m": {
+     "n": 27,
+     "mean_ret_pct": 0.1063,
+     "median_ret_pct": 0.0114,
+     "signed_mean_pct": 0.1063,
+     "hit_rate": 0.519
+    },
+    "eth_240m": {
+     "n": 27,
+     "mean_ret_pct": 0.106,
+     "median_ret_pct": 0.2486,
+     "signed_mean_pct": 0.106,
+     "hit_rate": 0.556
+    },
+    "suggested_weight": 0.21,
+    "suggested_basis": "n=27 shrink=0.57 signed_mean_4h=0.1841%"
+   },
+   {
+    "keyword": "sol-sentiment",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 23,
+    "btc_60m": {
+     "n": 23,
+     "mean_ret_pct": 0.0805,
+     "median_ret_pct": 0.0615,
+     "signed_mean_pct": 0.0805,
+     "hit_rate": 0.565
+    },
+    "btc_240m": {
+     "n": 23,
+     "mean_ret_pct": 0.097,
+     "median_ret_pct": 0.1738,
+     "signed_mean_pct": 0.097,
+     "hit_rate": 0.652
+    },
+    "eth_60m": {
+     "n": 23,
+     "mean_ret_pct": 0.1082,
+     "median_ret_pct": 0.0885,
+     "signed_mean_pct": 0.1082,
+     "hit_rate": 0.522
+    },
+    "eth_240m": {
+     "n": 23,
+     "mean_ret_pct": -0.0875,
+     "median_ret_pct": -0.0626,
+     "signed_mean_pct": -0.0875,
+     "hit_rate": 0.478
+    },
+    "suggested_weight": 0.1,
+    "suggested_basis": "n=23 shrink=0.53 signed_mean_4h=0.097%"
+   },
+   {
+    "keyword": "upgrade",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 23,
+    "btc_60m": {
+     "n": 23,
+     "mean_ret_pct": 0.0594,
+     "median_ret_pct": 0.0891,
+     "signed_mean_pct": 0.0594,
+     "hit_rate": 0.609
+    },
+    "btc_240m": {
+     "n": 23,
+     "mean_ret_pct": -0.0659,
+     "median_ret_pct": -0.046,
+     "signed_mean_pct": -0.0659,
+     "hit_rate": 0.391
+    },
+    "eth_60m": {
+     "n": 23,
+     "mean_ret_pct": 0.143,
+     "median_ret_pct": 0.0581,
+     "signed_mean_pct": 0.143,
+     "hit_rate": 0.565
+    },
+    "eth_240m": {
+     "n": 23,
+     "mean_ret_pct": -0.1754,
+     "median_ret_pct": -0.0991,
+     "signed_mean_pct": -0.1754,
+     "hit_rate": 0.435
+    },
+    "suggested_weight": -0.07,
+    "suggested_basis": "n=23 shrink=0.53 signed_mean_4h=-0.0659%"
+   },
+   {
+    "keyword": "support",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 21,
+    "btc_60m": {
+     "n": 21,
+     "mean_ret_pct": 0.0507,
+     "median_ret_pct": -0.0244,
+     "signed_mean_pct": 0.0507,
+     "hit_rate": 0.476
+    },
+    "btc_240m": {
+     "n": 20,
+     "mean_ret_pct": -0.0867,
+     "median_ret_pct": 0.06,
+     "signed_mean_pct": -0.0867,
+     "hit_rate": 0.55
+    },
+    "eth_60m": {
+     "n": 21,
+     "mean_ret_pct": 0.0008,
+     "median_ret_pct": 0.029,
+     "signed_mean_pct": 0.0008,
+     "hit_rate": 0.524
+    },
+    "eth_240m": {
+     "n": 20,
+     "mean_ret_pct": -0.1276,
+     "median_ret_pct": -0.066,
+     "signed_mean_pct": -0.1276,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": -0.09,
+    "suggested_basis": "n=20 shrink=0.50 signed_mean_4h=-0.0867%"
+   },
+   {
+    "keyword": "grayscale-buying",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 20,
+    "btc_60m": {
+     "n": 20,
+     "mean_ret_pct": 0.5672,
+     "median_ret_pct": 0.4974,
+     "signed_mean_pct": 0.5672,
+     "hit_rate": 0.85
+    },
+    "btc_240m": {
+     "n": 20,
+     "mean_ret_pct": 0.9098,
+     "median_ret_pct": 0.9889,
+     "signed_mean_pct": 0.9098,
+     "hit_rate": 0.85
+    },
+    "eth_60m": {
+     "n": 20,
+     "mean_ret_pct": 0.5287,
+     "median_ret_pct": 0.3951,
+     "signed_mean_pct": 0.5287,
+     "hit_rate": 0.85
+    },
+    "eth_240m": {
+     "n": 20,
+     "mean_ret_pct": 0.7027,
+     "median_ret_pct": 0.7984,
+     "signed_mean_pct": 0.7027,
+     "hit_rate": 0.7
+    },
+    "suggested_weight": 0.91,
+    "suggested_basis": "n=20 shrink=0.50 signed_mean_4h=0.9098%"
+   },
+   {
+    "keyword": "xrp-sentiment",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 20,
+    "btc_60m": {
+     "n": 20,
+     "mean_ret_pct": 0.0901,
+     "median_ret_pct": 0.0941,
+     "signed_mean_pct": 0.0901,
+     "hit_rate": 0.55
+    },
+    "btc_240m": {
+     "n": 20,
+     "mean_ret_pct": -0.0069,
+     "median_ret_pct": 0.182,
+     "signed_mean_pct": -0.0069,
+     "hit_rate": 0.6
+    },
+    "eth_60m": {
+     "n": 20,
+     "mean_ret_pct": 0.1662,
+     "median_ret_pct": 0.0917,
+     "signed_mean_pct": 0.1662,
+     "hit_rate": 0.6
+    },
+    "eth_240m": {
+     "n": 20,
+     "mean_ret_pct": -0.0257,
+     "median_ret_pct": 0.2882,
+     "signed_mean_pct": -0.0257,
+     "hit_rate": 0.65
+    },
+    "suggested_weight": -0.01,
+    "suggested_basis": "n=20 shrink=0.50 signed_mean_4h=-0.0069%"
+   },
+   {
+    "keyword": "selling",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 18,
+    "btc_60m": {
+     "n": 18,
+     "mean_ret_pct": 0.005,
+     "median_ret_pct": -0.0173,
+     "signed_mean_pct": -0.005,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 18,
+     "mean_ret_pct": -0.0993,
+     "median_ret_pct": 0.048,
+     "signed_mean_pct": 0.0993,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 18,
+     "mean_ret_pct": -0.008,
+     "median_ret_pct": 0.1192,
+     "signed_mean_pct": 0.008,
+     "hit_rate": 0.333
+    },
+    "eth_240m": {
+     "n": 18,
+     "mean_ret_pct": -0.0579,
+     "median_ret_pct": -0.2496,
+     "signed_mean_pct": 0.0579,
+     "hit_rate": 0.556
+    },
+    "suggested_weight": -0.09,
+    "suggested_basis": "n=18 shrink=0.47 signed_mean_4h=0.0993%"
+   },
+   {
+    "keyword": "sol-sentiment",
+    "direction": -1,
+    "current_weight": -2,
+    "n_events": 17,
+    "btc_60m": {
+     "n": 17,
+     "mean_ret_pct": 0.0017,
+     "median_ret_pct": -0.0576,
+     "signed_mean_pct": -0.0017,
+     "hit_rate": 0.588
+    },
+    "btc_240m": {
+     "n": 17,
+     "mean_ret_pct": 0.1838,
+     "median_ret_pct": 0.3476,
+     "signed_mean_pct": -0.1838,
+     "hit_rate": 0.294
+    },
+    "eth_60m": {
+     "n": 17,
+     "mean_ret_pct": -0.018,
+     "median_ret_pct": -0.1086,
+     "signed_mean_pct": 0.018,
+     "hit_rate": 0.588
+    },
+    "eth_240m": {
+     "n": 17,
+     "mean_ret_pct": 0.046,
+     "median_ret_pct": 0.1983,
+     "signed_mean_pct": -0.046,
+     "hit_rate": 0.471
+    },
+    "suggested_weight": 0.17,
+    "suggested_basis": "n=17 shrink=0.46 signed_mean_4h=-0.1838%"
+   },
+   {
+    "keyword": "fidelity-selling",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 16,
+    "btc_60m": {
+     "n": 16,
+     "mean_ret_pct": 0.0812,
+     "median_ret_pct": -0.0823,
+     "signed_mean_pct": -0.0812,
+     "hit_rate": 0.562
+    },
+    "btc_240m": {
+     "n": 16,
+     "mean_ret_pct": 1.228,
+     "median_ret_pct": 0.7913,
+     "signed_mean_pct": -1.228,
+     "hit_rate": 0.062
+    },
+    "eth_60m": {
+     "n": 16,
+     "mean_ret_pct": 0.0894,
+     "median_ret_pct": -0.0961,
+     "signed_mean_pct": -0.0894,
+     "hit_rate": 0.625
+    },
+    "eth_240m": {
+     "n": 16,
+     "mean_ret_pct": 1.3041,
+     "median_ret_pct": 0.9335,
+     "signed_mean_pct": -1.3041,
+     "hit_rate": 0.188
+    },
+    "suggested_weight": 1.09,
+    "suggested_basis": "n=16 shrink=0.44 signed_mean_4h=-1.228%"
+   },
+   {
+    "keyword": "exploit",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 16,
+    "btc_60m": {
+     "n": 16,
+     "mean_ret_pct": -0.0341,
+     "median_ret_pct": 0.1176,
+     "signed_mean_pct": 0.0341,
+     "hit_rate": 0.438
+    },
+    "btc_240m": {
+     "n": 15,
+     "mean_ret_pct": 0.1193,
+     "median_ret_pct": 0.0446,
+     "signed_mean_pct": -0.1193,
+     "hit_rate": 0.4
+    },
+    "eth_60m": {
+     "n": 16,
+     "mean_ret_pct": 0.0069,
+     "median_ret_pct": 0.065,
+     "signed_mean_pct": -0.0069,
+     "hit_rate": 0.438
+    },
+    "eth_240m": {
+     "n": 15,
+     "mean_ret_pct": 0.2017,
+     "median_ret_pct": 0.2873,
+     "signed_mean_pct": -0.2017,
+     "hit_rate": 0.333
+    },
+    "suggested_weight": 0.1,
+    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=-0.1193%"
+   },
+   {
+    "keyword": "hack",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 15,
+    "btc_60m": {
+     "n": 15,
+     "mean_ret_pct": -0.1174,
+     "median_ret_pct": -0.2054,
+     "signed_mean_pct": 0.1174,
+     "hit_rate": 0.6
+    },
+    "btc_240m": {
+     "n": 15,
+     "mean_ret_pct": -0.2907,
+     "median_ret_pct": 0.0136,
+     "signed_mean_pct": 0.2907,
+     "hit_rate": 0.467
+    },
+    "eth_60m": {
+     "n": 15,
+     "mean_ret_pct": -0.1491,
+     "median_ret_pct": -0.1404,
+     "signed_mean_pct": 0.1491,
+     "hit_rate": 0.6
+    },
+    "eth_240m": {
+     "n": 15,
+     "mean_ret_pct": -0.3708,
+     "median_ret_pct": -0.4942,
+     "signed_mean_pct": 0.3708,
+     "hit_rate": 0.533
+    },
+    "suggested_weight": -0.25,
+    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=0.2907%"
+   },
+   {
+    "keyword": "surges",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 15,
+    "btc_60m": {
+     "n": 15,
+     "mean_ret_pct": -0.3117,
+     "median_ret_pct": -0.2988,
+     "signed_mean_pct": -0.3117,
+     "hit_rate": 0.333
+    },
+    "btc_240m": {
+     "n": 15,
+     "mean_ret_pct": -0.2329,
+     "median_ret_pct": -0.2418,
+     "signed_mean_pct": -0.2329,
+     "hit_rate": 0.467
+    },
+    "eth_60m": {
+     "n": 15,
+     "mean_ret_pct": -0.365,
+     "median_ret_pct": -0.2215,
+     "signed_mean_pct": -0.365,
+     "hit_rate": 0.4
+    },
+    "eth_240m": {
+     "n": 15,
+     "mean_ret_pct": -0.278,
+     "median_ret_pct": 0.2477,
+     "signed_mean_pct": -0.278,
+     "hit_rate": 0.533
+    },
+    "suggested_weight": -0.2,
+    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=-0.2329%"
+   },
+   {
+    "keyword": "bought",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 15,
+    "btc_60m": {
+     "n": 15,
+     "mean_ret_pct": 0.2296,
+     "median_ret_pct": 0.1871,
+     "signed_mean_pct": 0.2296,
+     "hit_rate": 0.733
+    },
+    "btc_240m": {
+     "n": 15,
+     "mean_ret_pct": 0.1446,
+     "median_ret_pct": 0.4459,
+     "signed_mean_pct": 0.1446,
+     "hit_rate": 0.667
+    },
+    "eth_60m": {
+     "n": 15,
+     "mean_ret_pct": 0.2068,
+     "median_ret_pct": 0.1189,
+     "signed_mean_pct": 0.2068,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 15,
+     "mean_ret_pct": 0.0696,
+     "median_ret_pct": 0.2486,
+     "signed_mean_pct": 0.0696,
+     "hit_rate": 0.6
+    },
+    "suggested_weight": 0.12,
+    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=0.1446%"
+   },
+   {
+    "keyword": "quantum-resistant",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 14,
+    "btc_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.0595,
+     "median_ret_pct": 0.1733,
+     "signed_mean_pct": 0.0595,
+     "hit_rate": 0.571
+    },
+    "btc_240m": {
+     "n": 14,
+     "mean_ret_pct": -0.3844,
+     "median_ret_pct": -0.3024,
+     "signed_mean_pct": -0.3844,
+     "hit_rate": 0.429
+    },
+    "eth_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.1096,
+     "median_ret_pct": -0.0302,
+     "signed_mean_pct": 0.1096,
+     "hit_rate": 0.429
+    },
+    "eth_240m": {
+     "n": 14,
+     "mean_ret_pct": -0.3843,
+     "median_ret_pct": -0.2265,
+     "signed_mean_pct": -0.3843,
+     "hit_rate": 0.429
+    },
+    "suggested_weight": -0.32,
+    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=-0.3844%"
+   },
+   {
+    "keyword": "grayscale-selling",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 14,
+    "btc_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.6366,
+     "median_ret_pct": 0.4974,
+     "signed_mean_pct": -0.6366,
+     "hit_rate": 0.214
+    },
+    "btc_240m": {
+     "n": 14,
+     "mean_ret_pct": 1.2749,
+     "median_ret_pct": 1.1906,
+     "signed_mean_pct": -1.2749,
+     "hit_rate": 0.071
+    },
+    "eth_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.6283,
+     "median_ret_pct": 0.4271,
+     "signed_mean_pct": -0.6283,
+     "hit_rate": 0.214
+    },
+    "eth_240m": {
+     "n": 14,
+     "mean_ret_pct": 1.1583,
+     "median_ret_pct": 1.3299,
+     "signed_mean_pct": -1.1583,
+     "hit_rate": 0.214
+    },
+    "suggested_weight": 1.05,
+    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=-1.2749%"
+   },
+   {
+    "keyword": "stolen",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 14,
+    "btc_60m": {
+     "n": 14,
+     "mean_ret_pct": -0.0108,
+     "median_ret_pct": -0.0274,
+     "signed_mean_pct": 0.0108,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 14,
+     "mean_ret_pct": -0.079,
+     "median_ret_pct": -0.065,
+     "signed_mean_pct": 0.079,
+     "hit_rate": 0.571
+    },
+    "eth_60m": {
+     "n": 14,
+     "mean_ret_pct": -0.1202,
+     "median_ret_pct": -0.0967,
+     "signed_mean_pct": 0.1202,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 14,
+     "mean_ret_pct": -0.085,
+     "median_ret_pct": -0.2348,
+     "signed_mean_pct": 0.085,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": -0.07,
+    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=0.079%"
+   },
+   {
+    "keyword": "buy",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 14,
+    "btc_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.2883,
+     "median_ret_pct": 0.3046,
+     "signed_mean_pct": 0.2883,
+     "hit_rate": 0.857
+    },
+    "btc_240m": {
+     "n": 14,
+     "mean_ret_pct": 0.1581,
+     "median_ret_pct": 0.5974,
+     "signed_mean_pct": 0.1581,
+     "hit_rate": 0.571
+    },
+    "eth_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.3881,
+     "median_ret_pct": 0.3405,
+     "signed_mean_pct": 0.3881,
+     "hit_rate": 0.857
+    },
+    "eth_240m": {
+     "n": 14,
+     "mean_ret_pct": 0.3126,
+     "median_ret_pct": 0.5039,
+     "signed_mean_pct": 0.3126,
+     "hit_rate": 0.571
+    },
+    "suggested_weight": 0.13,
+    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=0.1581%"
+   },
+   {
+    "keyword": "xrp-sentiment",
+    "direction": -1,
+    "current_weight": -2,
+    "n_events": 12,
+    "btc_60m": {
+     "n": 12,
+     "mean_ret_pct": 0.0423,
+     "median_ret_pct": -0.0646,
+     "signed_mean_pct": -0.0423,
+     "hit_rate": 0.667
+    },
+    "btc_240m": {
+     "n": 12,
+     "mean_ret_pct": 0.4224,
+     "median_ret_pct": 0.5488,
+     "signed_mean_pct": -0.4224,
+     "hit_rate": 0.25
+    },
+    "eth_60m": {
+     "n": 12,
+     "mean_ret_pct": 0.0363,
+     "median_ret_pct": -0.0929,
+     "signed_mean_pct": -0.0363,
+     "hit_rate": 0.583
+    },
+    "eth_240m": {
+     "n": 12,
+     "mean_ret_pct": 0.2313,
+     "median_ret_pct": 0.3629,
+     "signed_mean_pct": -0.2313,
+     "hit_rate": 0.333
+    },
+    "suggested_weight": 0.32,
+    "suggested_basis": "n=12 shrink=0.38 signed_mean_4h=-0.4224%"
+   },
+   {
+    "keyword": "inflow",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 12,
+    "btc_60m": {
+     "n": 12,
+     "mean_ret_pct": -0.2625,
+     "median_ret_pct": -0.077,
+     "signed_mean_pct": -0.2625,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 12,
+     "mean_ret_pct": -0.0498,
+     "median_ret_pct": 0.1678,
+     "signed_mean_pct": -0.0498,
+     "hit_rate": 0.583
+    },
+    "eth_60m": {
+     "n": 12,
+     "mean_ret_pct": -0.3869,
+     "median_ret_pct": -0.3449,
+     "signed_mean_pct": -0.3869,
+     "hit_rate": 0.167
+    },
+    "eth_240m": {
+     "n": 12,
+     "mean_ret_pct": -0.1899,
+     "median_ret_pct": -0.4013,
+     "signed_mean_pct": -0.1899,
+     "hit_rate": 0.333
+    },
+    "suggested_weight": -0.04,
+    "suggested_basis": "n=12 shrink=0.38 signed_mean_4h=-0.0498%"
+   },
+   {
+    "keyword": "sell",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 12,
+    "btc_60m": {
+     "n": 12,
+     "mean_ret_pct": 0.0834,
+     "median_ret_pct": 0.1241,
+     "signed_mean_pct": -0.0834,
+     "hit_rate": 0.417
+    },
+    "btc_240m": {
+     "n": 9,
+     "mean_ret_pct": 0.249,
+     "median_ret_pct": -0.0203,
+     "signed_mean_pct": -0.249,
+     "hit_rate": 0.556
+    },
+    "eth_60m": {
+     "n": 12,
+     "mean_ret_pct": 0.0379,
+     "median_ret_pct": -0.0304,
+     "signed_mean_pct": -0.0379,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 9,
+     "mean_ret_pct": 0.2235,
+     "median_ret_pct": 0.1223,
+     "signed_mean_pct": -0.2235,
+     "hit_rate": 0.444
+    },
+    "suggested_weight": 0.15,
+    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=-0.249%"
+   },
+   {
+    "keyword": "liquidated",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 11,
+    "btc_60m": {
+     "n": 11,
+     "mean_ret_pct": -0.0974,
+     "median_ret_pct": -0.0233,
+     "signed_mean_pct": 0.0974,
+     "hit_rate": 0.545
+    },
+    "btc_240m": {
+     "n": 11,
+     "mean_ret_pct": -0.3635,
+     "median_ret_pct": 0.0134,
+     "signed_mean_pct": 0.3635,
+     "hit_rate": 0.455
+    },
+    "eth_60m": {
+     "n": 11,
+     "mean_ret_pct": -0.2896,
+     "median_ret_pct": -0.188,
+     "signed_mean_pct": 0.2896,
+     "hit_rate": 0.636
+    },
+    "eth_240m": {
+     "n": 11,
+     "mean_ret_pct": -0.3986,
+     "median_ret_pct": -0.0064,
+     "signed_mean_pct": 0.3986,
+     "hit_rate": 0.545
+    },
+    "suggested_weight": -0.26,
+    "suggested_basis": "n=11 shrink=0.35 signed_mean_4h=0.3635%"
+   },
+   {
+    "keyword": "net outflow",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 11,
+    "btc_60m": {
+     "n": 11,
+     "mean_ret_pct": 0.1339,
+     "median_ret_pct": 0.0578,
+     "signed_mean_pct": -0.1339,
+     "hit_rate": 0.364
+    },
+    "btc_240m": {
+     "n": 11,
+     "mean_ret_pct": 0.3597,
+     "median_ret_pct": 0.3476,
+     "signed_mean_pct": -0.3597,
+     "hit_rate": 0.182
+    },
+    "eth_60m": {
+     "n": 11,
+     "mean_ret_pct": 0.0521,
+     "median_ret_pct": 0.0,
+     "signed_mean_pct": -0.0521,
+     "hit_rate": 0.455
+    },
+    "eth_240m": {
+     "n": 11,
+     "mean_ret_pct": 0.167,
+     "median_ret_pct": 0.1392,
+     "signed_mean_pct": -0.167,
+     "hit_rate": 0.273
+    },
+    "suggested_weight": 0.26,
+    "suggested_basis": "n=11 shrink=0.35 signed_mean_4h=-0.3597%"
+   },
+   {
+    "keyword": "buys",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 10,
+    "btc_60m": {
+     "n": 10,
+     "mean_ret_pct": 0.185,
+     "median_ret_pct": 0.1157,
+     "signed_mean_pct": 0.185,
+     "hit_rate": 0.6
+    },
+    "btc_240m": {
+     "n": 10,
+     "mean_ret_pct": 0.0814,
+     "median_ret_pct": 0.0143,
+     "signed_mean_pct": 0.0814,
+     "hit_rate": 0.6
+    },
+    "eth_60m": {
+     "n": 10,
+     "mean_ret_pct": 0.1514,
+     "median_ret_pct": 0.0339,
+     "signed_mean_pct": 0.1514,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 10,
+     "mean_ret_pct": -0.2157,
+     "median_ret_pct": -0.3303,
+     "signed_mean_pct": -0.2157,
+     "hit_rate": 0.4
+    },
+    "suggested_weight": 0.05,
+    "suggested_basis": "n=10 shrink=0.33 signed_mean_4h=0.0814%"
+   },
+   {
+    "keyword": "outflow",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 10,
+    "btc_60m": {
+     "n": 10,
+     "mean_ret_pct": 0.323,
+     "median_ret_pct": 0.1508,
+     "signed_mean_pct": -0.323,
+     "hit_rate": 0.3
+    },
+    "btc_240m": {
+     "n": 10,
+     "mean_ret_pct": 1.1914,
+     "median_ret_pct": 0.9779,
+     "signed_mean_pct": -1.1914,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 10,
+     "mean_ret_pct": 0.2948,
+     "median_ret_pct": 0.2306,
+     "signed_mean_pct": -0.2948,
+     "hit_rate": 0.4
+    },
+    "eth_240m": {
+     "n": 10,
+     "mean_ret_pct": 0.7551,
+     "median_ret_pct": 0.7931,
+     "signed_mean_pct": -0.7551,
+     "hit_rate": 0.3
+    },
+    "suggested_weight": 0.79,
+    "suggested_basis": "n=10 shrink=0.33 signed_mean_4h=-1.1914%"
+   },
+   {
+    "keyword": "sell-off",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 10,
+    "btc_60m": {
+     "n": 10,
+     "mean_ret_pct": 0.1434,
+     "median_ret_pct": 0.0382,
+     "signed_mean_pct": -0.1434,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 10,
+     "mean_ret_pct": 0.8595,
+     "median_ret_pct": 0.7128,
+     "signed_mean_pct": -0.8595,
+     "hit_rate": 0.3
+    },
+    "eth_60m": {
+     "n": 10,
+     "mean_ret_pct": -0.0219,
+     "median_ret_pct": 0.0536,
+     "signed_mean_pct": 0.0219,
+     "hit_rate": 0.4
+    },
+    "eth_240m": {
+     "n": 10,
+     "mean_ret_pct": 0.7866,
+     "median_ret_pct": 0.8902,
+     "signed_mean_pct": -0.7866,
+     "hit_rate": 0.2
+    },
+    "suggested_weight": 0.57,
+    "suggested_basis": "n=10 shrink=0.33 signed_mean_4h=-0.8595%"
+   },
+   {
+    "keyword": "rallies",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 10,
+    "btc_60m": {
+     "n": 10,
+     "mean_ret_pct": 0.1178,
+     "median_ret_pct": 0.1494,
+     "signed_mean_pct": 0.1178,
+     "hit_rate": 0.8
+    },
+    "btc_240m": {
+     "n": 10,
+     "mean_ret_pct": 0.4583,
+     "median_ret_pct": 0.5696,
+     "signed_mean_pct": 0.4583,
+     "hit_rate": 0.8
+    },
+    "eth_60m": {
+     "n": 10,
+     "mean_ret_pct": 0.1294,
+     "median_ret_pct": 0.1125,
+     "signed_mean_pct": 0.1294,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 10,
+     "mean_ret_pct": 0.4269,
+     "median_ret_pct": 0.6667,
+     "signed_mean_pct": 0.4269,
+     "hit_rate": 0.7
+    },
+    "suggested_weight": 0.31,
+    "suggested_basis": "n=10 shrink=0.33 signed_mean_4h=0.4583%"
+   },
+   {
+    "keyword": "purchase",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 9,
+    "btc_60m": {
+     "n": 9,
+     "mean_ret_pct": 0.3448,
+     "median_ret_pct": 0.2112,
+     "signed_mean_pct": 0.3448,
+     "hit_rate": 0.778
+    },
+    "btc_240m": {
+     "n": 9,
+     "mean_ret_pct": 0.5754,
+     "median_ret_pct": 0.3283,
+     "signed_mean_pct": 0.5754,
+     "hit_rate": 0.778
+    },
+    "eth_60m": {
+     "n": 9,
+     "mean_ret_pct": 0.4622,
+     "median_ret_pct": 0.1642,
+     "signed_mean_pct": 0.4622,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 9,
+     "mean_ret_pct": 0.4081,
+     "median_ret_pct": 0.7197,
+     "signed_mean_pct": 0.4081,
+     "hit_rate": 0.556
+    },
+    "suggested_weight": 0.36,
+    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=0.5754%"
+   },
+   {
+    "keyword": "net inflow",
+    "direction": 1,
+    "current_weight": 4,
+    "n_events": 9,
+    "btc_60m": {
+     "n": 9,
+     "mean_ret_pct": 0.149,
+     "median_ret_pct": 0.0905,
+     "signed_mean_pct": 0.149,
+     "hit_rate": 0.667
+    },
+    "btc_240m": {
+     "n": 9,
+     "mean_ret_pct": -0.0681,
+     "median_ret_pct": 0.0446,
+     "signed_mean_pct": -0.0681,
+     "hit_rate": 0.556
+    },
+    "eth_60m": {
+     "n": 9,
+     "mean_ret_pct": 0.186,
+     "median_ret_pct": 0.0267,
+     "signed_mean_pct": 0.186,
+     "hit_rate": 0.556
+    },
+    "eth_240m": {
+     "n": 9,
+     "mean_ret_pct": 0.1665,
+     "median_ret_pct": 0.2084,
+     "signed_mean_pct": 0.1665,
+     "hit_rate": 0.667
+    },
+    "suggested_weight": -0.04,
+    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=-0.0681%"
+   },
+   {
+    "keyword": "cybersec-event",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 9,
+    "btc_60m": {
+     "n": 9,
+     "mean_ret_pct": -0.3845,
+     "median_ret_pct": -0.3846,
+     "signed_mean_pct": 0.3845,
+     "hit_rate": 0.556
+    },
+    "btc_240m": {
+     "n": 9,
+     "mean_ret_pct": -0.5824,
+     "median_ret_pct": -0.0774,
+     "signed_mean_pct": 0.5824,
+     "hit_rate": 0.556
+    },
+    "eth_60m": {
+     "n": 9,
+     "mean_ret_pct": -0.4424,
+     "median_ret_pct": -0.3047,
+     "signed_mean_pct": 0.4424,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 9,
+     "mean_ret_pct": -0.6536,
+     "median_ret_pct": -0.1526,
+     "signed_mean_pct": 0.6536,
+     "hit_rate": 0.556
+    },
+    "suggested_weight": -0.36,
+    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=0.5824%"
+   },
+   {
+    "keyword": "breach",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 9,
+    "btc_60m": {
+     "n": 9,
+     "mean_ret_pct": -0.1469,
+     "median_ret_pct": 0.1176,
+     "signed_mean_pct": 0.1469,
+     "hit_rate": 0.444
+    },
+    "btc_240m": {
+     "n": 9,
+     "mean_ret_pct": -0.3785,
+     "median_ret_pct": 0.0008,
+     "signed_mean_pct": 0.3785,
+     "hit_rate": 0.444
+    },
+    "eth_60m": {
+     "n": 9,
+     "mean_ret_pct": -0.1266,
+     "median_ret_pct": 0.0488,
+     "signed_mean_pct": 0.1266,
+     "hit_rate": 0.333
+    },
+    "eth_240m": {
+     "n": 9,
+     "mean_ret_pct": -0.3974,
+     "median_ret_pct": 0.0748,
+     "signed_mean_pct": 0.3974,
+     "hit_rate": 0.444
+    },
+    "suggested_weight": -0.23,
+    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=0.3785%"
+   },
+   {
+    "keyword": "surge",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 7,
+    "btc_60m": {
+     "n": 7,
+     "mean_ret_pct": -0.1269,
+     "median_ret_pct": -0.0085,
+     "signed_mean_pct": -0.1269,
+     "hit_rate": 0.429
+    },
+    "btc_240m": {
+     "n": 7,
+     "mean_ret_pct": -0.6788,
+     "median_ret_pct": -0.5325,
+     "signed_mean_pct": -0.6788,
+     "hit_rate": 0.143
+    },
+    "eth_60m": {
+     "n": 7,
+     "mean_ret_pct": -0.1042,
+     "median_ret_pct": -0.0349,
+     "signed_mean_pct": -0.1042,
+     "hit_rate": 0.429
+    },
+    "eth_240m": {
+     "n": 7,
+     "mean_ret_pct": -0.7964,
+     "median_ret_pct": -1.0542,
+     "signed_mean_pct": -0.7964,
+     "hit_rate": 0.286
+    },
+    "suggested_weight": -0.35,
+    "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=-0.6788%"
+   },
+   {
+    "keyword": "surged",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 7,
+    "btc_60m": {
+     "n": 7,
+     "mean_ret_pct": 0.1534,
+     "median_ret_pct": 0.2392,
+     "signed_mean_pct": 0.1534,
+     "hit_rate": 0.571
+    },
+    "btc_240m": {
+     "n": 7,
+     "mean_ret_pct": -0.5191,
+     "median_ret_pct": -0.6878,
+     "signed_mean_pct": -0.5191,
+     "hit_rate": 0.429
+    },
+    "eth_60m": {
+     "n": 7,
+     "mean_ret_pct": 0.1725,
+     "median_ret_pct": 0.1018,
+     "signed_mean_pct": 0.1725,
+     "hit_rate": 0.571
+    },
+    "eth_240m": {
+     "n": 7,
+     "mean_ret_pct": -0.7015,
+     "median_ret_pct": -0.4705,
+     "signed_mean_pct": -0.7015,
+     "hit_rate": 0.286
+    },
+    "suggested_weight": -0.27,
+    "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=-0.5191%"
+   },
+   {
+    "keyword": "cybersec-upgrade",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 7,
+    "btc_60m": {
+     "n": 7,
+     "mean_ret_pct": -0.0601,
+     "median_ret_pct": -0.2482,
+     "signed_mean_pct": -0.0601,
+     "hit_rate": 0.429
+    },
+    "btc_240m": {
+     "n": 7,
+     "mean_ret_pct": 0.1192,
+     "median_ret_pct": 0.1184,
+     "signed_mean_pct": 0.1192,
+     "hit_rate": 0.571
+    },
+    "eth_60m": {
+     "n": 7,
+     "mean_ret_pct": 0.0516,
+     "median_ret_pct": -0.1481,
+     "signed_mean_pct": 0.0516,
+     "hit_rate": 0.429
+    },
+    "eth_240m": {
+     "n": 7,
+     "mean_ret_pct": -0.0274,
+     "median_ret_pct": 0.1473,
+     "signed_mean_pct": -0.0274,
+     "hit_rate": 0.714
+    },
+    "suggested_weight": 0.06,
+    "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=0.1192%"
+   },
+   {
+    "keyword": "purchases",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.2464,
+     "median_ret_pct": 0.3125,
+     "signed_mean_pct": 0.2464,
+     "hit_rate": 0.667
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.5574,
+     "median_ret_pct": 0.4177,
+     "signed_mean_pct": 0.5574,
+     "hit_rate": 0.667
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.2374,
+     "median_ret_pct": 0.3529,
+     "signed_mean_pct": 0.2374,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.5769,
+     "median_ret_pct": 0.8106,
+     "signed_mean_pct": 0.5769,
+     "hit_rate": 0.833
+    },
+    "suggested_weight": 0.26,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.5574%"
+   },
+   {
+    "keyword": "compromised",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.0008,
+     "median_ret_pct": -0.0532,
+     "signed_mean_pct": 0.0008,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": -0.193,
+     "median_ret_pct": 0.1018,
+     "signed_mean_pct": 0.193,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.0133,
+     "median_ret_pct": -0.0954,
+     "signed_mean_pct": 0.0133,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": -0.0389,
+     "median_ret_pct": 0.304,
+     "signed_mean_pct": 0.0389,
+     "hit_rate": 0.333
+    },
+    "suggested_weight": -0.09,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.193%"
+   },
+   {
+    "keyword": "adoption",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.5588,
+     "median_ret_pct": -0.3868,
+     "signed_mean_pct": -0.5588,
+     "hit_rate": 0.167
+    },
+    "btc_240m": {
+     "n": 5,
+     "mean_ret_pct": -0.2909,
+     "median_ret_pct": -0.2418,
+     "signed_mean_pct": -0.2909,
+     "hit_rate": 0.2
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.6578,
+     "median_ret_pct": -0.3821,
+     "signed_mean_pct": -0.6578,
+     "hit_rate": 0.167
+    },
+    "eth_240m": {
+     "n": 5,
+     "mean_ret_pct": -0.0176,
+     "median_ret_pct": 0.0513,
+     "signed_mean_pct": -0.0176,
+     "hit_rate": 0.6
+    },
+    "suggested_weight": -0.12,
+    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.2909%"
+   },
+   {
+    "keyword": "bullish",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.1514,
+     "median_ret_pct": 0.1591,
+     "signed_mean_pct": 0.1514,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.674,
+     "median_ret_pct": 0.7622,
+     "signed_mean_pct": 0.674,
+     "hit_rate": 0.833
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.2216,
+     "median_ret_pct": 0.1409,
+     "signed_mean_pct": 0.2216,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.9907,
+     "median_ret_pct": 1.1346,
+     "signed_mean_pct": 0.9907,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": 0.31,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.674%"
+   },
+   {
+    "keyword": "all-time high",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.0886,
+     "median_ret_pct": 0.0399,
+     "signed_mean_pct": 0.0886,
+     "hit_rate": 0.667
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": -0.3914,
+     "median_ret_pct": -0.296,
+     "signed_mean_pct": -0.3914,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.1104,
+     "median_ret_pct": 0.1378,
+     "signed_mean_pct": 0.1104,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": -0.2637,
+     "median_ret_pct": 0.0497,
+     "signed_mean_pct": -0.2637,
+     "hit_rate": 0.667
+    },
+    "suggested_weight": -0.18,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.3914%"
+   },
+   {
+    "keyword": "breakout",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.0996,
+     "median_ret_pct": -0.0207,
+     "signed_mean_pct": 0.0996,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.6467,
+     "median_ret_pct": 0.0791,
+     "signed_mean_pct": 0.6467,
+     "hit_rate": 0.667
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.0266,
+     "median_ret_pct": -0.0524,
+     "signed_mean_pct": -0.0266,
+     "hit_rate": 0.333
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.3593,
+     "median_ret_pct": 0.0475,
+     "signed_mean_pct": 0.3593,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": 0.3,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.6467%"
+   },
+   {
+    "keyword": "流入",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.0164,
+     "median_ret_pct": 0.0353,
+     "signed_mean_pct": -0.0164,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.0757,
+     "median_ret_pct": -0.0297,
+     "signed_mean_pct": 0.0757,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.0421,
+     "median_ret_pct": 0.3633,
+     "signed_mean_pct": 0.0421,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.4076,
+     "median_ret_pct": 0.1741,
+     "signed_mean_pct": 0.4076,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": 0.03,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.0757%"
+   },
+   {
+    "keyword": "sold",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.0406,
+     "median_ret_pct": 0.0044,
+     "signed_mean_pct": -0.0406,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.4477,
+     "median_ret_pct": 0.0776,
+     "signed_mean_pct": -0.4477,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.028,
+     "median_ret_pct": 0.0488,
+     "signed_mean_pct": 0.028,
+     "hit_rate": 0.333
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.1325,
+     "median_ret_pct": 0.1097,
+     "signed_mean_pct": -0.1325,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": 0.21,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.4477%"
+   },
+   {
+    "keyword": "rate hike",
+    "direction": -1,
+    "current_weight": -2,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.0216,
+     "median_ret_pct": 0.0013,
+     "signed_mean_pct": -0.0216,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.2157,
+     "median_ret_pct": 0.117,
+     "signed_mean_pct": -0.2157,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.0428,
+     "median_ret_pct": -0.0659,
+     "signed_mean_pct": 0.0428,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.4617,
+     "median_ret_pct": 0.4695,
+     "signed_mean_pct": -0.4617,
+     "hit_rate": 0.167
+    },
+    "suggested_weight": 0.1,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.2157%"
+   },
+   {
+    "keyword": "selloff",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.049,
+     "median_ret_pct": -0.0338,
+     "signed_mean_pct": 0.049,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.4653,
+     "median_ret_pct": 0.2258,
+     "signed_mean_pct": -0.4653,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.0403,
+     "median_ret_pct": 0.0348,
+     "signed_mean_pct": 0.0403,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.5865,
+     "median_ret_pct": 0.5134,
+     "signed_mean_pct": -0.5865,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": 0.21,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.4653%"
+   },
+   {
+    "keyword": "collapse",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 5,
+    "btc_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.3414,
+     "median_ret_pct": 0.211,
+     "signed_mean_pct": -0.3414,
+     "hit_rate": 0.2
+    },
+    "btc_240m": {
+     "n": 5,
+     "mean_ret_pct": 0.8368,
+     "median_ret_pct": 0.1845,
+     "signed_mean_pct": -0.8368,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.2194,
+     "median_ret_pct": 0.2016,
+     "signed_mean_pct": -0.2194,
+     "hit_rate": 0.2
+    },
+    "eth_240m": {
+     "n": 5,
+     "mean_ret_pct": 0.9104,
+     "median_ret_pct": 0.6746,
+     "signed_mean_pct": -0.9104,
+     "hit_rate": 0.2
+    },
+    "suggested_weight": 0.33,
+    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.8368%"
+   },
+   {
+    "keyword": "crash",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 5,
+    "btc_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.0696,
+     "median_ret_pct": 0.1223,
+     "signed_mean_pct": -0.0696,
+     "hit_rate": 0.4
+    },
+    "btc_240m": {
+     "n": 5,
+     "mean_ret_pct": 0.6823,
+     "median_ret_pct": 0.4659,
+     "signed_mean_pct": -0.6823,
+     "hit_rate": 0.2
+    },
+    "eth_60m": {
+     "n": 5,
+     "mean_ret_pct": -0.0768,
+     "median_ret_pct": 0.0422,
+     "signed_mean_pct": 0.0768,
+     "hit_rate": 0.4
+    },
+    "eth_240m": {
+     "n": 5,
+     "mean_ret_pct": 1.0974,
+     "median_ret_pct": 1.9319,
+     "signed_mean_pct": -1.0974,
+     "hit_rate": 0.2
+    },
+    "suggested_weight": 0.27,
+    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.6823%"
+   },
+   {
+    "keyword": "exchange-event",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 5,
+    "btc_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.0375,
+     "median_ret_pct": 0.1533,
+     "signed_mean_pct": 0.0375,
+     "hit_rate": 0.6
+    },
+    "btc_240m": {
+     "n": 5,
+     "mean_ret_pct": 0.1359,
+     "median_ret_pct": 0.1184,
+     "signed_mean_pct": 0.1359,
+     "hit_rate": 0.6
+    },
+    "eth_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.1679,
+     "median_ret_pct": 0.3316,
+     "signed_mean_pct": 0.1679,
+     "hit_rate": 0.6
+    },
+    "eth_240m": {
+     "n": 5,
+     "mean_ret_pct": 0.3438,
+     "median_ret_pct": 0.2985,
+     "signed_mean_pct": 0.3438,
+     "hit_rate": 0.6
+    },
+    "suggested_weight": 0.05,
+    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=0.1359%"
+   },
+   {
+    "keyword": "bearish",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 5,
+    "btc_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.1353,
+     "median_ret_pct": 0.0811,
+     "signed_mean_pct": -0.1353,
+     "hit_rate": 0.4
+    },
+    "btc_240m": {
+     "n": 5,
+     "mean_ret_pct": 0.6584,
+     "median_ret_pct": 0.9529,
+     "signed_mean_pct": -0.6584,
+     "hit_rate": 0.4
+    },
+    "eth_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.1137,
+     "median_ret_pct": 0.0622,
+     "signed_mean_pct": -0.1137,
+     "hit_rate": 0.4
+    },
+    "eth_240m": {
+     "n": 5,
+     "mean_ret_pct": 0.9947,
+     "median_ret_pct": 0.8728,
+     "signed_mean_pct": -0.9947,
+     "hit_rate": 0.4
+    },
+    "suggested_weight": 0.26,
+    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.6584%"
+   },
+   {
+    "keyword": "investigation",
+    "direction": -1,
+    "current_weight": -2,
+    "n_events": 5,
+    "btc_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.2091,
+     "median_ret_pct": 0.066,
+     "signed_mean_pct": -0.2091,
+     "hit_rate": 0.4
+    },
+    "btc_240m": {
+     "n": 5,
+     "mean_ret_pct": -0.0375,
+     "median_ret_pct": 0.403,
+     "signed_mean_pct": 0.0375,
+     "hit_rate": 0.4
+    },
+    "eth_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.1598,
+     "median_ret_pct": 0.0989,
+     "signed_mean_pct": -0.1598,
+     "hit_rate": 0.4
+    },
+    "eth_240m": {
+     "n": 5,
+     "mean_ret_pct": 0.0708,
+     "median_ret_pct": 0.6079,
+     "signed_mean_pct": -0.0708,
+     "hit_rate": 0.4
+    },
+    "suggested_weight": -0.01,
+    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=0.0375%"
+   },
+   {
+    "keyword": "acquired",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 4,
+    "btc_60m": {
+     "n": 4,
+     "mean_ret_pct": 0.1051,
+     "median_ret_pct": 0.1699,
+     "signed_mean_pct": 0.1051,
+     "hit_rate": 0.75
+    },
+    "btc_240m": {
+     "n": 4,
+     "mean_ret_pct": 0.9561,
+     "median_ret_pct": 1.0783,
+     "signed_mean_pct": 0.9561,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 4,
+     "mean_ret_pct": 0.2899,
+     "median_ret_pct": 0.2112,
+     "signed_mean_pct": 0.2899,
+     "hit_rate": 0.75
+    },
+    "eth_240m": {
+     "n": 4,
+     "mean_ret_pct": 0.721,
+     "median_ret_pct": 0.6671,
+     "signed_mean_pct": 0.721,
+     "hit_rate": 0.75
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "accumulation",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 4,
+    "btc_60m": {
+     "n": 4,
+     "mean_ret_pct": -0.0711,
+     "median_ret_pct": -0.1069,
+     "signed_mean_pct": -0.0711,
+     "hit_rate": 0.25
+    },
+    "btc_240m": {
+     "n": 4,
+     "mean_ret_pct": -0.8442,
+     "median_ret_pct": -0.7507,
+     "signed_mean_pct": -0.8442,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 4,
+     "mean_ret_pct": 0.0263,
+     "median_ret_pct": 0.0292,
+     "signed_mean_pct": 0.0263,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 4,
+     "mean_ret_pct": -0.6777,
+     "median_ret_pct": -0.7775,
+     "signed_mean_pct": -0.6777,
+     "hit_rate": 0.25
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "bankruptcy",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 4,
+    "btc_60m": {
+     "n": 4,
+     "mean_ret_pct": -0.2621,
+     "median_ret_pct": -0.2419,
+     "signed_mean_pct": 0.2621,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 4,
+     "mean_ret_pct": 0.3476,
+     "median_ret_pct": 0.1205,
+     "signed_mean_pct": -0.3476,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 4,
+     "mean_ret_pct": -0.3963,
+     "median_ret_pct": -0.4351,
+     "signed_mean_pct": 0.3963,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 4,
+     "mean_ret_pct": 0.327,
+     "median_ret_pct": 0.2938,
+     "signed_mean_pct": -0.327,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "saylor-selling",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 4,
+    "btc_60m": {
+     "n": 4,
+     "mean_ret_pct": -0.0319,
+     "median_ret_pct": -0.0336,
+     "signed_mean_pct": 0.0319,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 4,
+     "mean_ret_pct": -0.0312,
+     "median_ret_pct": -0.1522,
+     "signed_mean_pct": 0.0312,
+     "hit_rate": 0.75
+    },
+    "eth_60m": {
+     "n": 4,
+     "mean_ret_pct": -0.1356,
+     "median_ret_pct": -0.1624,
+     "signed_mean_pct": 0.1356,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 4,
+     "mean_ret_pct": -0.2001,
+     "median_ret_pct": -0.2666,
+     "signed_mean_pct": 0.2001,
+     "hit_rate": 0.75
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "exchange-event",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 4,
+    "btc_60m": {
+     "n": 4,
+     "mean_ret_pct": 0.057,
+     "median_ret_pct": 0.0771,
+     "signed_mean_pct": -0.057,
+     "hit_rate": 0.25
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.5277,
+     "median_ret_pct": 0.4445,
+     "signed_mean_pct": -0.5277,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 4,
+     "mean_ret_pct": 0.164,
+     "median_ret_pct": 0.094,
+     "signed_mean_pct": -0.164,
+     "hit_rate": 0.25
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.5195,
+     "median_ret_pct": 0.4538,
+     "signed_mean_pct": -0.5195,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "淨流入",
+    "direction": 1,
+    "current_weight": 4,
+    "n_events": 4,
+    "btc_60m": {
+     "n": 4,
+     "mean_ret_pct": 0.0985,
+     "median_ret_pct": 0.129,
+     "signed_mean_pct": 0.0985,
+     "hit_rate": 0.75
+    },
+    "btc_240m": {
+     "n": 4,
+     "mean_ret_pct": 0.4533,
+     "median_ret_pct": 0.5657,
+     "signed_mean_pct": 0.4533,
+     "hit_rate": 0.75
+    },
+    "eth_60m": {
+     "n": 4,
+     "mean_ret_pct": 0.317,
+     "median_ret_pct": 0.158,
+     "signed_mean_pct": 0.317,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 4,
+     "mean_ret_pct": 0.9829,
+     "median_ret_pct": 0.8416,
+     "signed_mean_pct": 0.9829,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "exchange-deposit",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.0977,
+     "median_ret_pct": -0.071,
+     "signed_mean_pct": 0.0977,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.5258,
+     "median_ret_pct": 0.5055,
+     "signed_mean_pct": -0.5258,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.1263,
+     "median_ret_pct": -0.0342,
+     "signed_mean_pct": 0.1263,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.5811,
+     "median_ret_pct": 0.4621,
+     "signed_mean_pct": -0.5811,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "protect",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.1042,
+     "median_ret_pct": 0.2495,
+     "signed_mean_pct": 0.1042,
+     "hit_rate": 0.667
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": -0.4905,
+     "median_ret_pct": -0.198,
+     "signed_mean_pct": -0.4905,
+     "hit_rate": 0.333
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.2566,
+     "median_ret_pct": 0.2233,
+     "signed_mean_pct": 0.2566,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": -0.8728,
+     "median_ret_pct": -0.2846,
+     "signed_mean_pct": -0.8728,
+     "hit_rate": 0.333
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "增持",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.2424,
+     "median_ret_pct": -0.6001,
+     "signed_mean_pct": -0.2424,
+     "hit_rate": 0.333
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.3274,
+     "median_ret_pct": 0.7694,
+     "signed_mean_pct": 0.3274,
+     "hit_rate": 0.667
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.3451,
+     "median_ret_pct": -0.7524,
+     "signed_mean_pct": -0.3451,
+     "hit_rate": 0.333
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.1412,
+     "median_ret_pct": 0.6202,
+     "signed_mean_pct": 0.1412,
+     "hit_rate": 0.667
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "下跌",
+    "direction": -1,
+    "current_weight": -2,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.4573,
+     "median_ret_pct": -0.6001,
+     "signed_mean_pct": 0.4573,
+     "hit_rate": 0.667
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": -0.1681,
+     "median_ret_pct": 0.2555,
+     "signed_mean_pct": 0.1681,
+     "hit_rate": 0.333
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.5461,
+     "median_ret_pct": -0.7524,
+     "signed_mean_pct": 0.5461,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": -0.3139,
+     "median_ret_pct": 0.3543,
+     "signed_mean_pct": 0.3139,
+     "hit_rate": 0.333
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "漏洞",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": -1.0021,
+     "median_ret_pct": -0.931,
+     "signed_mean_pct": 1.0021,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": -0.8997,
+     "median_ret_pct": -1.4031,
+     "signed_mean_pct": 0.8997,
+     "hit_rate": 0.667
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": -1.1756,
+     "median_ret_pct": -1.195,
+     "signed_mean_pct": 1.1756,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": -1.3298,
+     "median_ret_pct": -1.9161,
+     "signed_mean_pct": 1.3298,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "accumulated",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.3847,
+     "median_ret_pct": -0.1299,
+     "signed_mean_pct": -0.3847,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": -1.2701,
+     "median_ret_pct": -1.7027,
+     "signed_mean_pct": -1.2701,
+     "hit_rate": 0.333
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.3868,
+     "median_ret_pct": -0.187,
+     "signed_mean_pct": -0.3868,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": -1.2106,
+     "median_ret_pct": -1.5316,
+     "signed_mean_pct": -1.2106,
+     "hit_rate": 0.333
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "流出",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.231,
+     "median_ret_pct": -0.9135,
+     "signed_mean_pct": 0.231,
+     "hit_rate": 0.667
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.4333,
+     "median_ret_pct": -0.223,
+     "signed_mean_pct": -0.4333,
+     "hit_rate": 0.667
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.344,
+     "median_ret_pct": -0.7519,
+     "signed_mean_pct": 0.344,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.7132,
+     "median_ret_pct": -0.0456,
+     "signed_mean_pct": -0.7132,
+     "hit_rate": 0.667
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "institutional demand",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.2367,
+     "median_ret_pct": 0.1214,
+     "signed_mean_pct": 0.2367,
+     "hit_rate": 0.667
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": -0.1996,
+     "median_ret_pct": 0.1153,
+     "signed_mean_pct": -0.1996,
+     "hit_rate": 0.667
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.2872,
+     "median_ret_pct": -0.0906,
+     "signed_mean_pct": 0.2872,
+     "hit_rate": 0.333
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": -0.1303,
+     "median_ret_pct": -0.1589,
+     "signed_mean_pct": -0.1303,
+     "hit_rate": 0.333
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "approved",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.2334,
+     "median_ret_pct": 0.2674,
+     "signed_mean_pct": 0.2334,
+     "hit_rate": 0.667
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.1592,
+     "median_ret_pct": 0.2546,
+     "signed_mean_pct": 0.1592,
+     "hit_rate": 0.667
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.3023,
+     "median_ret_pct": 0.1034,
+     "signed_mean_pct": 0.3023,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.1569,
+     "median_ret_pct": 0.244,
+     "signed_mean_pct": 0.1569,
+     "hit_rate": 0.667
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "exchange-withdrawal",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.3922,
+     "median_ret_pct": 0.3862,
+     "signed_mean_pct": 0.3922,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.8364,
+     "median_ret_pct": 0.9316,
+     "signed_mean_pct": 0.8364,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.4691,
+     "median_ret_pct": 0.5416,
+     "signed_mean_pct": 0.4691,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.8316,
+     "median_ret_pct": 0.6629,
+     "signed_mean_pct": 0.8316,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "defense",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.0758,
+     "median_ret_pct": -0.0479,
+     "signed_mean_pct": 0.0758,
+     "hit_rate": 0.333
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": -0.3436,
+     "median_ret_pct": -0.3436,
+     "signed_mean_pct": -0.3436,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.2139,
+     "median_ret_pct": -0.1296,
+     "signed_mean_pct": 0.2139,
+     "hit_rate": 0.333
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": -0.5011,
+     "median_ret_pct": -0.5011,
+     "signed_mean_pct": -0.5011,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "突破",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.4275,
+     "median_ret_pct": -0.4353,
+     "signed_mean_pct": -0.4275,
+     "hit_rate": 0.333
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": -0.2963,
+     "median_ret_pct": 0.4652,
+     "signed_mean_pct": -0.2963,
+     "hit_rate": 0.667
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": -0.2904,
+     "median_ret_pct": -0.5331,
+     "signed_mean_pct": -0.2904,
+     "hit_rate": 0.333
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.168,
+     "median_ret_pct": 0.4732,
+     "signed_mean_pct": 0.168,
+     "hit_rate": 0.667
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "record high",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.2741,
+     "median_ret_pct": 0.2046,
+     "signed_mean_pct": 0.2741,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.2909,
+     "median_ret_pct": -0.1529,
+     "signed_mean_pct": 0.2909,
+     "hit_rate": 0.333
+    },
+    "eth_60m": {
+     "n": 3,
+     "mean_ret_pct": 0.2686,
+     "median_ret_pct": 0.2395,
+     "signed_mean_pct": 0.2686,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 3,
+     "mean_ret_pct": 0.0695,
+     "median_ret_pct": -0.6799,
+     "signed_mean_pct": 0.0695,
+     "hit_rate": 0.333
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "drained",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": -0.1765,
+     "median_ret_pct": -0.1765,
+     "signed_mean_pct": 0.1765,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.1951,
+     "median_ret_pct": 0.1951,
+     "signed_mean_pct": -0.1951,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": -0.0324,
+     "median_ret_pct": -0.0324,
+     "signed_mean_pct": 0.0324,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.2861,
+     "median_ret_pct": 0.2861,
+     "signed_mean_pct": -0.2861,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "破解",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": -0.364,
+     "median_ret_pct": -0.364,
+     "signed_mean_pct": 0.364,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.6617,
+     "median_ret_pct": 0.6617,
+     "signed_mean_pct": -0.6617,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": -0.4931,
+     "median_ret_pct": -0.4931,
+     "signed_mean_pct": 0.4931,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.0733,
+     "median_ret_pct": 0.0733,
+     "signed_mean_pct": -0.0733,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "rejected",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.583,
+     "median_ret_pct": 0.583,
+     "signed_mean_pct": -0.583,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.2689,
+     "median_ret_pct": 0.2689,
+     "signed_mean_pct": -0.2689,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.9819,
+     "median_ret_pct": 0.9819,
+     "signed_mean_pct": -0.9819,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": 1.0615,
+     "median_ret_pct": 1.0615,
+     "signed_mean_pct": -1.0615,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "saylor-quantum-defense",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.6157,
+     "median_ret_pct": 0.6157,
+     "signed_mean_pct": 0.6157,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": 1.1724,
+     "median_ret_pct": 1.1724,
+     "signed_mean_pct": 1.1724,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.677,
+     "median_ret_pct": 0.677,
+     "signed_mean_pct": 0.677,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.6904,
+     "median_ret_pct": 0.6904,
+     "signed_mean_pct": 0.6904,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "sells",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": -0.0369,
+     "median_ret_pct": -0.0369,
+     "signed_mean_pct": 0.0369,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.0776,
+     "median_ret_pct": 0.0776,
+     "signed_mean_pct": -0.0776,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": -0.0696,
+     "median_ret_pct": -0.0696,
+     "signed_mean_pct": 0.0696,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.2036,
+     "median_ret_pct": 0.2036,
+     "signed_mean_pct": -0.2036,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "crashed",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.4742,
+     "median_ret_pct": 0.4742,
+     "signed_mean_pct": -0.4742,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.9953,
+     "median_ret_pct": 0.9953,
+     "signed_mean_pct": -0.9953,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.3679,
+     "median_ret_pct": 0.3679,
+     "signed_mean_pct": -0.3679,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": 1.1184,
+     "median_ret_pct": 1.1184,
+     "signed_mean_pct": -1.1184,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "trump-pro-crypto",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.1845,
+     "median_ret_pct": 0.1845,
+     "signed_mean_pct": 0.1845,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": -0.0499,
+     "median_ret_pct": -0.0499,
+     "signed_mean_pct": -0.0499,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.1482,
+     "median_ret_pct": 0.1482,
+     "signed_mean_pct": 0.1482,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": -0.0755,
+     "median_ret_pct": -0.0755,
+     "signed_mean_pct": -0.0755,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "淨流出",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.0681,
+     "median_ret_pct": 0.0681,
+     "signed_mean_pct": -0.0681,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.5951,
+     "median_ret_pct": 0.5951,
+     "signed_mean_pct": -0.5951,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.158,
+     "median_ret_pct": 0.158,
+     "signed_mean_pct": -0.158,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.8416,
+     "median_ret_pct": 0.8416,
+     "signed_mean_pct": -0.8416,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "hacked",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.0369,
+     "median_ret_pct": 0.0369,
+     "signed_mean_pct": -0.0369,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.1117,
+     "median_ret_pct": 0.1117,
+     "signed_mean_pct": -0.1117,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.2341,
+     "median_ret_pct": 0.2341,
+     "signed_mean_pct": -0.2341,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.4538,
+     "median_ret_pct": 0.4538,
+     "signed_mean_pct": -0.4538,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "supports",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.0727,
+     "median_ret_pct": -0.0727,
+     "signed_mean_pct": -0.0727,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.3888,
+     "median_ret_pct": -0.3888,
+     "signed_mean_pct": -0.3888,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.1039,
+     "median_ret_pct": -0.1039,
+     "signed_mean_pct": -0.1039,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.0385,
+     "median_ret_pct": -0.0385,
+     "signed_mean_pct": -0.0385,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "fraud",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.1638,
+     "median_ret_pct": 0.1638,
+     "signed_mean_pct": -0.1638,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": -0.8085,
+     "median_ret_pct": -0.8085,
+     "signed_mean_pct": 0.8085,
+     "hit_rate": 0.5
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": 0.0887,
+     "median_ret_pct": 0.0887,
+     "signed_mean_pct": -0.0887,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": -0.6641,
+     "median_ret_pct": -0.6641,
+     "signed_mean_pct": 0.6641,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "approval",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.5461,
+     "median_ret_pct": 0.5461,
+     "signed_mean_pct": 0.5461,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.833,
+     "median_ret_pct": 0.833,
+     "signed_mean_pct": 0.833,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.7052,
+     "median_ret_pct": 0.7052,
+     "signed_mean_pct": 0.7052,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 1.1589,
+     "median_ret_pct": 1.1589,
+     "signed_mean_pct": 1.1589,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "etf outflow",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.2517,
+     "median_ret_pct": -0.2517,
+     "signed_mean_pct": 0.2517,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.7806,
+     "median_ret_pct": 0.7806,
+     "signed_mean_pct": -0.7806,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.4332,
+     "median_ret_pct": -0.4332,
+     "signed_mean_pct": 0.4332,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.5346,
+     "median_ret_pct": 0.5346,
+     "signed_mean_pct": -0.5346,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "resist",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.2846,
+     "median_ret_pct": -0.2846,
+     "signed_mean_pct": -0.2846,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.4423,
+     "median_ret_pct": -0.4423,
+     "signed_mean_pct": -0.4423,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.3981,
+     "median_ret_pct": -0.3981,
+     "signed_mean_pct": -0.3981,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.6252,
+     "median_ret_pct": -0.6252,
+     "signed_mean_pct": -0.6252,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "purchased",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.0582,
+     "median_ret_pct": -0.0582,
+     "signed_mean_pct": -0.0582,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 2.0319,
+     "median_ret_pct": 2.0319,
+     "signed_mean_pct": 2.0319,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.2084,
+     "median_ret_pct": -0.2084,
+     "signed_mean_pct": -0.2084,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.9024,
+     "median_ret_pct": 0.9024,
+     "signed_mean_pct": 0.9024,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "sanctions",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 1.4522,
+     "median_ret_pct": 1.4522,
+     "signed_mean_pct": -1.4522,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": -1.6484,
+     "median_ret_pct": -1.6484,
+     "signed_mean_pct": 1.6484,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.7726,
+     "median_ret_pct": 0.7726,
+     "signed_mean_pct": -0.7726,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": -2.4348,
+     "median_ret_pct": -2.4348,
+     "signed_mean_pct": 2.4348,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "升級",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.1063,
+     "median_ret_pct": 0.1063,
+     "signed_mean_pct": 0.1063,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.572,
+     "median_ret_pct": 0.572,
+     "signed_mean_pct": 0.572,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.0038,
+     "median_ret_pct": 0.0038,
+     "signed_mean_pct": 0.0038,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.2993,
+     "median_ret_pct": 0.2993,
+     "signed_mean_pct": 0.2993,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "抵禦",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.1063,
+     "median_ret_pct": 0.1063,
+     "signed_mean_pct": 0.1063,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.572,
+     "median_ret_pct": 0.572,
+     "signed_mean_pct": 0.572,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.0038,
+     "median_ret_pct": 0.0038,
+     "signed_mean_pct": 0.0038,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.2993,
+     "median_ret_pct": 0.2993,
+     "signed_mean_pct": 0.2993,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "拋售",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.1063,
+     "median_ret_pct": 0.1063,
+     "signed_mean_pct": -0.1063,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.572,
+     "median_ret_pct": 0.572,
+     "signed_mean_pct": -0.572,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.0038,
+     "median_ret_pct": 0.0038,
+     "signed_mean_pct": -0.0038,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.2993,
+     "median_ret_pct": 0.2993,
+     "signed_mean_pct": -0.2993,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "etf-delay",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.2599,
+     "median_ret_pct": -0.2599,
+     "signed_mean_pct": 0.2599,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 1.8241,
+     "median_ret_pct": 1.8241,
+     "signed_mean_pct": -1.8241,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.2313,
+     "median_ret_pct": -0.2313,
+     "signed_mean_pct": 0.2313,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 3.1912,
+     "median_ret_pct": 3.1912,
+     "signed_mean_pct": -3.1912,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "robinhood-buying",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.5441,
+     "median_ret_pct": 0.5441,
+     "signed_mean_pct": 0.5441,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 1.1994,
+     "median_ret_pct": 1.1994,
+     "signed_mean_pct": 1.1994,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.4584,
+     "median_ret_pct": 0.4584,
+     "signed_mean_pct": 0.4584,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 2.2698,
+     "median_ret_pct": 2.2698,
+     "signed_mean_pct": 2.2698,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "robinhood-selling",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.5441,
+     "median_ret_pct": 0.5441,
+     "signed_mean_pct": -0.5441,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 1.1994,
+     "median_ret_pct": 1.1994,
+     "signed_mean_pct": -1.1994,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.4584,
+     "median_ret_pct": 0.4584,
+     "signed_mean_pct": -0.4584,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 2.2698,
+     "median_ret_pct": 2.2698,
+     "signed_mean_pct": -2.2698,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "上漲",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.0838,
+     "median_ret_pct": 0.0838,
+     "signed_mean_pct": 0.0838,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.6932,
+     "median_ret_pct": 0.6932,
+     "signed_mean_pct": 0.6932,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.857,
+     "median_ret_pct": 0.857,
+     "signed_mean_pct": 0.857,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 1.9468,
+     "median_ret_pct": 1.9468,
+     "signed_mean_pct": 1.9468,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "清算",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.3242,
+     "median_ret_pct": -0.3242,
+     "signed_mean_pct": 0.3242,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": -1.1812,
+     "median_ret_pct": -1.1812,
+     "signed_mean_pct": 1.1812,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.5579,
+     "median_ret_pct": 0.5579,
+     "signed_mean_pct": -0.5579,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.5322,
+     "median_ret_pct": -0.5322,
+     "signed_mean_pct": 0.5322,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "plunge",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.0567,
+     "median_ret_pct": -0.0567,
+     "signed_mean_pct": 0.0567,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.8727,
+     "median_ret_pct": -0.8727,
+     "signed_mean_pct": 0.8727,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.1492,
+     "median_ret_pct": -0.1492,
+     "signed_mean_pct": 0.1492,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": -1.0229,
+     "median_ret_pct": -1.0229,
+     "signed_mean_pct": 1.0229,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "exempts",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.3836,
+     "median_ret_pct": -0.3836,
+     "signed_mean_pct": -0.3836,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.1887,
+     "median_ret_pct": 0.1887,
+     "signed_mean_pct": 0.1887,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.4129,
+     "median_ret_pct": -0.4129,
+     "signed_mean_pct": -0.4129,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.1104,
+     "median_ret_pct": 0.1104,
+     "signed_mean_pct": 0.1104,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "approve",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.4901,
+     "median_ret_pct": 0.4901,
+     "signed_mean_pct": 0.4901,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.1341,
+     "median_ret_pct": -0.1341,
+     "signed_mean_pct": -0.1341,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.9393,
+     "median_ret_pct": 0.9393,
+     "signed_mean_pct": 0.9393,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.1768,
+     "median_ret_pct": -0.1768,
+     "signed_mean_pct": -0.1768,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "ban",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.4546,
+     "median_ret_pct": 0.4546,
+     "signed_mean_pct": -0.4546,
+     "hit_rate": 0.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.198,
+     "median_ret_pct": -0.198,
+     "signed_mean_pct": 0.198,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.8092,
+     "median_ret_pct": 0.8092,
+     "signed_mean_pct": -0.8092,
+     "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": -0.2846,
+     "median_ret_pct": -0.2846,
+     "signed_mean_pct": 0.2846,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "banned",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 0
+    },
+    "btc_240m": {
+     "n": 0
+    },
+    "eth_60m": {
+     "n": 0
+    },
+    "eth_240m": {
+     "n": 0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    }
   ]
  },
@@ -1980,6 +5804,7 @@
   "exit_shadow": "4h baseline（無鎖定）vs lock_only（1.5ATR/60%同主帳）對照，2026-12-27改4h口徑自10000起算；舊1h封存、lock4h_shadow不重複",
   "counterfactual_ledger": "反事實帳本（2026-12-28使用者同意，影子記錄不干擾主帳）：主帳訊號被訊號品質過濾淘汰/硬事件禁開/連虧波動縮倉時的假設進出場、淨報酬、峰值捕獲率（同主帳口徑），類別可重疊、縮倉只計被縮份額，硬事件快照缺失標unknown；完成>=10筆才比較期望值；quant重播重建+feed_export歸檔counterfactual_archive.json",
   "hard_exit_shadow": "硬事件提前出場影子已於 2026-12-27 取消，固定 null（歷史保留）",
+  "keyword_impact": "關鍵字影響記錄（2026-12-28使用者同意，影子校準參考）：每關鍵字n、BTC/ETH 1h/4h平均/中位報酬、方向命中率、signed_mean（方向調整後，正=方向正確）、suggested_weight（n>=5收縮估計，帶符號，僅參考未套用）；一則多關鍵字/窗重疊，相關非因果",
   "scores.hard_events": "TreeNews主源+公告/RSS補漏活躍high硬事件（只留當日台北日期發布，舊的移除；hard_event_direction=bullish利多/bearish利空，舊資料無欄位=bearish；counted_in_score=false，同一事件不進top10評分，只由影子假設調整計一次（未套用）；Twitter/X來源不判硬事件，M段2026-12-27，普通評分社群保留；回顧/調查報導舊案不算新硬事件，N段2026-12-27；跨日重報7天去重+日曆舊案排除，P段2026-12-27）",
   "scores.news_source": "新聞評分來源：TreeNews主源+Binance公告/RSS補漏（I段2026-12-27 07:50起硬事件只計一次，閘門重新累積）",
   "treenews_hard_events.summary": "TreeNews硬事件主源（2026-12-27切換；lead_vs_corroboration領先分鐘（vs RSS/公告補漏）、uncorroborated_rate未佐證率代理；首次high通知一次，新聞影子未套用、不干擾4h主帳、硬停損不動）"

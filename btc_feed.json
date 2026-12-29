@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T02:42:25.827674+00:00",
+ "generated_at_utc": "2026-12-29T02:48:06.342041+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48988.5,
+  "live_at_export": 48904.29,
   "last_closed_close": 49024.35,
   "snapshot_as_of_tpe": "2026-12-29T08:01:59+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-29T08:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T02:41:49.122281+00:00",
+  "generated_at_utc": "2026-12-29T02:47:24.489453+00:00",
   "news_raw": 0.15,
   "news_raw_uncapped": 0.15,
   "dedup_summary": {
@@ -118,19 +118,19 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.83,
+     "composite_if_scored": -3.82,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -3.84,
+     "composite_if_scored": -3.83,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.88,
+     "composite_if_scored": -3.87,
      "hard_event_match": null
     },
     {
@@ -194,17 +194,17 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.83,
+     "composite_if_scored": -3.82,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -3.84,
+     "composite_if_scored": -3.83,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -3.88,
+     "composite_if_scored": -3.87,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -843,7 +843,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.83,
+    "composite_if_scored": -3.82,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -858,7 +858,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.84,
+    "composite_if_scored": -3.83,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -873,7 +873,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.88,
+    "composite_if_scored": -3.87,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1068,7 +1068,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T02:42:01Z"
+  "generated_at_utc": "2026-12-29T02:47:37Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1783,7 +1783,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T02:42:27.294939+00:00",
+  "updated_at_utc": "2026-12-29T02:48:09.420252+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1930,7 +1930,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T02:42:01.875370+00:00",
+  "generated_at_utc": "2026-12-29T02:47:41.218118+00:00",
   "events_total": 509,
   "events_settled": 500,
   "events_pending": 9,
@@ -2374,11 +2374,11 @@
     "current_weight": 2,
     "n_events": 25,
     "btc_60m": {
-     "n": 24,
-     "mean_ret_pct": 0.0873,
-     "median_ret_pct": 0.0803,
-     "signed_mean_pct": 0.0873,
-     "hit_rate": 0.583
+     "n": 25,
+     "mean_ret_pct": 0.0743,
+     "median_ret_pct": 0.0615,
+     "signed_mean_pct": 0.0743,
+     "hit_rate": 0.56
     },
     "btc_240m": {
      "n": 24,
@@ -2388,11 +2388,11 @@
      "hit_rate": 0.667
     },
     "eth_60m": {
-     "n": 24,
-     "mean_ret_pct": 0.1247,
-     "median_ret_pct": 0.09,
-     "signed_mean_pct": 0.1247,
-     "hit_rate": 0.542
+     "n": 25,
+     "mean_ret_pct": 0.1141,
+     "median_ret_pct": 0.0885,
+     "signed_mean_pct": 0.1141,
+     "hit_rate": 0.52
     },
     "eth_240m": {
      "n": 24,
@@ -6132,10 +6132,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T01:11:32.436000+00:00",
-   "last_msg_at_utc": "2026-12-29T02:30:40.836853+00:00",
-   "last_item_at_utc": "2026-12-29T02:30:40.874560+00:00",
-   "msgs_total": 23,
-   "items_total": 23,
+   "last_msg_at_utc": "2026-12-29T02:47:15.481033+00:00",
+   "last_item_at_utc": "2026-12-29T02:47:15.492802+00:00",
+   "msgs_total": 24,
+   "items_total": 24,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6331,7 +6331,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T02:41:37Z"
+  "generated_at_utc": "2026-12-29T02:47:15Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

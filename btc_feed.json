@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T16:17:14.171327+00:00",
+ "generated_at_utc": "2026-12-29T16:22:13.489634+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48124.94,
+  "live_at_export": 48106.79,
   "last_closed_close": 48276.84,
   "snapshot_as_of_tpe": "2026-12-30T00:01:59+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-30T00:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T16:16:39.908459+00:00",
+  "generated_at_utc": "2026-12-29T16:21:38.145335+00:00",
   "news_raw": 2.6,
   "news_raw_uncapped": 2.6,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 210,
+   "pool_items": 212,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -92,19 +92,19 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.59,
+     "composite_if_scored": -2.58,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -2.6,
+     "composite_if_scored": -2.59,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.62,
+     "composite_if_scored": -2.61,
      "hard_event_match": null
     },
     {
@@ -132,6 +132,18 @@
      "hard_event_match": null
     },
     {
+     "title": "CKB: CKB: Nervos Community Catalyst recaps Fiber Network product hackathon with 239 submissions and $20K prize pool",
+     "cluster": null,
+     "composite_if_scored": 0.0,
+     "hard_event_match": {
+      "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "entity": "unknown",
+      "event_type": "hack_loss",
+      "semantic_key": "semantic:unknown:hack_loss:7m",
+      "detected_at_utc": "2026-12-29T16:18:05.801240+00:00"
+     }
+    },
+    {
      "title": "SOL: Solana 2026 Year in Review & Network Health Report",
      "cluster": null,
      "composite_if_scored": 0.0,
@@ -142,6 +154,18 @@
      "cluster": null,
      "composite_if_scored": 0.0,
      "hard_event_match": null
+    },
+    {
+     "title": "DECRYPT: Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+     "cluster": null,
+     "composite_if_scored": 0.0,
+     "hard_event_match": {
+      "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "entity": "unknown",
+      "event_type": "hack_loss",
+      "semantic_key": "semantic:unknown:hack_loss:7m",
+      "detected_at_utc": "2026-12-29T16:18:05.801240+00:00"
+     }
     },
     {
      "title": "Solv Protocol (@SolvProtocol): Building Resilience: Our 2026 Year in Review Navigating Macro Volatility, Fortifying Infrastructure and Building for the Future Market Reality and Volatility in 2026 2026 served as a pivotal stress test for the digital asset economy and Solv specifically. Market condit",
@@ -172,23 +196,35 @@
      "cluster": null,
      "composite_if_scored": -0.5,
      "hard_event_match": null
+    },
+    {
+     "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+     "cluster": null,
+     "composite_if_scored": 0.0,
+     "hard_event_match": {
+      "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "entity": "unknown",
+      "event_type": "hack_loss",
+      "semantic_key": "semantic:unknown:hack_loss:7m",
+      "detected_at_utc": "2026-12-29T16:18:05.801240+00:00"
+     }
     }
    ],
-   "hard_event_excluded_count": 14,
+   "hard_event_excluded_count": 17,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -2.59,
+     "composite_if_scored": -2.58,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -2.6,
+     "composite_if_scored": -2.59,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -2.62,
+     "composite_if_scored": -2.61,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -249,7 +285,7 @@
    ],
    "retrospective_old_case_excluded_count": 14
   },
-  "news_smoothed": 1.12,
+  "news_smoothed": 1.18,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -260,7 +296,33 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
+    "source": "Blogs",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "hard_event_relevance": "high",
+    "detected_at_utc": "2026-12-29T16:18:05.801240+00:00",
+    "published_at_utc": "2026-12-29T16:18:01.565000+00:00",
+    "semantic_key": "semantic:unknown:hack_loss:7m",
+    "entity": "unknown",
+    "event_type": "hack_loss",
+    "amount_usd": 6800000.0,
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "THE_USDT"
+    ],
+    "source_feed": "treenews",
+    "hard_event_source": "treenews_primary",
+    "duplicate_count": 1,
+    "counted_in_score": false,
+    "scoring_note": "硬事件規則計一次，不進 top10 評分（避免重複計分）"
+   }
+  ],
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "twitter_hard_event_excluded": true,
   "retrospective_old_case_excluded": true,
@@ -286,23 +348,23 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.12,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 2,
+    "favorable_score": 1.18,
+    "action": "大幅收緊移動停利＋出場評估",
+    "direction": "tighten",
+    "pct": 50,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1936.86,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
-    "hard_event_adverse": false,
+    "hard_event_bearish": 1,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.12,
+    "favorable_score": -1.18,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -310,11 +372,11 @@
     "basis_distance": 1936.86,
     "hypothetical_trail_px": 49887.18,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
+    "hard_event_bearish": 1,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
      "active": true,
@@ -335,7 +397,7 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.12,
+    "favorable_score": -1.18,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -343,11 +405,11 @@
     "basis_distance": 1936.86,
     "hypothetical_trail_px": 49887.18,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
+    "hard_event_bearish": 1,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
      "active": true,
@@ -366,23 +428,23 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.12,
-    "action": "放寬移動停利",
-    "direction": "loosen",
-    "pct": 2,
+    "favorable_score": 1.18,
+    "action": "大幅收緊移動停利＋出場評估",
+    "direction": "tighten",
+    "pct": 50,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1936.86,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
-    "hard_event_adverse": false,
+    "hard_event_bearish": 1,
+    "hard_event_adverse": true,
     "hard_event_favorable": false,
-    "exit_evaluation": false
+    "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.12,
+    "favorable_score": -1.18,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -390,11 +452,11 @@
     "basis_distance": 1936.86,
     "hypothetical_trail_px": 49887.18,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
+    "hard_event_bearish": 1,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
      "active": true,
@@ -415,7 +477,7 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.12,
+    "favorable_score": -1.18,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -423,11 +485,11 @@
     "basis_distance": 1936.86,
     "hypothetical_trail_px": 49887.18,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": false,
+    "hard_event": true,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 0,
+    "hard_event_bearish": 1,
     "hard_event_adverse": false,
-    "hard_event_favorable": false,
+    "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
      "active": true,
@@ -441,6 +503,68 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Common Knowledge Base Association (CKBA) (@ckba_build): Late December is a time to look back on the year. For crypto, it's been hectic. And at times, surreal. In October, @drakefjustin urged the industry to start planning, calmly, for \"bunker mode\": moving funds to addresses whose public keys have n",
+    "url": "https://x.com/ckba_build/status/2137946979896365146",
+    "published_at": "2026-12-29T16:20:56.297000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T16:20:56.297000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral",
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Common Knowledge Base Association (CKBA) (@ckba_build): Late December is a time to look back on the year",
+     "時": "2026-12-29T16:20:56.297000+00:00",
+     "地": null,
+     "物": [
+      "ethereum",
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "SBF (@SBF_FTX): https://www.realclearmarkets.com/crypto/articles/as-anthropics-valuation-reaches-1t-why-is-sbf-incarcerated-2026-05-01",
+    "url": "https://x.com/SBF_FTX/status/2137946649590898973",
+    "published_at": "2026-12-29T16:19:37.283000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T16:19:37.283000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "SBF (@SBF_FTX): https://www",
+     "時": "2026-12-29T16:19:37.283000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "social",
     "title": "Grayscale (@Grayscale): In 2010, the digital asset market was worth ~$1.5 million. Today, it's worth ~$2.7 trillion and spans stablecoins, tokenized assets, and onchain derivatives. Read more in our 2027 Digital Asset Outlook: https://research.grayscale.com/reports/2027-digital-asset-outlook-the-fut",
@@ -472,71 +596,6 @@
      "地": null,
      "物": [
       "grayscale"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "ChainOpera AI (@ChainOpera_AI): Happy Holidays, ChainOpera family! 🎄🎁 Wrapping up 2026 with Binance Alpha's fourth wave of $COAI airdrop on @BinanceWallet! 🚀 This year, we took major steps toward our vision of democratizing intelligence and building AI by the community, for the community. We believe",
-    "url": "https://x.com/ChainOpera_AI/status/2137939931808911553",
-    "published_at": "2026-12-29T15:52:55.832000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T15:52:55.832000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "binance-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "ChainOpera AI (@ChainOpera_AI): Happy Holidays, ChainOpera family",
-     "時": "2026-12-29T15:52:55.832000+00:00",
-     "地": null,
-     "物": [
-      "wallet",
-      "binance"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Coinbase 🛡️ (@coinbase): Screenshot the C.",
-    "url": "https://x.com/coinbase/status/2137938899938807952",
-    "published_at": "2026-12-29T15:48:49.591000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T15:48:49.591000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Coinbase 🛡️ (@coinbase): Screenshot the C",
-     "時": "2026-12-29T15:48:49.591000+00:00",
-     "地": null,
-     "物": [
-      "coinbase"
      ]
     }
    },
@@ -765,7 +824,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.59,
+    "composite_if_scored": -2.58,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -780,7 +839,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.6,
+    "composite_if_scored": -2.59,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -795,7 +854,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.62,
+    "composite_if_scored": -2.61,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -863,6 +922,27 @@
    },
    {
     "type": "news",
+    "title": "CKB: CKB: Nervos Community Catalyst recaps Fiber Network product hackathon with 239 submissions and $20K prize pool",
+    "url": "https://talk.nervos.org/t/11600",
+    "published_at": "2026-12-29T05:08:28.855000+00:00",
+    "source": "talk.nervos.org",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "composite_if_scored": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "active_hard_event",
+    "hard_event_match": {
+     "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+     "entity": "unknown",
+     "event_type": "hack_loss",
+     "semantic_key": "semantic:unknown:hack_loss:7m",
+     "detected_at_utc": "2026-12-29T16:18:05.801240+00:00"
+    }
+   },
+   {
+    "type": "news",
     "title": "SOL: Solana 2026 Year in Review & Network Health Report",
     "url": "https://solana.com/news/solana-2026-year-in-review-and-network-health-report-summary",
     "published_at": "2026-12-29T08:58:56.283000+00:00",
@@ -890,6 +970,27 @@
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
     "hard_event_match": null
+   },
+   {
+    "type": "news",
+    "title": "DECRYPT: Who Are Lazarus Group and TraderTraitor? Inside North Korea's Hacking Groups",
+    "url": "https://decrypt.co/385641/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+    "published_at": "2026-12-29T12:01:10.382000+00:00",
+    "source": "decrypt.co",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "composite_if_scored": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "active_hard_event",
+    "hard_event_match": {
+     "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+     "entity": "unknown",
+     "event_type": "hack_loss",
+     "semantic_key": "semantic:unknown:hack_loss:7m",
+     "detected_at_utc": "2026-12-29T16:18:05.801240+00:00"
+    }
    },
    {
     "type": "social",
@@ -965,6 +1066,27 @@
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
     "hard_event_match": null
+   },
+   {
+    "type": "news",
+    "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "published_at": "2026-12-29T16:18:01.565000+00:00",
+    "source": "theblock.co",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "composite_if_scored": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "active_hard_event",
+    "hard_event_match": {
+     "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+     "entity": "unknown",
+     "event_type": "hack_loss",
+     "semantic_key": "semantic:unknown:hack_loss:7m",
+     "detected_at_utc": "2026-12-29T16:18:05.801240+00:00"
+    }
    }
   ]
  },
@@ -1074,7 +1196,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T16:16:49Z"
+  "generated_at_utc": "2026-12-29T16:21:48Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1873,7 +1995,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T16:17:16.861762+00:00",
+  "updated_at_utc": "2026-12-29T16:22:15.581708+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2018,9 +2140,9 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T16:16:49.543274+00:00",
-  "events_total": 540,
-  "events_settled": 524,
+  "generated_at_utc": "2026-12-29T16:21:48.214929+00:00",
+  "events_total": 539,
+  "events_settled": 523,
   "events_pending": 16,
   "keywords_tracked": 113,
   "keywords": [
@@ -2385,42 +2507,6 @@
     "suggested_basis": "n=27 shrink=0.57 signed_mean_4h=-0.0195%"
    },
    {
-    "keyword": "support",
-    "direction": 1,
-    "current_weight": 2,
-    "n_events": 28,
-    "btc_60m": {
-     "n": 28,
-     "mean_ret_pct": 0.0219,
-     "median_ret_pct": -0.0457,
-     "signed_mean_pct": 0.0219,
-     "hit_rate": 0.429
-    },
-    "btc_240m": {
-     "n": 25,
-     "mean_ret_pct": -0.0034,
-     "median_ret_pct": 0.1624,
-     "signed_mean_pct": -0.0034,
-     "hit_rate": 0.64
-    },
-    "eth_60m": {
-     "n": 28,
-     "mean_ret_pct": -0.0097,
-     "median_ret_pct": -0.0138,
-     "signed_mean_pct": -0.0097,
-     "hit_rate": 0.464
-    },
-    "eth_240m": {
-     "n": 25,
-     "mean_ret_pct": -0.0302,
-     "median_ret_pct": 0.0437,
-     "signed_mean_pct": -0.0302,
-     "hit_rate": 0.56
-    },
-    "suggested_weight": -0.0,
-    "suggested_basis": "n=25 shrink=0.56 signed_mean_4h=-0.0034%"
-   },
-   {
     "keyword": "saylor-buying",
     "direction": 1,
     "current_weight": 3,
@@ -2455,6 +2541,42 @@
     },
     "suggested_weight": 0.17,
     "suggested_basis": "n=27 shrink=0.57 signed_mean_4h=0.1472%"
+   },
+   {
+    "keyword": "support",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 27,
+    "btc_60m": {
+     "n": 27,
+     "mean_ret_pct": 0.0125,
+     "median_ret_pct": -0.0567,
+     "signed_mean_pct": 0.0125,
+     "hit_rate": 0.407
+    },
+    "btc_240m": {
+     "n": 24,
+     "mean_ret_pct": -0.0234,
+     "median_ret_pct": 0.1487,
+     "signed_mean_pct": -0.0234,
+     "hit_rate": 0.625
+    },
+    "eth_60m": {
+     "n": 27,
+     "mean_ret_pct": -0.0259,
+     "median_ret_pct": -0.0149,
+     "signed_mean_pct": -0.0259,
+     "hit_rate": 0.444
+    },
+    "eth_240m": {
+     "n": 24,
+     "mean_ret_pct": -0.0703,
+     "median_ret_pct": 0.0232,
+     "signed_mean_pct": -0.0703,
+     "hit_rate": 0.542
+    },
+    "suggested_weight": -0.03,
+    "suggested_basis": "n=24 shrink=0.55 signed_mean_4h=-0.0234%"
    },
    {
     "keyword": "buying",
@@ -6116,10 +6238,10 @@
    "gate_note": "新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock）；驗證照常累積至12/29閘門判讀，永不自動套用、硬停損不動"
   },
   "summary": {
-   "candidates_formal": 6,
-   "candidates_high": 4,
+   "candidates_formal": 7,
+   "candidates_high": 5,
    "candidates_bullish": 1,
-   "candidates_bearish": 5,
+   "candidates_bearish": 6,
    "corroborated": 0,
    "corroboration_source": "rss+exchange_announcement (G段)",
    "lead_samples": 0,
@@ -6128,24 +6250,72 @@
    "matured_24h": 3,
    "uncorroborated_24h": 3,
    "uncorroborated_rate": 1.0,
-   "active_high_today": 0,
-   "active_high_24h": 0,
-   "new_notify_this_run": 0,
+   "active_high_today": 1,
+   "active_high_24h": 1,
+   "new_notify_this_run": 1,
    "pending_notify": 0
   },
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "primary_since_utc": "2026-12-26T22:40:00+00:00",
-  "hard_events": [],
+  "hard_events": [
+   {
+    "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
+    "source": "Blogs",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "hard_event_relevance": "high",
+    "detected_at_utc": "2026-12-29T16:18:05.801240+00:00",
+    "published_at_utc": "2026-12-29T16:18:01.565000+00:00",
+    "semantic_key": "semantic:unknown:hack_loss:7m",
+    "entity": "unknown",
+    "event_type": "hack_loss",
+    "amount_usd": 6800000.0,
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "THE_USDT"
+    ],
+    "source_feed": "treenews",
+    "hard_event_source": "treenews_primary",
+    "duplicate_count": 1
+   }
+  ],
   "hard_event_window": "today_taipei_published",
-  "hard_events_new": [],
+  "hard_events_new": [
+   {
+    "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "reason": "被駭大額損失",
+    "hard_event_direction": "bearish",
+    "source": "Blogs",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "hard_event_relevance": "high",
+    "detected_at_utc": "2026-12-29T16:18:05.801240+00:00",
+    "published_at_utc": "2026-12-29T16:18:01.565000+00:00",
+    "semantic_key": "semantic:unknown:hack_loss:7m",
+    "entity": "unknown",
+    "event_type": "hack_loss",
+    "amount_usd": 6800000.0,
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "THE_USDT"
+    ],
+    "source_feed": "treenews",
+    "hard_event_source": "treenews_primary",
+    "duplicate_count": 1
+   }
+  ],
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T14:56:31.470097+00:00",
-   "last_msg_at_utc": "2026-12-29T16:00:52.812011+00:00",
-   "last_item_at_utc": "2026-12-29T16:00:30.512061+00:00",
-   "msgs_total": 30,
-   "items_total": 29,
+   "last_msg_at_utc": "2026-12-29T16:20:55.513776+00:00",
+   "last_item_at_utc": "2026-12-29T16:20:55.545775+00:00",
+   "msgs_total": 33,
+   "items_total": 33,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6399,9 +6569,40 @@
     "backfilled": false,
     "corroboration_first_seen_utc": null,
     "lead_vs_corroboration_min": null
+   },
+   {
+    "id": "treenews:1798561081564TBIsbal6misoemttE",
+    "source_feed": "treenews",
+    "detected_at_utc": "2026-12-29T16:18:05.801240+00:00",
+    "published_at_utc": "2026-12-29T16:18:01.565000+00:00",
+    "publish_lag_sec": 4,
+    "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+    "source": "Blogs",
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [
+     "THE_USDT"
+    ],
+    "reason": "被駭大額損失",
+    "relevance": "high",
+    "hard_event_direction": "bearish",
+    "detected_via": "ws",
+    "semantic": {
+     "entity": "unknown",
+     "event_type": "hack_loss",
+     "amount_usd": 6800000.0,
+     "direction": "bearish",
+     "key": "semantic:unknown:hack_loss:7m"
+    },
+    "semantic_key": "semantic:unknown:hack_loss:7m",
+    "backfilled": false,
+    "corroboration_first_seen_utc": null,
+    "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T16:16:32Z"
+  "generated_at_utc": "2026-12-29T16:21:31Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

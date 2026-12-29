@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T12:32:20.344622+00:00",
+ "generated_at_utc": "2026-12-29T12:37:14.088158+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48421.09,
+  "live_at_export": 48384.42,
   "last_closed_close": 48287.06,
   "snapshot_as_of_tpe": "2026-12-29T20:01:57+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-29T20:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T12:31:45.182778+00:00",
+  "generated_at_utc": "2026-12-29T12:36:40.448970+00:00",
   "news_raw": 0.0,
   "news_raw_uncapped": 0.0,
   "dedup_summary": {
@@ -98,13 +98,13 @@
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
      "cluster": null,
-     "composite_if_scored": -1.43,
+     "composite_if_scored": -1.42,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.89,
+     "composite_if_scored": -2.88,
      "hard_event_match": null
     },
     {
@@ -116,7 +116,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.92,
+     "composite_if_scored": -2.91,
      "hard_event_match": null
     },
     {
@@ -140,7 +140,7 @@
     {
      "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
      "cluster": null,
-     "composite_if_scored": -0.99,
+     "composite_if_scored": -0.98,
      "hard_event_match": {
       "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
       "entity": "aave",
@@ -166,9 +166,15 @@
      "cluster": null,
      "composite_if_scored": 0.0,
      "hard_event_match": null
+    },
+    {
+     "title": "Solv Protocol (@SolvProtocol): Building Resilience: Our 2026 Year in Review Navigating Macro Volatility, Fortifying Infrastructure and Building for the Future Market Reality and Volatility in 2026 2026 served as a pivotal stress test for the digital asset economy and Solv specifically. Market condit",
+     "cluster": null,
+     "composite_if_scored": 0.0,
+     "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 12,
+   "hard_event_excluded_count": 13,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
@@ -177,12 +183,12 @@
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
-     "composite_if_scored": -1.43,
+     "composite_if_scored": -1.42,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -2.89,
+     "composite_if_scored": -2.88,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -192,7 +198,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -2.92,
+     "composite_if_scored": -2.91,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -224,11 +230,16 @@
      "title": "UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
      "composite_if_scored": 0.0,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
+    },
+    {
+     "title": "Solv Protocol (@SolvProtocol): Building Resilience: Our 2026 Year in Review Navigating Macro Volatility, Fortifying Infrastructure and Building for the Future Market Reality and Volatility in 2026 2026 served as a pivotal stress test for the digital asset economy and Solv specifically. Market condit",
+     "composite_if_scored": 0.0,
+     "excluded_reason": "retrospective_or_statistics:year in review"
     }
    ],
-   "retrospective_old_case_excluded_count": 11
+   "retrospective_old_case_excluded_count": 12
   },
-  "news_smoothed": -1.47,
+  "news_smoothed": -1.41,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -289,7 +300,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.47,
+    "favorable_score": -1.41,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -305,7 +316,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.47,
+    "favorable_score": 1.41,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -338,7 +349,7 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.47,
+    "favorable_score": 1.41,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -369,7 +380,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.47,
+    "favorable_score": -1.41,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -385,7 +396,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.47,
+    "favorable_score": 1.41,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -418,7 +429,7 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.47,
+    "favorable_score": 1.41,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -767,7 +778,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.43,
+    "composite_if_scored": -1.42,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -782,7 +793,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.89,
+    "composite_if_scored": -2.88,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -812,7 +823,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.92,
+    "composite_if_scored": -2.91,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -872,7 +883,7 @@
     "direction_score": -2,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -0.99,
+    "composite_if_scored": -0.98,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -922,6 +933,21 @@
     "source": "unchainedcrypto.com",
     "direction_score": 0,
     "authenticity": 45,
+    "composite": 0.0,
+    "composite_if_scored": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
+   },
+   {
+    "type": "social",
+    "title": "Solv Protocol (@SolvProtocol): Building Resilience: Our 2026 Year in Review Navigating Macro Volatility, Fortifying Infrastructure and Building for the Future Market Reality and Volatility in 2026 2026 served as a pivotal stress test for the digital asset economy and Solv specifically. Market condit",
+    "url": "https://x.com/SolvProtocol/status/2137890331584819207",
+    "published_at": "2026-12-29T12:35:50.323000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
     "composite": 0.0,
     "composite_if_scored": 0.0,
     "cluster": null,
@@ -1037,7 +1063,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T12:31:54Z"
+  "generated_at_utc": "2026-12-29T12:36:48Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1815,7 +1841,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T12:32:22.917657+00:00",
+  "updated_at_utc": "2026-12-29T12:37:16.352545+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1962,7 +1988,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T12:31:54.881844+00:00",
+  "generated_at_utc": "2026-12-29T12:36:48.985395+00:00",
   "events_total": 528,
   "events_settled": 519,
   "events_pending": 9,
@@ -6216,10 +6242,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T11:31:41.405656+00:00",
-   "last_msg_at_utc": "2026-12-29T12:30:17.530740+00:00",
-   "last_item_at_utc": "2026-12-29T12:29:30.887790+00:00",
-   "msgs_total": 33,
-   "items_total": 32,
+   "last_msg_at_utc": "2026-12-29T12:35:49.414727+00:00",
+   "last_item_at_utc": "2026-12-29T12:35:49.480415+00:00",
+   "msgs_total": 34,
+   "items_total": 34,
    "reconnects": 3,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6475,7 +6501,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T12:31:35Z"
+  "generated_at_utc": "2026-12-29T12:36:32Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

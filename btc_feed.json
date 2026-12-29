@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T00:47:17.281870+00:00",
+ "generated_at_utc": "2026-12-29T00:52:07.653182+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48995.88,
+  "live_at_export": 49020.9,
   "last_closed_close": 49024.35,
   "snapshot_as_of_tpe": "2026-12-29T08:01:59+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-29T08:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T00:46:45.139980+00:00",
+  "generated_at_utc": "2026-12-29T00:51:40.738114+00:00",
   "news_raw": 0.0,
   "news_raw_uncapped": 0.0,
   "dedup_summary": {
@@ -124,7 +124,7 @@
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "cluster": null,
-     "composite_if_scored": -1.89,
+     "composite_if_scored": -1.88,
      "hard_event_match": null
     },
     {
@@ -136,19 +136,19 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -4.05,
+     "composite_if_scored": -4.04,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -4.06,
+     "composite_if_scored": -4.05,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -4.1,
+     "composite_if_scored": -4.09,
      "hard_event_match": null
     },
     {
@@ -211,7 +211,7 @@
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
-     "composite_if_scored": -1.89,
+     "composite_if_scored": -1.88,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -221,17 +221,17 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -4.05,
+     "composite_if_scored": -4.04,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -4.06,
+     "composite_if_scored": -4.05,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -4.1,
+     "composite_if_scored": -4.09,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -876,7 +876,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.89,
+    "composite_if_scored": -1.88,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -906,7 +906,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -4.05,
+    "composite_if_scored": -4.04,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -921,7 +921,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -4.06,
+    "composite_if_scored": -4.05,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -936,7 +936,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -4.1,
+    "composite_if_scored": -4.09,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1116,7 +1116,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T00:46:58Z"
+  "generated_at_utc": "2026-12-29T00:51:49Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1831,7 +1831,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T00:47:20.624728+00:00",
+  "updated_at_utc": "2026-12-29T00:52:09.436308+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1978,7 +1978,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T00:46:59.827363+00:00",
+  "generated_at_utc": "2026-12-29T00:51:49.887330+00:00",
   "events_total": 503,
   "events_settled": 497,
   "events_pending": 6,
@@ -6099,7 +6099,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T00:46:35Z"
+  "generated_at_utc": "2026-12-29T00:51:35Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

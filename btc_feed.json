@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-28T23:57:59.453678+00:00",
+ "generated_at_utc": "2026-12-29T00:02:16.553067+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49025.13,
-  "last_closed_close": 48593.23,
-  "snapshot_as_of_tpe": "2026-12-29T04:01:58+08:00"
+  "live_at_export": 49130.71,
+  "last_closed_close": 49024.35,
+  "snapshot_as_of_tpe": "2026-12-29T08:01:59+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -29,8 +29,8 @@
    "entry_px": 48596.83,
    "hard_stop": 50285.298491169844,
    "extreme_close": 48008.42,
-   "trail_px": 50020.1285464488,
-   "trail_px_base": 50020.1285464488,
+   "trail_px": 50001.54400741675,
+   "trail_px_base": 50001.54400741675,
    "trail_px_news": null,
    "news_adj": null,
    "lock_floor": null,
@@ -51,10 +51,10 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 50413.13,
-   "mid": 49242.53,
-   "lower": 48071.94,
-   "atr14": 804.68,
+   "upper": 50390.29,
+   "mid": 49220.6,
+   "lower": 48050.91,
+   "atr14": 797.25,
    "position": "inside"
   },
   "news_adjustment": {
@@ -76,10 +76,10 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2026-12-29T04:01:58+08:00"
+  "updated_at": "2026-12-29T08:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-28T23:57:02.819293+00:00",
+  "generated_at_utc": "2026-12-29T00:01:50.085530+00:00",
   "news_raw": 0.9,
   "news_raw_uncapped": 0.9,
   "dedup_summary": {
@@ -112,7 +112,7 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.34,
+     "composite_if_scored": 1.33,
      "hard_event_match": null
     },
     {
@@ -136,19 +136,19 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -4.15,
+     "composite_if_scored": -4.14,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -4.16,
+     "composite_if_scored": -4.15,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -4.2,
+     "composite_if_scored": -4.19,
      "hard_event_match": null
     },
     {
@@ -166,7 +166,7 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -1.14,
+     "composite_if_scored": -1.13,
      "hard_event_match": null
     },
     {
@@ -201,7 +201,7 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.34,
+     "composite_if_scored": 1.33,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -221,17 +221,17 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -4.15,
+     "composite_if_scored": -4.14,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -4.16,
+     "composite_if_scored": -4.15,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -4.2,
+     "composite_if_scored": -4.19,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -246,13 +246,13 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -1.14,
+     "composite_if_scored": -1.13,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     }
    ],
    "retrospective_old_case_excluded_count": 13
   },
-  "news_smoothed": -0.29,
+  "news_smoothed": -0.24,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -313,7 +313,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.29,
+    "favorable_score": -0.24,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -329,7 +329,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.29,
+    "favorable_score": 0.24,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -362,7 +362,7 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.29,
+    "favorable_score": 0.24,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -393,7 +393,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.29,
+    "favorable_score": -0.24,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -409,7 +409,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.29,
+    "favorable_score": 0.24,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -442,7 +442,7 @@
     "state_updated_at": "2026-12-29T04:01:58+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.29,
+    "favorable_score": 0.24,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -468,6 +468,39 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): CZ: Bitcoin Isn't Perfect, but It Remains the Most Decentralized Form of Money Binance founder Changpeng Zhao (CZ)@cz_binance said in a November 28 interview with New Era Finance Podcast that Bitcoin is not a perfect form of money and is not necessarily better than oth",
+    "url": "https://x.com/WuBlockchain/status/2137700130480656708",
+    "published_at": "2026-12-29T00:00:02.783000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T00:00:02.783000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "binance-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): CZ: Bitcoin Isn't Perfect, but It Remains the Most Decentralized Form of Money Binance fo",
+     "時": "2026-12-29T00:00:02.783000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "binance"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Arbitrum (@arbitrum): Records broken, new primitives built, and TradFi + DeFi coming together on the same rails via Robinhood Chain With Arbitrum under the hood Here’s to making finance more programmable in 2027 🥂",
@@ -701,38 +734,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Coinbase Markets 🛡️ (@CoinbaseMarkets): Gold fell 12% this year. Tokenized gold holdings rose 49% anyway, to 1.21M ounces. In dollars, the price chart looks like a peak and a fade. In ounces, investors kept adding. Which are you watching more: dollars or units?",
-    "url": "https://x.com/CoinbaseMarkets/status/2137670174941597744",
-    "published_at": "2026-12-28T22:01:00.642000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-28T22:01:00.642000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Coinbase Markets 🛡️ (@CoinbaseMarkets): Gold fell 12% this year",
-     "時": "2026-12-28T22:01:00.642000+00:00",
-     "地": null,
-     "物": [
-      "coinbase"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "THE STREET: U.S. targets crypto scheme promising 3,000% returns",
     "url": "https://www.thestreet.com/crypto/markets/us-targets-crypto-scheme-promising-3000-returns",
@@ -851,7 +852,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.34,
+    "composite_if_scored": 1.33,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -911,7 +912,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -4.15,
+    "composite_if_scored": -4.14,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -926,7 +927,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -4.16,
+    "composite_if_scored": -4.15,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -941,7 +942,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -4.2,
+    "composite_if_scored": -4.19,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -986,7 +987,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.14,
+    "composite_if_scored": -1.13,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1040,8 +1041,8 @@
   },
   "meta": {
    "price_source": "binance_vision",
-   "sim_last_bar_utc": "2026-12-28T16:00:00Z",
-   "last_close": 48593.23,
+   "sim_last_bar_utc": "2026-12-28T20:00:00Z",
+   "last_close": 49024.35,
    "bars": 999
   },
   "summaries": {
@@ -1121,7 +1122,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-28T23:57:28Z"
+  "generated_at_utc": "2026-12-29T00:02:02Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1686,16 +1687,16 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 1614.51,
-   "mid": 1572.65,
-   "lower": 1530.8,
-   "atr14": 27.46,
+   "upper": 1614.52,
+   "mid": 1572.67,
+   "lower": 1530.81,
+   "atr14": 27.67,
    "position": "inside"
   },
   "price": {
-   "live_at_export": 1550.42,
-   "last_closed_close": 1549.99,
-   "snapshot_as_of_tpe": "2026-12-29T04:02:03+08:00",
+   "live_at_export": 1577.75,
+   "last_closed_close": 1574.69,
+   "snapshot_as_of_tpe": "2026-12-29T08:02:05+08:00",
    "price_source": "binance_vision"
   },
   "shadow": {
@@ -1704,7 +1705,7 @@
    "start_equity": 10000.0,
    "note": "ETH前瞻影子帳10000乾淨起算，只記錄不下單；同BTC 4h+lock口徑；不干擾BTC主帳；新聞未套用；歷史回測ETH期望值與BTC相當、近期更強，非前瞻證明"
   },
-  "updated_at": "2026-12-29T04:02:03+08:00",
+  "updated_at": "2026-12-29T08:02:05+08:00",
   "recent_events": [
    {
     "ts": "2026-12-27T21:41:34+08:00",
@@ -1806,6 +1807,27 @@
     "peak_profit_px": 2.36,
     "exit_binding": "atr_trail",
     "news_would_exit": null
+   },
+   {
+    "ts": "2026-12-29T08:02:05+08:00",
+    "event": "trail_update",
+    "symbol": "ETHUSDT",
+    "tf": "4h",
+    "bar_open_utc": "2026-12-28T20:00:00+00:00",
+    "dir": -1,
+    "close": 1574.69,
+    "extreme_close": 1528.65,
+    "trail_px": 1597.29,
+    "trail_px_base": 1597.29,
+    "base_would_exit": false,
+    "news_adj": null,
+    "hard_stop": 1589.66,
+    "trail_px_news": null,
+    "lock_floor": null,
+    "lock_activated": false,
+    "peak_profit_px": 2.36,
+    "exit_binding": "atr_trail",
+    "news_would_exit": null
    }
   ]
  },
@@ -1815,7 +1837,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-28T23:58:02.129320+00:00",
+  "updated_at_utc": "2026-12-29T00:02:18.665302+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1962,7 +1984,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-28T23:57:28.858291+00:00",
+  "generated_at_utc": "2026-12-29T00:02:02.812076+00:00",
   "events_total": 503,
   "events_settled": 496,
   "events_pending": 7,
@@ -5884,10 +5906,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T23:54:44.788561+00:00",
-   "last_msg_at_utc": "2026-12-28T23:57:45.569526+00:00",
-   "last_item_at_utc": "2026-12-28T23:57:45.580734+00:00",
-   "msgs_total": 6,
-   "items_total": 6,
+   "last_msg_at_utc": "2026-12-29T00:00:02.031793+00:00",
+   "last_item_at_utc": "2026-12-29T00:00:02.043242+00:00",
+   "msgs_total": 7,
+   "items_total": 7,
    "reconnects": 5,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6083,7 +6105,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-28T23:57:45Z"
+  "generated_at_utc": "2026-12-29T00:01:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
@@ -6225,6 +6247,27 @@
    "extreme_close": 48008.42,
    "trail_px": 50020.13,
    "trail_px_base": 50020.13,
+   "base_would_exit": false,
+   "news_adj": null,
+   "hard_stop": 50285.3,
+   "trail_px_news": null,
+   "lock_floor": null,
+   "lock_activated": false,
+   "peak_profit_px": 588.41,
+   "exit_binding": "atr_trail",
+   "news_would_exit": null
+  },
+  {
+   "ts": "2026-12-29T08:01:59+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "bar_open_utc": "2026-12-28T20:00:00+00:00",
+   "dir": -1,
+   "close": 49024.35,
+   "extreme_close": 48008.42,
+   "trail_px": 50001.54,
+   "trail_px_base": 50001.54,
    "base_would_exit": false,
    "news_adj": null,
    "hard_stop": 50285.3,

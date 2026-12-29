@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T14:53:20.966789+00:00",
+ "generated_at_utc": "2026-12-29T14:57:23.010871+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48386.98,
+  "live_at_export": 48396.78,
   "last_closed_close": 48287.06,
   "snapshot_as_of_tpe": "2026-12-29T20:01:57+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T20:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T14:52:19.423759+00:00",
+  "generated_at_utc": "2026-12-29T14:56:49.311153+00:00",
   "news_raw": 0.75,
   "news_raw_uncapped": 0.75,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 217,
+   "pool_items": 216,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -104,7 +104,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.73,
+     "composite_if_scored": -2.72,
      "hard_event_match": null
     },
     {
@@ -166,9 +166,15 @@
      "cluster": null,
      "composite_if_scored": -2.25,
      "hard_event_match": null
+    },
+    {
+     "title": "Initia 🪢 (@initia): Sunset to Sunrise: Migrating to Ethereum Over the past months, you’ve had to ask us more than once when you’d get access to your funds. We’re sorry we put you in that position. Our first priority is getting assets back to you. Subject to approval and available funding, the Initia",
+     "cluster": null,
+     "composite_if_scored": -0.5,
+     "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 12,
+   "hard_event_excluded_count": 13,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
@@ -182,7 +188,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -2.73,
+     "composite_if_scored": -2.72,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -224,11 +230,16 @@
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
      "composite_if_scored": -2.25,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
+    },
+    {
+     "title": "Initia 🪢 (@initia): Sunset to Sunrise: Migrating to Ethereum Over the past months, you’ve had to ask us more than once when you’d get access to your funds. We’re sorry we put you in that position. Our first priority is getting assets back to you. Subject to approval and available funding, the Initia",
+     "composite_if_scored": -0.5,
+     "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     }
    ],
-   "retrospective_old_case_excluded_count": 11
+   "retrospective_old_case_excluded_count": 12
   },
-  "news_smoothed": -0.06,
+  "news_smoothed": -0.03,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -289,7 +300,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.06,
+    "favorable_score": -0.03,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -305,7 +316,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.06,
+    "favorable_score": 0.03,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -338,7 +349,7 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.06,
+    "favorable_score": 0.03,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -369,7 +380,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.06,
+    "favorable_score": -0.03,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -385,7 +396,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.06,
+    "favorable_score": 0.03,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -418,7 +429,7 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.06,
+    "favorable_score": 0.03,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -790,7 +801,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.73,
+    "composite_if_scored": -2.72,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -936,6 +947,21 @@
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
     "hard_event_match": null
+   },
+   {
+    "type": "social",
+    "title": "Initia 🪢 (@initia): Sunset to Sunrise: Migrating to Ethereum Over the past months, you’ve had to ask us more than once when you’d get access to your funds. We’re sorry we put you in that position. Our first priority is getting assets back to you. Subject to approval and available funding, the Initia",
+    "url": "https://x.com/initia/status/2137924680757755935",
+    "published_at": "2026-12-29T14:52:19.748000+00:00",
+    "source": "x.com",
+    "direction_score": -2,
+    "authenticity": 25,
+    "composite": 0.0,
+    "composite_if_scored": -0.5,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
    }
   ]
  },
@@ -1045,7 +1071,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T14:52:45Z"
+  "generated_at_utc": "2026-12-29T14:56:59Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1823,7 +1849,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T14:53:23.913671+00:00",
+  "updated_at_utc": "2026-12-29T14:57:25.341273+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1970,9 +1996,9 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T14:52:43.105853+00:00",
-  "events_total": 532,
-  "events_settled": 520,
+  "generated_at_utc": "2026-12-29T14:56:57.101906+00:00",
+  "events_total": 533,
+  "events_settled": 521,
   "events_pending": 12,
   "keywords_tracked": 114,
   "keywords": [
@@ -2628,7 +2654,7 @@
     "keyword": "exploit",
     "direction": -1,
     "current_weight": -5,
-    "n_events": 19,
+    "n_events": 20,
     "btc_60m": {
      "n": 18,
      "mean_ret_pct": -0.0078,
@@ -2745,11 +2771,11 @@
      "hit_rate": 0.688
     },
     "btc_240m": {
-     "n": 15,
-     "mean_ret_pct": 0.0618,
-     "median_ret_pct": 0.3169,
-     "signed_mean_pct": 0.0618,
-     "hit_rate": 0.6
+     "n": 16,
+     "mean_ret_pct": 0.0807,
+     "median_ret_pct": 0.3408,
+     "signed_mean_pct": 0.0807,
+     "hit_rate": 0.625
     },
     "eth_60m": {
      "n": 16,
@@ -2759,14 +2785,14 @@
      "hit_rate": 0.625
     },
     "eth_240m": {
-     "n": 15,
-     "mean_ret_pct": 0.0109,
-     "median_ret_pct": 0.4718,
-     "signed_mean_pct": 0.0109,
-     "hit_rate": 0.533
+     "n": 16,
+     "mean_ret_pct": 0.037,
+     "median_ret_pct": 0.4507,
+     "signed_mean_pct": 0.037,
+     "hit_rate": 0.562
     },
-    "suggested_weight": 0.05,
-    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=0.0618%"
+    "suggested_weight": 0.07,
+    "suggested_basis": "n=16 shrink=0.44 signed_mean_4h=0.0807%"
    },
    {
     "keyword": "buy",
@@ -3681,11 +3707,11 @@
      "hit_rate": 0.429
     },
     "btc_240m": {
-     "n": 6,
-     "mean_ret_pct": 0.2157,
-     "median_ret_pct": 0.117,
-     "signed_mean_pct": -0.2157,
-     "hit_rate": 0.5
+     "n": 7,
+     "mean_ret_pct": 0.237,
+     "median_ret_pct": 0.362,
+     "signed_mean_pct": -0.237,
+     "hit_rate": 0.429
     },
     "eth_60m": {
      "n": 7,
@@ -3695,14 +3721,14 @@
      "hit_rate": 0.429
     },
     "eth_240m": {
-     "n": 6,
-     "mean_ret_pct": 0.4617,
-     "median_ret_pct": 0.4695,
-     "signed_mean_pct": -0.4617,
-     "hit_rate": 0.167
+     "n": 7,
+     "mean_ret_pct": 0.4572,
+     "median_ret_pct": 0.4296,
+     "signed_mean_pct": -0.4572,
+     "hit_rate": 0.143
     },
-    "suggested_weight": 0.1,
-    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.2157%"
+    "suggested_weight": 0.12,
+    "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=-0.237%"
    },
    {
     "keyword": "purchases",
@@ -4425,6 +4451,42 @@
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
+    "keyword": "approval",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 3,
+    "btc_60m": {
+     "n": 2,
+     "mean_ret_pct": -0.1683,
+     "median_ret_pct": -0.1683,
+     "signed_mean_pct": -0.1683,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.4196,
+     "median_ret_pct": 0.4196,
+     "signed_mean_pct": 0.4196,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 2,
+     "mean_ret_pct": -0.0758,
+     "median_ret_pct": -0.0758,
+     "signed_mean_pct": -0.0758,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 2,
+     "mean_ret_pct": 0.6322,
+     "median_ret_pct": 0.6322,
+     "signed_mean_pct": 0.6322,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
     "keyword": "增持",
     "direction": 1,
     "current_weight": 3,
@@ -4816,42 +4878,6 @@
      "median_ret_pct": 0.2793,
      "signed_mean_pct": -0.2522,
      "hit_rate": 0.0
-    },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
-   },
-   {
-    "keyword": "approval",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 2,
-    "btc_60m": {
-     "n": 2,
-     "mean_ret_pct": -0.1683,
-     "median_ret_pct": -0.1683,
-     "signed_mean_pct": -0.1683,
-     "hit_rate": 0.5
-    },
-    "btc_240m": {
-     "n": 2,
-     "mean_ret_pct": 0.4196,
-     "median_ret_pct": 0.4196,
-     "signed_mean_pct": 0.4196,
-     "hit_rate": 1.0
-    },
-    "eth_60m": {
-     "n": 2,
-     "mean_ret_pct": -0.0758,
-     "median_ret_pct": -0.0758,
-     "signed_mean_pct": -0.0758,
-     "hit_rate": 0.5
-    },
-    "eth_240m": {
-     "n": 2,
-     "mean_ret_pct": 0.6322,
-     "median_ret_pct": 0.6322,
-     "signed_mean_pct": 0.6322,
-     "hit_rate": 1.0
     },
     "suggested_weight": null,
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
@@ -6151,12 +6177,12 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-29T14:38:03.154620+00:00",
-   "last_msg_at_utc": "2026-12-29T14:52:19.016268+00:00",
-   "last_item_at_utc": "2026-12-29T14:52:19.028816+00:00",
-   "msgs_total": 42,
-   "items_total": 42,
-   "reconnects": 6,
+   "connected_at_utc": "2026-12-29T14:56:31.470097+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
+   "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
@@ -6411,7 +6437,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T14:52:19Z"
+  "generated_at_utc": "2026-12-29T14:56:38Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

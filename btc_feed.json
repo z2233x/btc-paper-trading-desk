@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T09:07:11.586881+00:00",
+ "generated_at_utc": "2026-12-29T09:12:13.022419+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48779.95,
+  "live_at_export": 48828.12,
   "last_closed_close": 48513.47,
   "snapshot_as_of_tpe": "2026-12-29T16:01:56+08:00"
  },
@@ -79,18 +79,17 @@
   "updated_at": "2026-12-29T16:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T09:06:40.684312+00:00",
-  "news_raw": -0.33,
-  "news_raw_uncapped": -0.33,
+  "generated_at_utc": "2026-12-29T09:11:45.082675+00:00",
+  "news_raw": -2.24,
+  "news_raw_uncapped": -2.24,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 227,
+   "pool_items": 229,
    "selected_events": 10,
    "selected_cluster_sizes": {
-    "event:binance:hack_loss": 4,
-    "etf-flow": 3
+    "event:binance:hack_loss": 4
    },
-   "duplicates_suppressed_in_selected_clusters": 5,
+   "duplicates_suppressed_in_selected_clusters": 3,
    "hard_event_excluded_from_scoring": [
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
@@ -107,19 +106,19 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.18,
+     "composite_if_scored": -3.17,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -3.19,
+     "composite_if_scored": -3.18,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.22,
+     "composite_if_scored": -3.21,
      "hard_event_match": null
     },
     {
@@ -179,17 +178,17 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.18,
+     "composite_if_scored": -3.17,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -3.19,
+     "composite_if_scored": -3.18,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -3.22,
+     "composite_if_scored": -3.21,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -220,7 +219,7 @@
    ],
    "retrospective_old_case_excluded_count": 10
   },
-  "news_smoothed": 0.02,
+  "news_smoothed": -0.07,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -281,7 +280,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.02,
+    "favorable_score": -0.07,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -297,7 +296,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.02,
+    "favorable_score": 0.07,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -330,7 +329,7 @@
     "state_updated_at": "2026-12-29T16:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.02,
+    "favorable_score": 0.07,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -361,7 +360,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.02,
+    "favorable_score": -0.07,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -377,7 +376,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.02,
+    "favorable_score": 0.07,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -410,7 +409,7 @@
     "state_updated_at": "2026-12-29T16:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.02,
+    "favorable_score": 0.07,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -436,6 +435,74 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
+    "url": "https://timesofindia.indiatimes.com/business/international-business/north-korea-stole-6-95-billion-in-crypto-in-2026-how-hackers-used-american-tech-stolen-videos-and-chatgpt-in-a-record-theft-spree/articleshow/137134141.cms",
+    "published_at": "2026-12-29T09:10:08.416000+00:00",
+    "source": "timesofindia.indiatimes.com",
+    "direction_score": -5,
+    "authenticity": 45,
+    "composite": -2.25,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T09:10:08.416000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-stolen"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "TIMES OF INDIA: North Korea stole $6",
+     "時": "2026-12-29T09:10:08.416000+00:00",
+     "地": [
+      "korea"
+     ],
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Lookonchain (@lookonchain): Another whale (0x8754) withdrew 144,218 $VVV ($5.1M) from Bitstamp (Robinhood) today. https://arkm.com/explorer/address/0x8754B67Ac4373e1aba8CB6475c813109FdBe351d https://x.com/lookonchain/status/2137742214428340396",
+    "url": "https://x.com/lookonchain/status/2137838057747517717",
+    "published_at": "2026-12-29T09:08:07.255000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T09:08:07.255000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "bitstamp-neutral",
+     "robinhood-neutral"
+    ],
+    "decomposition": {
+     "人": [
+      "robinhood"
+     ],
+     "事": "Lookonchain (@lookonchain): Another whale (0x8754) withdrew 144,218 $VVV ($5",
+     "時": "2026-12-29T09:08:07.255000+00:00",
+     "地": null,
+     "物": [
+      "bitstamp",
+      "robinhood"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Wu Blockchain (@WuBlockchain): Kazakhstan Launches First Strategic Crypto Mining Project, Allocating Mined Bitcoin to State Crypto Reserve According to Qazinform, Kazakhstan’s Deputy Prime Minister and Minister of AI and Digital Development Zhaslan Madiyev said the country has launched its first str",
@@ -508,7 +575,7 @@
     "source": "unchainedcrypto.com",
     "direction_score": -8,
     "authenticity": 55,
-    "composite": -2.7,
+    "composite": -2.69,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 4,
     "cluster_latest_at": "2026-12-29T08:39:24.381000+00:00",
@@ -533,51 +600,6 @@
      ],
      "物": [
       "binance"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "The Block (@TheBlockCo): THE BLOCK: Spot bitcoin ETFs reported $147.9 million in net inflows on Monday, with $78 million moving into BlackRock’s IBIT. Spot ether ETFs, on the other hand, saw $9.7 million in outflows. $BTC $ETH",
-    "url": "https://x.com/TheBlockCo/status/2137792944858112472",
-    "published_at": "2026-12-29T06:08:51.323000+00:00",
-    "source": "x.com",
-    "direction_score": -1,
-    "authenticity": 35,
-    "composite": -0.33,
-    "cluster": "etf-flow",
-    "cluster_size": 3,
-    "cluster_latest_at": "2026-12-29T08:29:50.177000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+inflows",
-     "-outflows",
-     "eth-neutral",
-     "+eth-sentiment",
-     "-eth-sentiment",
-     "blackrock-neutral",
-     "+blackrock-buying",
-     "-blackrock-selling"
-    ],
-    "decomposition": {
-     "人": [
-      "blackrock"
-     ],
-     "事": "The Block (@TheBlockCo): THE BLOCK: Spot bitcoin ETFs reported $147",
-     "時": "2026-12-29T06:08:51.323000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "btc",
-      "etf",
-      "blackrock",
-      "ibit"
      ]
     }
    },
@@ -737,34 +759,6 @@
       "binance"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "CKB: CKB: Nervos Community Catalyst recaps Fiber Network product hackathon with 239 submissions and $20K prize pool",
-    "url": "https://talk.nervos.org/t/11600",
-    "published_at": "2026-12-29T05:08:28.855000+00:00",
-    "source": "talk.nervos.org",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T05:08:28.855000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "CKB: CKB: Nervos Community Catalyst recaps Fiber Network product hackathon with 239 submissions and $20K prize pool",
-     "時": "2026-12-29T05:08:28.855000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -807,7 +801,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.18,
+    "composite_if_scored": -3.17,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -822,7 +816,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.19,
+    "composite_if_scored": -3.18,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -837,7 +831,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.22,
+    "composite_if_scored": -3.21,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1047,7 +1041,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T09:06:51Z"
+  "generated_at_utc": "2026-12-29T09:11:51Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1804,7 +1798,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T09:07:14.429379+00:00",
+  "updated_at_utc": "2026-12-29T09:12:16.254007+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1951,10 +1945,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T09:06:51.273597+00:00",
-  "events_total": 520,
+  "generated_at_utc": "2026-12-29T09:11:51.172425+00:00",
+  "events_total": 521,
   "events_settled": 513,
-  "events_pending": 7,
+  "events_pending": 8,
   "keywords_tracked": 116,
   "keywords": [
    {
@@ -2750,6 +2744,42 @@
     "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=-1.2749%"
    },
    {
+    "keyword": "stolen",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 15,
+    "btc_60m": {
+     "n": 14,
+     "mean_ret_pct": -0.0108,
+     "median_ret_pct": -0.0274,
+     "signed_mean_pct": 0.0108,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 14,
+     "mean_ret_pct": -0.079,
+     "median_ret_pct": -0.065,
+     "signed_mean_pct": 0.079,
+     "hit_rate": 0.571
+    },
+    "eth_60m": {
+     "n": 14,
+     "mean_ret_pct": -0.1202,
+     "median_ret_pct": -0.0967,
+     "signed_mean_pct": 0.1202,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 14,
+     "mean_ret_pct": -0.085,
+     "median_ret_pct": -0.2348,
+     "signed_mean_pct": 0.085,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": -0.07,
+    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=0.079%"
+   },
+   {
     "keyword": "surges",
     "direction": 1,
     "current_weight": 2,
@@ -2827,11 +2857,11 @@
     "current_weight": 3,
     "n_events": 15,
     "btc_60m": {
-     "n": 14,
-     "mean_ret_pct": 0.2444,
-     "median_ret_pct": 0.3624,
-     "signed_mean_pct": 0.2444,
-     "hit_rate": 0.786
+     "n": 15,
+     "mean_ret_pct": 0.2711,
+     "median_ret_pct": 0.3689,
+     "signed_mean_pct": 0.2711,
+     "hit_rate": 0.8
     },
     "btc_240m": {
      "n": 13,
@@ -2841,11 +2871,11 @@
      "hit_rate": 0.769
     },
     "eth_60m": {
-     "n": 14,
-     "mean_ret_pct": 0.3079,
-     "median_ret_pct": 0.3881,
-     "signed_mean_pct": 0.3079,
-     "hit_rate": 0.786
+     "n": 15,
+     "mean_ret_pct": 0.3325,
+     "median_ret_pct": 0.4584,
+     "signed_mean_pct": 0.3325,
+     "hit_rate": 0.8
     },
     "eth_240m": {
      "n": 13,
@@ -2892,42 +2922,6 @@
     },
     "suggested_weight": -0.32,
     "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=-0.3844%"
-   },
-   {
-    "keyword": "stolen",
-    "direction": -1,
-    "current_weight": -5,
-    "n_events": 14,
-    "btc_60m": {
-     "n": 14,
-     "mean_ret_pct": -0.0108,
-     "median_ret_pct": -0.0274,
-     "signed_mean_pct": 0.0108,
-     "hit_rate": 0.5
-    },
-    "btc_240m": {
-     "n": 14,
-     "mean_ret_pct": -0.079,
-     "median_ret_pct": -0.065,
-     "signed_mean_pct": 0.079,
-     "hit_rate": 0.571
-    },
-    "eth_60m": {
-     "n": 14,
-     "mean_ret_pct": -0.1202,
-     "median_ret_pct": -0.0967,
-     "signed_mean_pct": 0.1202,
-     "hit_rate": 0.5
-    },
-    "eth_240m": {
-     "n": 14,
-     "mean_ret_pct": -0.085,
-     "median_ret_pct": -0.2348,
-     "signed_mean_pct": 0.085,
-     "hit_rate": 0.5
-    },
-    "suggested_weight": -0.07,
-    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=0.079%"
    },
    {
     "keyword": "sell",
@@ -6149,10 +6143,10 @@
    "gate_note": "新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock）；驗證照常累積至12/29閘門判讀，永不自動套用、硬停損不動"
   },
   "summary": {
-   "candidates_formal": 5,
+   "candidates_formal": 6,
    "candidates_high": 4,
    "candidates_bullish": 1,
-   "candidates_bearish": 4,
+   "candidates_bearish": 5,
    "corroborated": 0,
    "corroboration_source": "rss+exchange_announcement (G段)",
    "lead_samples": 0,
@@ -6196,11 +6190,11 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-29T07:01:32.573079+00:00",
-   "last_msg_at_utc": "2026-12-29T09:04:44.153346+00:00",
-   "last_item_at_utc": "2026-12-29T09:04:44.182612+00:00",
-   "msgs_total": 27,
-   "items_total": 27,
+   "connected_at_utc": "2026-12-29T09:11:31.867500+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6425,9 +6419,38 @@
     "backfilled": false,
     "corroboration_first_seen_utc": null,
     "lead_vs_corroboration_min": null
+   },
+   {
+    "id": "treenews:1798535408416TOINKs6bici2HhuAtsvaCiarts",
+    "source_feed": "treenews",
+    "detected_at_utc": "2026-12-29T09:11:34.482834+00:00",
+    "published_at_utc": "2026-12-29T09:10:08.416000+00:00",
+    "publish_lag_sec": 86,
+    "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
+    "url": "https://timesofindia.indiatimes.com/business/international-business/north-korea-stole-6-95-billion-in-crypto-in-2026-how-hackers-used-american-tech-stolen-videos-and-chatgpt-in-a-record-theft-spree/articleshow/137134141.cms",
+    "source": "Blogs",
+    "kind": "hack",
+    "importance": 3,
+    "main_stock": null,
+    "symbols": [],
+    "reason": "被駭大額損失",
+    "relevance": "low",
+    "hard_event_direction": "bearish",
+    "detected_via": "rest",
+    "semantic": {
+     "entity": "unknown",
+     "event_type": "hack_loss",
+     "amount_usd": 6950000000.0,
+     "direction": "bearish",
+     "key": "semantic:unknown:hack_loss:6950m"
+    },
+    "semantic_key": "semantic:unknown:hack_loss:6950m",
+    "backfilled": false,
+    "corroboration_first_seen_utc": null,
+    "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T09:06:33Z"
+  "generated_at_utc": "2026-12-29T09:11:34Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

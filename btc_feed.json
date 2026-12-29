@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T15:32:10.953370+00:00",
+ "generated_at_utc": "2026-12-29T15:37:15.738074+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48225.56,
+  "live_at_export": 48217.95,
   "last_closed_close": 48287.06,
   "snapshot_as_of_tpe": "2026-12-29T20:01:57+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T20:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T15:31:39.035314+00:00",
-  "news_raw": 0.5,
-  "news_raw_uncapped": 0.5,
+  "generated_at_utc": "2026-12-29T15:36:38.386355+00:00",
+  "news_raw": 3.1,
+  "news_raw_uncapped": 3.1,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 212,
+   "pool_items": 214,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -104,7 +104,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.68,
+     "composite_if_scored": -2.67,
      "hard_event_match": null
     },
     {
@@ -200,7 +200,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -2.68,
+     "composite_if_scored": -2.67,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -261,7 +261,7 @@
    ],
    "retrospective_old_case_excluded_count": 14
   },
-  "news_smoothed": 0.21,
+  "news_smoothed": 0.33,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -322,7 +322,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.21,
+    "favorable_score": 0.33,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -338,7 +338,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.21,
+    "favorable_score": -0.33,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -371,7 +371,7 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.21,
+    "favorable_score": -0.33,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -402,7 +402,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.21,
+    "favorable_score": 0.33,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -418,7 +418,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.21,
+    "favorable_score": -0.33,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -451,7 +451,7 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.21,
+    "favorable_score": -0.33,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -477,6 +477,67 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "COINDESK: Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+    "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+    "published_at": "2026-12-29T15:36:23.811000+00:00",
+    "source": "coindesk.com",
+    "direction_score": 4,
+    "authenticity": 65,
+    "composite": 2.6,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T15:36:23.811000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+upgrade",
+     "+protect"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "COINDESK: Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+     "時": "2026-12-29T15:36:23.811000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Xato (@xatodotcom): Trading is hard enough. The evaluation shouldn’t make it harder. One step. Two plans. Every rule published before you pay. Here’s why we built Xato. Why we built Xato Most traders aren't short on skill. They're short on capital. You can read the market right, size responsibly and",
+    "url": "https://x.com/xatodotcom/status/2137934966319099967",
+    "published_at": "2026-12-29T15:33:12.050000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T15:33:12.050000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Xato (@xatodotcom): Trading is hard enough",
+     "時": "2026-12-29T15:33:12.050000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "social",
     "title": "CoinDesk (@CoinDesk): NEW: Kazakhstan starts adding locally mined bitcoin to state crypto reserve The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs.",
@@ -539,38 +600,6 @@
      "物": [
       "etf",
       "binance"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Zcash 🛡️ (@Zcash): Zcash is quietly becoming the most quantum-ready privacy money on the planet. No new pool. No migration. Ironwood stays usable. $ZEC",
-    "url": "https://x.com/Zcash/status/2137927136493391874",
-    "published_at": "2026-12-29T15:02:05.130000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T15:02:05.130000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Zcash 🛡️ (@Zcash): Zcash is quietly becoming the most quantum-ready privacy money on the planet",
-     "時": "2026-12-29T15:02:05.130000+00:00",
-     "地": [
-      "usa"
-     ],
-     "物": [
-      "quantum"
      ]
     }
    },
@@ -750,38 +779,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "FORTUNE: Current price of Ethereum for December 29, 2026",
-    "url": "https://fortune.com/article/price-of-ethereum-12-29-2026",
-    "published_at": "2026-12-29T14:00:54.885000+00:00",
-    "source": "fortune.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T14:00:54.885000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "FORTUNE: Current price of Ethereum for December 29, 2026",
-     "時": "2026-12-29T14:00:54.885000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -824,7 +821,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.68,
+    "composite_if_scored": -2.67,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1124,7 +1121,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T15:31:48Z"
+  "generated_at_utc": "2026-12-29T15:36:47Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1902,7 +1899,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T15:32:13.378041+00:00",
+  "updated_at_utc": "2026-12-29T15:37:18.535718+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2049,10 +2046,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T15:31:46.456191+00:00",
-  "events_total": 537,
+  "generated_at_utc": "2026-12-29T15:36:49.843744+00:00",
+  "events_total": 538,
   "events_settled": 524,
-  "events_pending": 13,
+  "events_pending": 14,
   "keywords_tracked": 114,
   "keywords": [
    {
@@ -2383,7 +2380,7 @@
     "keyword": "upgrade",
     "direction": 1,
     "current_weight": 2,
-    "n_events": 29,
+    "n_events": 30,
     "btc_60m": {
      "n": 28,
      "mean_ret_pct": 0.0537,
@@ -3820,6 +3817,42 @@
     "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.5574%"
    },
    {
+    "keyword": "protect",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.0124,
+     "median_ret_pct": 0.1948,
+     "signed_mean_pct": 0.0124,
+     "hit_rate": 0.6
+    },
+    "btc_240m": {
+     "n": 5,
+     "mean_ret_pct": -0.4017,
+     "median_ret_pct": -0.198,
+     "signed_mean_pct": -0.4017,
+     "hit_rate": 0.4
+    },
+    "eth_60m": {
+     "n": 5,
+     "mean_ret_pct": 0.0696,
+     "median_ret_pct": 0.0082,
+     "signed_mean_pct": 0.0696,
+     "hit_rate": 0.6
+    },
+    "eth_240m": {
+     "n": 5,
+     "mean_ret_pct": -0.6486,
+     "median_ret_pct": -0.2846,
+     "signed_mean_pct": -0.6486,
+     "hit_rate": 0.4
+    },
+    "suggested_weight": -0.16,
+    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.4017%"
+   },
+   {
     "keyword": "bullish",
     "direction": 1,
     "current_weight": 3,
@@ -4106,42 +4139,6 @@
     },
     "suggested_weight": -0.28,
     "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.705%"
-   },
-   {
-    "keyword": "protect",
-    "direction": 1,
-    "current_weight": 2,
-    "n_events": 5,
-    "btc_60m": {
-     "n": 5,
-     "mean_ret_pct": 0.0124,
-     "median_ret_pct": 0.1948,
-     "signed_mean_pct": 0.0124,
-     "hit_rate": 0.6
-    },
-    "btc_240m": {
-     "n": 5,
-     "mean_ret_pct": -0.4017,
-     "median_ret_pct": -0.198,
-     "signed_mean_pct": -0.4017,
-     "hit_rate": 0.4
-    },
-    "eth_60m": {
-     "n": 5,
-     "mean_ret_pct": 0.0696,
-     "median_ret_pct": 0.0082,
-     "signed_mean_pct": 0.0696,
-     "hit_rate": 0.6
-    },
-    "eth_240m": {
-     "n": 5,
-     "mean_ret_pct": -0.6486,
-     "median_ret_pct": -0.2846,
-     "signed_mean_pct": -0.6486,
-     "hit_rate": 0.4
-    },
-    "suggested_weight": -0.16,
-    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.4017%"
    },
    {
     "keyword": "exchange-event",
@@ -6231,10 +6228,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T14:56:31.470097+00:00",
-   "last_msg_at_utc": "2026-12-29T15:18:16.422111+00:00",
-   "last_item_at_utc": "2026-12-29T15:18:16.434837+00:00",
-   "msgs_total": 18,
-   "items_total": 18,
+   "last_msg_at_utc": "2026-12-29T15:36:52.755956+00:00",
+   "last_item_at_utc": "2026-12-29T15:36:28.113839+00:00",
+   "msgs_total": 21,
+   "items_total": 20,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6490,7 +6487,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T15:31:32Z"
+  "generated_at_utc": "2026-12-29T15:36:52Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T00:37:14.161234+00:00",
+ "generated_at_utc": "2026-12-29T00:42:09.072692+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49032.57,
+  "live_at_export": 49016.19,
   "last_closed_close": 49024.35,
   "snapshot_as_of_tpe": "2026-12-29T08:01:59+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-29T08:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T00:36:46.179677+00:00",
+  "generated_at_utc": "2026-12-29T00:41:43.235914+00:00",
   "news_raw": 0.0,
   "news_raw_uncapped": 0.0,
   "dedup_summary": {
@@ -100,7 +100,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
      "cluster": null,
-     "composite_if_scored": -1.2,
+     "composite_if_scored": -1.19,
      "hard_event_match": null
     },
     {
@@ -118,7 +118,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.47,
+     "composite_if_scored": -0.46,
      "hard_event_match": null
     },
     {
@@ -136,19 +136,19 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -4.07,
+     "composite_if_scored": -4.06,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -4.08,
+     "composite_if_scored": -4.07,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -4.12,
+     "composite_if_scored": -4.11,
      "hard_event_match": null
     },
     {
@@ -191,7 +191,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase's Christmas exploit, Bitcoin's Santa rally: Hodler's Digest",
-     "composite_if_scored": -1.2,
+     "composite_if_scored": -1.19,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -206,7 +206,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.47,
+     "composite_if_scored": -0.46,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -221,17 +221,17 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -4.07,
+     "composite_if_scored": -4.06,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -4.08,
+     "composite_if_scored": -4.07,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -4.12,
+     "composite_if_scored": -4.11,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -816,7 +816,7 @@
     "direction_score": -3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.2,
+    "composite_if_scored": -1.19,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -861,7 +861,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.47,
+    "composite_if_scored": -0.46,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -906,7 +906,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -4.07,
+    "composite_if_scored": -4.06,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -921,7 +921,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -4.08,
+    "composite_if_scored": -4.07,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -936,7 +936,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -4.12,
+    "composite_if_scored": -4.11,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1116,7 +1116,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T00:36:56Z"
+  "generated_at_utc": "2026-12-29T00:41:51Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1831,7 +1831,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T00:37:15.354825+00:00",
+  "updated_at_utc": "2026-12-29T00:42:11.758178+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1978,7 +1978,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T00:36:56.250557+00:00",
+  "generated_at_utc": "2026-12-29T00:41:51.754000+00:00",
   "events_total": 503,
   "events_settled": 497,
   "events_pending": 6,
@@ -5900,10 +5900,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-28T23:54:44.788561+00:00",
-   "last_msg_at_utc": "2026-12-29T00:34:18.490686+00:00",
-   "last_item_at_utc": "2026-12-29T00:33:53.103585+00:00",
-   "msgs_total": 18,
-   "items_total": 17,
+   "last_msg_at_utc": "2026-12-29T00:39:52.222405+00:00",
+   "last_item_at_utc": "2026-12-29T00:39:52.232356+00:00",
+   "msgs_total": 19,
+   "items_total": 19,
    "reconnects": 5,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6099,7 +6099,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T00:36:35Z"
+  "generated_at_utc": "2026-12-29T00:41:33Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

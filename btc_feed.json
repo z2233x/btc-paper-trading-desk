@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T03:57:17.371520+00:00",
+ "generated_at_utc": "2026-12-29T04:02:16.338848+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49133.1,
-  "last_closed_close": 49024.35,
-  "snapshot_as_of_tpe": "2026-12-29T08:01:59+08:00"
+  "live_at_export": 49124.38,
+  "last_closed_close": 49144.53,
+  "snapshot_as_of_tpe": "2026-12-29T12:01:54+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -29,8 +29,8 @@
    "entry_px": 48596.83,
    "hard_stop": 50285.298491169844,
    "extreme_close": 48008.42,
-   "trail_px": 50001.54400741675,
-   "trail_px_base": 50001.54400741675,
+   "trail_px": 49963.91372117269,
+   "trail_px_base": 49963.91372117269,
    "trail_px_news": null,
    "news_adj": null,
    "lock_floor": null,
@@ -51,10 +51,10 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 50390.29,
-   "mid": 49220.6,
-   "lower": 48050.91,
-   "atr14": 797.25,
+   "upper": 50369.49,
+   "mid": 49204.73,
+   "lower": 48039.97,
+   "atr14": 782.2,
    "position": "inside"
   },
   "news_adjustment": {
@@ -76,12 +76,12 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2026-12-29T08:01:59+08:00"
+  "updated_at": "2026-12-29T12:01:54+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T03:56:46.021920+00:00",
-  "news_raw": -0.1,
-  "news_raw_uncapped": -0.1,
+  "generated_at_utc": "2026-12-29T04:01:44.047790+00:00",
+  "news_raw": -1.1,
+  "news_raw_uncapped": -1.1,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
    "pool_items": 243,
@@ -100,7 +100,7 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.39,
+     "composite_if_scored": -0.38,
      "hard_event_match": null
     },
     {
@@ -112,25 +112,25 @@
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
      "cluster": null,
-     "composite_if_scored": -1.83,
+     "composite_if_scored": -1.82,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.7,
+     "composite_if_scored": -3.68,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -3.71,
+     "composite_if_scored": -3.7,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.74,
+     "composite_if_scored": -3.73,
      "hard_event_match": null
     },
     {
@@ -179,7 +179,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.39,
+     "composite_if_scored": -0.38,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -189,22 +189,22 @@
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
-     "composite_if_scored": -1.83,
+     "composite_if_scored": -1.82,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.7,
+     "composite_if_scored": -3.68,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -3.71,
+     "composite_if_scored": -3.7,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -3.74,
+     "composite_if_scored": -3.73,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -230,7 +230,7 @@
    ],
    "retrospective_old_case_excluded_count": 11
   },
-  "news_smoothed": -0.16,
+  "news_smoothed": -0.2,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -291,7 +291,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.16,
+    "favorable_score": -0.2,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -307,7 +307,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.16,
+    "favorable_score": 0.2,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -340,7 +340,7 @@
     "state_updated_at": "2026-12-29T08:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.16,
+    "favorable_score": 0.2,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -371,7 +371,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.16,
+    "favorable_score": -0.2,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -387,7 +387,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.16,
+    "favorable_score": 0.2,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -420,7 +420,7 @@
     "state_updated_at": "2026-12-29T08:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.16,
+    "favorable_score": 0.2,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -446,6 +446,70 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): Arthur Hayes: Bitcoin Could Rebound to $90,000 Before a Market-Wide Crash On December 24, BitMEX co-founder Arthur Hayes @CryptoHayes said in a When Shift Happens @KevinWSHPod interview that Bitcoin could rebound to $70,000-$90,000 in the first quarter of next year, bu",
+    "url": "https://x.com/WuBlockchain/status/2137760526818062723",
+    "published_at": "2026-12-29T04:00:02.404000+00:00",
+    "source": "x.com",
+    "direction_score": -2,
+    "authenticity": 25,
+    "composite": -0.25,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T04:00:02.404000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+rally",
+     "-crash"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): Arthur Hayes: Bitcoin Could Rebound to $90,000 Before a Market-Wide Crash On December 24,",
+     "時": "2026-12-29T04:00:02.404000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "IoTeX (@iotex_io): Day 25 of 100. Three weeks in, we realized we had the order wrong. Our plan was to rebuild the engine first: make the way IoTeX agrees on blocks safe from quantum computers, and get to your wallet later. Then we asked ourselves a simple question. On IoTeX, your staked tokens vote ",
+    "url": "https://x.com/iotex_io/status/2137759831201292597",
+    "published_at": "2026-12-29T03:57:16.691000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T03:57:16.691000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "IoTeX (@iotex_io): Day 25 of 100",
+     "時": "2026-12-29T03:57:16.691000+00:00",
+     "地": null,
+     "物": [
+      "quantum",
+      "wallet"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "IoTeX (@iotex_io): Day 25 of 100. Three weeks in, and the plan just got sharper. We pressure-tested our own post-quantum roadmap and made five hard calls. Every one of them gets protection into your hands sooner. 1️⃣ Your assets come first Before: move consensus to hash-based signatures first, prote",
@@ -507,72 +571,6 @@
      ],
      "物": [
       "exchange"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Lookonchain (@lookonchain): VVV is pumping! Over the past 3 days, 8 newly created wallets have withdrawn a total of 826,110 $VVV ($27.33M) from Coinbase Prime. 0x63e72EE2F17aF9467e7541f9EDAF9894Dfd019F9 0xeB5021E225Cc3fB3e9b76df542cA7EDd1958a650 0x3dcA1218B8B35884acE6D27364CC4bB3d7F90dfA 0x25C05005f",
-    "url": "https://x.com/lookonchain/status/2137742214428340396",
-    "published_at": "2026-12-29T02:47:16.450000+00:00",
-    "source": "x.com",
-    "direction_score": 3,
-    "authenticity": 25,
-    "composite": 0.75,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T02:47:16.450000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+exchange-withdrawal",
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Lookonchain (@lookonchain): VVV is pumping",
-     "時": "2026-12-29T02:47:16.450000+00:00",
-     "地": null,
-     "物": [
-      "wallet",
-      "coinbase"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "GoPlus Security 🚦 (@GoPlusSecurity): 🚨 GoPlus Security Alert: The DAI/USDC/USDT/TUSD liquidity pool (swUSD) of Ethereum-based protocol @SwerveFinance was exploited through an extreme-value calculation vulnerability in a reused legacy Curve StableSwap contract, resulting in approximately $301,200 in ",
-    "url": "https://x.com/GoPlusSecurity/status/2137732944202785268",
-    "published_at": "2026-12-29T02:10:26.150000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T02:10:26.150000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "GoPlus Security 🚦 (@GoPlusSecurity): 🚨 GoPlus Security Alert: The DAI/USDC/USDT/TUSD liquidity pool (swUSD) of Ethereum-",
-     "時": "2026-12-29T02:10:26.150000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
      ]
     }
    },
@@ -793,7 +791,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.39,
+    "composite_if_scored": -0.38,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -823,7 +821,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.83,
+    "composite_if_scored": -1.82,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -838,7 +836,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.7,
+    "composite_if_scored": -3.68,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -853,7 +851,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.71,
+    "composite_if_scored": -3.7,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -868,7 +866,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.74,
+    "composite_if_scored": -3.73,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -982,8 +980,8 @@
   },
   "meta": {
    "price_source": "binance_vision",
-   "sim_last_bar_utc": "2026-12-28T20:00:00Z",
-   "last_close": 49024.35,
+   "sim_last_bar_utc": "2026-12-29T00:00:00Z",
+   "last_close": 49144.53,
    "bars": 999
   },
   "summaries": {
@@ -1063,7 +1061,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T03:56:55Z"
+  "generated_at_utc": "2026-12-29T04:01:54Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1606,8 +1604,8 @@
    "entry_px": 1531.01,
    "hard_stop": 1589.661311078861,
    "extreme_close": 1528.65,
-   "trail_px": 1597.2929803390386,
-   "trail_px_base": 1597.2929803390386,
+   "trail_px": 1596.9883350882528,
+   "trail_px_base": 1596.9883350882528,
    "trail_px_news": null,
    "news_adj": null,
    "lock_floor": null,
@@ -1628,16 +1626,16 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 1614.52,
-   "mid": 1572.67,
-   "lower": 1530.81,
-   "atr14": 27.67,
+   "upper": 1615.04,
+   "mid": 1572.97,
+   "lower": 1530.9,
+   "atr14": 27.34,
    "position": "inside"
   },
   "price": {
-   "live_at_export": 1577.75,
-   "last_closed_close": 1574.69,
-   "snapshot_as_of_tpe": "2026-12-29T08:02:05+08:00",
+   "live_at_export": 1581.43,
+   "last_closed_close": 1583.15,
+   "snapshot_as_of_tpe": "2026-12-29T12:01:58+08:00",
    "price_source": "binance_vision"
   },
   "shadow": {
@@ -1646,7 +1644,7 @@
    "start_equity": 10000.0,
    "note": "ETH前瞻影子帳10000乾淨起算，只記錄不下單；同BTC 4h+lock口徑；不干擾BTC主帳；新聞未套用；歷史回測ETH期望值與BTC相當、近期更強，非前瞻證明"
   },
-  "updated_at": "2026-12-29T08:02:05+08:00",
+  "updated_at": "2026-12-29T12:01:58+08:00",
   "recent_events": [
    {
     "ts": "2026-12-27T21:41:34+08:00",
@@ -1769,6 +1767,27 @@
     "peak_profit_px": 2.36,
     "exit_binding": "atr_trail",
     "news_would_exit": null
+   },
+   {
+    "ts": "2026-12-29T12:01:58+08:00",
+    "event": "trail_update",
+    "symbol": "ETHUSDT",
+    "tf": "4h",
+    "bar_open_utc": "2026-12-29T00:00:00+00:00",
+    "dir": -1,
+    "close": 1583.15,
+    "extreme_close": 1528.65,
+    "trail_px": 1596.99,
+    "trail_px_base": 1596.99,
+    "base_would_exit": false,
+    "news_adj": null,
+    "hard_stop": 1589.66,
+    "trail_px_news": null,
+    "lock_floor": null,
+    "lock_activated": false,
+    "peak_profit_px": 2.36,
+    "exit_binding": "atr_trail",
+    "news_would_exit": null
    }
   ]
  },
@@ -1778,7 +1797,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T03:57:20.075355+00:00",
+  "updated_at_utc": "2026-12-29T04:02:18.448402+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1925,10 +1944,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T03:56:55.238909+00:00",
-  "events_total": 511,
+  "generated_at_utc": "2026-12-29T04:01:54.521562+00:00",
+  "events_total": 512,
   "events_settled": 502,
-  "events_pending": 9,
+  "events_pending": 10,
   "keywords_tracked": 115,
   "keywords": [
    {
@@ -2079,7 +2098,7 @@
     "keyword": "rally",
     "direction": 1,
     "current_weight": 2,
-    "n_events": 61,
+    "n_events": 62,
     "btc_60m": {
      "n": 61,
      "mean_ret_pct": 0.0512,
@@ -3408,6 +3427,42 @@
     "suggested_basis": "n=8 shrink=0.29 signed_mean_4h=-0.3795%"
    },
    {
+    "keyword": "crash",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 7,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.0246,
+     "median_ret_pct": -0.039,
+     "signed_mean_pct": -0.0246,
+     "hit_rate": 0.5
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.6394,
+     "median_ret_pct": 0.4454,
+     "signed_mean_pct": -0.6394,
+     "hit_rate": 0.167
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": -0.0821,
+     "median_ret_pct": -0.0333,
+     "signed_mean_pct": 0.0821,
+     "hit_rate": 0.5
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": 1.106,
+     "median_ret_pct": 1.5403,
+     "signed_mean_pct": -1.106,
+     "hit_rate": 0.167
+    },
+    "suggested_weight": 0.3,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.6394%"
+   },
+   {
     "keyword": "surge",
     "direction": 1,
     "current_weight": 2,
@@ -3514,42 +3569,6 @@
     },
     "suggested_weight": 0.06,
     "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=0.1192%"
-   },
-   {
-    "keyword": "crash",
-    "direction": -1,
-    "current_weight": -4,
-    "n_events": 6,
-    "btc_60m": {
-     "n": 6,
-     "mean_ret_pct": 0.0246,
-     "median_ret_pct": -0.039,
-     "signed_mean_pct": -0.0246,
-     "hit_rate": 0.5
-    },
-    "btc_240m": {
-     "n": 6,
-     "mean_ret_pct": 0.6394,
-     "median_ret_pct": 0.4454,
-     "signed_mean_pct": -0.6394,
-     "hit_rate": 0.167
-    },
-    "eth_60m": {
-     "n": 6,
-     "mean_ret_pct": -0.0821,
-     "median_ret_pct": -0.0333,
-     "signed_mean_pct": 0.0821,
-     "hit_rate": 0.5
-    },
-    "eth_240m": {
-     "n": 6,
-     "mean_ret_pct": 1.106,
-     "median_ret_pct": 1.5403,
-     "signed_mean_pct": -1.106,
-     "hit_rate": 0.167
-    },
-    "suggested_weight": 0.3,
-    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.6394%"
    },
    {
     "keyword": "purchases",
@@ -6127,10 +6146,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T03:16:39.804235+00:00",
-   "last_msg_at_utc": "2026-12-29T03:57:15.959058+00:00",
-   "last_item_at_utc": "2026-12-29T03:57:15.968582+00:00",
-   "msgs_total": 3,
-   "items_total": 3,
+   "last_msg_at_utc": "2026-12-29T04:00:36.112402+00:00",
+   "last_item_at_utc": "2026-12-29T04:00:01.734462+00:00",
+   "msgs_total": 5,
+   "items_total": 4,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6326,7 +6345,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T03:57:15Z"
+  "generated_at_utc": "2026-12-29T04:01:34Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
@@ -6489,6 +6508,27 @@
    "extreme_close": 48008.42,
    "trail_px": 50001.54,
    "trail_px_base": 50001.54,
+   "base_would_exit": false,
+   "news_adj": null,
+   "hard_stop": 50285.3,
+   "trail_px_news": null,
+   "lock_floor": null,
+   "lock_activated": false,
+   "peak_profit_px": 588.41,
+   "exit_binding": "atr_trail",
+   "news_would_exit": null
+  },
+  {
+   "ts": "2026-12-29T12:01:54+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "bar_open_utc": "2026-12-29T00:00:00+00:00",
+   "dir": -1,
+   "close": 49144.53,
+   "extreme_close": 48008.42,
+   "trail_px": 49963.91,
+   "trail_px_base": 49963.91,
    "base_would_exit": false,
    "news_adj": null,
    "hard_stop": 50285.3,

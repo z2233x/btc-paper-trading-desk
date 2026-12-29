@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T19:07:10.904456+00:00",
+ "generated_at_utc": "2026-12-29T19:12:13.552956+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 47940.4,
+  "live_at_export": null,
   "last_closed_close": 48276.84,
   "snapshot_as_of_tpe": "2026-12-30T00:01:59+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-30T00:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T19:06:37.390095+00:00",
+  "generated_at_utc": "2026-12-29T19:11:39.826659+00:00",
   "news_raw": 3.15,
   "news_raw_uncapped": 3.15,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 205,
+   "pool_items": 204,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "saylor-buying": 1
@@ -100,7 +100,7 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -0.38,
+     "composite_if_scored": -0.37,
      "hard_event_match": null
     },
     {
@@ -221,7 +221,7 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -0.38,
+     "composite_if_scored": -0.37,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -277,7 +277,7 @@
    ],
    "retrospective_old_case_excluded_count": 12
   },
-  "news_smoothed": 3.79,
+  "news_smoothed": 3.76,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -340,7 +340,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.79,
+    "favorable_score": 3.76,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -356,7 +356,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -3.79,
+    "favorable_score": -3.76,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 9,
@@ -389,7 +389,7 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -3.79,
+    "favorable_score": -3.76,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 9,
@@ -420,7 +420,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.79,
+    "favorable_score": 3.76,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -436,7 +436,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -3.79,
+    "favorable_score": -3.76,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 9,
@@ -469,7 +469,7 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -3.79,
+    "favorable_score": -3.76,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 9,
@@ -495,6 +495,34 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: Argentina rules out crypto payments for citizenship amid economic recession",
+    "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession",
+    "published_at": "2026-12-29T19:07:18.986000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T19:07:18.986000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "COINTELEGRAPH: Argentina rules out crypto payments for citizenship amid economic recession",
+     "時": "2026-12-29T19:07:18.986000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "social",
     "title": "CoinDesk (@CoinDesk): LATEST: Michigan Sen.-elect Abdul El-Sayed has been assigned to the Senate Banking Committee, per his campaign. He joins Sherrod Brown, who is also rejoining the panel, on the committee that oversees crypto market structure legislation.",
@@ -778,34 +806,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "CROWDFUNDINSIDER: Artemis Exits Crypto Analytics After Token Terminal Acquisition to Launch Artemis Invest Social Investing Platform",
-    "url": "https://www.crowdfundinsider.com/2026/12/332956-artemis-exits-crypto-analytics-after-token-terminal-acquisition-to-launch-artemis-invest-social-investing-platform",
-    "published_at": "2026-12-29T16:57:33.974000+00:00",
-    "source": "crowdfundinsider.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T16:57:33.974000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "CROWDFUNDINSIDER: Artemis Exits Crypto Analytics After Token Terminal Acquisition to Launch Artemis Invest Social Invest",
-     "時": "2026-12-29T16:57:33.974000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -833,7 +833,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.38,
+    "composite_if_scored": -0.37,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1181,7 +1181,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T19:06:45Z"
+  "generated_at_utc": "2026-12-29T19:11:48Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1980,7 +1980,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T19:07:15.614111+00:00",
+  "updated_at_utc": "2026-12-29T19:12:16.125713+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2127,7 +2127,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T19:06:45.724411+00:00",
+  "generated_at_utc": "2026-12-29T19:11:48.711208+00:00",
   "events_total": 548,
   "events_settled": 532,
   "events_pending": 16,
@@ -6238,12 +6238,12 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-29T18:11:09.053424+00:00",
-   "last_msg_at_utc": "2026-12-29T19:00:21.282225+00:00",
-   "last_item_at_utc": "2026-12-29T19:00:00.438244+00:00",
-   "msgs_total": 25,
-   "items_total": 24,
-   "reconnects": 4,
+   "connected_at_utc": "2026-12-29T19:11:29.725584+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
+   "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
@@ -6529,7 +6529,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T19:06:31Z"
+  "generated_at_utc": "2026-12-29T19:11:34Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T23:12:39.712181+00:00",
+ "generated_at_utc": "2026-12-29T23:52:23.427318+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48169.7,
+  "live_at_export": 48069.19,
   "last_closed_close": 47848.6,
   "snapshot_as_of_tpe": "2026-12-30T04:02:08+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-30T04:02:08+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T23:11:57.966875+00:00",
+  "generated_at_utc": "2026-12-29T23:51:46.066427+00:00",
   "news_raw": 0.5,
   "news_raw_uncapped": 0.5,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 212,
+   "pool_items": 214,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -116,7 +116,7 @@
     {
      "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
      "cluster": null,
-     "composite_if_scored": -1.78,
+     "composite_if_scored": -1.75,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -152,13 +152,13 @@
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
      "cluster": null,
-     "composite_if_scored": -2.06,
+     "composite_if_scored": -2.02,
      "hard_event_match": null
     },
     {
      "title": "Initia 🪢 (@initia): Sunset to Sunrise: Migrating to Ethereum Over the past months, you’ve had to ask us more than once when you’d get access to your funds. We’re sorry we put you in that position. Our first priority is getting assets back to you. Subject to approval and available funding, the Initia",
      "cluster": null,
-     "composite_if_scored": -0.35,
+     "composite_if_scored": -0.33,
      "hard_event_match": null
     },
     {
@@ -170,7 +170,7 @@
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
      "cluster": null,
-     "composite_if_scored": -0.35,
+     "composite_if_scored": -0.34,
      "hard_event_match": null
     },
     {
@@ -200,7 +200,7 @@
     {
      "title": "COINTELEGRAPH: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
      "cluster": null,
-     "composite_if_scored": -3.25,
+     "composite_if_scored": -3.24,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -318,12 +318,12 @@
     },
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
-     "composite_if_scored": -2.06,
+     "composite_if_scored": -2.02,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
      "title": "Initia 🪢 (@initia): Sunset to Sunrise: Migrating to Ethereum Over the past months, you’ve had to ask us more than once when you’d get access to your funds. We’re sorry we put you in that position. Our first priority is getting assets back to you. Subject to approval and available funding, the Initia",
-     "composite_if_scored": -0.35,
+     "composite_if_scored": -0.33,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -333,7 +333,7 @@
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
-     "composite_if_scored": -0.35,
+     "composite_if_scored": -0.34,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -349,7 +349,7 @@
    ],
    "retrospective_old_case_excluded_count": 10
   },
-  "news_smoothed": 1.36,
+  "news_smoothed": 1.11,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -460,7 +460,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.36,
+    "favorable_score": 1.11,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -476,7 +476,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.36,
+    "favorable_score": -1.11,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -493,9 +493,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T23:01:52.604701+00:00",
+     "last_at_utc": "2026-12-29T23:11:57.966875+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T03:01:52.604701+00:00"
+     "next_allowed_at_utc": "2026-12-30T03:11:57.966875+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -509,7 +509,7 @@
     "state_updated_at": "2026-12-30T04:02:08+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.36,
+    "favorable_score": -1.11,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -526,9 +526,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T23:01:52.604701+00:00",
+     "last_at_utc": "2026-12-29T23:11:57.966875+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T03:01:52.604701+00:00"
+     "next_allowed_at_utc": "2026-12-30T03:11:57.966875+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -540,7 +540,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.36,
+    "favorable_score": 1.11,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -556,7 +556,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.36,
+    "favorable_score": -1.11,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -573,9 +573,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T23:01:52.604701+00:00",
+     "last_at_utc": "2026-12-29T23:11:57.966875+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T03:01:52.604701+00:00"
+     "next_allowed_at_utc": "2026-12-30T03:11:57.966875+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -589,7 +589,7 @@
     "state_updated_at": "2026-12-30T04:02:08+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.36,
+    "favorable_score": -1.11,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -606,15 +606,75 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T23:01:52.604701+00:00",
+     "last_at_utc": "2026-12-29T23:11:57.966875+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T03:01:52.604701+00:00"
+     "next_allowed_at_utc": "2026-12-30T03:11:57.966875+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "STRAITS: North Korea stole record $9.1 billion in cryptocurrency in 2026: Seoul",
+    "url": "https://www.straitstimes.com/asia/east-asia/north-korea-stole-record-9-1-billion-in-cryptocurrency-in-2026-seoul",
+    "published_at": "2026-12-29T23:47:03.883000+00:00",
+    "source": "straitstimes.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T23:47:03.883000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "STRAITS: North Korea stole record $9",
+     "時": "2026-12-29T23:47:03.883000+00:00",
+     "地": [
+      "korea"
+     ],
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "CZ 🔶 BNB (@cz_binance): 👀",
+    "url": "https://x.com/cz_binance/status/2138053329708281902",
+    "published_at": "2026-12-29T23:23:31.997000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T23:23:31.997000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "CZ 🔶 BNB (@cz_binance): 👀",
+     "時": "2026-12-29T23:23:31.997000+00:00",
+     "地": null,
+     "物": [
+      "binance"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "UNCHAINED: Metaplanet Starts a Waitlist for Its Bitcoin-Back Credit Card",
@@ -832,34 +892,6 @@
     }
    },
    {
-    "type": "news",
-    "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-    "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-29T22:09:54+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T22:09:54+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Polygon processed a record 2",
-     "時": "2026-12-29T22:09:54+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
     "type": "social",
     "title": "Solana Foundation (@SolanaFndn): Tokenized stocks now list on Solana the same day they hit Wall Street. Tokenized-equity volume reached a record $12B in Q4 2026, about a third of the onchain total. Read more in the Network Health Report: https://solana.com/news/network-health-report-2026",
     "url": "https://x.com/SolanaFndn/status/2138032391583408513",
@@ -889,36 +921,6 @@
      "物": [
       "solana"
      ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/871/798/859/477/908/original/9e34662407061071.jpg",
-    "url": "https://truthsocial.com/@realDonaldTrump/117871799739142256",
-    "published_at": "2026-12-29T21:48:49.742000+00:00",
-    "source": "truthsocial.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T21:48:49.742000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Donald J",
-     "時": "2026-12-29T21:48:49.742000+00:00",
-     "地": null,
-     "物": null
     }
    }
   ],
@@ -983,7 +985,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.78,
+    "composite_if_scored": -1.75,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1055,7 +1057,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.06,
+    "composite_if_scored": -2.02,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1070,7 +1072,7 @@
     "direction_score": -2,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.35,
+    "composite_if_scored": -0.33,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1100,7 +1102,7 @@
     "direction_score": -2,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.35,
+    "composite_if_scored": -0.34,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1166,7 +1168,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -3.25,
+    "composite_if_scored": -3.24,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1433,7 +1435,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T23:12:15Z"
+  "generated_at_utc": "2026-12-29T23:51:57Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2253,7 +2255,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T23:12:42.843918+00:00",
+  "updated_at_utc": "2026-12-29T23:52:28.333105+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2400,10 +2402,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T23:12:15.219556+00:00",
+  "generated_at_utc": "2026-12-29T23:51:57.288858+00:00",
   "events_total": 553,
-  "events_settled": 547,
-  "events_pending": 6,
+  "events_settled": 546,
+  "events_pending": 7,
   "keywords_tracked": 111,
   "keywords": [
    {
@@ -2959,11 +2961,11 @@
      "hit_rate": 0.435
     },
     "btc_240m": {
-     "n": 21,
-     "mean_ret_pct": 0.0554,
-     "median_ret_pct": 0.0446,
-     "signed_mean_pct": -0.0554,
-     "hit_rate": 0.429
+     "n": 22,
+     "mean_ret_pct": 0.0765,
+     "median_ret_pct": 0.0815,
+     "signed_mean_pct": -0.0765,
+     "hit_rate": 0.409
     },
     "eth_60m": {
      "n": 23,
@@ -2973,14 +2975,14 @@
      "hit_rate": 0.478
     },
     "eth_240m": {
-     "n": 21,
-     "mean_ret_pct": 0.1014,
-     "median_ret_pct": 0.2084,
-     "signed_mean_pct": -0.1014,
-     "hit_rate": 0.381
+     "n": 22,
+     "mean_ret_pct": 0.1234,
+     "median_ret_pct": 0.2479,
+     "signed_mean_pct": -0.1234,
+     "hit_rate": 0.364
     },
-    "suggested_weight": 0.06,
-    "suggested_basis": "n=21 shrink=0.51 signed_mean_4h=-0.0554%"
+    "suggested_weight": 0.08,
+    "suggested_basis": "n=22 shrink=0.52 signed_mean_4h=-0.0765%"
    },
    {
     "keyword": "xrp-sentiment",
@@ -3168,35 +3170,35 @@
     "current_weight": 3,
     "n_events": 17,
     "btc_60m": {
-     "n": 17,
-     "mean_ret_pct": 0.2273,
-     "median_ret_pct": 0.356,
-     "signed_mean_pct": 0.2273,
-     "hit_rate": 0.706
+     "n": 16,
+     "mean_ret_pct": 0.2185,
+     "median_ret_pct": 0.2463,
+     "signed_mean_pct": 0.2185,
+     "hit_rate": 0.688
     },
     "btc_240m": {
-     "n": 17,
-     "mean_ret_pct": 0.3538,
-     "median_ret_pct": 0.4254,
-     "signed_mean_pct": 0.3538,
-     "hit_rate": 0.706
+     "n": 16,
+     "mean_ret_pct": 0.3579,
+     "median_ret_pct": 0.5656,
+     "signed_mean_pct": 0.3579,
+     "hit_rate": 0.688
     },
     "eth_60m": {
-     "n": 17,
-     "mean_ret_pct": 0.294,
-     "median_ret_pct": 0.3178,
-     "signed_mean_pct": 0.294,
-     "hit_rate": 0.765
+     "n": 16,
+     "mean_ret_pct": 0.2804,
+     "median_ret_pct": 0.2031,
+     "signed_mean_pct": 0.2804,
+     "hit_rate": 0.75
     },
     "eth_240m": {
-     "n": 17,
-     "mean_ret_pct": 0.5262,
-     "median_ret_pct": 0.6366,
-     "signed_mean_pct": 0.5262,
-     "hit_rate": 0.706
+     "n": 16,
+     "mean_ret_pct": 0.5095,
+     "median_ret_pct": 0.5737,
+     "signed_mean_pct": 0.5095,
+     "hit_rate": 0.688
     },
-    "suggested_weight": 0.33,
-    "suggested_basis": "n=17 shrink=0.46 signed_mean_4h=0.3538%"
+    "suggested_weight": 0.32,
+    "suggested_basis": "n=16 shrink=0.44 signed_mean_4h=0.3579%"
    },
    {
     "keyword": "fidelity-selling",
@@ -4536,35 +4538,35 @@
     "current_weight": 3,
     "n_events": 5,
     "btc_60m": {
-     "n": 5,
-     "mean_ret_pct": 0.0464,
-     "median_ret_pct": 0.1533,
-     "signed_mean_pct": 0.0464,
-     "hit_rate": 0.6
+     "n": 4,
+     "mean_ret_pct": -0.0342,
+     "median_ret_pct": -0.0475,
+     "signed_mean_pct": -0.0342,
+     "hit_rate": 0.5
     },
     "btc_240m": {
-     "n": 5,
-     "mean_ret_pct": 0.4361,
-     "median_ret_pct": 0.2887,
-     "signed_mean_pct": 0.4361,
-     "hit_rate": 0.8
+     "n": 4,
+     "mean_ret_pct": 0.4729,
+     "median_ret_pct": 0.7771,
+     "signed_mean_pct": 0.4729,
+     "hit_rate": 0.75
     },
     "eth_60m": {
-     "n": 5,
-     "mean_ret_pct": 0.1482,
-     "median_ret_pct": 0.3316,
-     "signed_mean_pct": 0.1482,
-     "hit_rate": 0.6
+     "n": 4,
+     "mean_ret_pct": 0.0571,
+     "median_ret_pct": 0.0917,
+     "signed_mean_pct": 0.0571,
+     "hit_rate": 0.5
     },
     "eth_240m": {
-     "n": 5,
-     "mean_ret_pct": 0.655,
-     "median_ret_pct": 0.7941,
-     "signed_mean_pct": 0.655,
-     "hit_rate": 0.8
+     "n": 4,
+     "mean_ret_pct": 0.6202,
+     "median_ret_pct": 0.6609,
+     "signed_mean_pct": 0.6202,
+     "hit_rate": 0.75
     },
-    "suggested_weight": 0.17,
-    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=0.4361%"
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
     "keyword": "bearish",
@@ -6520,10 +6522,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T23:11:33.877016+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-29T23:47:08.145790+00:00",
+   "last_item_at_utc": "2026-12-29T23:47:08.206035+00:00",
+   "msgs_total": 5,
+   "items_total": 5,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6822,7 +6824,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T23:11:39Z"
+  "generated_at_utc": "2026-12-29T23:51:35Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

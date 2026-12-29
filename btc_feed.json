@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T05:12:24.628389+00:00",
+ "generated_at_utc": "2026-12-29T05:17:17.226170+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49186.62,
+  "live_at_export": 49186.84,
   "last_closed_close": 49144.53,
   "snapshot_as_of_tpe": "2026-12-29T12:01:54+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T12:01:54+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T05:11:45.420915+00:00",
-  "news_raw": 0.36,
-  "news_raw_uncapped": 0.36,
+  "generated_at_utc": "2026-12-29T05:16:46.564417+00:00",
+  "news_raw": -0.64,
+  "news_raw_uncapped": -0.64,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 247,
+   "pool_items": 248,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:catizenai:large_buy": 1,
@@ -113,7 +113,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.57,
+     "composite_if_scored": -3.56,
      "hard_event_match": null
     },
     {
@@ -125,7 +125,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.61,
+     "composite_if_scored": -3.6,
      "hard_event_match": null
     },
     {
@@ -184,7 +184,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.57,
+     "composite_if_scored": -3.56,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -194,7 +194,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -3.61,
+     "composite_if_scored": -3.6,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -220,7 +220,7 @@
    ],
    "retrospective_old_case_excluded_count": 10
   },
-  "news_smoothed": -0.42,
+  "news_smoothed": -0.43,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -281,7 +281,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.42,
+    "favorable_score": -0.43,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -297,7 +297,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.42,
+    "favorable_score": 0.43,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -330,7 +330,7 @@
     "state_updated_at": "2026-12-29T12:01:54+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.42,
+    "favorable_score": 0.43,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -361,7 +361,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.42,
+    "favorable_score": -0.43,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -377,7 +377,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.42,
+    "favorable_score": 0.43,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -410,7 +410,7 @@
     "state_updated_at": "2026-12-29T12:01:54+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.42,
+    "favorable_score": 0.43,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -436,6 +436,41 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): South Korean Prosecutors Indict Crypto Influencer Again, Charge Three Others Over Alleged Pumpfun Memecoin Rug Pull Seoul prosecutors have indicted crypto influencer “EtherFather,” surnamed Park, and three others for allegedly violating South Korea’s Virtual Asset User",
+    "url": "https://x.com/WuBlockchain/status/2137779635161272784",
+    "published_at": "2026-12-29T05:15:58.083000+00:00",
+    "source": "x.com",
+    "direction_score": -5,
+    "authenticity": 25,
+    "composite": -1.25,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T05:15:58.083000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-rug pull",
+     "sol-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): South Korean Prosecutors Indict Crypto Influencer Again, Charge Three Others Over Alleged",
+     "時": "2026-12-29T05:15:58.083000+00:00",
+     "地": [
+      "korea"
+     ],
+     "物": [
+      "solana"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "CKB: CKB: Nervos Community Catalyst recaps Fiber Network product hackathon with 239 submissions and $20K prize pool",
@@ -687,39 +722,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): Arthur Hayes: Bitcoin Could Rebound to $90,000 Before a Market-Wide Crash On December 24, BitMEX co-founder Arthur Hayes @CryptoHayes said in a When Shift Happens @KevinWSHPod interview that Bitcoin could rebound to $70,000-$90,000 in the first quarter of next year, bu",
-    "url": "https://x.com/WuBlockchain/status/2137760526818062723",
-    "published_at": "2026-12-29T04:00:02.404000+00:00",
-    "source": "x.com",
-    "direction_score": -2,
-    "authenticity": 25,
-    "composite": -0.25,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T04:00:02.404000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+rally",
-     "-crash"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Wu Blockchain (@WuBlockchain): Arthur Hayes: Bitcoin Could Rebound to $90,000 Before a Market-Wide Crash On December 24,",
-     "時": "2026-12-29T04:00:02.404000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "CHINA-XINHUA: Vietnam issues first license to operate crypto asset exchange",
     "url": "https://english.news.cn/20261229/6ea8866448e848409b3b88719778bb09/c.html",
@@ -807,7 +809,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.57,
+    "composite_if_scored": -3.56,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -837,7 +839,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.61,
+    "composite_if_scored": -3.6,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1032,7 +1034,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T05:12:00Z"
+  "generated_at_utc": "2026-12-29T05:16:57Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1768,7 +1770,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T05:12:26.809324+00:00",
+  "updated_at_utc": "2026-12-29T05:17:20.077190+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1915,11 +1917,11 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T05:12:03.008722+00:00",
-  "events_total": 513,
-  "events_settled": 503,
+  "generated_at_utc": "2026-12-29T05:16:57.988248+00:00",
+  "events_total": 514,
+  "events_settled": 504,
   "events_pending": 10,
-  "keywords_tracked": 115,
+  "keywords_tracked": 116,
   "keywords": [
    {
     "keyword": "inflows",
@@ -4778,10 +4780,10 @@
      "hit_rate": 0.5
     },
     "btc_240m": {
-     "n": 1,
-     "mean_ret_pct": 0.833,
-     "median_ret_pct": 0.833,
-     "signed_mean_pct": 0.833,
+     "n": 2,
+     "mean_ret_pct": 0.4196,
+     "median_ret_pct": 0.4196,
+     "signed_mean_pct": 0.4196,
      "hit_rate": 1.0
     },
     "eth_60m": {
@@ -4792,10 +4794,10 @@
      "hit_rate": 0.5
     },
     "eth_240m": {
-     "n": 1,
-     "mean_ret_pct": 1.1589,
-     "median_ret_pct": 1.1589,
-     "signed_mean_pct": 1.1589,
+     "n": 2,
+     "mean_ret_pct": 0.6322,
+     "median_ret_pct": 0.6322,
+     "signed_mean_pct": 0.6322,
      "hit_rate": 1.0
     },
     "suggested_weight": null,
@@ -6038,7 +6040,11 @@
      "hit_rate": 0.0
     },
     "btc_240m": {
-     "n": 0
+     "n": 1,
+     "mean_ret_pct": 0.0062,
+     "median_ret_pct": 0.0062,
+     "signed_mean_pct": 0.0062,
+     "hit_rate": 1.0
     },
     "eth_60m": {
      "n": 1,
@@ -6046,6 +6052,30 @@
      "median_ret_pct": -0.8568,
      "signed_mean_pct": -0.8568,
      "hit_rate": 0.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.1056,
+     "median_ret_pct": 0.1056,
+     "signed_mean_pct": 0.1056,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "rug pull",
+    "direction": -1,
+    "current_weight": -5,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 0
+    },
+    "btc_240m": {
+     "n": 0
+    },
+    "eth_60m": {
+     "n": 0
     },
     "eth_240m": {
      "n": 0
@@ -6125,10 +6155,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T04:51:32.854017+00:00",
-   "last_msg_at_utc": "2026-12-29T05:08:28.124051+00:00",
-   "last_item_at_utc": "2026-12-29T05:08:28.168629+00:00",
-   "msgs_total": 6,
-   "items_total": 6,
+   "last_msg_at_utc": "2026-12-29T05:15:57.312321+00:00",
+   "last_item_at_utc": "2026-12-29T05:15:57.322750+00:00",
+   "msgs_total": 7,
+   "items_total": 7,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6355,7 +6385,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T05:11:35Z"
+  "generated_at_utc": "2026-12-29T05:16:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

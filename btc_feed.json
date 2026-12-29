@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T16:42:13.823622+00:00",
+ "generated_at_utc": "2026-12-29T16:47:12.143464+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48093.37,
+  "live_at_export": 48221.16,
   "last_closed_close": 48276.84,
   "snapshot_as_of_tpe": "2026-12-30T00:01:59+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-30T00:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T16:41:42.222588+00:00",
+  "generated_at_utc": "2026-12-29T16:46:38.177074+00:00",
   "news_raw": 7.0,
   "news_raw_uncapped": 7.0,
   "dedup_summary": {
@@ -92,7 +92,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.56,
+     "composite_if_scored": -2.55,
      "hard_event_match": null
     },
     {
@@ -104,7 +104,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.59,
+     "composite_if_scored": -2.58,
      "hard_event_match": null
     },
     {
@@ -214,7 +214,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -2.56,
+     "composite_if_scored": -2.55,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -224,7 +224,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -2.59,
+     "composite_if_scored": -2.58,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -285,7 +285,7 @@
    ],
    "retrospective_old_case_excluded_count": 14
   },
-  "news_smoothed": 1.75,
+  "news_smoothed": 1.96,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -348,7 +348,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.75,
+    "favorable_score": 1.96,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -364,13 +364,13 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.75,
+    "favorable_score": -1.96,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 4,
+    "pct": 5,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1936.86,
-    "hypothetical_trail_px": 49867.81,
+    "hypothetical_trail_px": 49848.44,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": true,
     "hard_event_bullish": 0,
@@ -385,7 +385,7 @@
      "last_pct": 2,
      "next_allowed_at_utc": "2026-12-29T19:46:39.727057+00:00"
     },
-    "suggested_pct": 4,
+    "suggested_pct": 5,
     "effective_pct": 0
    },
    "current_position": {
@@ -397,13 +397,13 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.75,
+    "favorable_score": -1.96,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 4,
+    "pct": 5,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1936.86,
-    "hypothetical_trail_px": 49867.81,
+    "hypothetical_trail_px": 49848.44,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": true,
     "hard_event_bullish": 0,
@@ -418,7 +418,7 @@
      "last_pct": 2,
      "next_allowed_at_utc": "2026-12-29T19:46:39.727057+00:00"
     },
-    "suggested_pct": 4,
+    "suggested_pct": 5,
     "effective_pct": 0
    }
   },
@@ -428,7 +428,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.75,
+    "favorable_score": 1.96,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -444,13 +444,13 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.75,
+    "favorable_score": -1.96,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 4,
+    "pct": 5,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1936.86,
-    "hypothetical_trail_px": 49867.81,
+    "hypothetical_trail_px": 49848.44,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": true,
     "hard_event_bullish": 0,
@@ -465,7 +465,7 @@
      "last_pct": 2,
      "next_allowed_at_utc": "2026-12-29T19:46:39.727057+00:00"
     },
-    "suggested_pct": 4,
+    "suggested_pct": 5,
     "effective_pct": 0
    },
    "current_position": {
@@ -477,13 +477,13 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.75,
+    "favorable_score": -1.96,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 4,
+    "pct": 5,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1936.86,
-    "hypothetical_trail_px": 49867.81,
+    "hypothetical_trail_px": 49848.44,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": true,
     "hard_event_bullish": 0,
@@ -498,11 +498,39 @@
      "last_pct": 2,
      "next_allowed_at_utc": "2026-12-29T19:46:39.727057+00:00"
     },
-    "suggested_pct": 4,
+    "suggested_pct": 5,
     "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "GNW: Cola.com Announces Its Online Cryptocurrency Casino on a Domain Registered in 1995",
+    "url": "https://www.globenewswire.com/news-release/2026/12/29/3428144/0/en/Cola-com-Announces-Its-Online-Cryptocurrency-Casino-on-a-Domain-Registered-in-1995.html",
+    "published_at": "2026-12-29T16:43:25.783000+00:00",
+    "source": "globenewswire.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T16:43:25.783000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "GNW: Cola",
+     "時": "2026-12-29T16:43:25.783000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "LDO: Lido LEGO grant proposal: $40K for eth-hw-signer, open post-quantum leanXMSS validator signer on a $14 microcontroller board",
@@ -790,34 +818,6 @@
       "kraken"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "REUTERS: India not ready to regulate cryptocurrencies, lawmakers' panel says",
-    "url": "https://www.reuters.com/legal/government/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-2026-12-29",
-    "published_at": "2026-12-29T14:41:47.618000+00:00",
-    "source": "reuters.com",
-    "direction_score": 0,
-    "authenticity": 85,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T14:41:47.618000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "REUTERS: India not ready to regulate cryptocurrencies, lawmakers' panel says",
-     "時": "2026-12-29T14:41:47.618000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -830,7 +830,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.56,
+    "composite_if_scored": -2.55,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -860,7 +860,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.59,
+    "composite_if_scored": -2.58,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1202,7 +1202,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T16:41:49Z"
+  "generated_at_utc": "2026-12-29T16:46:47Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2001,7 +2001,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T16:42:15.536604+00:00",
+  "updated_at_utc": "2026-12-29T16:47:14.841374+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2148,7 +2148,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T16:41:49.573997+00:00",
+  "generated_at_utc": "2026-12-29T16:46:47.241253+00:00",
   "events_total": 540,
   "events_settled": 522,
   "events_pending": 18,
@@ -2484,11 +2484,11 @@
     "current_weight": 2,
     "n_events": 31,
     "btc_60m": {
-     "n": 30,
-     "mean_ret_pct": 0.036,
-     "median_ret_pct": 0.0883,
-     "signed_mean_pct": 0.036,
-     "hit_rate": 0.567
+     "n": 31,
+     "mean_ret_pct": 0.0438,
+     "median_ret_pct": 0.0891,
+     "signed_mean_pct": 0.0438,
+     "hit_rate": 0.581
     },
     "btc_240m": {
      "n": 27,
@@ -2498,11 +2498,11 @@
      "hit_rate": 0.444
     },
     "eth_60m": {
-     "n": 30,
-     "mean_ret_pct": 0.1053,
-     "median_ret_pct": 0.0368,
-     "signed_mean_pct": 0.1053,
-     "hit_rate": 0.567
+     "n": 31,
+     "mean_ret_pct": 0.1136,
+     "median_ret_pct": 0.0581,
+     "signed_mean_pct": 0.1136,
+     "hit_rate": 0.581
     },
     "eth_240m": {
      "n": 27,
@@ -6260,10 +6260,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T14:56:31.470097+00:00",
-   "last_msg_at_utc": "2026-12-29T16:40:44.580066+00:00",
-   "last_item_at_utc": "2026-12-29T16:40:44.642956+00:00",
-   "msgs_total": 43,
-   "items_total": 43,
+   "last_msg_at_utc": "2026-12-29T16:46:45.857252+00:00",
+   "last_item_at_utc": "2026-12-29T16:46:41.027218+00:00",
+   "msgs_total": 46,
+   "items_total": 45,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6550,7 +6550,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T16:41:37Z"
+  "generated_at_utc": "2026-12-29T16:46:45Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

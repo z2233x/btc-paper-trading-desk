@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T05:32:32.579315+00:00",
+ "generated_at_utc": "2026-12-29T05:37:33.536877+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49233.22,
+  "live_at_export": 49282.02,
   "last_closed_close": 49144.53,
   "snapshot_as_of_tpe": "2026-12-29T12:01:54+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T12:01:54+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T05:31:58.753312+00:00",
+  "generated_at_utc": "2026-12-29T05:36:54.072935+00:00",
   "news_raw": -0.62,
   "news_raw_uncapped": -0.62,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 244,
+   "pool_items": 242,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:catizenai:large_buy": 1,
@@ -92,12 +92,6 @@
    },
    "duplicates_suppressed_in_selected_clusters": 3,
    "hard_event_excluded_from_scoring": [
-    {
-     "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "cluster": null,
-     "composite_if_scored": -0.35,
-     "hard_event_match": null
-    },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "cluster": null,
@@ -113,13 +107,13 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.53,
+     "composite_if_scored": -3.52,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -3.54,
+     "composite_if_scored": -3.53,
      "hard_event_match": null
     },
     {
@@ -149,7 +143,7 @@
     {
      "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
      "cluster": null,
-     "composite_if_scored": -1.21,
+     "composite_if_scored": -1.2,
      "hard_event_match": {
       "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
       "entity": "aave",
@@ -165,13 +159,8 @@
      "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 11,
+   "hard_event_excluded_count": 10,
    "retrospective_old_case_excluded_from_scoring": [
-    {
-     "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.35,
-     "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
-    },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "composite_if_scored": -1.64,
@@ -184,12 +173,12 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.53,
+     "composite_if_scored": -3.52,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -3.54,
+     "composite_if_scored": -3.53,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -218,9 +207,9 @@
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-25"
     }
    ],
-   "retrospective_old_case_excluded_count": 10
+   "retrospective_old_case_excluded_count": 9
   },
-  "news_smoothed": -0.45,
+  "news_smoothed": -0.46,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -281,7 +270,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.45,
+    "favorable_score": -0.46,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -297,7 +286,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.45,
+    "favorable_score": 0.46,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -330,7 +319,7 @@
     "state_updated_at": "2026-12-29T12:01:54+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.45,
+    "favorable_score": 0.46,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -361,7 +350,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.45,
+    "favorable_score": -0.46,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -377,7 +366,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.45,
+    "favorable_score": 0.46,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -410,7 +399,7 @@
     "state_updated_at": "2026-12-29T12:01:54+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.45,
+    "favorable_score": 0.46,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -756,21 +745,6 @@
   ],
   "hard_event_excluded_items": [
    {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-    "url": "https://x.com/WuBlockchain/status/2137421886246318540",
-    "published_at": "2026-12-28T05:34:24.181000+00:00",
-    "source": "x.com",
-    "direction_score": -5,
-    "authenticity": 25,
-    "composite": 0.0,
-    "composite_if_scored": -0.35,
-    "cluster": null,
-    "cluster_size": 1,
-    "excluded_from_scoring": "retrospective_old_case",
-    "hard_event_match": null
-   },
-   {
     "type": "news",
     "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
     "url": "https://view.tree.news/stories/FB_48SkBRryOXdczCwmc3A",
@@ -809,7 +783,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.53,
+    "composite_if_scored": -3.52,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -824,7 +798,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.54,
+    "composite_if_scored": -3.53,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -899,7 +873,7 @@
     "direction_score": -2,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.21,
+    "composite_if_scored": -1.2,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1034,7 +1008,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T05:32:09Z"
+  "generated_at_utc": "2026-12-29T05:37:06Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1770,7 +1744,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T05:32:34.786606+00:00",
+  "updated_at_utc": "2026-12-29T05:37:35.830022+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1917,10 +1891,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T05:32:10.079734+00:00",
+  "generated_at_utc": "2026-12-29T05:37:06.395915+00:00",
   "events_total": 514,
-  "events_settled": 505,
-  "events_pending": 9,
+  "events_settled": 506,
+  "events_pending": 8,
   "keywords_tracked": 116,
   "keywords": [
    {
@@ -2008,11 +1982,11 @@
      "hit_rate": 0.569
     },
     "btc_240m": {
-     "n": 64,
-     "mean_ret_pct": 0.3227,
-     "median_ret_pct": 0.327,
-     "signed_mean_pct": 0.3227,
-     "hit_rate": 0.641
+     "n": 65,
+     "mean_ret_pct": 0.3267,
+     "median_ret_pct": 0.3476,
+     "signed_mean_pct": 0.3267,
+     "hit_rate": 0.646
     },
     "eth_60m": {
      "n": 65,
@@ -2022,14 +1996,14 @@
      "hit_rate": 0.585
     },
     "eth_240m": {
-     "n": 64,
-     "mean_ret_pct": 0.4396,
-     "median_ret_pct": 0.317,
-     "signed_mean_pct": 0.4396,
-     "hit_rate": 0.641
+     "n": 65,
+     "mean_ret_pct": 0.4452,
+     "median_ret_pct": 0.3545,
+     "signed_mean_pct": 0.4452,
+     "hit_rate": 0.646
     },
-    "suggested_weight": 0.49,
-    "suggested_basis": "n=64 shrink=0.76 signed_mean_4h=0.3227%"
+    "suggested_weight": 0.5,
+    "suggested_basis": "n=65 shrink=0.76 signed_mean_4h=0.3267%"
    },
    {
     "keyword": "blackrock-buying",
@@ -2332,11 +2306,11 @@
      "hit_rate": 0.654
     },
     "btc_240m": {
-     "n": 25,
-     "mean_ret_pct": -0.0026,
-     "median_ret_pct": -0.0092,
-     "signed_mean_pct": -0.0026,
-     "hit_rate": 0.44
+     "n": 26,
+     "mean_ret_pct": 0.0201,
+     "median_ret_pct": -0.0061,
+     "signed_mean_pct": 0.0201,
+     "hit_rate": 0.462
     },
     "eth_60m": {
      "n": 26,
@@ -2346,14 +2320,14 @@
      "hit_rate": 0.615
     },
     "eth_240m": {
-     "n": 25,
-     "mean_ret_pct": -0.1057,
-     "median_ret_pct": -0.0242,
-     "signed_mean_pct": -0.1057,
-     "hit_rate": 0.48
+     "n": 26,
+     "mean_ret_pct": -0.0708,
+     "median_ret_pct": -0.0046,
+     "signed_mean_pct": -0.0708,
+     "hit_rate": 0.5
     },
-    "suggested_weight": -0.0,
-    "suggested_basis": "n=25 shrink=0.56 signed_mean_4h=-0.0026%"
+    "suggested_weight": 0.02,
+    "suggested_basis": "n=26 shrink=0.57 signed_mean_4h=0.0201%"
    },
    {
     "keyword": "sol-sentiment",
@@ -6385,7 +6359,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T05:31:38Z"
+  "generated_at_utc": "2026-12-29T05:36:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

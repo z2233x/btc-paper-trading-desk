@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T03:17:41.173364+00:00",
+ "generated_at_utc": "2026-12-29T03:22:14.725569+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48951.94,
+  "live_at_export": 49000.33,
   "last_closed_close": 49024.35,
   "snapshot_as_of_tpe": "2026-12-29T08:01:59+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-29T08:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T03:16:49.366114+00:00",
+  "generated_at_utc": "2026-12-29T03:21:43.468572+00:00",
   "news_raw": -0.6,
   "news_raw_uncapped": -0.6,
   "dedup_summary": {
@@ -118,19 +118,19 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.77,
+     "composite_if_scored": -3.76,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -3.78,
+     "composite_if_scored": -3.77,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.81,
+     "composite_if_scored": -3.8,
      "hard_event_match": null
     },
     {
@@ -148,13 +148,13 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -0.94,
+     "composite_if_scored": -0.93,
      "hard_event_match": null
     },
     {
      "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
      "cluster": null,
-     "composite_if_scored": -1.29,
+     "composite_if_scored": -1.28,
      "hard_event_match": {
       "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
       "entity": "aave",
@@ -194,17 +194,17 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.77,
+     "composite_if_scored": -3.76,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -3.78,
+     "composite_if_scored": -3.77,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -3.81,
+     "composite_if_scored": -3.8,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -219,7 +219,7 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -0.94,
+     "composite_if_scored": -0.93,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -230,7 +230,7 @@
    ],
    "retrospective_old_case_excluded_count": 11
   },
-  "news_smoothed": -0.02,
+  "news_smoothed": -0.04,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -291,7 +291,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.02,
+    "favorable_score": -0.04,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -307,7 +307,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.02,
+    "favorable_score": 0.04,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -340,7 +340,7 @@
     "state_updated_at": "2026-12-29T08:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.02,
+    "favorable_score": 0.04,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -371,7 +371,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.02,
+    "favorable_score": -0.04,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -387,7 +387,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.02,
+    "favorable_score": 0.04,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -420,7 +420,7 @@
     "state_updated_at": "2026-12-29T08:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.02,
+    "favorable_score": 0.04,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -844,7 +844,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.77,
+    "composite_if_scored": -3.76,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -859,7 +859,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.78,
+    "composite_if_scored": -3.77,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -874,7 +874,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.81,
+    "composite_if_scored": -3.8,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -919,7 +919,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.94,
+    "composite_if_scored": -0.93,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -934,7 +934,7 @@
     "direction_score": -2,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -1.29,
+    "composite_if_scored": -1.28,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1069,7 +1069,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T03:17:02Z"
+  "generated_at_utc": "2026-12-29T03:21:52Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1784,7 +1784,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T03:17:45.187388+00:00",
+  "updated_at_utc": "2026-12-29T03:22:16.844082+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1931,7 +1931,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T03:17:02.157457+00:00",
+  "generated_at_utc": "2026-12-29T03:21:52.820268+00:00",
   "events_total": 510,
   "events_settled": 500,
   "events_pending": 10,
@@ -6332,7 +6332,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T03:16:44Z"
+  "generated_at_utc": "2026-12-29T03:21:35Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

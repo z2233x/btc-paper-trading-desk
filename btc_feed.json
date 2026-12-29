@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T10:12:16.864476+00:00",
+ "generated_at_utc": "2026-12-29T10:17:14.757948+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48604.86,
+  "live_at_export": 48609.2,
   "last_closed_close": 48513.47,
   "snapshot_as_of_tpe": "2026-12-29T16:01:56+08:00"
  },
@@ -79,34 +79,34 @@
   "updated_at": "2026-12-29T16:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T10:11:41.609735+00:00",
-  "news_raw": -6.69,
-  "news_raw_uncapped": -6.69,
+  "generated_at_utc": "2026-12-29T10:16:41.959485+00:00",
+  "news_raw": -5.87,
+  "news_raw_uncapped": -5.87,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 226,
+   "pool_items": 224,
    "selected_events": 10,
    "selected_cluster_sizes": {
-    "event:binance:hack_loss": 4
+    "event:binance:hack_loss": 3
    },
-   "duplicates_suppressed_in_selected_clusters": 3,
+   "duplicates_suppressed_in_selected_clusters": 2,
    "hard_event_excluded_from_scoring": [
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "cluster": null,
-     "composite_if_scored": -1.44,
+     "composite_if_scored": -1.43,
      "hard_event_match": null
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
      "cluster": null,
-     "composite_if_scored": -1.53,
+     "composite_if_scored": -1.52,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.09,
+     "composite_if_scored": -3.08,
      "hard_event_match": null
     },
     {
@@ -174,17 +174,17 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
-     "composite_if_scored": -1.44,
+     "composite_if_scored": -1.43,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
-     "composite_if_scored": -1.53,
+     "composite_if_scored": -1.52,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.09,
+     "composite_if_scored": -3.08,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -230,7 +230,7 @@
    ],
    "retrospective_old_case_excluded_count": 11
   },
-  "news_smoothed": -2.01,
+  "news_smoothed": -2.17,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -291,7 +291,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.01,
+    "favorable_score": -2.17,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -307,7 +307,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 2.01,
+    "favorable_score": 2.17,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -340,7 +340,7 @@
     "state_updated_at": "2026-12-29T16:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.01,
+    "favorable_score": 2.17,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -371,7 +371,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.01,
+    "favorable_score": -2.17,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -387,7 +387,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 2.01,
+    "favorable_score": 2.17,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -420,7 +420,7 @@
     "state_updated_at": "2026-12-29T16:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.01,
+    "favorable_score": 2.17,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -736,15 +736,15 @@
    },
    {
     "type": "news",
-    "title": "UNCHAINED: Separate North Korean Group Hacked at Least Five Binance Workers Before October Heist",
-    "url": "https://unchainedcrypto.com/separate-north-korean-group-hacked-at-least-five-binance-workers-before-october-heist-wsj",
-    "published_at": "2026-12-28T10:12:14.150000+00:00",
-    "source": "unchainedcrypto.com",
-    "direction_score": -8,
+    "title": "CROWDFUNDINSIDER: Undisclosed Binance Employee Breached by North Korean Hackers Reportedly Exposed Ahead of Record $6.3 Billion Hack",
+    "url": "https://www.crowdfundinsider.com/2026/12/332604-undisclosed-binance-employee-breached-by-north-korean-hackers-reportedly-exposed-ahead-of-record-6-3-billion-hack",
+    "published_at": "2026-12-28T13:36:05.091000+00:00",
+    "source": "crowdfundinsider.com",
+    "direction_score": -5,
     "authenticity": 55,
-    "composite": -2.62,
+    "composite": -1.8,
     "cluster": "event:binance:hack_loss",
-    "cluster_size": 4,
+    "cluster_size": 3,
     "cluster_latest_at": "2026-12-29T08:39:24.381000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
@@ -754,14 +754,13 @@
     "composite_if_scored": null,
     "hard_event_match": null,
     "keyword_hits": [
-     "-hacked",
-     "binance-neutral",
-     "-exchange-event"
+     "-hack",
+     "binance-neutral"
     ],
     "decomposition": {
      "人": null,
-     "事": "UNCHAINED: Separate North Korean Group Hacked at Least Five Binance Workers Before October Heist",
-     "時": "2026-12-28T10:12:14.150000+00:00",
+     "事": "CROWDFUNDINSIDER: Undisclosed Binance Employee Breached by North Korean Hackers Reportedly Exposed Ahead of Record $6",
+     "時": "2026-12-28T13:36:05.091000+00:00",
      "地": [
       "korea"
      ],
@@ -781,7 +780,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.44,
+    "composite_if_scored": -1.43,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -796,7 +795,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.53,
+    "composite_if_scored": -1.52,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -811,7 +810,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.09,
+    "composite_if_scored": -3.08,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1066,7 +1065,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T10:11:51Z"
+  "generated_at_utc": "2026-12-29T10:16:50Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1823,7 +1822,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T10:12:19.407506+00:00",
+  "updated_at_utc": "2026-12-29T10:17:16.865460+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1970,7 +1969,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T10:11:51.963662+00:00",
+  "generated_at_utc": "2026-12-29T10:16:50.458840+00:00",
   "events_total": 523,
   "events_settled": 515,
   "events_pending": 8,
@@ -6483,7 +6482,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T10:11:33Z"
+  "generated_at_utc": "2026-12-29T10:16:33Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

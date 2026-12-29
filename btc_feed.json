@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T14:37:15.887754+00:00",
+ "generated_at_utc": "2026-12-29T14:42:23.653850+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48418.0,
+  "live_at_export": 48209.13,
   "last_closed_close": 48287.06,
   "snapshot_as_of_tpe": "2026-12-29T20:01:57+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-29T20:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T14:36:41.542067+00:00",
+  "generated_at_utc": "2026-12-29T14:41:48.066189+00:00",
   "news_raw": 1.65,
   "news_raw_uncapped": 1.65,
   "dedup_summary": {
@@ -98,7 +98,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.72,
+     "composite_if_scored": -2.71,
      "hard_event_match": null
     },
     {
@@ -110,7 +110,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.75,
+     "composite_if_scored": -2.74,
      "hard_event_match": null
     },
     {
@@ -128,7 +128,7 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -0.49,
+     "composite_if_scored": -0.48,
      "hard_event_match": null
     },
     {
@@ -183,7 +183,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -2.72,
+     "composite_if_scored": -2.71,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -193,7 +193,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -2.75,
+     "composite_if_scored": -2.74,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -208,7 +208,7 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -0.49,
+     "composite_if_scored": -0.48,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -239,7 +239,7 @@
    ],
    "retrospective_old_case_excluded_count": 12
   },
-  "news_smoothed": -0.21,
+  "news_smoothed": -0.13,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -300,7 +300,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.21,
+    "favorable_score": -0.13,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -316,8 +316,8 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.21,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "favorable_score": 0.13,
+    "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -331,14 +331,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-29T10:41:46.362142+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-29T14:41:46.362142+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 0
+    "effective_pct": 15
    },
    "current_position": {
     "dir": -1,
@@ -349,8 +349,8 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.21,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "favorable_score": 0.13,
+    "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -364,14 +364,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-29T10:41:46.362142+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-29T14:41:46.362142+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 0
+    "effective_pct": 15
    }
   },
   "hypothetical_adjustment": {
@@ -380,7 +380,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.21,
+    "favorable_score": -0.13,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -396,8 +396,8 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.21,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "favorable_score": 0.13,
+    "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -411,14 +411,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-29T10:41:46.362142+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-29T14:41:46.362142+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 0
+    "effective_pct": 15
    },
    "current_position": {
     "dir": -1,
@@ -429,8 +429,8 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.21,
-    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
+    "favorable_score": 0.13,
+    "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -444,17 +444,48 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-29T10:41:46.362142+00:00",
      "last_pct": 15,
      "next_allowed_at_utc": "2026-12-29T14:41:46.362142+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 0
+    "effective_pct": 15
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "ALGO: Post-quantum enterprise wallets FAQ",
+    "url": "https://algorand.co/blog/post-quantum-enterprise-wallets-faq",
+    "published_at": "2026-12-29T14:36:56.689000+00:00",
+    "source": "algorand.co",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T14:36:56.689000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "ALGO: Post-quantum enterprise wallets FAQ",
+     "時": "2026-12-29T14:36:56.689000+00:00",
+     "地": null,
+     "物": [
+      "quantum",
+      "wallet"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "TIMES OF INDIA: Parliamentary panel flags gaps in India's approach to crypto regulation, urges investor safeguards",
@@ -733,38 +764,6 @@
       "binance"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-    "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
-    "published_at": "2026-12-29T13:46:52.891000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T13:46:52.891000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
-     "時": "2026-12-29T13:46:52.891000+00:00",
-     "地": [
-      "japan"
-     ],
-     "物": [
-      "bitcoin"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -792,7 +791,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.72,
+    "composite_if_scored": -2.71,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -822,7 +821,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.75,
+    "composite_if_scored": -2.74,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -867,7 +866,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.49,
+    "composite_if_scored": -0.48,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1077,7 +1076,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T14:36:50Z"
+  "generated_at_utc": "2026-12-29T14:41:57Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1855,7 +1854,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T14:37:18.362632+00:00",
+  "updated_at_utc": "2026-12-29T14:42:26.370156+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2002,7 +2001,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T14:36:50.885633+00:00",
+  "generated_at_utc": "2026-12-29T14:41:57.751965+00:00",
   "events_total": 533,
   "events_settled": 521,
   "events_pending": 12,
@@ -6219,12 +6218,12 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-29T13:06:32.072489+00:00",
-   "last_msg_at_utc": "2026-12-29T14:37:00.941739+00:00",
-   "last_item_at_utc": "2026-12-29T14:37:00.983722+00:00",
-   "msgs_total": 39,
-   "items_total": 39,
-   "reconnects": 0,
+   "connected_at_utc": "2026-12-29T14:38:03.154620+00:00",
+   "last_msg_at_utc": "2026-12-29T14:41:51.876247+00:00",
+   "last_item_at_utc": "2026-12-29T14:41:51.918886+00:00",
+   "msgs_total": 40,
+   "items_total": 40,
+   "reconnects": 6,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
@@ -6479,7 +6478,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T14:37:00Z"
+  "generated_at_utc": "2026-12-29T14:41:51Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

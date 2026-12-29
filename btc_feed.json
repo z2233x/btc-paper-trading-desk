@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T18:17:10.203110+00:00",
+ "generated_at_utc": "2026-12-29T18:27:12.515088+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 47927.44,
+  "live_at_export": 47817.2,
   "last_closed_close": 48276.84,
   "snapshot_as_of_tpe": "2026-12-30T00:01:59+08:00"
  },
@@ -79,9 +79,9 @@
   "updated_at": "2026-12-30T00:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T18:16:39.946409+00:00",
-  "news_raw": 6.9,
-  "news_raw_uncapped": 6.9,
+  "generated_at_utc": "2026-12-29T18:26:39.290476+00:00",
+  "news_raw": 3.0,
+  "news_raw_uncapped": 3.0,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
    "pool_items": 207,
@@ -106,7 +106,7 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -0.4,
+     "composite_if_scored": -0.39,
      "hard_event_match": null
     },
     {
@@ -178,7 +178,7 @@
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
      "cluster": null,
-     "composite_if_scored": -0.47,
+     "composite_if_scored": -0.46,
      "hard_event_match": null
     },
     {
@@ -232,7 +232,7 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -0.4,
+     "composite_if_scored": -0.39,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -272,7 +272,7 @@
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
-     "composite_if_scored": -0.47,
+     "composite_if_scored": -0.46,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -288,7 +288,7 @@
    ],
    "retrospective_old_case_excluded_count": 13
   },
-  "news_smoothed": 4.03,
+  "news_smoothed": 3.95,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -351,7 +351,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 4.03,
+    "favorable_score": 3.95,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -367,7 +367,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -4.03,
+    "favorable_score": -3.95,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 10,
@@ -400,7 +400,7 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -4.03,
+    "favorable_score": -3.95,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 10,
@@ -431,7 +431,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 4.03,
+    "favorable_score": 3.95,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -447,7 +447,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -4.03,
+    "favorable_score": -3.95,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 10,
@@ -480,7 +480,7 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -4.03,
+    "favorable_score": -3.95,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 10,
@@ -506,6 +506,36 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "WASHINGTON EXAMINER: North Korea accused of stealing almost $7 billion of crypto assets in 2026 via 'AI-powered hacking'",
+    "url": "https://www.washingtonexaminer.com/news/world/4846601/north-korea-accused-stealing-billion-crypo-assets",
+    "published_at": "2026-12-29T18:21:41.047000+00:00",
+    "source": "washingtonexaminer.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T18:21:41.047000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "WASHINGTON EXAMINER: North Korea accused of stealing almost $7 billion of crypto assets in 2026 via 'AI-powered hacking'",
+     "時": "2026-12-29T18:21:41.047000+00:00",
+     "地": [
+      "korea"
+     ],
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "BLOOMBERG: Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
@@ -788,40 +818,6 @@
       "quantum"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "DECRYPT: Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-    "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-    "published_at": "2026-12-29T16:34:43.239000+00:00",
-    "source": "decrypt.co",
-    "direction_score": 6,
-    "authenticity": 65,
-    "composite": 3.9,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T16:34:43.239000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+buying",
-     "eth-neutral",
-     "+eth-sentiment"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "DECRYPT: Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-     "時": "2026-12-29T16:34:43.239000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -864,7 +860,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.4,
+    "composite_if_scored": -0.39,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1026,7 +1022,7 @@
     "direction_score": -2,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.47,
+    "composite_if_scored": -0.46,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1212,7 +1208,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T18:16:47Z"
+  "generated_at_utc": "2026-12-29T18:26:49Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2011,7 +2007,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T18:17:13.049621+00:00",
+  "updated_at_utc": "2026-12-29T18:27:14.514841+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2158,7 +2154,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T18:16:47.258398+00:00",
+  "generated_at_utc": "2026-12-29T18:26:47.037534+00:00",
   "events_total": 547,
   "events_settled": 527,
   "events_pending": 20,
@@ -2458,11 +2454,11 @@
     "current_weight": 2,
     "n_events": 33,
     "btc_60m": {
-     "n": 32,
-     "mean_ret_pct": 0.03,
-     "median_ret_pct": 0.0883,
-     "signed_mean_pct": 0.03,
-     "hit_rate": 0.562
+     "n": 33,
+     "mean_ret_pct": 0.0028,
+     "median_ret_pct": 0.0875,
+     "signed_mean_pct": 0.0028,
+     "hit_rate": 0.545
     },
     "btc_240m": {
      "n": 28,
@@ -2472,11 +2468,11 @@
      "hit_rate": 0.464
     },
     "eth_60m": {
-     "n": 32,
-     "mean_ret_pct": 0.0907,
-     "median_ret_pct": 0.0368,
-     "signed_mean_pct": 0.0907,
-     "hit_rate": 0.562
+     "n": 33,
+     "mean_ret_pct": 0.0566,
+     "median_ret_pct": 0.0155,
+     "signed_mean_pct": 0.0566,
+     "hit_rate": 0.545
     },
     "eth_240m": {
      "n": 28,
@@ -2854,11 +2850,11 @@
     "current_weight": 3,
     "n_events": 18,
     "btc_60m": {
-     "n": 17,
-     "mean_ret_pct": -0.0361,
-     "median_ret_pct": -0.0693,
-     "signed_mean_pct": -0.0361,
-     "hit_rate": 0.471
+     "n": 18,
+     "mean_ret_pct": -0.0823,
+     "median_ret_pct": -0.0844,
+     "signed_mean_pct": -0.0823,
+     "hit_rate": 0.444
     },
     "btc_240m": {
      "n": 15,
@@ -2868,11 +2864,11 @@
      "hit_rate": 0.4
     },
     "eth_60m": {
-     "n": 17,
-     "mean_ret_pct": 0.0184,
-     "median_ret_pct": -0.0579,
-     "signed_mean_pct": 0.0184,
-     "hit_rate": 0.412
+     "n": 18,
+     "mean_ret_pct": -0.0402,
+     "median_ret_pct": -0.0746,
+     "signed_mean_pct": -0.0402,
+     "hit_rate": 0.389
     },
     "eth_240m": {
      "n": 15,
@@ -6270,10 +6266,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T18:11:09.053424+00:00",
-   "last_msg_at_utc": "2026-12-29T18:10:13.651885+00:00",
-   "last_item_at_utc": "2026-12-29T18:10:13.720014+00:00",
-   "msgs_total": 11,
-   "items_total": 11,
+   "last_msg_at_utc": "2026-12-29T18:23:18.883369+00:00",
+   "last_item_at_utc": "2026-12-29T18:23:18.944869+00:00",
+   "msgs_total": 13,
+   "items_total": 13,
    "reconnects": 4,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6560,7 +6556,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T18:16:32Z"
+  "generated_at_utc": "2026-12-29T18:26:33Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

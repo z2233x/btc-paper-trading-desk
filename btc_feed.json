@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T14:02:10.014569+00:00",
+ "generated_at_utc": "2026-12-29T14:07:15.420426+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48214.07,
+  "live_at_export": 48239.36,
   "last_closed_close": 48287.06,
   "snapshot_as_of_tpe": "2026-12-29T20:01:57+08:00"
  },
@@ -79,40 +79,38 @@
   "updated_at": "2026-12-29T20:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T14:01:38.231203+00:00",
-  "news_raw": -0.1,
-  "news_raw_uncapped": -0.1,
+  "generated_at_utc": "2026-12-29T14:06:44.425094+00:00",
+  "news_raw": 0.15,
+  "news_raw_uncapped": 0.15,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
    "pool_items": 211,
    "selected_events": 10,
-   "selected_cluster_sizes": {
-    "etf-flow": 4
-   },
-   "duplicates_suppressed_in_selected_clusters": 3,
+   "selected_cluster_sizes": {},
+   "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
      "cluster": null,
-     "composite_if_scored": -1.37,
+     "composite_if_scored": -1.36,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.76,
+     "composite_if_scored": -2.75,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -2.77,
+     "composite_if_scored": -2.76,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.8,
+     "composite_if_scored": -2.79,
      "hard_event_match": null
     },
     {
@@ -130,7 +128,7 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -0.51,
+     "composite_if_scored": -0.5,
      "hard_event_match": null
     },
     {
@@ -174,22 +172,22 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
-     "composite_if_scored": -1.37,
+     "composite_if_scored": -1.36,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -2.76,
+     "composite_if_scored": -2.75,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -2.77,
+     "composite_if_scored": -2.76,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -2.8,
+     "composite_if_scored": -2.79,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -204,7 +202,7 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -0.51,
+     "composite_if_scored": -0.5,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -230,7 +228,7 @@
    ],
    "retrospective_old_case_excluded_count": 11
   },
-  "news_smoothed": -0.7,
+  "news_smoothed": -0.67,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -291,7 +289,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.7,
+    "favorable_score": -0.67,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -307,7 +305,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.7,
+    "favorable_score": 0.67,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -340,7 +338,7 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.7,
+    "favorable_score": 0.67,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -371,7 +369,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.7,
+    "favorable_score": -0.67,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -387,7 +385,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.7,
+    "favorable_score": 0.67,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -420,7 +418,7 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.7,
+    "favorable_score": 0.67,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -446,6 +444,36 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "CZ 🔶 BNB (@cz_binance): One of the more personal interviews.",
+    "url": "https://x.com/cz_binance/status/2137913017744703832",
+    "published_at": "2026-12-29T14:05:59.028000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T14:05:59.028000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "CZ 🔶 BNB (@cz_binance): One of the more personal interviews",
+     "時": "2026-12-29T14:05:59.028000+00:00",
+     "地": null,
+     "物": [
+      "binance"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "FORTUNE: Current price of Ethereum for December 29, 2026",
@@ -694,51 +722,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "The Block (@TheBlockCo): THE BLOCK: Spot bitcoin ETFs reported $147.9 million in net inflows on Monday, with $78 million moving into BlackRock’s IBIT. Spot ether ETFs, on the other hand, saw $9.7 million in outflows. $BTC $ETH",
-    "url": "https://x.com/TheBlockCo/status/2137792944858112472",
-    "published_at": "2026-12-29T06:08:51.323000+00:00",
-    "source": "x.com",
-    "direction_score": -1,
-    "authenticity": 35,
-    "composite": -0.25,
-    "cluster": "etf-flow",
-    "cluster_size": 4,
-    "cluster_latest_at": "2026-12-29T13:27:43.838000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+inflows",
-     "-outflows",
-     "eth-neutral",
-     "+eth-sentiment",
-     "-eth-sentiment",
-     "blackrock-neutral",
-     "+blackrock-buying",
-     "-blackrock-selling"
-    ],
-    "decomposition": {
-     "人": [
-      "blackrock"
-     ],
-     "事": "The Block (@TheBlockCo): THE BLOCK: Spot bitcoin ETFs reported $147",
-     "時": "2026-12-29T06:08:51.323000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "btc",
-      "etf",
-      "blackrock",
-      "ibit"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "Ethereum Foundation (@ethereumfndn)",
     "url": "",
@@ -781,7 +764,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.37,
+    "composite_if_scored": -1.36,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -796,7 +779,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.76,
+    "composite_if_scored": -2.75,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -811,7 +794,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.77,
+    "composite_if_scored": -2.76,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -826,7 +809,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.8,
+    "composite_if_scored": -2.79,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -871,7 +854,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.51,
+    "composite_if_scored": -0.5,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1066,7 +1049,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T14:01:47Z"
+  "generated_at_utc": "2026-12-29T14:06:52Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1844,7 +1827,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T14:02:11.915369+00:00",
+  "updated_at_utc": "2026-12-29T14:07:19.193981+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1991,10 +1974,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T14:01:47.765885+00:00",
+  "generated_at_utc": "2026-12-29T14:06:52.938148+00:00",
   "events_total": 531,
-  "events_settled": 521,
-  "events_pending": 10,
+  "events_settled": 522,
+  "events_pending": 9,
   "keywords_tracked": 115,
   "keywords": [
    {
@@ -2838,11 +2821,11 @@
      "hit_rate": 0.533
     },
     "btc_240m": {
-     "n": 14,
-     "mean_ret_pct": -0.3844,
-     "median_ret_pct": -0.3024,
-     "signed_mean_pct": -0.3844,
-     "hit_rate": 0.429
+     "n": 15,
+     "mean_ret_pct": -0.4192,
+     "median_ret_pct": -0.4119,
+     "signed_mean_pct": -0.4192,
+     "hit_rate": 0.4
     },
     "eth_60m": {
      "n": 15,
@@ -2852,14 +2835,14 @@
      "hit_rate": 0.4
     },
     "eth_240m": {
-     "n": 14,
-     "mean_ret_pct": -0.3843,
-     "median_ret_pct": -0.2265,
-     "signed_mean_pct": -0.3843,
-     "hit_rate": 0.429
+     "n": 15,
+     "mean_ret_pct": -0.4079,
+     "median_ret_pct": -0.3773,
+     "signed_mean_pct": -0.4079,
+     "hit_rate": 0.4
     },
-    "suggested_weight": -0.32,
-    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=-0.3844%"
+    "suggested_weight": -0.36,
+    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=-0.4192%"
    },
    {
     "keyword": "grayscale-selling",
@@ -6209,10 +6192,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T13:06:32.072489+00:00",
-   "last_msg_at_utc": "2026-12-29T14:00:59.146473+00:00",
-   "last_item_at_utc": "2026-12-29T14:00:20.157280+00:00",
-   "msgs_total": 21,
-   "items_total": 20,
+   "last_msg_at_utc": "2026-12-29T14:06:41.314088+00:00",
+   "last_item_at_utc": "2026-12-29T14:05:58.678088+00:00",
+   "msgs_total": 23,
+   "items_total": 22,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6468,7 +6451,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T14:01:32Z"
+  "generated_at_utc": "2026-12-29T14:06:41Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

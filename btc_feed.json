@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T15:58:14.670998+00:00",
+ "generated_at_utc": "2026-12-29T16:02:43.408095+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48292.13,
-  "last_closed_close": 48287.06,
-  "snapshot_as_of_tpe": "2026-12-29T20:01:57+08:00"
+  "live_at_export": 48218.43,
+  "last_closed_close": 48276.84,
+  "snapshot_as_of_tpe": "2026-12-30T00:01:59+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -29,8 +29,8 @@
    "entry_px": 48596.83,
    "hard_stop": 50285.298491169844,
    "extreme_close": 48008.42,
-   "trail_px": 49954.72070856217,
-   "trail_px_base": 49954.72070856217,
+   "trail_px": 49945.28494366487,
+   "trail_px_base": 49945.28494366487,
    "trail_px_news": null,
    "news_adj": null,
    "lock_floor": null,
@@ -51,10 +51,10 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 50310.65,
-   "mid": 49098.19,
-   "lower": 47885.73,
-   "atr14": 778.52,
+   "upper": 50312.42,
+   "mid": 49050.52,
+   "lower": 47788.61,
+   "atr14": 774.75,
    "position": "inside"
   },
   "news_adjustment": {
@@ -76,15 +76,15 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2026-12-29T20:01:57+08:00"
+  "updated_at": "2026-12-30T00:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T15:56:57.745643+00:00",
-  "news_raw": 2.85,
-  "news_raw_uncapped": 2.85,
+  "generated_at_utc": "2026-12-29T16:01:59.665440+00:00",
+  "news_raw": 2.6,
+  "news_raw_uncapped": 2.6,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 216,
+   "pool_items": 212,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -98,7 +98,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -2.62,
+     "composite_if_scored": -2.61,
      "hard_event_match": null
     },
     {
@@ -124,18 +124,6 @@
      "cluster": null,
      "composite_if_scored": -0.45,
      "hard_event_match": null
-    },
-    {
-     "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-     "cluster": null,
-     "composite_if_scored": -0.89,
-     "hard_event_match": {
-      "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "entity": "aave",
-      "event_type": "hack_loss",
-      "semantic_key": "semantic:aave:hack_loss:63m",
-      "detected_at_utc": "2026-12-28T20:56:39.823598+00:00"
-     }
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker Probed Kraken and KuCoin Before Attack, With No Evidence Either Was Breached The hacker behind Coinbase's Dec. 25 attack conducted 340 tests across multiple crypto platforms, including Kraken and KuCoin, since May 2025, BeInCrypto reported, citing block",
@@ -186,7 +174,7 @@
      "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 15,
+   "hard_event_excluded_count": 14,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
@@ -195,7 +183,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -2.62,
+     "composite_if_scored": -2.61,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -261,7 +249,7 @@
    ],
    "retrospective_old_case_excluded_count": 14
   },
-  "news_smoothed": 0.85,
+  "news_smoothed": 0.93,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -272,31 +260,7 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [
-   {
-    "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-    "reason": "被駭大額損失",
-    "hard_event_direction": "bearish",
-    "source": "Blogs",
-    "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
-    "hard_event_relevance": "high",
-    "detected_at_utc": "2026-12-28T20:56:39.823598+00:00",
-    "published_at_utc": "2026-12-28T20:56:35.668000+00:00",
-    "semantic_key": "semantic:aave:hack_loss:63m",
-    "entity": "aave",
-    "event_type": "hack_loss",
-    "amount_usd": 63000000.0,
-    "kind": null,
-    "importance": null,
-    "main_stock": null,
-    "symbols": [],
-    "source_feed": "treenews",
-    "hard_event_source": "treenews_primary",
-    "duplicate_count": 1,
-    "counted_in_score": false,
-    "scoring_note": "硬事件規則計一次，不進 top10 評分（避免重複計分）"
-   }
-  ],
+  "hard_events": [],
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "twitter_hard_event_excluded": true,
   "retrospective_old_case_excluded": true,
@@ -322,35 +286,35 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.85,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
+    "favorable_score": 0.93,
+    "action": "放寬移動停利",
+    "direction": "loosen",
+    "pct": 1,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1946.3,
+    "basis_distance": 1936.86,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
-    "hard_event_adverse": true,
+    "hard_event_bearish": 0,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -0.85,
+    "favorable_score": -0.93,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 2,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1946.3,
-    "hypothetical_trail_px": 49915.79,
+    "basis_distance": 1936.86,
+    "hypothetical_trail_px": 49906.55,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
      "active": true,
@@ -366,24 +330,24 @@
     "dir": -1,
     "entry_px": 48596.83,
     "hard_stop": 50285.298491169844,
-    "trail_px": 49954.72070856217,
+    "trail_px": 49945.28494366487,
     "extreme_close": 48008.42,
-    "state_updated_at": "2026-12-29T20:01:57+08:00"
+    "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.85,
+    "favorable_score": -0.93,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 2,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1946.3,
-    "hypothetical_trail_px": 49915.79,
+    "basis_distance": 1936.86,
+    "hypothetical_trail_px": 49906.55,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
      "active": true,
@@ -402,35 +366,35 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.85,
-    "action": "大幅收緊移動停利＋出場評估",
-    "direction": "tighten",
-    "pct": 50,
+    "favorable_score": 0.93,
+    "action": "放寬移動停利",
+    "direction": "loosen",
+    "pct": 1,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1946.3,
+    "basis_distance": 1936.86,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
-    "hard_event_adverse": true,
+    "hard_event_bearish": 0,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": -0.85,
+    "favorable_score": -0.93,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 2,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1946.3,
-    "hypothetical_trail_px": 49915.79,
+    "basis_distance": 1936.86,
+    "hypothetical_trail_px": 49906.55,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
      "active": true,
@@ -446,24 +410,24 @@
     "dir": -1,
     "entry_px": 48596.83,
     "hard_stop": 50285.298491169844,
-    "trail_px": 49954.72070856217,
+    "trail_px": 49945.28494366487,
     "extreme_close": 48008.42,
-    "state_updated_at": "2026-12-29T20:01:57+08:00"
+    "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.85,
+    "favorable_score": -0.93,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 2,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
-    "basis_distance": 1946.3,
-    "hypothetical_trail_px": 49915.79,
+    "basis_distance": 1936.86,
+    "hypothetical_trail_px": 49906.55,
     "hypothetical_hard_stop_px": 50285.298491169844,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
      "active": true,
@@ -477,6 +441,40 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Grayscale (@Grayscale): In 2010, the digital asset market was worth ~$1.5 million. Today, it's worth ~$2.7 trillion and spans stablecoins, tokenized assets, and onchain derivatives. Read more in our 2027 Digital Asset Outlook: https://research.grayscale.com/reports/2027-digital-asset-outlook-the-fut",
+    "url": "https://x.com/Grayscale/status/2137941934849261808",
+    "published_at": "2026-12-29T16:00:53.553000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T16:00:53.553000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "grayscale-neutral"
+    ],
+    "decomposition": {
+     "人": [
+      "grayscale"
+     ],
+     "事": "Grayscale (@Grayscale): In 2010, the digital asset market was worth ~$1",
+     "時": "2026-12-29T16:00:53.553000+00:00",
+     "地": null,
+     "物": [
+      "grayscale"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "ChainOpera AI (@ChainOpera_AI): Happy Holidays, ChainOpera family! 🎄🎁 Wrapping up 2026 with Binance Alpha's fourth wave of $COAI airdrop on @BinanceWallet! 🚀 This year, we took major steps toward our vision of democratizing intelligence and building AI by the community, for the community. We believe",
@@ -539,39 +537,6 @@
      "地": null,
      "物": [
       "coinbase"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "CoinDesk (@CoinDesk): How do you make a private payment quantum-safe? When you send ZEC privately, your wallet attaches a proof that the payment follows the rules without revealing who paid whom or how much. That proof runs on elliptic-curve math, which a future quantum computer could potentially cr",
-    "url": "https://x.com/CoinDesk/status/2137938375910810028",
-    "published_at": "2026-12-29T15:46:44.790000+00:00",
-    "source": "x.com",
-    "direction_score": 2,
-    "authenticity": 25,
-    "composite": 0.25,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T15:46:44.790000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+upgrade"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "CoinDesk (@CoinDesk): How do you make a private payment quantum-safe",
-     "時": "2026-12-29T15:46:44.790000+00:00",
-     "地": null,
-     "物": [
-      "quantum",
-      "wallet"
      ]
     }
    },
@@ -815,7 +780,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.62,
+    "composite_if_scored": -2.61,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -880,27 +845,6 @@
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
     "hard_event_match": null
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-    "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
-    "published_at": "2026-12-28T20:56:35.668000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": -2,
-    "authenticity": 65,
-    "composite": 0.0,
-    "composite_if_scored": -0.89,
-    "cluster": null,
-    "cluster_size": 1,
-    "excluded_from_scoring": "active_hard_event",
-    "hard_event_match": {
-     "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-     "entity": "aave",
-     "event_type": "hack_loss",
-     "semantic_key": "semantic:aave:hack_loss:63m",
-     "detected_at_utc": "2026-12-28T20:56:39.823598+00:00"
-    }
    },
    {
     "type": "social",
@@ -1049,8 +993,8 @@
   },
   "meta": {
    "price_source": "binance_vision",
-   "sim_last_bar_utc": "2026-12-29T08:00:00Z",
-   "last_close": 48287.06,
+   "sim_last_bar_utc": "2026-12-29T12:00:00Z",
+   "last_close": 48276.84,
    "bars": 999
   },
   "summaries": {
@@ -1130,7 +1074,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T15:57:10Z"
+  "generated_at_utc": "2026-12-29T16:02:20Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1695,16 +1639,16 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 1613.6,
-   "mid": 1570.61,
-   "lower": 1527.61,
-   "atr14": 27.27,
+   "upper": 1613.9,
+   "mid": 1569.44,
+   "lower": 1524.98,
+   "atr14": 27.32,
    "position": "inside"
   },
   "price": {
-   "live_at_export": 1547.87,
-   "last_closed_close": 1548.71,
-   "snapshot_as_of_tpe": "2026-12-29T20:02:04+08:00",
+   "live_at_export": 1544.09,
+   "last_closed_close": 1544.65,
+   "snapshot_as_of_tpe": "2026-12-30T00:02:17+08:00",
    "price_source": "binance_vision"
   },
   "shadow": {
@@ -1713,7 +1657,7 @@
    "start_equity": 10000.0,
    "note": "ETH前瞻影子帳10000乾淨起算，只記錄不下單；同BTC 4h+lock口徑；不干擾BTC主帳；新聞未套用；歷史回測ETH期望值與BTC相當、近期更強，非前瞻證明"
   },
-  "updated_at": "2026-12-29T20:02:04+08:00",
+  "updated_at": "2026-12-30T00:02:17+08:00",
   "recent_events": [
    {
     "ts": "2026-12-27T21:41:34+08:00",
@@ -1899,6 +1843,27 @@
     "peak_profit_px": 2.36,
     "exit_binding": "atr_trail",
     "news_would_exit": null
+   },
+   {
+    "ts": "2026-12-30T00:02:17+08:00",
+    "event": "trail_update",
+    "symbol": "ETHUSDT",
+    "tf": "4h",
+    "bar_open_utc": "2026-12-29T12:00:00+00:00",
+    "dir": -1,
+    "close": 1544.65,
+    "extreme_close": 1528.65,
+    "trail_px": 1596.82,
+    "trail_px_base": 1596.82,
+    "base_would_exit": false,
+    "news_adj": null,
+    "hard_stop": 1589.66,
+    "trail_px_news": null,
+    "lock_floor": null,
+    "lock_activated": false,
+    "peak_profit_px": 2.36,
+    "exit_binding": "atr_trail",
+    "news_would_exit": null
    }
   ]
  },
@@ -1908,7 +1873,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T15:58:17.063285+00:00",
+  "updated_at_utc": "2026-12-29T16:02:45.532241+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2055,11 +2020,11 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T15:57:12.338560+00:00",
-  "events_total": 541,
-  "events_settled": 525,
+  "generated_at_utc": "2026-12-29T16:02:20.799012+00:00",
+  "events_total": 540,
+  "events_settled": 524,
   "events_pending": 16,
-  "keywords_tracked": 114,
+  "keywords_tracked": 113,
   "keywords": [
    {
     "keyword": "inflows",
@@ -2391,11 +2356,11 @@
     "current_weight": 2,
     "n_events": 31,
     "btc_60m": {
-     "n": 28,
-     "mean_ret_pct": 0.0537,
-     "median_ret_pct": 0.1189,
-     "signed_mean_pct": 0.0537,
-     "hit_rate": 0.607
+     "n": 29,
+     "mean_ret_pct": 0.0396,
+     "median_ret_pct": 0.0891,
+     "signed_mean_pct": 0.0396,
+     "hit_rate": 0.586
     },
     "btc_240m": {
      "n": 27,
@@ -2405,11 +2370,11 @@
      "hit_rate": 0.444
     },
     "eth_60m": {
-     "n": 28,
-     "mean_ret_pct": 0.1299,
-     "median_ret_pct": 0.0812,
-     "signed_mean_pct": 0.1299,
-     "hit_rate": 0.571
+     "n": 29,
+     "mean_ret_pct": 0.1084,
+     "median_ret_pct": 0.0581,
+     "signed_mean_pct": 0.1084,
+     "hit_rate": 0.552
     },
     "eth_240m": {
      "n": 27,
@@ -2427,11 +2392,11 @@
     "current_weight": 2,
     "n_events": 28,
     "btc_60m": {
-     "n": 26,
-     "mean_ret_pct": 0.0529,
-     "median_ret_pct": -0.0295,
-     "signed_mean_pct": 0.0529,
-     "hit_rate": 0.462
+     "n": 27,
+     "mean_ret_pct": 0.0378,
+     "median_ret_pct": -0.0347,
+     "signed_mean_pct": 0.0378,
+     "hit_rate": 0.444
     },
     "btc_240m": {
      "n": 25,
@@ -2441,11 +2406,11 @@
      "hit_rate": 0.64
     },
     "eth_60m": {
-     "n": 26,
-     "mean_ret_pct": 0.0298,
-     "median_ret_pct": 0.0082,
-     "signed_mean_pct": 0.0298,
-     "hit_rate": 0.5
+     "n": 27,
+     "mean_ret_pct": 0.0104,
+     "median_ret_pct": -0.0127,
+     "signed_mean_pct": 0.0104,
+     "hit_rate": 0.481
     },
     "eth_240m": {
      "n": 25,
@@ -2535,11 +2500,11 @@
     "current_weight": 2,
     "n_events": 26,
     "btc_60m": {
-     "n": 25,
-     "mean_ret_pct": 0.0743,
-     "median_ret_pct": 0.0615,
-     "signed_mean_pct": 0.0743,
-     "hit_rate": 0.56
+     "n": 26,
+     "mean_ret_pct": 0.0578,
+     "median_ret_pct": 0.0514,
+     "signed_mean_pct": 0.0578,
+     "hit_rate": 0.538
     },
     "btc_240m": {
      "n": 25,
@@ -2549,11 +2514,11 @@
      "hit_rate": 0.68
     },
     "eth_60m": {
-     "n": 25,
-     "mean_ret_pct": 0.1141,
-     "median_ret_pct": 0.0885,
-     "signed_mean_pct": 0.1141,
-     "hit_rate": 0.52
+     "n": 26,
+     "mean_ret_pct": 0.0907,
+     "median_ret_pct": 0.0056,
+     "signed_mean_pct": 0.0907,
+     "hit_rate": 0.5
     },
     "eth_240m": {
      "n": 25,
@@ -5914,42 +5879,6 @@
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
-    "keyword": "skips bitcoin purchases",
-    "direction": -1,
-    "current_weight": -4,
-    "n_events": 1,
-    "btc_60m": {
-     "n": 1,
-     "mean_ret_pct": 0.0386,
-     "median_ret_pct": 0.0386,
-     "signed_mean_pct": -0.0386,
-     "hit_rate": 0.0
-    },
-    "btc_240m": {
-     "n": 1,
-     "mean_ret_pct": 0.0783,
-     "median_ret_pct": 0.0783,
-     "signed_mean_pct": -0.0783,
-     "hit_rate": 0.0
-    },
-    "eth_60m": {
-     "n": 1,
-     "mean_ret_pct": 0.2371,
-     "median_ret_pct": 0.2371,
-     "signed_mean_pct": -0.2371,
-     "hit_rate": 0.0
-    },
-    "eth_240m": {
-     "n": 1,
-     "mean_ret_pct": 0.5696,
-     "median_ret_pct": 0.5696,
-     "signed_mean_pct": -0.5696,
-     "hit_rate": 0.0
-    },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
-   },
-   {
     "keyword": "buys zero bitcoin",
     "direction": -1,
     "current_weight": -4,
@@ -6201,46 +6130,24 @@
    "matured_24h": 3,
    "uncorroborated_24h": 3,
    "uncorroborated_rate": 1.0,
-   "active_high_today": 1,
-   "active_high_24h": 1,
+   "active_high_today": 0,
+   "active_high_24h": 0,
    "new_notify_this_run": 0,
    "pending_notify": 0
   },
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "primary_since_utc": "2026-12-26T22:40:00+00:00",
-  "hard_events": [
-   {
-    "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-    "reason": "被駭大額損失",
-    "hard_event_direction": "bearish",
-    "source": "Blogs",
-    "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
-    "hard_event_relevance": "high",
-    "detected_at_utc": "2026-12-28T20:56:39.823598+00:00",
-    "published_at_utc": "2026-12-28T20:56:35.668000+00:00",
-    "semantic_key": "semantic:aave:hack_loss:63m",
-    "entity": "aave",
-    "event_type": "hack_loss",
-    "amount_usd": 63000000.0,
-    "kind": null,
-    "importance": null,
-    "main_stock": null,
-    "symbols": [],
-    "source_feed": "treenews",
-    "hard_event_source": "treenews_primary",
-    "duplicate_count": 1
-   }
-  ],
+  "hard_events": [],
   "hard_event_window": "today_taipei_published",
   "hard_events_new": [],
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T14:56:31.470097+00:00",
-   "last_msg_at_utc": "2026-12-29T15:52:55.049623+00:00",
-   "last_item_at_utc": "2026-12-29T15:52:55.062201+00:00",
-   "msgs_total": 26,
-   "items_total": 26,
+   "last_msg_at_utc": "2026-12-29T16:00:52.812011+00:00",
+   "last_item_at_utc": "2026-12-29T16:00:30.512061+00:00",
+   "msgs_total": 30,
+   "items_total": 29,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6496,7 +6403,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T15:56:38Z"
+  "generated_at_utc": "2026-12-29T16:01:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
@@ -6722,6 +6629,27 @@
    "extreme_close": 48008.42,
    "trail_px": 49954.72,
    "trail_px_base": 49954.72,
+   "base_would_exit": false,
+   "news_adj": null,
+   "hard_stop": 50285.3,
+   "trail_px_news": null,
+   "lock_floor": null,
+   "lock_activated": false,
+   "peak_profit_px": 588.41,
+   "exit_binding": "atr_trail",
+   "news_would_exit": null
+  },
+  {
+   "ts": "2026-12-30T00:01:59+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "bar_open_utc": "2026-12-29T12:00:00+00:00",
+   "dir": -1,
+   "close": 48276.84,
+   "extreme_close": 48008.42,
+   "trail_px": 49945.28,
+   "trail_px_base": 49945.28,
    "base_would_exit": false,
    "news_adj": null,
    "hard_stop": 50285.3,

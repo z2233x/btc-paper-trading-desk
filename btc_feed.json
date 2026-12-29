@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T13:57:15.321990+00:00",
+ "generated_at_utc": "2026-12-29T14:02:10.014569+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48280.33,
+  "live_at_export": 48214.07,
   "last_closed_close": 48287.06,
   "snapshot_as_of_tpe": "2026-12-29T20:01:57+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T20:01:57+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T13:56:43.583706+00:00",
-  "news_raw": -1.0,
-  "news_raw_uncapped": -1.0,
+  "generated_at_utc": "2026-12-29T14:01:38.231203+00:00",
+  "news_raw": -0.1,
+  "news_raw_uncapped": -0.1,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 209,
+   "pool_items": 211,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "etf-flow": 4
@@ -100,13 +100,13 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -2.77,
+     "composite_if_scored": -2.76,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -2.78,
+     "composite_if_scored": -2.77,
      "hard_event_match": null
     },
     {
@@ -136,7 +136,7 @@
     {
      "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
      "cluster": null,
-     "composite_if_scored": -0.95,
+     "composite_if_scored": -0.94,
      "hard_event_match": {
       "title": "COINTELEGRAPH: Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
       "entity": "aave",
@@ -179,12 +179,12 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -2.77,
+     "composite_if_scored": -2.76,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -2.78,
+     "composite_if_scored": -2.77,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -230,7 +230,7 @@
    ],
    "retrospective_old_case_excluded_count": 11
   },
-  "news_smoothed": -0.73,
+  "news_smoothed": -0.7,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -291,7 +291,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.73,
+    "favorable_score": -0.7,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -307,7 +307,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.73,
+    "favorable_score": 0.7,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -340,7 +340,7 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.73,
+    "favorable_score": 0.7,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -371,7 +371,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.73,
+    "favorable_score": -0.7,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -387,7 +387,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.73,
+    "favorable_score": 0.7,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -420,7 +420,7 @@
     "state_updated_at": "2026-12-29T20:01:57+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.73,
+    "favorable_score": 0.7,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -446,6 +446,101 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "FORTUNE: Current price of Ethereum for December 29, 2026",
+    "url": "https://fortune.com/article/price-of-ethereum-12-29-2026",
+    "published_at": "2026-12-29T14:00:54.885000+00:00",
+    "source": "fortune.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T14:00:54.885000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "FORTUNE: Current price of Ethereum for December 29, 2026",
+     "時": "2026-12-29T14:00:54.885000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "FORTUNE: Current price of Bitcoin for December 29, 2026",
+    "url": "https://fortune.com/article/price-of-bitcoin-12-29-2026",
+    "published_at": "2026-12-29T14:00:15.839000+00:00",
+    "source": "fortune.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T14:00:15.839000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "FORTUNE: Current price of Bitcoin for December 29, 2026",
+     "時": "2026-12-29T14:00:15.839000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SQQQ, TQQQ, UVXY, SPY via bStocks",
+    "url": "https://tree.news/preview_article?id=1798552803889",
+    "published_at": "2026-12-29T14:00:05.187000+00:00",
+    "source": "tree.news",
+    "direction_score": 2,
+    "authenticity": 45,
+    "composite": 0.9,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T14:00:05.187000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+support",
+     "binance-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SQQQ, TQQQ, UVXY,",
+     "時": "2026-12-29T14:00:05.187000+00:00",
+     "地": null,
+     "物": [
+      "binance"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "COINTELEGRAPH: Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
@@ -674,102 +769,6 @@
       "ethereum"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "CROWDFUNDINSIDER: Bitcoin Price Tests Historic 100-Month Moving Average Amid BTC Mining Stress, Quantum Risks, and Global Market Turmoil",
-    "url": "https://www.crowdfundinsider.com/2026/12/332758-bitcoin-price-tests-historic-100-month-moving-average-amid-btc-mining-stress-quantum-risks-and-global-market-turmoil",
-    "published_at": "2026-12-29T13:04:58.763000+00:00",
-    "source": "crowdfundinsider.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T13:04:58.763000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "CROWDFUNDINSIDER: Bitcoin Price Tests Historic 100-Month Moving Average Amid BTC Mining Stress, Quantum Risks, and Globa",
-     "時": "2026-12-29T13:04:58.763000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "btc",
-      "quantum"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "CNBC: BTIG slashes Coinbase share price target 29%, citing security concerns",
-    "url": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
-    "published_at": "2026-12-29T12:58:30.269000+00:00",
-    "source": "cnbc.com",
-    "direction_score": 0,
-    "authenticity": 85,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T12:58:30.269000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "CNBC: BTIG slashes Coinbase share price target 29%, citing security concerns",
-     "時": "2026-12-29T12:58:30.269000+00:00",
-     "地": null,
-     "物": [
-      "coinbase"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: South Korea's FTC backs plan to let crypto exchanges hire market makers",
-    "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers",
-    "published_at": "2026-12-29T12:58:30.213000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T12:58:30.213000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: South Korea's FTC backs plan to let crypto exchanges hire market makers",
-     "時": "2026-12-29T12:58:30.213000+00:00",
-     "地": [
-      "korea"
-     ],
-     "物": [
-      "exchange"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -797,7 +796,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.77,
+    "composite_if_scored": -2.76,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -812,7 +811,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.78,
+    "composite_if_scored": -2.77,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -887,7 +886,7 @@
     "direction_score": -2,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -0.95,
+    "composite_if_scored": -0.94,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1067,7 +1066,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T13:56:51Z"
+  "generated_at_utc": "2026-12-29T14:01:47Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1845,7 +1844,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T13:57:18.177866+00:00",
+  "updated_at_utc": "2026-12-29T14:02:11.915369+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1992,9 +1991,9 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T13:56:50.565242+00:00",
-  "events_total": 530,
-  "events_settled": 520,
+  "generated_at_utc": "2026-12-29T14:01:47.765885+00:00",
+  "events_total": 531,
+  "events_settled": 521,
   "events_pending": 10,
   "keywords_tracked": 115,
   "keywords": [
@@ -2227,11 +2226,11 @@
      "hit_rate": 0.535
     },
     "btc_240m": {
-     "n": 42,
-     "mean_ret_pct": 0.3972,
-     "median_ret_pct": 0.3865,
-     "signed_mean_pct": -0.3972,
-     "hit_rate": 0.357
+     "n": 43,
+     "mean_ret_pct": 0.3689,
+     "median_ret_pct": 0.3476,
+     "signed_mean_pct": -0.3689,
+     "hit_rate": 0.372
     },
     "eth_60m": {
      "n": 43,
@@ -2241,14 +2240,14 @@
      "hit_rate": 0.512
     },
     "eth_240m": {
-     "n": 42,
-     "mean_ret_pct": 0.4292,
-     "median_ret_pct": 0.2764,
-     "signed_mean_pct": -0.4292,
-     "hit_rate": 0.405
+     "n": 43,
+     "mean_ret_pct": 0.4025,
+     "median_ret_pct": 0.1983,
+     "signed_mean_pct": -0.4025,
+     "hit_rate": 0.419
     },
-    "suggested_weight": 0.54,
-    "suggested_basis": "n=42 shrink=0.68 signed_mean_4h=-0.3972%"
+    "suggested_weight": 0.5,
+    "suggested_basis": "n=43 shrink=0.68 signed_mean_4h=-0.3689%"
    },
    {
     "keyword": "liquidations",
@@ -2434,7 +2433,7 @@
     "keyword": "support",
     "direction": 1,
     "current_weight": 2,
-    "n_events": 25,
+    "n_events": 26,
     "btc_60m": {
      "n": 25,
      "mean_ret_pct": 0.0409,
@@ -2659,11 +2658,11 @@
      "hit_rate": 0.611
     },
     "btc_240m": {
-     "n": 17,
-     "mean_ret_pct": 0.1838,
-     "median_ret_pct": 0.3476,
-     "signed_mean_pct": -0.1838,
-     "hit_rate": 0.294
+     "n": 18,
+     "mean_ret_pct": 0.128,
+     "median_ret_pct": 0.2812,
+     "signed_mean_pct": -0.128,
+     "hit_rate": 0.333
     },
     "eth_60m": {
      "n": 18,
@@ -2673,14 +2672,14 @@
      "hit_rate": 0.611
     },
     "eth_240m": {
-     "n": 17,
-     "mean_ret_pct": 0.046,
-     "median_ret_pct": 0.1983,
-     "signed_mean_pct": -0.046,
-     "hit_rate": 0.471
+     "n": 18,
+     "mean_ret_pct": 0.0035,
+     "median_ret_pct": 0.0678,
+     "signed_mean_pct": -0.0035,
+     "hit_rate": 0.5
     },
-    "suggested_weight": 0.17,
-    "suggested_basis": "n=17 shrink=0.46 signed_mean_4h=-0.1838%"
+    "suggested_weight": 0.12,
+    "suggested_basis": "n=18 shrink=0.47 signed_mean_4h=-0.128%"
    },
    {
     "keyword": "exploit",
@@ -3019,11 +3018,11 @@
      "hit_rate": 0.692
     },
     "btc_240m": {
-     "n": 12,
-     "mean_ret_pct": 0.4224,
-     "median_ret_pct": 0.5488,
-     "signed_mean_pct": -0.4224,
-     "hit_rate": 0.25
+     "n": 13,
+     "mean_ret_pct": 0.3267,
+     "median_ret_pct": 0.4382,
+     "signed_mean_pct": -0.3267,
+     "hit_rate": 0.308
     },
     "eth_60m": {
      "n": 13,
@@ -3033,14 +3032,14 @@
      "hit_rate": 0.615
     },
     "eth_240m": {
-     "n": 12,
-     "mean_ret_pct": 0.2313,
-     "median_ret_pct": 0.3629,
-     "signed_mean_pct": -0.2313,
-     "hit_rate": 0.333
+     "n": 13,
+     "mean_ret_pct": 0.1582,
+     "median_ret_pct": 0.3545,
+     "signed_mean_pct": -0.1582,
+     "hit_rate": 0.385
     },
-    "suggested_weight": 0.32,
-    "suggested_basis": "n=12 shrink=0.38 signed_mean_4h=-0.4224%"
+    "suggested_weight": 0.26,
+    "suggested_basis": "n=13 shrink=0.39 signed_mean_4h=-0.3267%"
    },
    {
     "keyword": "inflow",
@@ -3163,11 +3162,11 @@
      "hit_rate": 0.545
     },
     "btc_240m": {
-     "n": 10,
-     "mean_ret_pct": -0.2598,
-     "median_ret_pct": 0.0072,
-     "signed_mean_pct": 0.2598,
-     "hit_rate": 0.4
+     "n": 11,
+     "mean_ret_pct": -0.3108,
+     "median_ret_pct": 0.0008,
+     "signed_mean_pct": 0.3108,
+     "hit_rate": 0.455
     },
     "eth_60m": {
      "n": 11,
@@ -3177,14 +3176,14 @@
      "hit_rate": 0.455
     },
     "eth_240m": {
-     "n": 10,
-     "mean_ret_pct": -0.2357,
-     "median_ret_pct": 0.1041,
-     "signed_mean_pct": 0.2357,
-     "hit_rate": 0.4
+     "n": 11,
+     "mean_ret_pct": -0.2796,
+     "median_ret_pct": 0.0748,
+     "signed_mean_pct": 0.2796,
+     "hit_rate": 0.455
     },
-    "suggested_weight": -0.17,
-    "suggested_basis": "n=10 shrink=0.33 signed_mean_4h=0.2598%"
+    "suggested_weight": -0.22,
+    "suggested_basis": "n=11 shrink=0.35 signed_mean_4h=0.3108%"
    },
    {
     "keyword": "buys",
@@ -6210,10 +6209,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T13:06:32.072489+00:00",
-   "last_msg_at_utc": "2026-12-29T13:52:12.112502+00:00",
-   "last_item_at_utc": "2026-12-29T13:52:12.125153+00:00",
-   "msgs_total": 13,
-   "items_total": 13,
+   "last_msg_at_utc": "2026-12-29T14:00:59.146473+00:00",
+   "last_item_at_utc": "2026-12-29T14:00:20.157280+00:00",
+   "msgs_total": 21,
+   "items_total": 20,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6469,7 +6468,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T13:56:36Z"
+  "generated_at_utc": "2026-12-29T14:01:32Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

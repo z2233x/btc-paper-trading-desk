@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T19:22:18.837168+00:00",
+ "generated_at_utc": "2026-12-29T19:27:13.609688+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 47821.77,
+  "live_at_export": 47780.0,
   "last_closed_close": 48276.84,
   "snapshot_as_of_tpe": "2026-12-30T00:01:59+08:00"
  },
@@ -79,16 +79,14 @@
   "updated_at": "2026-12-30T00:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T19:21:38.027790+00:00",
-  "news_raw": 4.2,
-  "news_raw_uncapped": 4.2,
+  "generated_at_utc": "2026-12-29T19:26:39.416842+00:00",
+  "news_raw": 1.95,
+  "news_raw_uncapped": 1.95,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 208,
+   "pool_items": 213,
    "selected_events": 10,
-   "selected_cluster_sizes": {
-    "saylor-buying": 1
-   },
+   "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
@@ -278,7 +276,7 @@
    ],
    "retrospective_old_case_excluded_count": 11
   },
-  "news_smoothed": 3.8,
+  "news_smoothed": 3.72,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -341,7 +339,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.8,
+    "favorable_score": 3.72,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -357,13 +355,13 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -3.8,
+    "favorable_score": -3.72,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 10,
+    "pct": 9,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1936.86,
-    "hypothetical_trail_px": 49751.6,
+    "hypothetical_trail_px": 49770.97,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": true,
     "hard_event_bullish": 0,
@@ -378,7 +376,7 @@
      "last_pct": 2,
      "next_allowed_at_utc": "2026-12-29T19:46:39.727057+00:00"
     },
-    "suggested_pct": 10,
+    "suggested_pct": 9,
     "effective_pct": 0
    },
    "current_position": {
@@ -390,13 +388,13 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -3.8,
+    "favorable_score": -3.72,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 10,
+    "pct": 9,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1936.86,
-    "hypothetical_trail_px": 49751.6,
+    "hypothetical_trail_px": 49770.97,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": true,
     "hard_event_bullish": 0,
@@ -411,7 +409,7 @@
      "last_pct": 2,
      "next_allowed_at_utc": "2026-12-29T19:46:39.727057+00:00"
     },
-    "suggested_pct": 10,
+    "suggested_pct": 9,
     "effective_pct": 0
    }
   },
@@ -421,7 +419,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.8,
+    "favorable_score": 3.72,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -437,13 +435,13 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -3.8,
+    "favorable_score": -3.72,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 10,
+    "pct": 9,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1936.86,
-    "hypothetical_trail_px": 49751.6,
+    "hypothetical_trail_px": 49770.97,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": true,
     "hard_event_bullish": 0,
@@ -458,7 +456,7 @@
      "last_pct": 2,
      "next_allowed_at_utc": "2026-12-29T19:46:39.727057+00:00"
     },
-    "suggested_pct": 10,
+    "suggested_pct": 9,
     "effective_pct": 0
    },
    "current_position": {
@@ -470,13 +468,13 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -3.8,
+    "favorable_score": -3.72,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
-    "pct": 10,
+    "pct": 9,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1936.86,
-    "hypothetical_trail_px": 49751.6,
+    "hypothetical_trail_px": 49770.97,
     "hypothetical_hard_stop_px": 50285.298491169844,
     "hard_event": true,
     "hard_event_bullish": 0,
@@ -491,11 +489,101 @@
      "last_pct": 2,
      "next_allowed_at_utc": "2026-12-29T19:46:39.727057+00:00"
     },
-    "suggested_pct": 10,
+    "suggested_pct": 9,
     "effective_pct": 0
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/871/228/821/217/754/original/ba0366d611e9d1f2.jpg",
+    "url": "https://truthsocial.com/@realDonaldTrump/117871228995453942",
+    "published_at": "2026-12-29T19:23:40.737000+00:00",
+    "source": "truthsocial.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T19:23:40.737000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "Donald J",
+     "時": "2026-12-29T19:23:40.737000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/871/228/268/933/096/original/07c52828077b6c4b.jpg",
+    "url": "https://truthsocial.com/@realDonaldTrump/117871228513031271",
+    "published_at": "2026-12-29T19:23:33.728000+00:00",
+    "source": "truthsocial.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T19:23:33.728000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "Donald J",
+     "時": "2026-12-29T19:23:33.728000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/871/227/680/308/350/original/c21de84f47d42423.jpg",
+    "url": "https://truthsocial.com/@realDonaldTrump/117871227878130682",
+    "published_at": "2026-12-29T19:23:23.717000+00:00",
+    "source": "truthsocial.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T19:23:23.717000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "Donald J",
+     "時": "2026-12-29T19:23:23.717000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "EUROMAIDAN PRESS: Arming Russia has made North Korea richer than ever, and hacking adds billions more. Its hackers stole record $6.95 billion in crypto in 2026",
@@ -652,68 +740,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "CoinDesk (@CoinDesk): LATEST: Michigan Sen.-elect Abdul El-Sayed has been assigned to the Senate Banking Committee, per his campaign. He joins Sherrod Brown, who is also rejoining the panel, on the committee that oversees crypto market structure legislation.",
-    "url": "https://x.com/CoinDesk/status/2137985805163409434",
-    "published_at": "2026-12-29T18:55:12.873000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T18:55:12.873000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "CoinDesk (@CoinDesk): LATEST: Michigan Sen",
-     "時": "2026-12-29T18:55:12.873000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): U.S. Federal Court Stays CFTC Approvals for Stock Perpetuals on Kalshi, Bitnomial and Coinbase Derivatives The U.S. District Court for the Southern District of New York granted a preliminary injunction on December 29, staying the CFTC’s November 3 approvals for single-",
-    "url": "https://x.com/WuBlockchain/status/2137985290023387286",
-    "published_at": "2026-12-29T18:53:10.188000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T18:53:10.188000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Wu Blockchain (@WuBlockchain): U",
-     "時": "2026-12-29T18:53:10.188000+00:00",
-     "地": [
-      "u.s."
-     ],
-     "物": [
-      "coinbase"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "CROWDFUNDINSIDER: House Party Protocol Is Winding Down Ethereum L2 Mainnet for Base Amid Unprecedented Crypto Industry Downturn",
     "url": "https://www.crowdfundinsider.com/2026/12/332931-house-party-protocol-is-winding-down-ethereum-l2-mainnet-for-base-amid-unprecedented-crypto-industry-downturn",
@@ -771,42 +797,6 @@
      "時": "2026-12-29T18:41:45.966000+00:00",
      "地": null,
      "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): Strategy CEO: We Shouldn't Have Used All the Funds We Raised to Buy Bitcoin On December 22, 2026, Strategy CEO Phong Le @phongle said in an interview with RE:Bitcoin that Strategy should not have used all the proceeds from its digital credit issuances to purchase Bitco",
-    "url": "https://x.com/WuBlockchain/status/2137971917227524469",
-    "published_at": "2026-12-29T18:00:01.695000+00:00",
-    "source": "x.com",
-    "direction_score": 9,
-    "authenticity": 25,
-    "composite": 2.25,
-    "cluster": "saylor-buying",
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T18:00:01.695000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+buy",
-     "+purchase",
-     "saylor-neutral",
-     "+saylor-buying"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Wu Blockchain (@WuBlockchain): Strategy CEO: We Shouldn't Have Used All the Funds We Raised to Buy Bitcoin On December 2",
-     "時": "2026-12-29T18:00:01.695000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "mstr"
-     ]
     }
    }
   ],
@@ -1189,7 +1179,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T19:21:51Z"
+  "generated_at_utc": "2026-12-29T19:26:53Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1988,7 +1978,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T19:22:21.844296+00:00",
+  "updated_at_utc": "2026-12-29T19:27:16.227315+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2135,7 +2125,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T19:21:51.257799+00:00",
+  "generated_at_utc": "2026-12-29T19:26:48.193665+00:00",
   "events_total": 550,
   "events_settled": 533,
   "events_pending": 17,
@@ -6247,10 +6237,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T19:11:29.725584+00:00",
-   "last_msg_at_utc": "2026-12-29T19:21:26.872670+00:00",
-   "last_item_at_utc": "2026-12-29T19:21:19.444174+00:00",
-   "msgs_total": 6,
-   "items_total": 5,
+   "last_msg_at_utc": "2026-12-29T19:23:39.723160+00:00",
+   "last_item_at_utc": "2026-12-29T19:23:32.783456+00:00",
+   "msgs_total": 11,
+   "items_total": 10,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6537,7 +6527,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T19:21:33Z"
+  "generated_at_utc": "2026-12-29T19:26:33Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

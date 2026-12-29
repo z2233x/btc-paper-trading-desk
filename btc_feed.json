@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T16:22:13.489634+00:00",
+ "generated_at_utc": "2026-12-29T16:27:18.673710+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48106.79,
+  "live_at_export": 48186.94,
   "last_closed_close": 48276.84,
   "snapshot_as_of_tpe": "2026-12-30T00:01:59+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-30T00:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T16:21:38.145335+00:00",
+  "generated_at_utc": "2026-12-29T16:26:38.226534+00:00",
   "news_raw": 2.6,
   "news_raw_uncapped": 2.6,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 212,
+   "pool_items": 211,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -98,7 +98,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -2.59,
+     "composite_if_scored": -2.58,
      "hard_event_match": null
     },
     {
@@ -219,7 +219,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -2.59,
+     "composite_if_scored": -2.58,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -285,7 +285,7 @@
    ],
    "retrospective_old_case_excluded_count": 14
   },
-  "news_smoothed": 1.18,
+  "news_smoothed": 1.24,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -348,7 +348,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.18,
+    "favorable_score": 1.24,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -364,7 +364,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.18,
+    "favorable_score": -1.24,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -397,7 +397,7 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.18,
+    "favorable_score": -1.24,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -428,7 +428,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.18,
+    "favorable_score": 1.24,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -444,7 +444,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.18,
+    "favorable_score": -1.24,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -477,7 +477,7 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.18,
+    "favorable_score": -1.24,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 3,
@@ -839,7 +839,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.59,
+    "composite_if_scored": -2.58,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1196,7 +1196,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T16:21:48Z"
+  "generated_at_utc": "2026-12-29T16:26:53Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1995,7 +1995,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T16:22:15.581708+00:00",
+  "updated_at_utc": "2026-12-29T16:27:22.169858+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2026,7 +2026,7 @@
    },
    "risk_blocked": {
     "n_closed": 0,
-    "n_open": 0,
+    "n_open": 1,
     "wins": 0,
     "win_rate": null,
     "expectancy_usdt": null,
@@ -2099,17 +2099,19 @@
     "id": "live|open|-1|48596.83",
     "status": "open",
     "categories": [
-     "filter_rejected"
+     "filter_rejected",
+     "risk_blocked"
     ],
     "reasons": [
-     "訊號過濾淘汰"
+     "訊號過濾淘汰",
+     "硬事件禁開新倉（目前活躍）"
     ],
     "dir": -1,
     "signal_bar_utc": null,
     "entry_px": 48596.83,
     "mark_px": 48276.84,
     "unreal_ret": 0.00658,
-    "risk_mult": 1,
+    "risk_mult": 0,
     "quality": {
      "vol_ratio": 1.17,
      "bw": 0.033,
@@ -2140,11 +2142,11 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T16:21:48.214929+00:00",
-  "events_total": 539,
-  "events_settled": 523,
+  "generated_at_utc": "2026-12-29T16:26:53.568785+00:00",
+  "events_total": 538,
+  "events_settled": 522,
   "events_pending": 16,
-  "keywords_tracked": 113,
+  "keywords_tracked": 112,
   "keywords": [
    {
     "keyword": "inflows",
@@ -5999,42 +6001,6 @@
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
-    "keyword": "buys zero bitcoin",
-    "direction": -1,
-    "current_weight": -4,
-    "n_events": 1,
-    "btc_60m": {
-     "n": 1,
-     "mean_ret_pct": 0.6173,
-     "median_ret_pct": 0.6173,
-     "signed_mean_pct": -0.6173,
-     "hit_rate": 0.0
-    },
-    "btc_240m": {
-     "n": 1,
-     "mean_ret_pct": 0.6885,
-     "median_ret_pct": 0.6885,
-     "signed_mean_pct": -0.6885,
-     "hit_rate": 0.0
-    },
-    "eth_60m": {
-     "n": 1,
-     "mean_ret_pct": 0.7067,
-     "median_ret_pct": 0.7067,
-     "signed_mean_pct": -0.7067,
-     "hit_rate": 0.0
-    },
-    "eth_240m": {
-     "n": 1,
-     "mean_ret_pct": 1.1192,
-     "median_ret_pct": 1.1192,
-     "signed_mean_pct": -1.1192,
-     "hit_rate": 0.0
-    },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
-   },
-   {
     "keyword": "approves",
     "direction": 1,
     "current_weight": 3,
@@ -6252,7 +6218,7 @@
    "uncorroborated_rate": 1.0,
    "active_high_today": 1,
    "active_high_24h": 1,
-   "new_notify_this_run": 1,
+   "new_notify_this_run": 0,
    "pending_notify": 0
   },
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
@@ -6283,31 +6249,7 @@
    }
   ],
   "hard_event_window": "today_taipei_published",
-  "hard_events_new": [
-   {
-    "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
-    "reason": "被駭大額損失",
-    "hard_event_direction": "bearish",
-    "source": "Blogs",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
-    "hard_event_relevance": "high",
-    "detected_at_utc": "2026-12-29T16:18:05.801240+00:00",
-    "published_at_utc": "2026-12-29T16:18:01.565000+00:00",
-    "semantic_key": "semantic:unknown:hack_loss:7m",
-    "entity": "unknown",
-    "event_type": "hack_loss",
-    "amount_usd": 6800000.0,
-    "kind": null,
-    "importance": null,
-    "main_stock": null,
-    "symbols": [
-     "THE_USDT"
-    ],
-    "source_feed": "treenews",
-    "hard_event_source": "treenews_primary",
-    "duplicate_count": 1
-   }
-  ],
+  "hard_events_new": [],
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
@@ -6602,7 +6544,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T16:21:31Z"
+  "generated_at_utc": "2026-12-29T16:26:31Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

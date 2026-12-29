@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T09:17:17.855761+00:00",
+ "generated_at_utc": "2026-12-29T09:22:21.296994+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48783.05,
+  "live_at_export": 48741.51,
   "last_closed_close": 48513.47,
   "snapshot_as_of_tpe": "2026-12-29T16:01:56+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T16:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T09:16:44.870499+00:00",
-  "news_raw": -2.24,
-  "news_raw_uncapped": -2.24,
+  "generated_at_utc": "2026-12-29T09:21:45.855195+00:00",
+  "news_raw": -2.98,
+  "news_raw_uncapped": -2.98,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 229,
+   "pool_items": 231,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:binance:hack_loss": 4
@@ -100,13 +100,13 @@
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
      "cluster": null,
-     "composite_if_scored": -1.57,
+     "composite_if_scored": -1.56,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.17,
+     "composite_if_scored": -3.16,
      "hard_event_match": null
     },
     {
@@ -118,7 +118,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.21,
+     "composite_if_scored": -3.2,
      "hard_event_match": null
     },
     {
@@ -173,12 +173,12 @@
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
-     "composite_if_scored": -1.57,
+     "composite_if_scored": -1.56,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.17,
+     "composite_if_scored": -3.16,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -188,7 +188,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -3.21,
+     "composite_if_scored": -3.2,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -219,7 +219,7 @@
    ],
    "retrospective_old_case_excluded_count": 10
   },
-  "news_smoothed": -0.16,
+  "news_smoothed": -0.28,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -280,7 +280,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.16,
+    "favorable_score": -0.28,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -296,7 +296,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.16,
+    "favorable_score": 0.28,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -329,7 +329,7 @@
     "state_updated_at": "2026-12-29T16:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.16,
+    "favorable_score": 0.28,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -360,7 +360,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.16,
+    "favorable_score": -0.28,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -376,7 +376,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.16,
+    "favorable_score": 0.28,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -409,7 +409,7 @@
     "state_updated_at": "2026-12-29T16:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.16,
+    "favorable_score": 0.28,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -435,6 +435,66 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "THE BLOCK: Artemis shuts down crypto business following acquisition by Token Terminal",
+    "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+    "published_at": "2026-12-29T09:17:59.587000+00:00",
+    "source": "theblock.co",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T09:17:59.587000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "THE BLOCK: Artemis shuts down crypto business following acquisition by Token Terminal",
+     "時": "2026-12-29T09:17:59.587000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Lido (@LidoFinance): [Proposal] Lido Core Staking PQAI Plan — What CSM Operators Need to Know Hey! Lido contributors have proposed a plan to prepare Lido Core Staking for Ethereum’s transition to PQ security. The plan affects both 0x01 and 0x02 CSM operators. 🔑 PQ material registration Ethereum plan",
+    "url": "https://discord.com/channels/761182643269795850/1293241757382738001/1587398970420756621",
+    "published_at": "2026-12-29T09:16:48.995000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T09:16:48.995000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Lido (@LidoFinance): [Proposal] Lido Core Staking PQAI Plan — What CSM Operators Need to Know Hey",
+     "時": "2026-12-29T09:16:48.995000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
@@ -534,40 +594,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Lookonchain (@lookonchain): A newly created wallet (t1dUdV) withdrew 2.803 $ZEC($2.29M) from #Binance and #Bitget 3 hours ago. https://arkm.com/explorer/address/t1dUdVTUmuGc3WKocwk7Wkkcf3NkVbfxMQN",
-    "url": "https://x.com/lookonchain/status/2137835051899654285",
-    "published_at": "2026-12-29T08:56:10.632000+00:00",
-    "source": "x.com",
-    "direction_score": 3,
-    "authenticity": 25,
-    "composite": 0.75,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T08:56:10.632000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+exchange-withdrawal",
-     "binance-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Lookonchain (@lookonchain): A newly created wallet (t1dUdV) withdrew 2",
-     "時": "2026-12-29T08:56:10.632000+00:00",
-     "地": null,
-     "物": [
-      "wallet",
-      "binance"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "UNCHAINED: Separate North Korean Group Hacked at Least Five Binance Workers Before October Heist",
     "url": "https://unchainedcrypto.com/separate-north-korean-group-hacked-at-least-five-binance-workers-before-october-heist-wsj",
@@ -575,7 +601,7 @@
     "source": "unchainedcrypto.com",
     "direction_score": -8,
     "authenticity": 55,
-    "composite": -2.69,
+    "composite": -2.68,
     "cluster": "event:binance:hack_loss",
     "cluster_size": 4,
     "cluster_latest_at": "2026-12-29T08:39:24.381000+00:00",
@@ -726,39 +752,6 @@
       "bitcoin"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "Binance Wallet (@BinanceWallet)",
-    "url": "",
-    "published_at": "2026-12-29T06:00:50.731000+00:00",
-    "source": "",
-    "direction_score": 0,
-    "authenticity": 0,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T06:00:50.731000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "binance-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Binance Wallet (@BinanceWallet)",
-     "時": "2026-12-29T06:00:50.731000+00:00",
-     "地": null,
-     "物": [
-      "wallet",
-      "binance"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -786,7 +779,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.57,
+    "composite_if_scored": -1.56,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -801,7 +794,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.17,
+    "composite_if_scored": -3.16,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -831,7 +824,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.21,
+    "composite_if_scored": -3.2,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1041,7 +1034,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T09:16:55Z"
+  "generated_at_utc": "2026-12-29T09:21:56Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1798,7 +1791,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T09:17:22.348046+00:00",
+  "updated_at_utc": "2026-12-29T09:22:24.937139+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1945,7 +1938,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T09:16:55.470529+00:00",
+  "generated_at_utc": "2026-12-29T09:21:56.475208+00:00",
   "events_total": 521,
   "events_settled": 514,
   "events_pending": 7,
@@ -6199,10 +6192,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T09:11:31.867500+00:00",
-   "last_msg_at_utc": "2026-12-29T09:16:48.379138+00:00",
-   "last_item_at_utc": "2026-12-29T09:16:48.407756+00:00",
-   "msgs_total": 1,
-   "items_total": 1,
+   "last_msg_at_utc": "2026-12-29T09:20:05.582427+00:00",
+   "last_item_at_utc": "2026-12-29T09:20:05.626368+00:00",
+   "msgs_total": 3,
+   "items_total": 3,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6458,7 +6451,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T09:16:48Z"
+  "generated_at_utc": "2026-12-29T09:21:34Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

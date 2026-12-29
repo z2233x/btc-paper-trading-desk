@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T10:32:22.761189+00:00",
+ "generated_at_utc": "2026-12-29T10:37:27.784451+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48554.49,
+  "live_at_export": 48495.29,
   "last_closed_close": 48513.47,
   "snapshot_as_of_tpe": "2026-12-29T16:01:56+08:00"
  },
@@ -79,17 +79,15 @@
   "updated_at": "2026-12-29T16:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T10:31:43.850435+00:00",
-  "news_raw": -5.86,
-  "news_raw_uncapped": -5.86,
+  "generated_at_utc": "2026-12-29T10:36:48.768117+00:00",
+  "news_raw": -1.82,
+  "news_raw_uncapped": -1.82,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 220,
+   "pool_items": 221,
    "selected_events": 10,
-   "selected_cluster_sizes": {
-    "event:binance:hack_loss": 3
-   },
-   "duplicates_suppressed_in_selected_clusters": 2,
+   "selected_cluster_sizes": {},
+   "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
@@ -106,7 +104,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.06,
+     "composite_if_scored": -3.05,
      "hard_event_match": null
     },
     {
@@ -136,7 +134,7 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -0.62,
+     "composite_if_scored": -0.61,
      "hard_event_match": null
     },
     {
@@ -184,7 +182,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.06,
+     "composite_if_scored": -3.05,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -209,7 +207,7 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -0.62,
+     "composite_if_scored": -0.61,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -230,7 +228,7 @@
    ],
    "retrospective_old_case_excluded_count": 11
   },
-  "news_smoothed": -2.62,
+  "news_smoothed": -2.58,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -291,7 +289,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.62,
+    "favorable_score": -2.58,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -307,7 +305,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 2.62,
+    "favorable_score": 2.58,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -340,7 +338,7 @@
     "state_updated_at": "2026-12-29T16:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.62,
+    "favorable_score": 2.58,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -371,7 +369,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.62,
+    "favorable_score": -2.58,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -387,7 +385,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 2.62,
+    "favorable_score": 2.58,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -420,7 +418,7 @@
     "state_updated_at": "2026-12-29T16:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.62,
+    "favorable_score": 2.58,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -446,6 +444,64 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: Putin signs law requiring crypto exchanges to withhold investor taxes",
+    "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes",
+    "published_at": "2026-12-29T10:36:02.260000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T10:36:02.260000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "COINTELEGRAPH: Putin signs law requiring crypto exchanges to withhold investor taxes",
+     "時": "2026-12-29T10:36:02.260000+00:00",
+     "地": null,
+     "物": [
+      "exchange"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "UNCHAINED: Putin Signs Law Exposing Some Unregistered Crypto Miners in Russia to Criminal Charges",
+    "url": "https://unchainedcrypto.com/putin-signs-law-exposing-some-unregistered-crypto-miners-in-russia-to-criminal-charges",
+    "published_at": "2026-12-29T10:32:08.219000+00:00",
+    "source": "unchainedcrypto.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T10:32:08.219000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "UNCHAINED: Putin Signs Law Exposing Some Unregistered Crypto Miners in Russia to Criminal Charges",
+     "時": "2026-12-29T10:32:08.219000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "UNCHAINED: Draft Would Give Bitcoin Wallets a Shared Signing Format for Quantum-Resistant Addresses",
@@ -701,73 +757,6 @@
       "ethereum"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
-    "url": "https://timesofindia.indiatimes.com/business/international-business/north-korea-stole-6-95-billion-in-crypto-in-2026-how-hackers-used-american-tech-stolen-videos-and-chatgpt-in-a-record-theft-spree/articleshow/137134141.cms",
-    "published_at": "2026-12-29T09:10:08.416000+00:00",
-    "source": "timesofindia.indiatimes.com",
-    "direction_score": -5,
-    "authenticity": 45,
-    "composite": -2.25,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T09:10:08.416000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-stolen"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "TIMES OF INDIA: North Korea stole $6",
-     "時": "2026-12-29T09:10:08.416000+00:00",
-     "地": [
-      "korea"
-     ],
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "CROWDFUNDINSIDER: Undisclosed Binance Employee Breached by North Korean Hackers Reportedly Exposed Ahead of Record $6.3 Billion Hack",
-    "url": "https://www.crowdfundinsider.com/2026/12/332604-undisclosed-binance-employee-breached-by-north-korean-hackers-reportedly-exposed-ahead-of-record-6-3-billion-hack",
-    "published_at": "2026-12-28T13:36:05.091000+00:00",
-    "source": "crowdfundinsider.com",
-    "direction_score": -5,
-    "authenticity": 55,
-    "composite": -1.79,
-    "cluster": "event:binance:hack_loss",
-    "cluster_size": 3,
-    "cluster_latest_at": "2026-12-29T08:39:24.381000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-hack",
-     "binance-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "CROWDFUNDINSIDER: Undisclosed Binance Employee Breached by North Korean Hackers Reportedly Exposed Ahead of Record $6",
-     "時": "2026-12-28T13:36:05.091000+00:00",
-     "地": [
-      "korea"
-     ],
-     "物": [
-      "binance"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -810,7 +799,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.06,
+    "composite_if_scored": -3.05,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -885,7 +874,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.62,
+    "composite_if_scored": -0.61,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1065,7 +1054,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T10:31:55Z"
+  "generated_at_utc": "2026-12-29T10:36:58Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1822,7 +1811,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T10:32:25.891238+00:00",
+  "updated_at_utc": "2026-12-29T10:37:30.885714+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1969,7 +1958,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T10:31:55.459721+00:00",
+  "generated_at_utc": "2026-12-29T10:36:58.809799+00:00",
   "events_total": 523,
   "events_settled": 515,
   "events_pending": 8,
@@ -6223,10 +6212,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T09:11:31.867500+00:00",
-   "last_msg_at_utc": "2026-12-29T10:32:12.544163+00:00",
-   "last_item_at_utc": "2026-12-29T10:32:12.582960+00:00",
-   "msgs_total": 18,
-   "items_total": 18,
+   "last_msg_at_utc": "2026-12-29T10:36:06.583219+00:00",
+   "last_item_at_utc": "2026-12-29T10:36:06.712109+00:00",
+   "msgs_total": 20,
+   "items_total": 20,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6482,7 +6471,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T10:32:12Z"
+  "generated_at_utc": "2026-12-29T10:36:34Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

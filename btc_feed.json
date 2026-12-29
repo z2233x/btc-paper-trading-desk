@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T02:37:25.888854+00:00",
+ "generated_at_utc": "2026-12-29T02:42:25.827674+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49042.97,
+  "live_at_export": 48988.5,
   "last_closed_close": 49024.35,
   "snapshot_as_of_tpe": "2026-12-29T08:01:59+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-29T08:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T02:36:49.471048+00:00",
+  "generated_at_utc": "2026-12-29T02:41:49.122281+00:00",
   "news_raw": 0.15,
   "news_raw_uncapped": 0.15,
   "dedup_summary": {
@@ -94,43 +94,43 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.24,
+     "composite_if_scored": 1.23,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.42,
+     "composite_if_scored": -0.41,
      "hard_event_match": null
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "cluster": null,
-     "composite_if_scored": -1.79,
+     "composite_if_scored": -1.78,
      "hard_event_match": null
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
      "cluster": null,
-     "composite_if_scored": -1.9,
+     "composite_if_scored": -1.89,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.84,
+     "composite_if_scored": -3.83,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -3.85,
+     "composite_if_scored": -3.84,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.89,
+     "composite_if_scored": -3.88,
      "hard_event_match": null
     },
     {
@@ -148,7 +148,7 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -0.98,
+     "composite_if_scored": -0.97,
      "hard_event_match": null
     },
     {
@@ -174,37 +174,37 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.24,
+     "composite_if_scored": 1.23,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.42,
+     "composite_if_scored": -0.41,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
-     "composite_if_scored": -1.79,
+     "composite_if_scored": -1.78,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "CRYPTO IN AMERICA: Week Ahead: Congress Changes Hands, Plus Coinbase's Christmas Hack",
-     "composite_if_scored": -1.9,
+     "composite_if_scored": -1.89,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.84,
+     "composite_if_scored": -3.83,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -3.85,
+     "composite_if_scored": -3.84,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -3.89,
+     "composite_if_scored": -3.88,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -219,7 +219,7 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -0.98,
+     "composite_if_scored": -0.97,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -308,7 +308,7 @@
    },
    "if_short": {
     "favorable_score": -0.15,
-    "action": "放寬移動停利（硬事件有利）",
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -322,14 +322,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
-     "last_at_utc": "2026-12-28T22:32:01.263271+00:00",
+     "last_at_utc": "2026-12-29T02:36:49.471048+00:00",
      "last_pct": 15,
-     "next_allowed_at_utc": "2026-12-29T02:32:01.263271+00:00"
+     "next_allowed_at_utc": "2026-12-29T06:36:49.471048+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 15
+    "effective_pct": 0
    },
    "current_position": {
     "dir": -1,
@@ -341,7 +341,7 @@
    },
    "applies_to_current": {
     "favorable_score": -0.15,
-    "action": "放寬移動停利（硬事件有利）",
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -355,14 +355,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
-     "last_at_utc": "2026-12-28T22:32:01.263271+00:00",
+     "last_at_utc": "2026-12-29T02:36:49.471048+00:00",
      "last_pct": 15,
-     "next_allowed_at_utc": "2026-12-29T02:32:01.263271+00:00"
+     "next_allowed_at_utc": "2026-12-29T06:36:49.471048+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 15
+    "effective_pct": 0
    }
   },
   "hypothetical_adjustment": {
@@ -388,7 +388,7 @@
    },
    "if_short": {
     "favorable_score": -0.15,
-    "action": "放寬移動停利（硬事件有利）",
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -402,14 +402,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
-     "last_at_utc": "2026-12-28T22:32:01.263271+00:00",
+     "last_at_utc": "2026-12-29T02:36:49.471048+00:00",
      "last_pct": 15,
-     "next_allowed_at_utc": "2026-12-29T02:32:01.263271+00:00"
+     "next_allowed_at_utc": "2026-12-29T06:36:49.471048+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 15
+    "effective_pct": 0
    },
    "current_position": {
     "dir": -1,
@@ -421,7 +421,7 @@
    },
    "applies_to_current": {
     "favorable_score": -0.15,
-    "action": "放寬移動停利（硬事件有利）",
+    "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -435,14 +435,14 @@
     "hard_event_favorable": true,
     "exit_evaluation": false,
     "cooldown": {
-     "active": false,
+     "active": true,
      "last_direction": "loosen",
-     "last_at_utc": "2026-12-28T22:32:01.263271+00:00",
+     "last_at_utc": "2026-12-29T02:36:49.471048+00:00",
      "last_pct": 15,
-     "next_allowed_at_utc": "2026-12-29T02:32:01.263271+00:00"
+     "next_allowed_at_utc": "2026-12-29T06:36:49.471048+00:00"
     },
     "suggested_pct": 15,
-    "effective_pct": 15
+    "effective_pct": 0
    }
   },
   "news_items": [
@@ -783,7 +783,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.24,
+    "composite_if_scored": 1.23,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -798,7 +798,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.42,
+    "composite_if_scored": -0.41,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -813,7 +813,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.79,
+    "composite_if_scored": -1.78,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -828,7 +828,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.9,
+    "composite_if_scored": -1.89,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -843,7 +843,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.84,
+    "composite_if_scored": -3.83,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -858,7 +858,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.85,
+    "composite_if_scored": -3.84,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -873,7 +873,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.89,
+    "composite_if_scored": -3.88,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -918,7 +918,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.98,
+    "composite_if_scored": -0.97,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1068,7 +1068,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T02:37:02Z"
+  "generated_at_utc": "2026-12-29T02:42:01Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1783,7 +1783,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T02:37:27.792049+00:00",
+  "updated_at_utc": "2026-12-29T02:42:27.294939+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1930,10 +1930,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T02:37:02.769273+00:00",
+  "generated_at_utc": "2026-12-29T02:42:01.875370+00:00",
   "events_total": 509,
-  "events_settled": 499,
-  "events_pending": 10,
+  "events_settled": 500,
+  "events_pending": 9,
   "keywords_tracked": 115,
   "keywords": [
    {
@@ -5981,7 +5981,11 @@
      "hit_rate": 0.0
     },
     "btc_240m": {
-     "n": 0
+     "n": 1,
+     "mean_ret_pct": 0.7004,
+     "median_ret_pct": 0.7004,
+     "signed_mean_pct": -0.7004,
+     "hit_rate": 0.0
     },
     "eth_60m": {
      "n": 1,
@@ -5991,7 +5995,11 @@
      "hit_rate": 0.0
     },
     "eth_240m": {
-     "n": 0
+     "n": 1,
+     "mean_ret_pct": 1.074,
+     "median_ret_pct": 1.074,
+     "signed_mean_pct": -1.074,
+     "hit_rate": 0.0
     },
     "suggested_weight": null,
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
@@ -6323,7 +6331,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T02:36:38Z"
+  "generated_at_utc": "2026-12-29T02:41:37Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T06:02:04.406461+00:00",
+ "generated_at_utc": "2026-12-29T06:07:12.490904+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49000.0,
+  "live_at_export": 49044.02,
   "last_closed_close": 49144.53,
   "snapshot_as_of_tpe": "2026-12-29T12:01:54+08:00"
  },
@@ -79,9 +79,9 @@
   "updated_at": "2026-12-29T12:01:54+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T06:01:37.093590+00:00",
-  "news_raw": -0.59,
-  "news_raw_uncapped": -0.59,
+  "generated_at_utc": "2026-12-29T06:06:41.125801+00:00",
+  "news_raw": -0.58,
+  "news_raw_uncapped": -0.58,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
    "pool_items": 243,
@@ -107,19 +107,19 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.48,
+     "composite_if_scored": -3.47,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -3.49,
+     "composite_if_scored": -3.48,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.52,
+     "composite_if_scored": -3.51,
      "hard_event_match": null
     },
     {
@@ -173,17 +173,17 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.48,
+     "composite_if_scored": -3.47,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -3.49,
+     "composite_if_scored": -3.48,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -3.52,
+     "composite_if_scored": -3.51,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -596,7 +596,7 @@
     "source": "view.tree.news",
     "direction_score": -5,
     "authenticity": 55,
-    "composite": -2.14,
+    "composite": -2.13,
     "cluster": "event:coinbase:hack_loss",
     "cluster_size": 4,
     "cluster_latest_at": "2026-12-29T04:57:52.394000+00:00",
@@ -785,7 +785,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.48,
+    "composite_if_scored": -3.47,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -800,7 +800,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.49,
+    "composite_if_scored": -3.48,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -815,7 +815,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.52,
+    "composite_if_scored": -3.51,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1010,7 +1010,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T06:01:42Z"
+  "generated_at_utc": "2026-12-29T06:06:50Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1746,7 +1746,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T06:02:06.591862+00:00",
+  "updated_at_utc": "2026-12-29T06:07:15.149161+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1893,10 +1893,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T06:01:42.455929+00:00",
+  "generated_at_utc": "2026-12-29T06:06:50.617779+00:00",
   "events_total": 514,
-  "events_settled": 507,
-  "events_pending": 7,
+  "events_settled": 508,
+  "events_pending": 6,
   "keywords_tracked": 116,
   "keywords": [
    {
@@ -2272,11 +2272,11 @@
      "hit_rate": 0.481
     },
     "btc_240m": {
-     "n": 26,
-     "mean_ret_pct": 0.0904,
-     "median_ret_pct": 0.3725,
-     "signed_mean_pct": 0.0904,
-     "hit_rate": 0.769
+     "n": 27,
+     "mean_ret_pct": 0.0988,
+     "median_ret_pct": 0.3618,
+     "signed_mean_pct": 0.0988,
+     "hit_rate": 0.778
     },
     "eth_60m": {
      "n": 27,
@@ -2286,14 +2286,14 @@
      "hit_rate": 0.519
     },
     "eth_240m": {
-     "n": 26,
-     "mean_ret_pct": -0.0029,
-     "median_ret_pct": 0.4534,
-     "signed_mean_pct": -0.0029,
-     "hit_rate": 0.654
+     "n": 27,
+     "mean_ret_pct": 0.0147,
+     "median_ret_pct": 0.4648,
+     "signed_mean_pct": 0.0147,
+     "hit_rate": 0.667
     },
-    "suggested_weight": 0.1,
-    "suggested_basis": "n=26 shrink=0.57 signed_mean_4h=0.0904%"
+    "suggested_weight": 0.11,
+    "suggested_basis": "n=27 shrink=0.57 signed_mean_4h=0.0988%"
    },
    {
     "keyword": "upgrade",
@@ -2704,11 +2704,11 @@
      "hit_rate": 0.667
     },
     "btc_240m": {
-     "n": 13,
-     "mean_ret_pct": 0.1151,
-     "median_ret_pct": 0.4459,
-     "signed_mean_pct": 0.1151,
-     "hit_rate": 0.615
+     "n": 14,
+     "mean_ret_pct": 0.1296,
+     "median_ret_pct": 0.3814,
+     "signed_mean_pct": 0.1296,
+     "hit_rate": 0.643
     },
     "eth_60m": {
      "n": 15,
@@ -2718,14 +2718,14 @@
      "hit_rate": 0.6
     },
     "eth_240m": {
-     "n": 13,
-     "mean_ret_pct": 0.0685,
-     "median_ret_pct": 0.5346,
-     "signed_mean_pct": 0.0685,
-     "hit_rate": 0.538
+     "n": 14,
+     "mean_ret_pct": 0.0973,
+     "median_ret_pct": 0.5032,
+     "signed_mean_pct": 0.0973,
+     "hit_rate": 0.571
     },
-    "suggested_weight": 0.09,
-    "suggested_basis": "n=13 shrink=0.39 signed_mean_4h=0.1151%"
+    "suggested_weight": 0.11,
+    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=0.1296%"
    },
    {
     "keyword": "quantum-resistant",
@@ -6361,7 +6361,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T06:01:30Z"
+  "generated_at_utc": "2026-12-29T06:06:32Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

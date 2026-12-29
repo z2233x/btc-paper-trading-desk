@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T22:42:25.187336+00:00",
+ "generated_at_utc": "2026-12-29T23:02:31.452338+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48079.17,
+  "live_at_export": 48166.81,
   "last_closed_close": 47848.6,
   "snapshot_as_of_tpe": "2026-12-30T04:02:08+08:00"
  },
@@ -79,17 +79,15 @@
   "updated_at": "2026-12-30T04:02:08+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T22:41:47.841695+00:00",
+  "generated_at_utc": "2026-12-29T23:01:52.604701+00:00",
   "news_raw": 0.75,
   "news_raw_uncapped": 0.75,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 207,
+   "pool_items": 209,
    "selected_events": 10,
-   "selected_cluster_sizes": {
-    "event:coinbase:hack_loss": 3
-   },
-   "duplicates_suppressed_in_selected_clusters": 2,
+   "selected_cluster_sizes": {},
+   "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker Probed Kraken and KuCoin Before Attack, With No Evidence Either Was Breached The hacker behind Coinbase's Dec. 25 attack conducted 340 tests across multiple crypto platforms, including Kraken and KuCoin, since May 2025, BeInCrypto reported, citing block",
@@ -118,7 +116,7 @@
     {
      "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
      "cluster": null,
-     "composite_if_scored": -1.81,
+     "composite_if_scored": -1.79,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -154,13 +152,13 @@
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
      "cluster": null,
-     "composite_if_scored": -2.09,
+     "composite_if_scored": -2.07,
      "hard_event_match": null
     },
     {
      "title": "Initia 🪢 (@initia): Sunset to Sunrise: Migrating to Ethereum Over the past months, you’ve had to ask us more than once when you’d get access to your funds. We’re sorry we put you in that position. Our first priority is getting assets back to you. Subject to approval and available funding, the Initia",
      "cluster": null,
-     "composite_if_scored": -0.36,
+     "composite_if_scored": -0.35,
      "hard_event_match": null
     },
     {
@@ -172,7 +170,7 @@
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
      "cluster": null,
-     "composite_if_scored": -0.36,
+     "composite_if_scored": -0.35,
      "hard_event_match": null
     },
     {
@@ -320,12 +318,12 @@
     },
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
-     "composite_if_scored": -2.09,
+     "composite_if_scored": -2.07,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
      "title": "Initia 🪢 (@initia): Sunset to Sunrise: Migrating to Ethereum Over the past months, you’ve had to ask us more than once when you’d get access to your funds. We’re sorry we put you in that position. Our first priority is getting assets back to you. Subject to approval and available funding, the Initia",
-     "composite_if_scored": -0.36,
+     "composite_if_scored": -0.35,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -335,7 +333,7 @@
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
-     "composite_if_scored": -0.36,
+     "composite_if_scored": -0.35,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -351,7 +349,7 @@
    ],
    "retrospective_old_case_excluded_count": 10
   },
-  "news_smoothed": 1.56,
+  "news_smoothed": 1.44,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -462,7 +460,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.56,
+    "favorable_score": 1.44,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -478,7 +476,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.56,
+    "favorable_score": -1.44,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -495,9 +493,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T22:26:42.129444+00:00",
+     "last_at_utc": "2026-12-29T22:41:47.841695+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T02:26:42.129444+00:00"
+     "next_allowed_at_utc": "2026-12-30T02:41:47.841695+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -511,7 +509,7 @@
     "state_updated_at": "2026-12-30T04:02:08+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.56,
+    "favorable_score": -1.44,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -528,9 +526,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T22:26:42.129444+00:00",
+     "last_at_utc": "2026-12-29T22:41:47.841695+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T02:26:42.129444+00:00"
+     "next_allowed_at_utc": "2026-12-30T02:41:47.841695+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -542,7 +540,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.56,
+    "favorable_score": 1.44,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -558,7 +556,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.56,
+    "favorable_score": -1.44,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -575,9 +573,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T22:26:42.129444+00:00",
+     "last_at_utc": "2026-12-29T22:41:47.841695+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T02:26:42.129444+00:00"
+     "next_allowed_at_utc": "2026-12-30T02:41:47.841695+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -591,7 +589,7 @@
     "state_updated_at": "2026-12-30T04:02:08+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.56,
+    "favorable_score": -1.44,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -608,15 +606,77 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T22:26:42.129444+00:00",
+     "last_at_utc": "2026-12-29T22:41:47.841695+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T02:26:42.129444+00:00"
+     "next_allowed_at_utc": "2026-12-30T02:41:47.841695+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "BUSINESS TIMES SG: US judge blocks Kalshi, Coinbase stock perpetuals",
+    "url": "https://www.businesstimes.com.sg/companies-markets/us-judge-blocks-kalshi-coinbase-stock-perpetuals",
+    "published_at": "2026-12-29T23:00:06.338000+00:00",
+    "source": "businesstimes.com.sg",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T23:00:06.338000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "BUSINESS TIMES SG: US judge blocks Kalshi, Coinbase stock perpetuals",
+     "時": "2026-12-29T23:00:06.338000+00:00",
+     "地": null,
+     "物": [
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "UNCHAINED: Kazakhstan Says Some Bitcoin Mined Under a State Program Is Going Into Its Crypto Reserve",
+    "url": "https://unchainedcrypto.com/kazakhstan-says-some-bitcoin-mined-under-a-state-program-is-going-into-its-crypto-reserve",
+    "published_at": "2026-12-29T22:50:07.946000+00:00",
+    "source": "unchainedcrypto.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T22:50:07.946000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "UNCHAINED: Kazakhstan Says Some Bitcoin Mined Under a State Program Is Going Into Its Crypto Reserve",
+     "時": "2026-12-29T22:50:07.946000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "COINTELEGRAPH: Polygon's $1 trillion stablecoin year follows shift toward payments",
@@ -800,40 +860,6 @@
     }
    },
    {
-    "type": "news",
-    "title": "THE INFORMATION: U.S. Court Halts Single-Stock Derivatives Trading on Kalshi, Coinbase",
-    "url": "https://www.theinformation.com/briefings/u-s-court-halts-single-stock-derivatives-trading-kalshi-coinbase?unlock=58c81d",
-    "published_at": "2026-12-29T21:56:47.312000+00:00",
-    "source": "theinformation.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T21:56:47.312000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "THE INFORMATION: U",
-     "時": "2026-12-29T21:56:47.312000+00:00",
-     "地": [
-      "u.s."
-     ],
-     "物": [
-      "coinbase"
-     ]
-    }
-   },
-   {
     "type": "social",
     "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/871/798/859/477/908/original/9e34662407061071.jpg",
     "url": "https://truthsocial.com/@realDonaldTrump/117871799739142256",
@@ -861,38 +887,6 @@
      "時": "2026-12-29T21:48:49.742000+00:00",
      "地": null,
      "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
-    "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-29T04:57:30+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 75,
-    "composite": 0.0,
-    "cluster": "event:coinbase:hack_loss",
-    "cluster_size": 3,
-    "cluster_latest_at": "2026-12-29T21:36:09.191000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Blockchain analytics firm BitOK estimates the attacker stole $87",
-     "時": "2026-12-29T04:57:30+00:00",
-     "地": null,
-     "物": [
-      "coinbase"
-     ]
     }
    },
    {
@@ -992,7 +986,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.81,
+    "composite_if_scored": -1.79,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1064,7 +1058,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.09,
+    "composite_if_scored": -2.07,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1079,7 +1073,7 @@
     "direction_score": -2,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.36,
+    "composite_if_scored": -0.35,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1109,7 +1103,7 @@
     "direction_score": -2,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.36,
+    "composite_if_scored": -0.35,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1442,7 +1436,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T22:42:01Z"
+  "generated_at_utc": "2026-12-29T23:02:02Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2262,7 +2256,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T22:42:28.084438+00:00",
+  "updated_at_utc": "2026-12-29T23:02:36.032088+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2409,7 +2403,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T22:42:01.491024+00:00",
+  "generated_at_utc": "2026-12-29T23:02:03.087516+00:00",
   "events_total": 552,
   "events_settled": 546,
   "events_pending": 6,
@@ -2961,11 +2955,11 @@
     "current_weight": -5,
     "n_events": 23,
     "btc_60m": {
-     "n": 22,
-     "mean_ret_pct": -0.0407,
-     "median_ret_pct": 0.0519,
-     "signed_mean_pct": 0.0407,
-     "hit_rate": 0.455
+     "n": 23,
+     "mean_ret_pct": -0.0369,
+     "median_ret_pct": 0.0472,
+     "signed_mean_pct": 0.0369,
+     "hit_rate": 0.435
     },
     "btc_240m": {
      "n": 21,
@@ -2975,11 +2969,11 @@
      "hit_rate": 0.429
     },
     "eth_60m": {
-     "n": 22,
-     "mean_ret_pct": -0.006,
-     "median_ret_pct": 0.065,
-     "signed_mean_pct": 0.006,
-     "hit_rate": 0.455
+     "n": 23,
+     "mean_ret_pct": -0.0094,
+     "median_ret_pct": 0.029,
+     "signed_mean_pct": 0.0094,
+     "hit_rate": 0.478
     },
     "eth_240m": {
      "n": 21,
@@ -6529,10 +6523,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T22:17:00.911257+00:00",
-   "last_msg_at_utc": "2026-12-29T22:41:40.373315+00:00",
-   "last_item_at_utc": "2026-12-29T22:41:40.397676+00:00",
-   "msgs_total": 16,
-   "items_total": 16,
+   "last_msg_at_utc": "2026-12-29T23:00:10.502700+00:00",
+   "last_item_at_utc": "2026-12-29T22:59:59.850795+00:00",
+   "msgs_total": 19,
+   "items_total": 18,
    "reconnects": 4,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6831,7 +6825,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T22:41:40Z"
+  "generated_at_utc": "2026-12-29T23:01:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

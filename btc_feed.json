@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T17:32:27.283441+00:00",
+ "generated_at_utc": "2026-12-29T17:37:19.090646+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48182.09,
+  "live_at_export": 48200.0,
   "last_closed_close": 48276.84,
   "snapshot_as_of_tpe": "2026-12-30T00:01:59+08:00"
  },
@@ -79,22 +79,16 @@
   "updated_at": "2026-12-30T00:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T17:31:47.253653+00:00",
-  "news_raw": 5.27,
-  "news_raw_uncapped": 5.27,
+  "generated_at_utc": "2026-12-29T17:36:45.023719+00:00",
+  "news_raw": 4.52,
+  "news_raw_uncapped": 4.52,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 210,
+   "pool_items": 211,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
-    {
-     "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "cluster": null,
-     "composite_if_scored": -2.53,
-     "hard_event_match": null
-    },
     {
      "title": "NYPOST: Coinbase downplays Christmas Day theft as crypto sleuths peg haul at $86M",
      "cluster": null,
@@ -182,7 +176,7 @@
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
      "cluster": null,
-     "composite_if_scored": -0.49,
+     "composite_if_scored": -0.48,
      "hard_event_match": null
     },
     {
@@ -202,15 +196,16 @@
      "cluster": null,
      "composite_if_scored": 0.0,
      "hard_event_match": null
+    },
+    {
+     "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
+     "cluster": null,
+     "composite_if_scored": 0.0,
+     "hard_event_match": null
     }
    ],
    "hard_event_excluded_count": 16,
    "retrospective_old_case_excluded_from_scoring": [
-    {
-     "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -2.53,
-     "excluded_reason": "retrospective_old_case:christmas_reference_past"
-    },
     {
      "title": "NYPOST: Coinbase downplays Christmas Day theft as crypto sleuths peg haul at $86M",
      "composite_if_scored": 0.0,
@@ -263,18 +258,23 @@
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
-     "composite_if_scored": -0.49,
+     "composite_if_scored": -0.48,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
      "title": "CROWDFUNDINSIDER: Gold Faces Worst Drop Since 2013 While Bitcoin Confronts Consecutive Annual Losses, Derivatives Pressure, and Historic Mining Contraction",
      "composite_if_scored": 0.0,
      "excluded_reason": "retrospective_or_statistics:\\b(total|annual|yearly|year-to-date|ytd)\\b[^.]{0,40}\\b(theft|stolen|hacks?|losses)\\b"
+    },
+    {
+     "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
+     "composite_if_scored": 0.0,
+     "excluded_reason": "retrospective_old_case:explicit_past_date_01-12"
     }
    ],
    "retrospective_old_case_excluded_count": 13
   },
-  "news_smoothed": 3.02,
+  "news_smoothed": 3.08,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -337,7 +337,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.02,
+    "favorable_score": 3.08,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -353,7 +353,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -3.02,
+    "favorable_score": -3.08,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 8,
@@ -386,7 +386,7 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -3.02,
+    "favorable_score": -3.08,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 8,
@@ -417,7 +417,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 3.02,
+    "favorable_score": 3.08,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -433,7 +433,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -3.02,
+    "favorable_score": -3.08,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 8,
@@ -466,7 +466,7 @@
     "state_updated_at": "2026-12-30T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -3.02,
+    "favorable_score": -3.08,
     "action": "收緊移動停利（冷卻中，本次不重複調整）",
     "direction": "tighten",
     "pct": 8,
@@ -492,6 +492,41 @@
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "CoinDesk (@CoinDesk): Before you make your 2027 bitcoin call, remember: a year ago, $150K was the expectation. @Anchorage's @dlawant: \"Crypto is a market that usually brings a lot of surprises, and this year was definitely no different.\" Thank you to @Grayscale 👋 for being a sponsor of the CoinDesk ",
+    "url": "https://x.com/CoinDesk/status/2137965922400805320",
+    "published_at": "2026-12-29T17:36:12.406000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T17:36:12.406000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "grayscale-neutral"
+    ],
+    "decomposition": {
+     "人": [
+      "grayscale"
+     ],
+     "事": "CoinDesk (@CoinDesk): Before you make your 2027 bitcoin call, remember: a year ago, $150K was the expectation",
+     "時": "2026-12-29T17:36:12.406000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "grayscale"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "THE INDEPENDENT: As Trump struck Cuba Polymarket saw flurry of first-time bets raising suspicions",
@@ -584,41 +619,6 @@
      "地": null,
      "物": [
       "coinbase"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "The Block (@TheBlockCo): THE BLOCK: Japanese bitcoin treasury firm Metaplanet is launching a credit card that rewards users in $BTC for everyday purchases and allows them to repay balances using the yen-pegged stablecoin $JPYC. The company is also investing in its card issuance partner, Nudge, as pa",
-    "url": "https://x.com/TheBlockCo/status/2137959298840109430",
-    "published_at": "2026-12-29T17:09:53.334000+00:00",
-    "source": "x.com",
-    "direction_score": 3,
-    "authenticity": 25,
-    "composite": 0.75,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T17:09:53.334000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+purchases"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "The Block (@TheBlockCo): THE BLOCK: Japanese bitcoin treasury firm Metaplanet is launching a credit card that rewards us",
-     "時": "2026-12-29T17:09:53.334000+00:00",
-     "地": [
-      "japan"
-     ],
-     "物": [
-      "bitcoin",
-      "btc"
      ]
     }
    },
@@ -806,21 +806,6 @@
    }
   ],
   "hard_event_excluded_items": [
-   {
-    "type": "news",
-    "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-    "url": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06",
-    "published_at": "2026-12-28T17:31:53.400000+00:00",
-    "source": "wsj.com",
-    "direction_score": -5,
-    "authenticity": 85,
-    "composite": 0.0,
-    "composite_if_scored": -2.53,
-    "cluster": null,
-    "cluster_size": 1,
-    "excluded_from_scoring": "retrospective_old_case",
-    "hard_event_match": null
-   },
    {
     "type": "news",
     "title": "NYPOST: Coinbase downplays Christmas Day theft as crypto sleuths peg haul at $86M",
@@ -1022,7 +1007,7 @@
     "direction_score": -2,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.49,
+    "composite_if_scored": -0.48,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1057,6 +1042,21 @@
     "source": "crowdfundinsider.com",
     "direction_score": 0,
     "authenticity": 45,
+    "composite": 0.0,
+    "composite_if_scored": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
+   },
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
+    "url": "https://x.com/WuBlockchain/status/2137964990716055851",
+    "published_at": "2026-12-29T17:32:30.300000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
     "composite": 0.0,
     "composite_if_scored": 0.0,
     "cluster": null,
@@ -1172,7 +1172,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T17:31:59Z"
+  "generated_at_utc": "2026-12-29T17:36:53Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1971,7 +1971,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T17:32:31.807647+00:00",
+  "updated_at_utc": "2026-12-29T17:37:20.882518+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2118,7 +2118,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T17:31:59.600401+00:00",
+  "generated_at_utc": "2026-12-29T17:36:51.985965+00:00",
   "events_total": 544,
   "events_settled": 524,
   "events_pending": 20,
@@ -2202,11 +2202,11 @@
     "current_weight": 3,
     "n_events": 70,
     "btc_60m": {
-     "n": 68,
-     "mean_ret_pct": 0.0497,
-     "median_ret_pct": 0.0456,
-     "signed_mean_pct": 0.0497,
-     "hit_rate": 0.544
+     "n": 69,
+     "mean_ret_pct": 0.0505,
+     "median_ret_pct": 0.0688,
+     "signed_mean_pct": 0.0505,
+     "hit_rate": 0.551
     },
     "btc_240m": {
      "n": 68,
@@ -2216,11 +2216,11 @@
      "hit_rate": 0.632
     },
     "eth_60m": {
-     "n": 68,
-     "mean_ret_pct": 0.0744,
-     "median_ret_pct": 0.0728,
-     "signed_mean_pct": 0.0744,
-     "hit_rate": 0.559
+     "n": 69,
+     "mean_ret_pct": 0.073,
+     "median_ret_pct": 0.0703,
+     "signed_mean_pct": 0.073,
+     "hit_rate": 0.551
     },
     "eth_240m": {
      "n": 68,
@@ -2526,11 +2526,11 @@
     "current_weight": 3,
     "n_events": 27,
     "btc_60m": {
-     "n": 26,
-     "mean_ret_pct": -0.0174,
-     "median_ret_pct": -0.0423,
-     "signed_mean_pct": -0.0174,
-     "hit_rate": 0.462
+     "n": 27,
+     "mean_ret_pct": -0.0127,
+     "median_ret_pct": -0.0284,
+     "signed_mean_pct": -0.0127,
+     "hit_rate": 0.481
     },
     "btc_240m": {
      "n": 26,
@@ -2540,11 +2540,11 @@
      "hit_rate": 0.769
     },
     "eth_60m": {
-     "n": 26,
-     "mean_ret_pct": 0.0525,
-     "median_ret_pct": 0.0549,
-     "signed_mean_pct": 0.0525,
-     "hit_rate": 0.5
+     "n": 27,
+     "mean_ret_pct": 0.0497,
+     "median_ret_pct": -0.022,
+     "signed_mean_pct": 0.0497,
+     "hit_rate": 0.481
     },
     "eth_240m": {
      "n": 26,
@@ -6230,10 +6230,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T17:31:31.783210+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-29T17:36:11.681252+00:00",
+   "last_item_at_utc": "2026-12-29T17:36:11.745752+00:00",
+   "msgs_total": 2,
+   "items_total": 2,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6520,7 +6520,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T17:31:38Z"
+  "generated_at_utc": "2026-12-29T17:36:35Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

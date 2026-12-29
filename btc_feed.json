@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T01:47:15.339099+00:00",
+ "generated_at_utc": "2026-12-29T01:52:11.571313+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49040.19,
+  "live_at_export": 49068.79,
   "last_closed_close": 49024.35,
   "snapshot_as_of_tpe": "2026-12-29T08:01:59+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-29T08:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T01:46:47.677860+00:00",
-  "news_raw": -0.73,
-  "news_raw_uncapped": -0.73,
+  "generated_at_utc": "2026-12-29T01:51:45.592031+00:00",
+  "news_raw": -0.85,
+  "news_raw_uncapped": -0.85,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (Q segment, bullish+bearish)",
-   "pool_items": 238,
+   "pool_items": 241,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "saylor": 6
@@ -100,13 +100,13 @@
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
      "cluster": null,
-     "composite_if_scored": 1.27,
+     "composite_if_scored": 1.26,
      "hard_event_match": null
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
      "cluster": null,
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.43,
      "hard_event_match": null
     },
     {
@@ -124,7 +124,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.94,
+     "composite_if_scored": -3.92,
      "hard_event_match": null
     },
     {
@@ -136,7 +136,7 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.98,
+     "composite_if_scored": -3.97,
      "hard_event_match": null
     },
     {
@@ -179,12 +179,12 @@
     },
     {
      "title": "COINTELEGRAPH: No 'Merry Christmas' for crypto as holiday hacks hit record high",
-     "composite_if_scored": 1.27,
+     "composite_if_scored": 1.26,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.43,
      "excluded_reason": "retrospective_old_case:explicit_past_date_10-31"
     },
     {
@@ -199,7 +199,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.94,
+     "composite_if_scored": -3.92,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -209,7 +209,7 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -3.98,
+     "composite_if_scored": -3.97,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -230,7 +230,7 @@
    ],
    "retrospective_old_case_excluded_count": 11
   },
-  "news_smoothed": 0.08,
+  "news_smoothed": 0.05,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -291,7 +291,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.08,
+    "favorable_score": 0.05,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -307,7 +307,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.08,
+    "favorable_score": -0.05,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -340,7 +340,7 @@
     "state_updated_at": "2026-12-29T08:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.08,
+    "favorable_score": -0.05,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -371,7 +371,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.08,
+    "favorable_score": 0.05,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -387,7 +387,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.08,
+    "favorable_score": -0.05,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -420,7 +420,7 @@
     "state_updated_at": "2026-12-29T08:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.08,
+    "favorable_score": -0.05,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -448,46 +448,16 @@
   "news_items": [
    {
     "type": "social",
-    "title": "ONE (@ONEchain_game): Hecto Walletone has joined ONEchain as a validator. The Hecto Group company, which builds digital asset wallet and custody technology, will help keep the network running reliably. ONE Corp. is building a global AI game platform with partners across gaming and fintech, from game",
-    "url": "https://x.com/ONEchain_game/status/2137725483882328343",
-    "published_at": "2026-12-29T01:40:47.501000+00:00",
-    "source": "x.com",
+    "title": "Injective 🥷 (@injective): <https://twitter.com/injective/status/2137668725595627799> Injective 🥷 (@injective) @coinbase @moonpay @solana @base 5/ Privacy comes next with CypherOS. We'll walk through every part of Injective One this week, tutorials coming soon. Explore Injective One: https://t.co/FMg",
+    "url": "https://discord.com/channels/739552603322450092/751021588962344992/1587285897668468877",
+    "published_at": "2026-12-29T01:47:30.229000+00:00",
+    "source": "discord.com",
     "direction_score": 0,
     "authenticity": 25,
     "composite": 0.0,
     "cluster": null,
     "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T01:40:47.501000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "ONE (@ONEchain_game): Hecto Walletone has joined ONEchain as a validator",
-     "時": "2026-12-29T01:40:47.501000+00:00",
-     "地": null,
-     "物": [
-      "wallet"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "The Block (@TheBlockCo): THE BLOCK: Lido contributors have outlined a Core Staking plan to migrate validators to post-quantum leanXMSS keys ahead of Ethereum’s Izar fork. LIP-46 would let node operators register PQ material and pause new CSM key uploads; a later core upgrade would switch keys hours ",
-    "url": "https://x.com/TheBlockCo/status/2137724557331189906",
-    "published_at": "2026-12-29T01:37:06.645000+00:00",
-    "source": "x.com",
-    "direction_score": 5,
-    "authenticity": 25,
-    "composite": 0.62,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T01:37:06.645000+00:00",
+    "cluster_latest_at": "2026-12-29T01:47:30.229000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -496,18 +466,84 @@
     "composite_if_scored": null,
     "hard_event_match": null,
     "keyword_hits": [
-     "+upgrade",
-     "eth-neutral",
-     "+eth-sentiment"
+     "sol-neutral",
+     "coinbase-neutral"
     ],
     "decomposition": {
      "人": null,
-     "事": "The Block (@TheBlockCo): THE BLOCK: Lido contributors have outlined a Core Staking plan to migrate validators to post-qu",
-     "時": "2026-12-29T01:37:06.645000+00:00",
+     "事": "Injective 🥷 (@injective): <https://twitter",
+     "時": "2026-12-29T01:47:30.229000+00:00",
      "地": null,
      "物": [
-      "quantum",
-      "ethereum"
+      "solana",
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Injective 🥷 (@injective): <https://twitter.com/injective/status/2137668724651905343> Injective 🥷 (@injective) @coinbase @moonpay @solana @base 4/ Put your $INJ to work. On Injective One you can stake it with a validator, or commit it to the Community BuyBack and claim a share of the basket after the",
+    "url": "https://discord.com/channels/739552603322450092/751021588962344992/1587285893943791686",
+    "published_at": "2026-12-29T01:47:29.866000+00:00",
+    "source": "discord.com",
+    "direction_score": 2,
+    "authenticity": 25,
+    "composite": 0.5,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T01:47:29.866000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "sol-neutral",
+     "+sol-sentiment",
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Injective 🥷 (@injective): <https://twitter",
+     "時": "2026-12-29T01:47:29.866000+00:00",
+     "地": null,
+     "物": [
+      "solana",
+      "coinbase"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Injective 🥷 (@injective): <https://twitter.com/injective/status/2137668721653027216> Injective 🥷 (@injective) The new home for onchain finance is here. Injective One is officially live! Track your portfolio, onramp $INJ via @Coinbase and @Moonpay, swap, bridge, stake, and join the Community BuyBack.",
+    "url": "https://discord.com/channels/739552603322450092/751021588962344992/1587285892454686771",
+    "published_at": "2026-12-29T01:47:29.394000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T01:47:29.394000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Injective 🥷 (@injective): <https://twitter",
+     "時": "2026-12-29T01:47:29.394000+00:00",
+     "地": null,
+     "物": [
+      "coinbase"
      ]
     }
    },
@@ -541,36 +577,6 @@
       "china",
       "japan"
      ],
-     "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): https://strangely-ruling-deer.edgecompute.app/u/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/866/944/954/333/173/original/c5510839321dfb7e.jpeg",
-    "url": "https://truthsocial.com/@realDonaldTrump/117866982208571279",
-    "published_at": "2026-12-29T01:23:40.943000+00:00",
-    "source": "truthsocial.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T01:23:40.943000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Donald J",
-     "時": "2026-12-29T01:23:40.943000+00:00",
-     "地": null,
      "物": null
     }
    },
@@ -796,7 +802,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.27,
+    "composite_if_scored": 1.26,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -811,7 +817,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.44,
+    "composite_if_scored": -0.43,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -856,7 +862,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.94,
+    "composite_if_scored": -3.92,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -886,7 +892,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.98,
+    "composite_if_scored": -3.97,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1066,7 +1072,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T01:46:58Z"
+  "generated_at_utc": "2026-12-29T01:51:54Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1781,7 +1787,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T01:47:17.517224+00:00",
+  "updated_at_utc": "2026-12-29T01:52:14.274640+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1928,10 +1934,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T01:46:58.266871+00:00",
-  "events_total": 508,
+  "generated_at_utc": "2026-12-29T01:51:54.471180+00:00",
+  "events_total": 509,
   "events_settled": 500,
-  "events_pending": 8,
+  "events_pending": 9,
   "keywords_tracked": 109,
   "keywords": [
    {
@@ -2367,6 +2373,42 @@
     "suggested_basis": "n=24 shrink=0.55 signed_mean_4h=-0.0272%"
    },
    {
+    "keyword": "sol-sentiment",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 25,
+    "btc_60m": {
+     "n": 24,
+     "mean_ret_pct": 0.0873,
+     "median_ret_pct": 0.0803,
+     "signed_mean_pct": 0.0873,
+     "hit_rate": 0.583
+    },
+    "btc_240m": {
+     "n": 24,
+     "mean_ret_pct": 0.0989,
+     "median_ret_pct": 0.1596,
+     "signed_mean_pct": 0.0989,
+     "hit_rate": 0.667
+    },
+    "eth_60m": {
+     "n": 24,
+     "mean_ret_pct": 0.1247,
+     "median_ret_pct": 0.09,
+     "signed_mean_pct": 0.1247,
+     "hit_rate": 0.542
+    },
+    "eth_240m": {
+     "n": 24,
+     "mean_ret_pct": -0.0496,
+     "median_ret_pct": 0.0678,
+     "signed_mean_pct": -0.0496,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": 0.11,
+    "suggested_basis": "n=24 shrink=0.55 signed_mean_4h=0.0989%"
+   },
+   {
     "keyword": "hack",
     "direction": -1,
     "current_weight": -5,
@@ -2401,42 +2443,6 @@
     },
     "suggested_weight": -0.12,
     "suggested_basis": "n=24 shrink=0.55 signed_mean_4h=0.1084%"
-   },
-   {
-    "keyword": "sol-sentiment",
-    "direction": 1,
-    "current_weight": 2,
-    "n_events": 24,
-    "btc_60m": {
-     "n": 24,
-     "mean_ret_pct": 0.0873,
-     "median_ret_pct": 0.0803,
-     "signed_mean_pct": 0.0873,
-     "hit_rate": 0.583
-    },
-    "btc_240m": {
-     "n": 24,
-     "mean_ret_pct": 0.0989,
-     "median_ret_pct": 0.1596,
-     "signed_mean_pct": 0.0989,
-     "hit_rate": 0.667
-    },
-    "eth_60m": {
-     "n": 24,
-     "mean_ret_pct": 0.1247,
-     "median_ret_pct": 0.09,
-     "signed_mean_pct": 0.1247,
-     "hit_rate": 0.542
-    },
-    "eth_240m": {
-     "n": 24,
-     "mean_ret_pct": -0.0496,
-     "median_ret_pct": 0.0678,
-     "signed_mean_pct": -0.0496,
-     "hit_rate": 0.5
-    },
-    "suggested_weight": 0.11,
-    "suggested_basis": "n=24 shrink=0.55 signed_mean_4h=0.0989%"
    },
    {
     "keyword": "support",
@@ -5898,10 +5904,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T01:11:32.436000+00:00",
-   "last_msg_at_utc": "2026-12-29T01:44:12.552853+00:00",
-   "last_item_at_utc": "2026-12-29T01:44:12.562601+00:00",
-   "msgs_total": 11,
-   "items_total": 11,
+   "last_msg_at_utc": "2026-12-29T01:49:09.927678+00:00",
+   "last_item_at_utc": "2026-12-29T01:48:54.018910+00:00",
+   "msgs_total": 16,
+   "items_total": 15,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6097,7 +6103,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T01:46:36Z"
+  "generated_at_utc": "2026-12-29T01:51:37Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

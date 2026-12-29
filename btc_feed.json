@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T22:22:11.961156+00:00",
+ "generated_at_utc": "2026-12-29T22:27:17.310990+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48254.95,
+  "live_at_export": 48249.99,
   "last_closed_close": 47848.6,
   "snapshot_as_of_tpe": "2026-12-30T04:02:08+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-30T04:02:08+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T22:21:39.408022+00:00",
+  "generated_at_utc": "2026-12-29T22:26:42.129444+00:00",
   "news_raw": 0.75,
   "news_raw_uncapped": 0.75,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 210,
+   "pool_items": 209,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "event:coinbase:hack_loss": 3
@@ -118,7 +118,7 @@
     {
      "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
      "cluster": null,
-     "composite_if_scored": -1.83,
+     "composite_if_scored": -1.82,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -351,7 +351,7 @@
    ],
    "retrospective_old_case_excluded_count": 10
   },
-  "news_smoothed": 1.72,
+  "news_smoothed": 1.68,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -462,7 +462,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.72,
+    "favorable_score": 1.68,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -478,7 +478,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.72,
+    "favorable_score": -1.68,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -495,9 +495,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T19:46:46.228992+00:00",
-     "last_pct": 9,
-     "next_allowed_at_utc": "2026-12-29T23:46:46.228992+00:00"
+     "last_at_utc": "2026-12-29T22:21:39.408022+00:00",
+     "last_pct": 50,
+     "next_allowed_at_utc": "2026-12-30T02:21:39.408022+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -511,7 +511,7 @@
     "state_updated_at": "2026-12-30T04:02:08+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.72,
+    "favorable_score": -1.68,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -528,9 +528,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T19:46:46.228992+00:00",
-     "last_pct": 9,
-     "next_allowed_at_utc": "2026-12-29T23:46:46.228992+00:00"
+     "last_at_utc": "2026-12-29T22:21:39.408022+00:00",
+     "last_pct": 50,
+     "next_allowed_at_utc": "2026-12-30T02:21:39.408022+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -542,7 +542,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 1.72,
+    "favorable_score": 1.68,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -558,7 +558,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -1.72,
+    "favorable_score": -1.68,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -575,9 +575,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T19:46:46.228992+00:00",
-     "last_pct": 9,
-     "next_allowed_at_utc": "2026-12-29T23:46:46.228992+00:00"
+     "last_at_utc": "2026-12-29T22:21:39.408022+00:00",
+     "last_pct": 50,
+     "next_allowed_at_utc": "2026-12-30T02:21:39.408022+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -591,7 +591,7 @@
     "state_updated_at": "2026-12-30T04:02:08+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -1.72,
+    "favorable_score": -1.68,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -608,9 +608,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-29T19:46:46.228992+00:00",
-     "last_pct": 9,
-     "next_allowed_at_utc": "2026-12-29T23:46:46.228992+00:00"
+     "last_at_utc": "2026-12-29T22:21:39.408022+00:00",
+     "last_pct": 50,
+     "next_allowed_at_utc": "2026-12-30T02:21:39.408022+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -992,7 +992,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.83,
+    "composite_if_scored": -1.82,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1442,7 +1442,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T22:21:47Z"
+  "generated_at_utc": "2026-12-29T22:26:50Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2262,7 +2262,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T22:22:15.657702+00:00",
+  "updated_at_utc": "2026-12-29T22:27:19.517400+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2409,7 +2409,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T22:21:47.460083+00:00",
+  "generated_at_utc": "2026-12-29T22:26:50.680582+00:00",
   "events_total": 553,
   "events_settled": 546,
   "events_pending": 7,
@@ -6485,7 +6485,7 @@
    "uncorroborated_rate": 1.0,
    "active_high_today": 3,
    "active_high_24h": 3,
-   "new_notify_this_run": 1,
+   "new_notify_this_run": 0,
    "pending_notify": 0
   },
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
@@ -6560,37 +6560,15 @@
    }
   ],
   "hard_event_window": "today_taipei_published",
-  "hard_events_new": [
-   {
-    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-    "reason": "大額買入利多",
-    "hard_event_direction": "bullish",
-    "source": "cointelegraph.com",
-    "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "hard_event_relevance": "high",
-    "detected_at_utc": "2026-12-29T22:21:33.236985+00:00",
-    "published_at_utc": "2026-12-29T22:12:43+00:00",
-    "semantic_key": "semantic:strategy:large_buy:1170m",
-    "entity": "strategy",
-    "event_type": "large_buy",
-    "amount_usd": 1170000000.0,
-    "kind": null,
-    "importance": null,
-    "main_stock": null,
-    "symbols": null,
-    "source_feed": "rss",
-    "hard_event_source": "rss_exchange_gapfill",
-    "duplicate_count": 1
-   }
-  ],
+  "hard_events_new": [],
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T22:17:00.911257+00:00",
-   "last_msg_at_utc": "2026-12-29T22:15:18.203108+00:00",
-   "last_item_at_utc": "2026-12-29T22:15:18.245477+00:00",
-   "msgs_total": 13,
-   "items_total": 13,
+   "last_msg_at_utc": "2026-12-29T22:24:24.698228+00:00",
+   "last_item_at_utc": "2026-12-29T22:24:24.750372+00:00",
+   "msgs_total": 14,
+   "items_total": 14,
    "reconnects": 4,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6889,7 +6867,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T22:21:33Z"
+  "generated_at_utc": "2026-12-29T22:26:32Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

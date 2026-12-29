@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-29T04:52:27.906986+00:00",
+ "generated_at_utc": "2026-12-29T04:57:06.689364+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49243.77,
+  "live_at_export": 49269.16,
   "last_closed_close": 49144.53,
   "snapshot_as_of_tpe": "2026-12-29T12:01:54+08:00"
  },
@@ -79,17 +79,15 @@
   "updated_at": "2026-12-29T12:01:54+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-29T04:51:49.990315+00:00",
-  "news_raw": -1.6,
-  "news_raw_uncapped": -1.6,
+  "generated_at_utc": "2026-12-29T04:56:41.502542+00:00",
+  "news_raw": -0.3,
+  "news_raw_uncapped": -0.3,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 244,
+   "pool_items": 246,
    "selected_events": 10,
-   "selected_cluster_sizes": {
-    "saylor": 11
-   },
-   "duplicates_suppressed_in_selected_clusters": 10,
+   "selected_cluster_sizes": {},
+   "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
      "title": "Wu Blockchain (@WuBlockchain): Mt. Gox Moves $1.66B in Bitcoin After Six Months of Inactivity According to Arkham data, Mt. Gox, once the world’s largest Bitcoin exchange before its collapse in 2014 following a major theft, transferred 34,358 BTC ($1.66 billion) to unidentified wallets across two tr",
@@ -100,7 +98,7 @@
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
      "cluster": null,
-     "composite_if_scored": -1.68,
+     "composite_if_scored": -1.67,
      "hard_event_match": null
     },
     {
@@ -112,19 +110,19 @@
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.6,
+     "composite_if_scored": -3.59,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
      "cluster": null,
-     "composite_if_scored": -3.61,
+     "composite_if_scored": -3.6,
      "hard_event_match": null
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
      "cluster": null,
-     "composite_if_scored": -3.64,
+     "composite_if_scored": -3.63,
      "hard_event_match": null
     },
     {
@@ -142,7 +140,7 @@
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
      "cluster": null,
-     "composite_if_scored": -0.86,
+     "composite_if_scored": -0.85,
      "hard_event_match": null
     },
     {
@@ -173,7 +171,7 @@
     },
     {
      "title": "BARRONS: Coinbase's Christmas Hack Rekindles Bitcoin's Security Fears",
-     "composite_if_scored": -1.68,
+     "composite_if_scored": -1.67,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -183,17 +181,17 @@
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack",
-     "composite_if_scored": -3.6,
+     "composite_if_scored": -3.59,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86M in Christmas Day Hack -- Update",
-     "composite_if_scored": -3.61,
+     "composite_if_scored": -3.6,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "WSJ: Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-     "composite_if_scored": -3.64,
+     "composite_if_scored": -3.63,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -208,7 +206,7 @@
     },
     {
      "title": "CoinDesk (@CoinDesk): President Trump announces U.S. military strikes on Cuba, dormant Mt. Gox wallets move $1.66 billion in bitcoin, and Coinbase suffers an estimated $86 million exploit on Christmas Day. @uyendoe has what you need to know. Thank you to @Grayscale 👋 for being a sponsor of the CoinD",
-     "composite_if_scored": -0.86,
+     "composite_if_scored": -0.85,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -219,7 +217,7 @@
    ],
    "retrospective_old_case_excluded_count": 10
   },
-  "news_smoothed": -0.54,
+  "news_smoothed": -0.53,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -280,7 +278,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.54,
+    "favorable_score": -0.53,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -296,7 +294,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.54,
+    "favorable_score": 0.53,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -329,7 +327,7 @@
     "state_updated_at": "2026-12-29T12:01:54+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.54,
+    "favorable_score": 0.53,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -360,7 +358,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.54,
+    "favorable_score": -0.53,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -376,7 +374,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.54,
+    "favorable_score": 0.53,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -409,7 +407,7 @@
     "state_updated_at": "2026-12-29T12:01:54+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 0.54,
+    "favorable_score": 0.53,
     "action": "放寬移動停利（硬事件有利）（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 15,
@@ -435,6 +433,70 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "마그마파이낸스(MAGMA), 프랙스(FRAX) 신규 거래지원 안내 (BTC, USDT 마켓)",
+    "url": "https://upbit.com/service_center/notice?id=b99b3d4f-4312-4036-a501-10f7ef347ec0",
+    "published_at": "2026-12-29T04:52:48.703000+00:00",
+    "source": "upbit.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T04:52:48.703000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "마그마파이낸스(MAGMA), 프랙스(FRAX) 신규 거래지원 안내 (BTC, USDT 마켓)",
+     "時": "2026-12-29T04:52:48.703000+00:00",
+     "地": null,
+     "物": [
+      "btc"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "COINDESK: Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+    "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+    "published_at": "2026-12-29T04:52:13.732000+00:00",
+    "source": "coindesk.com",
+    "direction_score": 2,
+    "authenticity": 65,
+    "composite": 1.3,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-29T04:52:13.732000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+upgrade"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "COINDESK: Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+     "時": "2026-12-29T04:52:13.732000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "quantum",
+      "wallet"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "SOON - Solana Optimistic Network (Mainnet Arc) (@soon_svm): Hey, Sona here! 👋 2026 was quite a year for crypto and AI. Beyond the market swings, stablecoins found new use cases, AI agents moved from conversations to actions, and the two worlds became more connected than ever. As we wrap up 2026, let",
@@ -686,70 +748,6 @@
      ],
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "CNBC: The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-    "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-    "published_at": "2026-12-29T00:21:17.593000+00:00",
-    "source": "cnbc.com",
-    "direction_score": 0,
-    "authenticity": 85,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T00:21:17.593000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "CNBC: The Iran war tested crypto",
-     "時": "2026-12-29T00:21:17.593000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
-    "url": "https://view.tree.news/stories/CXVrEh5VQd2pRii0NgzG1w",
-    "published_at": "2026-12-28T11:01:44.247000+00:00",
-    "source": "view.tree.news",
-    "direction_score": 0,
-    "authenticity": 55,
-    "composite": 0.0,
-    "cluster": "saylor",
-    "cluster_size": 11,
-    "cluster_latest_at": "2026-12-28T22:39:06.231000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "saylor-neutral",
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "BARRONS: Nvidia, Broadcom, MSTR, Coinbase, Carnival, and More Stocks That Explain Today's Market",
-     "時": "2026-12-28T11:01:44.247000+00:00",
-     "地": null,
-     "物": [
-      "coinbase",
-      "mstr"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -777,7 +775,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.68,
+    "composite_if_scored": -1.67,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -807,7 +805,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.6,
+    "composite_if_scored": -3.59,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -822,7 +820,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.61,
+    "composite_if_scored": -3.6,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -837,7 +835,7 @@
     "direction_score": -5,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -3.64,
+    "composite_if_scored": -3.63,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -882,7 +880,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.86,
+    "composite_if_scored": -0.85,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1032,7 +1030,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-29T04:52:07Z"
+  "generated_at_utc": "2026-12-29T04:56:47Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1768,7 +1766,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-29T04:52:31.091063+00:00",
+  "updated_at_utc": "2026-12-29T04:57:08.403889+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -1915,10 +1913,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-29T04:52:05.001953+00:00",
-  "events_total": 512,
+  "generated_at_utc": "2026-12-29T04:56:47.396095+00:00",
+  "events_total": 513,
   "events_settled": 502,
-  "events_pending": 10,
+  "events_pending": 11,
   "keywords_tracked": 115,
   "keywords": [
    {
@@ -2282,6 +2280,42 @@
     "suggested_basis": "n=26 shrink=0.57 signed_mean_4h=0.0904%"
    },
    {
+    "keyword": "upgrade",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 27,
+    "btc_60m": {
+     "n": 26,
+     "mean_ret_pct": 0.0723,
+     "median_ret_pct": 0.151,
+     "signed_mean_pct": 0.0723,
+     "hit_rate": 0.654
+    },
+    "btc_240m": {
+     "n": 24,
+     "mean_ret_pct": -0.0272,
+     "median_ret_pct": -0.0276,
+     "signed_mean_pct": -0.0272,
+     "hit_rate": 0.417
+    },
+    "eth_60m": {
+     "n": 26,
+     "mean_ret_pct": 0.1554,
+     "median_ret_pct": 0.1441,
+     "signed_mean_pct": 0.1554,
+     "hit_rate": 0.615
+    },
+    "eth_240m": {
+     "n": 24,
+     "mean_ret_pct": -0.1431,
+     "median_ret_pct": -0.0616,
+     "signed_mean_pct": -0.1431,
+     "hit_rate": 0.458
+    },
+    "suggested_weight": -0.03,
+    "suggested_basis": "n=24 shrink=0.55 signed_mean_4h=-0.0272%"
+   },
+   {
     "keyword": "saylor-buying",
     "direction": 1,
     "current_weight": 3,
@@ -2316,42 +2350,6 @@
     },
     "suggested_weight": 0.21,
     "suggested_basis": "n=26 shrink=0.57 signed_mean_4h=0.1869%"
-   },
-   {
-    "keyword": "upgrade",
-    "direction": 1,
-    "current_weight": 2,
-    "n_events": 26,
-    "btc_60m": {
-     "n": 26,
-     "mean_ret_pct": 0.0723,
-     "median_ret_pct": 0.151,
-     "signed_mean_pct": 0.0723,
-     "hit_rate": 0.654
-    },
-    "btc_240m": {
-     "n": 24,
-     "mean_ret_pct": -0.0272,
-     "median_ret_pct": -0.0276,
-     "signed_mean_pct": -0.0272,
-     "hit_rate": 0.417
-    },
-    "eth_60m": {
-     "n": 26,
-     "mean_ret_pct": 0.1554,
-     "median_ret_pct": 0.1441,
-     "signed_mean_pct": 0.1554,
-     "hit_rate": 0.615
-    },
-    "eth_240m": {
-     "n": 24,
-     "mean_ret_pct": -0.1431,
-     "median_ret_pct": -0.0616,
-     "signed_mean_pct": -0.1431,
-     "hit_rate": 0.458
-    },
-    "suggested_weight": -0.03,
-    "suggested_basis": "n=24 shrink=0.55 signed_mean_4h=-0.0272%"
    },
    {
     "keyword": "sol-sentiment",
@@ -6117,10 +6115,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-29T04:51:32.854017+00:00",
-   "last_msg_at_utc": "2026-12-29T04:52:17.969416+00:00",
-   "last_item_at_utc": null,
-   "msgs_total": 1,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-29T04:52:49.631863+00:00",
+   "last_item_at_utc": "2026-12-29T04:52:48.011785+00:00",
+   "msgs_total": 3,
+   "items_total": 2,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6316,7 +6314,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-29T04:52:17Z"
+  "generated_at_utc": "2026-12-29T04:56:32Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

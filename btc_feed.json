@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T01:42:30.244995+00:00",
+ "generated_at_utc": "2026-12-30T01:57:24.014466+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48310.32,
+  "live_at_export": 48211.06,
   "last_closed_close": 48074.98,
   "snapshot_as_of_tpe": "2026-12-30T08:02:00+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-30T08:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T01:41:52.019000+00:00",
-  "news_raw": 0.0,
-  "news_raw_uncapped": 0.0,
+  "generated_at_utc": "2026-12-30T01:56:44.152575+00:00",
+  "news_raw": 0.75,
+  "news_raw_uncapped": 0.75,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (R segment, bullish+bearish)",
-   "pool_items": 208,
+   "pool_items": 207,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -116,7 +116,7 @@
     {
      "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
      "cluster": null,
-     "composite_if_scored": -1.66,
+     "composite_if_scored": -1.65,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -152,7 +152,7 @@
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
      "cluster": null,
-     "composite_if_scored": -1.92,
+     "composite_if_scored": -1.9,
      "hard_event_match": null
     },
     {
@@ -200,7 +200,7 @@
     {
      "title": "COINTELEGRAPH: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
      "cluster": null,
-     "composite_if_scored": -3.07,
+     "composite_if_scored": -3.05,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -224,7 +224,7 @@
     {
      "title": "BLEEPINGCOMPUTER: Hackers exploit critical RCE flaw in ByteDance AI agent",
      "cluster": null,
-     "composite_if_scored": -2.22,
+     "composite_if_scored": -2.21,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -318,7 +318,7 @@
     },
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
-     "composite_if_scored": -1.92,
+     "composite_if_scored": -1.9,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -349,7 +349,7 @@
    ],
    "retrospective_old_case_excluded_count": 10
   },
-  "news_smoothed": 0.53,
+  "news_smoothed": 0.55,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -460,7 +460,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.53,
+    "favorable_score": 0.55,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -476,7 +476,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.53,
+    "favorable_score": -0.55,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -493,9 +493,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T00:36:50.998581+00:00",
+     "last_at_utc": "2026-12-30T01:41:52.019000+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T04:36:50.998581+00:00"
+     "next_allowed_at_utc": "2026-12-30T05:41:52.019000+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -509,7 +509,7 @@
     "state_updated_at": "2026-12-30T08:02:00+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.53,
+    "favorable_score": -0.55,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -526,9 +526,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T00:36:50.998581+00:00",
+     "last_at_utc": "2026-12-30T01:41:52.019000+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T04:36:50.998581+00:00"
+     "next_allowed_at_utc": "2026-12-30T05:41:52.019000+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -540,7 +540,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.53,
+    "favorable_score": 0.55,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -556,7 +556,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.53,
+    "favorable_score": -0.55,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -573,9 +573,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T00:36:50.998581+00:00",
+     "last_at_utc": "2026-12-30T01:41:52.019000+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T04:36:50.998581+00:00"
+     "next_allowed_at_utc": "2026-12-30T05:41:52.019000+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -589,7 +589,7 @@
     "state_updated_at": "2026-12-30T08:02:00+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.53,
+    "favorable_score": -0.55,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -606,15 +606,79 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T00:36:50.998581+00:00",
+     "last_at_utc": "2026-12-30T01:41:52.019000+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T04:36:50.998581+00:00"
+     "next_allowed_at_utc": "2026-12-30T05:41:52.019000+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Lookonchain (@lookonchain): Whale 0xa7b9 withdrew 2,838 $ETH ($4.36M) from #Binance 3 hours ago and deposited it into #Aave. The whale now has a total of 51,493 $ETH ($79.5M) deposited on #Aave. https://arkm.com/explorer/address/0xa7b961C5dfBE09a9001e1E2a07101b9CC929395F",
+    "url": "https://x.com/lookonchain/status/2138088977832071532",
+    "published_at": "2026-12-30T01:45:11.142000+00:00",
+    "source": "x.com",
+    "direction_score": 3,
+    "authenticity": 25,
+    "composite": 0.75,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T01:45:11.142000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+exchange-withdrawal",
+     "eth-neutral",
+     "binance-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Lookonchain (@lookonchain): Whale 0xa7b9 withdrew 2,838 $ETH ($4",
+     "時": "2026-12-30T01:45:11.142000+00:00",
+     "地": null,
+     "物": [
+      "binance"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Hedera Community (@HederaCommunity): From block nodes and CLPR to AI agents and post-quantum keys, Hedera’s 2027 technical roadmap points to a more scalable, interoperable and developer-ready network. Read our recap of @hedera’s End-of-Year Community Call. Community Call Recap: Hedera’s 2027 Technic",
+    "url": "https://x.com/HederaCommunity/status/2138088766141280390",
+    "published_at": "2026-12-30T01:44:20.739000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T01:44:20.739000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Hedera Community (@HederaCommunity): From block nodes and CLPR to AI agents and post-quantum keys, Hedera’s 2027 technic",
+     "時": "2026-12-30T01:44:20.739000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "KuCoin Crypto Loans: Tiered Collateral Ratios Adjusted for 13 Collateral Assets",
@@ -707,64 +771,6 @@
       "korea"
      ],
      "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "swarms (@swarms_corp): Swarms 2026 in Review A look back at everything Swarms shipped in 2026, from the framework and cloud platform to the API, marketplace and agent economy A year ago, about 150,000 different people used a Swarms product. Today that number is more than 880,000. That is nearly six ",
-    "url": "https://x.com/swarms_corp/status/2138075638586380360",
-    "published_at": "2026-12-30T00:52:10.893000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T00:52:10.893000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "swarms (@swarms_corp): Swarms 2026 in Review A look back at everything Swarms shipped in 2026, from the framework and cl",
-     "時": "2026-12-30T00:52:10.893000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "TRON DAO (@trondao): In @NOWPayments_io’s 2026 Crypto Industry Report, @thesamreynolds, Research Lead at TRON DAO, explores how passkeys, post-quantum security testing, and emerging token standards are advancing payment infrastructure on TRON. Read the full perspective 👇 https://report.nowpayments.i",
-    "url": "https://x.com/trondao/status/2138074353602556325",
-    "published_at": "2026-12-30T00:47:04.539000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T00:47:04.539000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "TRON DAO (@trondao): In @NOWPayments_io’s 2026 Crypto Industry Report, @thesamreynolds, Research Lead at TRON DAO, explo",
-     "時": "2026-12-30T00:47:04.539000+00:00",
-     "地": null,
-     "物": [
-      "quantum"
-     ]
     }
    },
    {
@@ -977,7 +983,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.66,
+    "composite_if_scored": -1.65,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1049,7 +1055,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.92,
+    "composite_if_scored": -1.9,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1160,7 +1166,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -3.07,
+    "composite_if_scored": -3.05,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1202,7 +1208,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.22,
+    "composite_if_scored": -2.21,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1427,7 +1433,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T01:42:00Z"
+  "generated_at_utc": "2026-12-30T01:56:53Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2268,7 +2274,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-30T01:42:34.756294+00:00",
+  "updated_at_utc": "2026-12-30T01:57:27.411823+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2415,10 +2421,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T01:42:00.794017+00:00",
-  "events_total": 553,
+  "generated_at_utc": "2026-12-30T01:56:55.927451+00:00",
+  "events_total": 554,
   "events_settled": 549,
-  "events_pending": 4,
+  "events_pending": 5,
   "keywords_tracked": 111,
   "keywords": [
    {
@@ -4258,6 +4264,42 @@
     "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=-0.237%"
    },
    {
+    "keyword": "exchange-withdrawal",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 7,
+    "btc_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.3526,
+     "median_ret_pct": 0.3801,
+     "signed_mean_pct": 0.3526,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.4709,
+     "median_ret_pct": 0.4862,
+     "signed_mean_pct": 0.4709,
+     "hit_rate": 0.833
+    },
+    "eth_60m": {
+     "n": 6,
+     "mean_ret_pct": 0.4238,
+     "median_ret_pct": 0.4422,
+     "signed_mean_pct": 0.4238,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 6,
+     "mean_ret_pct": 0.4274,
+     "median_ret_pct": 0.3397,
+     "signed_mean_pct": 0.4274,
+     "hit_rate": 0.833
+    },
+    "suggested_weight": 0.22,
+    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.4709%"
+   },
+   {
     "keyword": "bullish",
     "direction": 1,
     "current_weight": 3,
@@ -4436,42 +4478,6 @@
     },
     "suggested_weight": 0.21,
     "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.4653%"
-   },
-   {
-    "keyword": "exchange-withdrawal",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 6,
-    "btc_60m": {
-     "n": 6,
-     "mean_ret_pct": 0.3526,
-     "median_ret_pct": 0.3801,
-     "signed_mean_pct": 0.3526,
-     "hit_rate": 1.0
-    },
-    "btc_240m": {
-     "n": 6,
-     "mean_ret_pct": 0.4709,
-     "median_ret_pct": 0.4862,
-     "signed_mean_pct": 0.4709,
-     "hit_rate": 0.833
-    },
-    "eth_60m": {
-     "n": 6,
-     "mean_ret_pct": 0.4238,
-     "median_ret_pct": 0.4422,
-     "signed_mean_pct": 0.4238,
-     "hit_rate": 1.0
-    },
-    "eth_240m": {
-     "n": 6,
-     "mean_ret_pct": 0.4274,
-     "median_ret_pct": 0.3397,
-     "signed_mean_pct": 0.4274,
-     "hit_rate": 0.833
-    },
-    "suggested_weight": 0.22,
-    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.4709%"
    },
    {
     "keyword": "collapse",
@@ -6535,10 +6541,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-30T01:41:31.437849+00:00",
-   "last_msg_at_utc": "2026-12-30T01:42:00.805601+00:00",
-   "last_item_at_utc": null,
-   "msgs_total": 1,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-30T01:54:30.673586+00:00",
+   "last_item_at_utc": "2026-12-30T01:54:30.726097+00:00",
+   "msgs_total": 5,
+   "items_total": 5,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -6837,7 +6843,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T01:42:00Z"
+  "generated_at_utc": "2026-12-30T01:56:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

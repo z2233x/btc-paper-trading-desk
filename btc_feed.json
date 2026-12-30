@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T14:22:49.475644+00:00",
+ "generated_at_utc": "2026-12-30T14:32:53.076079+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49072.98,
+  "live_at_export": 49014.13,
   "last_closed_close": 48673.83,
   "snapshot_as_of_tpe": "2026-12-30T20:01:56+08:00"
  },
@@ -79,14 +79,16 @@
   "updated_at": "2026-12-30T20:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T14:21:55.889145+00:00",
-  "news_raw": 5.3,
-  "news_raw_uncapped": 5.3,
+  "generated_at_utc": "2026-12-30T14:31:56.684337+00:00",
+  "news_raw": 8.55,
+  "news_raw_uncapped": 8.55,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (U segment, bullish+bearish)",
-   "pool_items": 245,
+   "pool_items": 247,
    "selected_events": 10,
-   "selected_cluster_sizes": {},
+   "selected_cluster_sizes": {
+    "event:grayscale:holder_flow": 1
+   },
    "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
@@ -98,13 +100,13 @@
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
      "cluster": null,
-     "composite_if_scored": -2.06,
+     "composite_if_scored": -2.05,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
      "cluster": null,
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.43,
      "hard_event_match": null
     },
     {
@@ -134,7 +136,7 @@
     {
      "title": "COINTELEGRAPH: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
      "cluster": null,
-     "composite_if_scored": -3.83,
+     "composite_if_scored": -3.81,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -158,7 +160,7 @@
     {
      "title": "BLEEPINGCOMPUTER: Hackers exploit critical RCE flaw in ByteDance AI agent",
      "cluster": null,
-     "composite_if_scored": -2.78,
+     "composite_if_scored": -2.76,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -170,7 +172,7 @@
     {
      "title": "EUROMAIDAN PRESS: Arming Russia has made North Korea richer than ever, and hacking adds billions more. Its hackers stole record $6.95 billion in crypto in 2026",
      "cluster": null,
-     "composite_if_scored": -2.47,
+     "composite_if_scored": -2.46,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -182,7 +184,7 @@
     {
      "title": "DECRYPT: FBI Investigates Hack That Stole Code From Google's Most Powerful AI Model",
      "cluster": null,
-     "composite_if_scored": -4.17,
+     "composite_if_scored": -4.14,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -194,7 +196,7 @@
     {
      "title": "UNCHAINED: Initia Foundation Proposes Shutting Down Its Hacked Blockchain for Good",
      "cluster": null,
-     "composite_if_scored": -2.91,
+     "composite_if_scored": -2.9,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -206,7 +208,7 @@
     {
      "title": "COINTELEGRAPH: Solana lender Save to shut down after exploit, citing AI security risks",
      "cluster": null,
-     "composite_if_scored": -4.33,
+     "composite_if_scored": -4.32,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -242,7 +244,7 @@
     {
      "title": "NEW STRAITS TIMES: North Korea stole record US$7bil in cryptocurrency in 2026",
      "cluster": null,
-     "composite_if_scored": -1.45,
+     "composite_if_scored": -1.44,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -272,7 +274,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase confirms $87.5M loss from Christmas Day exploit",
      "cluster": null,
-     "composite_if_scored": -2.86,
+     "composite_if_scored": -2.85,
      "hard_event_match": null
     },
     {
@@ -332,7 +334,7 @@
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
      "cluster": null,
-     "composite_if_scored": -1.03,
+     "composite_if_scored": -1.02,
      "hard_event_match": null
     },
     {
@@ -405,12 +407,12 @@
     },
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
-     "composite_if_scored": -2.06,
+     "composite_if_scored": -2.05,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.43,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -430,7 +432,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase confirms $87.5M loss from Christmas Day exploit",
-     "composite_if_scored": -2.86,
+     "composite_if_scored": -2.85,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -450,7 +452,7 @@
     },
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
-     "composite_if_scored": -1.03,
+     "composite_if_scored": -1.02,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -470,15 +472,13 @@
     "macro": 3
    },
    "selected_categories": {
-    "macro": 1,
-    "other": 7,
-    "regulatory": 1,
-    "whale_buy": 1
+    "altcoin": 2,
+    "other": 8
    },
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": 2.05,
+  "news_smoothed": 2.58,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -589,7 +589,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 2.05,
+    "favorable_score": 2.58,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -605,7 +605,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -2.05,
+    "favorable_score": -2.58,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -622,9 +622,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T14:01:46.050957+00:00",
+     "last_at_utc": "2026-12-30T14:21:55.889145+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T18:01:46.050957+00:00"
+     "next_allowed_at_utc": "2026-12-30T18:21:55.889145+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -638,7 +638,7 @@
     "state_updated_at": "2026-12-30T20:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -2.05,
+    "favorable_score": -2.58,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -655,9 +655,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T14:01:46.050957+00:00",
+     "last_at_utc": "2026-12-30T14:21:55.889145+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T18:01:46.050957+00:00"
+     "next_allowed_at_utc": "2026-12-30T18:21:55.889145+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -669,7 +669,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 2.05,
+    "favorable_score": 2.58,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -685,7 +685,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -2.05,
+    "favorable_score": -2.58,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -702,9 +702,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T14:01:46.050957+00:00",
+     "last_at_utc": "2026-12-30T14:21:55.889145+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T18:01:46.050957+00:00"
+     "next_allowed_at_utc": "2026-12-30T18:21:55.889145+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -718,7 +718,7 @@
     "state_updated_at": "2026-12-30T20:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -2.05,
+    "favorable_score": -2.58,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -735,9 +735,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T14:01:46.050957+00:00",
+     "last_at_utc": "2026-12-30T14:21:55.889145+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T18:01:46.050957+00:00"
+     "next_allowed_at_utc": "2026-12-30T18:21:55.889145+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -745,18 +745,18 @@
   },
   "news_items": [
    {
-    "type": "social",
-    "title": "The Block (@TheBlockCo): THE BLOCK: Coinbase director Conor Grogan said Satoshi's attributed bitcoin exceeds public trackers by more than 20,000 BTC. Grogan's ledger tracks early mining rewards through block 54,316; Satoshi's identity and control of the keys remain unconfirmed.",
-    "url": "https://x.com/TheBlockCo/status/2138279159634002203",
-    "published_at": "2026-12-30T14:20:54.011000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
+    "type": "news",
+    "title": "THE STREET: Before the bell: Bitcoin's year-end rally never came",
+    "url": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoins-year-end-rally-never-came",
+    "published_at": "2026-12-30T14:30:24.128000+00:00",
+    "source": "thestreet.com",
+    "direction_score": 2,
+    "authenticity": 45,
+    "composite": 0.9,
     "category": "other",
     "cluster": null,
     "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T14:20:54.011000+00:00",
+    "cluster_latest_at": "2026-12-30T14:30:24.128000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -765,27 +765,61 @@
     "composite_if_scored": null,
     "hard_event_match": null,
     "keyword_hits": [
-     "coinbase-neutral"
+     "+rally"
     ],
     "decomposition": {
-     "人": [
-      "satoshi"
-     ],
-     "事": "The Block (@TheBlockCo): THE BLOCK: Coinbase director Conor Grogan said Satoshi's attributed bitcoin exceeds public trac",
-     "時": "2026-12-30T14:20:54.011000+00:00",
+     "人": null,
+     "事": "THE STREET: Before the bell: Bitcoin's year-end rally never came",
+     "時": "2026-12-30T14:30:24.128000+00:00",
      "地": null,
      "物": [
-      "bitcoin",
-      "btc",
-      "coinbase"
+      "bitcoin"
      ]
     }
    },
    {
     "type": "social",
-    "title": "Sui (@SuiNetwork): How Sui Agent Payments works: 1. Connect your agent through MCP 2. Sign in with any Sui wallet and fund a USDC vault 3. Pick a service and put your agent to work A $0.05 call costs $0.05. Nothing more. Now in public beta on Sui Mainnet.",
-    "url": "https://x.com/SuiNetwork/status/2138274916189520193",
-    "published_at": "2026-12-30T14:04:02.274000+00:00",
+    "title": "Grayscale (@Grayscale): It’s no longer just a Bitcoin world; in 2026, fundamentals separated the winners from the losers in crypto. About one in four tokens beat Bitcoin, the most in more than five years. The winners came in different forms: Buybacks: Tokens that bought back their own supply more th",
+    "url": "https://x.com/Grayscale/status/2138281480594079914",
+    "published_at": "2026-12-30T14:30:07.544000+00:00",
+    "source": "x.com",
+    "direction_score": 2,
+    "authenticity": 25,
+    "composite": 0.5,
+    "category": "other",
+    "cluster": "event:grayscale:holder_flow",
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T14:30:07.544000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "grayscale-neutral",
+     "+grayscale-buying"
+    ],
+    "decomposition": {
+     "人": [
+      "grayscale"
+     ],
+     "事": "Grayscale (@Grayscale): It’s no longer just a Bitcoin world; in 2026, fundamentals separated the winners from the losers",
+     "時": "2026-12-30T14:30:07.544000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "exchange",
+      "grayscale"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "Chainlink (@chainlink): The Great Chainlink Migration: $16,000,000,000+ 2026 saw an industry-wide shift towards Chainlink’s secure-by-default cross-chain infrastructure as leading protocols & asset issuers deprecated their legacy bridging solutions & migrated to CCIP, including: • @BitGo • @krakenfx",
+    "url": "https://x.com/chainlink/status/2138281469684621341",
+    "published_at": "2026-12-30T14:30:05.194000+00:00",
     "source": "x.com",
     "direction_score": 0,
     "authenticity": 25,
@@ -793,7 +827,7 @@
     "category": "other",
     "cluster": null,
     "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T14:04:02.274000+00:00",
+    "cluster_latest_at": "2026-12-30T14:30:05.194000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -804,27 +838,27 @@
     "keyword_hits": [],
     "decomposition": {
      "人": null,
-     "事": "Sui (@SuiNetwork): How Sui Agent Payments works: 1",
-     "時": "2026-12-30T14:04:02.274000+00:00",
+     "事": "Chainlink (@chainlink): The Great Chainlink Migration: $16,000,000,000+ 2026 saw an industry-wide shift towards Chainlin",
+     "時": "2026-12-30T14:30:05.194000+00:00",
      "地": null,
      "物": [
-      "wallet"
+      "kraken"
      ]
     }
    },
    {
     "type": "social",
-    "title": "Lookonchain (@lookonchain): Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago. https://arkm.com/explorer/entity/abraxas-capital-heka-funds",
-    "url": "https://x.com/lookonchain/status/2138272397786861836",
-    "published_at": "2026-12-30T13:54:01.779000+00:00",
+    "title": "CoinDesk (@CoinDesk): ⛓️ @JosephChee_ from @Solana_Company made the case at last year's Consensus Hong Kong: \"With the support of Trump's administration, now blockchain is defined as the infrastructure for Wall Street.\" 33 DAYS until the APAC supercycle thesis gets its stage.",
+    "url": "https://x.com/CoinDesk/status/2138281454601716143",
+    "published_at": "2026-12-30T14:30:01.059000+00:00",
     "source": "x.com",
-    "direction_score": 3,
+    "direction_score": 5,
     "authenticity": 25,
-    "composite": 0.75,
-    "category": "whale_buy",
+    "composite": 1.25,
+    "category": "altcoin",
     "cluster": null,
     "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T13:54:01.779000+00:00",
+    "cluster_latest_at": "2026-12-30T14:30:01.059000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -833,19 +867,85 @@
     "composite_if_scored": null,
     "hard_event_match": null,
     "keyword_hits": [
-     "+exchange-withdrawal",
-     "binance-neutral",
-     "kraken-neutral"
+     "+support",
+     "+trump-pro-crypto",
+     "sol-neutral"
+    ],
+    "decomposition": {
+     "人": [
+      "trump"
+     ],
+     "事": "CoinDesk (@CoinDesk): ⛓️ @JosephChee_ from @Solana_Company made the case at last year's Consensus Hong Kong: \"With the s",
+     "時": "2026-12-30T14:30:01.059000+00:00",
+     "地": null,
+     "物": [
+      "solana"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "BLOOMBERG: Nomura's Ex-Trading Boss Ashley Set to Exit in Crypto Unit Sale",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/nomura-s-ex-trading-boss-ashley-set-to-exit-in-crypto-unit-sale",
+    "published_at": "2026-12-30T14:29:21.567000+00:00",
+    "source": "bloomberg.com",
+    "direction_score": 0,
+    "authenticity": 85,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T14:29:21.567000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "BLOOMBERG: Nomura's Ex-Trading Boss Ashley Set to Exit in Crypto Unit Sale",
+     "時": "2026-12-30T14:29:21.567000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "UNCHAINED: Ethereum Cryptographer Claims Attack on Curve in Bitcoin's Quantum Upgrade Plans",
+    "url": "https://unchainedcrypto.com/ethereum-cryptographer-claims-attack-on-curve-in-bitcoins-quantum-upgrade-plans",
+    "published_at": "2026-12-30T14:25:59.615000+00:00",
+    "source": "unchainedcrypto.com",
+    "direction_score": 5,
+    "authenticity": 45,
+    "composite": 2.25,
+    "category": "altcoin",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T14:25:59.615000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+upgrade",
+     "eth-neutral",
+     "+eth-sentiment"
     ],
     "decomposition": {
      "人": null,
-     "事": "Lookonchain (@lookonchain): Abraxas Capital withdrew 2,919",
-     "時": "2026-12-30T13:54:01.779000+00:00",
+     "事": "UNCHAINED: Ethereum Cryptographer Claims Attack on Curve in Bitcoin's Quantum Upgrade Plans",
+     "時": "2026-12-30T14:25:59.615000+00:00",
      "地": null,
      "物": [
-      "btc",
-      "binance",
-      "kraken"
+      "bitcoin",
+      "quantum",
+      "ethereum"
      ]
     }
    },
@@ -976,102 +1076,6 @@
      ],
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "CROWDFUNDINSIDER: 2027 FOMC Update : Losing Hawkish Fed Chiefs May Significantly Impact Interest Rates, Inflation, and Bitcoin",
-    "url": "https://www.crowdfundinsider.com/2026/12/332406-2027-fomc-update-losing-hawkish-fed-chiefs-may-significantly-impact-interest-rates-inflation-and-bitcoin",
-    "published_at": "2026-12-30T13:32:38.816000+00:00",
-    "source": "crowdfundinsider.com",
-    "direction_score": -2,
-    "authenticity": 45,
-    "composite": -0.45,
-    "category": "macro",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T13:32:38.816000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-hawkish"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "CROWDFUNDINSIDER: 2027 FOMC Update : Losing Hawkish Fed Chiefs May Significantly Impact Interest Rates, Inflation, and B",
-     "時": "2026-12-30T13:32:38.816000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "GNW: US Players Start 2027 With a 127% Crypto Slots Bonus From Twinqo",
-    "url": "https://www.globenewswire.com/news-release/2026/12/30/3428507/0/en/US-Players-Start-2027-With-a-127-Crypto-Slots-Bonus-From-Twinqo.html",
-    "published_at": "2026-12-30T13:26:18.457000+00:00",
-    "source": "globenewswire.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T13:26:18.457000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "GNW: US Players Start 2027 With a 127% Crypto Slots Bonus From Twinqo",
-     "時": "2026-12-30T13:26:18.457000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "CROWDFUNDINSIDER: Federal Judge Grants Preliminary Injunction Halting CFTC Approval of Single-Stock Perpetual Futures on Kalshi, Coinbase, and Bitnomial After Wall Street Challenge",
-    "url": "https://www.crowdfundinsider.com/2026/12/333165-federal-judge-grants-preliminary-injunction-halting-cftc-approval-of-single-stock-perpetual-futures-on-kalshi-coinbase-and-bitnomial-after-wall-street-challenge",
-    "published_at": "2026-12-30T13:25:56.726000+00:00",
-    "source": "crowdfundinsider.com",
-    "direction_score": 3,
-    "authenticity": 45,
-    "composite": 1.35,
-    "category": "regulatory",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T13:25:56.726000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+approval",
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "CROWDFUNDINSIDER: Federal Judge Grants Preliminary Injunction Halting CFTC Approval of Single-Stock Perpetual Futures on",
-     "時": "2026-12-30T13:25:56.726000+00:00",
-     "地": null,
-     "物": [
-      "coinbase"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -1099,7 +1103,7 @@
     "direction_score": -4,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.06,
+    "composite_if_scored": -2.05,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1114,7 +1118,7 @@
     "direction_score": -6,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.44,
+    "composite_if_scored": -0.43,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1180,7 +1184,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -3.83,
+    "composite_if_scored": -3.81,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1222,7 +1226,7 @@
     "direction_score": -9,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.78,
+    "composite_if_scored": -2.76,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1243,7 +1247,7 @@
     "direction_score": -8,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.47,
+    "composite_if_scored": -2.46,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1264,7 +1268,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.17,
+    "composite_if_scored": -4.14,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1285,7 +1289,7 @@
     "direction_score": -9,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.91,
+    "composite_if_scored": -2.9,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1306,7 +1310,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.33,
+    "composite_if_scored": -4.32,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1369,7 +1373,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.45,
+    "composite_if_scored": -1.44,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1426,7 +1430,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.86,
+    "composite_if_scored": -2.85,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1549,7 +1553,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.03,
+    "composite_if_scored": -1.02,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1777,7 +1781,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T14:22:16Z"
+  "generated_at_utc": "2026-12-30T14:32:11Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2664,7 +2668,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-30T14:22:54.961385+00:00",
+  "updated_at_utc": "2026-12-30T14:32:56.048118+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2811,10 +2815,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T14:22:16.310016+00:00",
-  "events_total": 635,
-  "events_settled": 620,
-  "events_pending": 15,
+  "generated_at_utc": "2026-12-30T14:32:15.726587+00:00",
+  "events_total": 639,
+  "events_settled": 621,
+  "events_pending": 18,
   "keywords_tracked": 144,
   "keywords": [
    {
@@ -2929,7 +2933,7 @@
     "keyword": "rally",
     "direction": 1,
     "current_weight": 2,
-    "n_events": 63,
+    "n_events": 64,
     "btc_60m": {
      "n": 62,
      "mean_ret_pct": 0.0509,
@@ -2965,7 +2969,7 @@
     "keyword": "eth-sentiment",
     "direction": 1,
     "current_weight": 3,
-    "n_events": 58,
+    "n_events": 59,
     "btc_60m": {
      "n": 58,
      "mean_ret_pct": 0.1137,
@@ -3109,7 +3113,7 @@
     "keyword": "upgrade",
     "direction": 1,
     "current_weight": 2,
-    "n_events": 33,
+    "n_events": 34,
     "btc_60m": {
      "n": 33,
      "mean_ret_pct": 0.0028,
@@ -3176,6 +3180,42 @@
     },
     "suggested_weight": 0.74,
     "suggested_basis": "n=31 shrink=0.61 signed_mean_4h=0.6065%"
+   },
+   {
+    "keyword": "support",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 29,
+    "btc_60m": {
+     "n": 28,
+     "mean_ret_pct": 0.0078,
+     "median_ret_pct": -0.057,
+     "signed_mean_pct": 0.0078,
+     "hit_rate": 0.393
+    },
+    "btc_240m": {
+     "n": 28,
+     "mean_ret_pct": -0.0865,
+     "median_ret_pct": 0.0685,
+     "signed_mean_pct": -0.0865,
+     "hit_rate": 0.571
+    },
+    "eth_60m": {
+     "n": 28,
+     "mean_ret_pct": -0.0255,
+     "median_ret_pct": -0.0149,
+     "signed_mean_pct": -0.0255,
+     "hit_rate": 0.429
+    },
+    "eth_240m": {
+     "n": 28,
+     "mean_ret_pct": -0.1499,
+     "median_ret_pct": -0.0203,
+     "signed_mean_pct": -0.1499,
+     "hit_rate": 0.5
+    },
+    "suggested_weight": -0.1,
+    "suggested_basis": "n=28 shrink=0.58 signed_mean_4h=-0.0865%"
    },
    {
     "keyword": "saylor-buying",
@@ -3248,42 +3288,6 @@
     },
     "suggested_weight": 0.17,
     "suggested_basis": "n=27 shrink=0.57 signed_mean_4h=0.1448%"
-   },
-   {
-    "keyword": "support",
-    "direction": 1,
-    "current_weight": 2,
-    "n_events": 28,
-    "btc_60m": {
-     "n": 28,
-     "mean_ret_pct": 0.0078,
-     "median_ret_pct": -0.057,
-     "signed_mean_pct": 0.0078,
-     "hit_rate": 0.393
-    },
-    "btc_240m": {
-     "n": 28,
-     "mean_ret_pct": -0.0865,
-     "median_ret_pct": 0.0685,
-     "signed_mean_pct": -0.0865,
-     "hit_rate": 0.571
-    },
-    "eth_60m": {
-     "n": 28,
-     "mean_ret_pct": -0.0255,
-     "median_ret_pct": -0.0149,
-     "signed_mean_pct": -0.0255,
-     "hit_rate": 0.429
-    },
-    "eth_240m": {
-     "n": 28,
-     "mean_ret_pct": -0.1499,
-     "median_ret_pct": -0.0203,
-     "signed_mean_pct": -0.1499,
-     "hit_rate": 0.5
-    },
-    "suggested_weight": -0.1,
-    "suggested_basis": "n=28 shrink=0.58 signed_mean_4h=-0.0865%"
    },
    {
     "keyword": "exploit",
@@ -3466,6 +3470,42 @@
     "suggested_basis": "n=18 shrink=0.47 signed_mean_4h=-0.4858%"
    },
    {
+    "keyword": "grayscale-buying",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 20,
+    "btc_60m": {
+     "n": 19,
+     "mean_ret_pct": 0.5838,
+     "median_ret_pct": 0.5014,
+     "signed_mean_pct": 0.5838,
+     "hit_rate": 0.842
+    },
+    "btc_240m": {
+     "n": 19,
+     "mean_ret_pct": 0.9683,
+     "median_ret_pct": 1.0225,
+     "signed_mean_pct": 0.9683,
+     "hit_rate": 0.895
+    },
+    "eth_60m": {
+     "n": 19,
+     "mean_ret_pct": 0.5556,
+     "median_ret_pct": 0.4217,
+     "signed_mean_pct": 0.5556,
+     "hit_rate": 0.842
+    },
+    "eth_240m": {
+     "n": 19,
+     "mean_ret_pct": 0.8175,
+     "median_ret_pct": 0.916,
+     "signed_mean_pct": 0.8175,
+     "hit_rate": 0.737
+    },
+    "suggested_weight": 0.94,
+    "suggested_basis": "n=19 shrink=0.49 signed_mean_4h=0.9683%"
+   },
+   {
     "keyword": "theft",
     "direction": -1,
     "current_weight": -4,
@@ -3500,42 +3540,6 @@
     },
     "suggested_weight": -0.09,
     "suggested_basis": "n=20 shrink=0.50 signed_mean_4h=0.089%"
-   },
-   {
-    "keyword": "grayscale-buying",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 19,
-    "btc_60m": {
-     "n": 19,
-     "mean_ret_pct": 0.5838,
-     "median_ret_pct": 0.5014,
-     "signed_mean_pct": 0.5838,
-     "hit_rate": 0.842
-    },
-    "btc_240m": {
-     "n": 19,
-     "mean_ret_pct": 0.9683,
-     "median_ret_pct": 1.0225,
-     "signed_mean_pct": 0.9683,
-     "hit_rate": 0.895
-    },
-    "eth_60m": {
-     "n": 19,
-     "mean_ret_pct": 0.5556,
-     "median_ret_pct": 0.4217,
-     "signed_mean_pct": 0.5556,
-     "hit_rate": 0.842
-    },
-    "eth_240m": {
-     "n": 19,
-     "mean_ret_pct": 0.8175,
-     "median_ret_pct": 0.916,
-     "signed_mean_pct": 0.8175,
-     "hit_rate": 0.737
-    },
-    "suggested_weight": 0.94,
-    "suggested_basis": "n=19 shrink=0.49 signed_mean_4h=0.9683%"
    },
    {
     "keyword": "buy",
@@ -4191,11 +4195,11 @@
     "current_weight": -4,
     "n_events": 11,
     "btc_60m": {
-     "n": 9,
-     "mean_ret_pct": 0.117,
-     "median_ret_pct": 0.1869,
-     "signed_mean_pct": -0.117,
-     "hit_rate": 0.333
+     "n": 10,
+     "mean_ret_pct": 0.186,
+     "median_ret_pct": 0.2314,
+     "signed_mean_pct": -0.186,
+     "hit_rate": 0.3
     },
     "btc_240m": {
      "n": 9,
@@ -4205,11 +4209,11 @@
      "hit_rate": 0.333
     },
     "eth_60m": {
-     "n": 9,
-     "mean_ret_pct": 0.2726,
-     "median_ret_pct": 0.2143,
-     "signed_mean_pct": -0.2726,
-     "hit_rate": 0.333
+     "n": 10,
+     "mean_ret_pct": 0.3442,
+     "median_ret_pct": 0.3376,
+     "signed_mean_pct": -0.3442,
+     "hit_rate": 0.3
     },
     "eth_240m": {
      "n": 9,
@@ -4659,11 +4663,11 @@
     "current_weight": 3,
     "n_events": 7,
     "btc_60m": {
-     "n": 5,
-     "mean_ret_pct": -0.2403,
-     "median_ret_pct": -0.2661,
-     "signed_mean_pct": -0.2403,
-     "hit_rate": 0.2
+     "n": 6,
+     "mean_ret_pct": -0.0553,
+     "median_ret_pct": -0.2582,
+     "signed_mean_pct": -0.0553,
+     "hit_rate": 0.333
     },
     "btc_240m": {
      "n": 5,
@@ -4673,11 +4677,11 @@
      "hit_rate": 0.4
     },
     "eth_60m": {
-     "n": 5,
-     "mean_ret_pct": -0.2326,
-     "median_ret_pct": -0.3279,
-     "signed_mean_pct": -0.2326,
-     "hit_rate": 0.2
+     "n": 6,
+     "mean_ret_pct": -0.0124,
+     "median_ret_pct": -0.2246,
+     "signed_mean_pct": -0.0124,
+     "hit_rate": 0.333
     },
     "eth_240m": {
      "n": 5,
@@ -4810,11 +4814,11 @@
      "hit_rate": 0.571
     },
     "btc_240m": {
-     "n": 6,
-     "mean_ret_pct": 0.6467,
-     "median_ret_pct": 0.0791,
-     "signed_mean_pct": 0.6467,
-     "hit_rate": 0.667
+     "n": 7,
+     "mean_ret_pct": 0.645,
+     "median_ret_pct": 0.1137,
+     "signed_mean_pct": 0.645,
+     "hit_rate": 0.714
     },
     "eth_60m": {
      "n": 7,
@@ -4824,14 +4828,14 @@
      "hit_rate": 0.429
     },
     "eth_240m": {
-     "n": 6,
-     "mean_ret_pct": 0.3593,
-     "median_ret_pct": 0.0475,
-     "signed_mean_pct": 0.3593,
-     "hit_rate": 0.5
+     "n": 7,
+     "mean_ret_pct": 0.4425,
+     "median_ret_pct": 0.2072,
+     "signed_mean_pct": 0.4425,
+     "hit_rate": 0.571
     },
-    "suggested_weight": 0.3,
-    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=0.6467%"
+    "suggested_weight": 0.33,
+    "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=0.645%"
    },
    {
     "keyword": "surged",
@@ -6454,6 +6458,42 @@
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
+    "keyword": "trump-pro-crypto",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.0838,
+     "median_ret_pct": 0.0838,
+     "signed_mean_pct": 0.0838,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.8238,
+     "median_ret_pct": 0.8238,
+     "signed_mean_pct": 0.8238,
+     "hit_rate": 1.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": 0.0627,
+     "median_ret_pct": 0.0627,
+     "signed_mean_pct": 0.0627,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.6366,
+     "median_ret_pct": 0.6366,
+     "signed_mean_pct": 0.6366,
+     "hit_rate": 1.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
     "keyword": "淨流出",
     "direction": -1,
     "current_weight": -4,
@@ -6881,42 +6921,6 @@
      "median_ret_pct": -0.6252,
      "signed_mean_pct": -0.6252,
      "hit_rate": 0.0
-    },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
-   },
-   {
-    "keyword": "trump-pro-crypto",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 1,
-    "btc_60m": {
-     "n": 1,
-     "mean_ret_pct": 0.0838,
-     "median_ret_pct": 0.0838,
-     "signed_mean_pct": 0.0838,
-     "hit_rate": 1.0
-    },
-    "btc_240m": {
-     "n": 1,
-     "mean_ret_pct": 0.8238,
-     "median_ret_pct": 0.8238,
-     "signed_mean_pct": 0.8238,
-     "hit_rate": 1.0
-    },
-    "eth_60m": {
-     "n": 1,
-     "mean_ret_pct": 0.0627,
-     "median_ret_pct": 0.0627,
-     "signed_mean_pct": 0.0627,
-     "hit_rate": 1.0
-    },
-    "eth_240m": {
-     "n": 1,
-     "mean_ret_pct": 0.6366,
-     "median_ret_pct": 0.6366,
-     "signed_mean_pct": 0.6366,
-     "hit_rate": 1.0
     },
     "suggested_weight": null,
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
@@ -7963,13 +7967,21 @@
     "current_weight": -2,
     "n_events": 1,
     "btc_60m": {
-     "n": 0
+     "n": 1,
+     "mean_ret_pct": 0.6786,
+     "median_ret_pct": 0.6786,
+     "signed_mean_pct": -0.6786,
+     "hit_rate": 0.0
     },
     "btc_240m": {
      "n": 0
     },
     "eth_60m": {
-     "n": 0
+     "n": 1,
+     "mean_ret_pct": 0.7973,
+     "median_ret_pct": 0.7973,
+     "signed_mean_pct": -0.7973,
+     "hit_rate": 0.0
     },
     "eth_240m": {
      "n": 0
@@ -8095,10 +8107,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-30T13:41:31.412134+00:00",
-   "last_msg_at_utc": "2026-12-30T14:20:53.292566+00:00",
-   "last_item_at_utc": "2026-12-30T14:20:53.368714+00:00",
-   "msgs_total": 20,
-   "items_total": 20,
+   "last_msg_at_utc": "2026-12-30T14:30:28.365123+00:00",
+   "last_item_at_utc": "2026-12-30T14:30:28.406475+00:00",
+   "msgs_total": 28,
+   "items_total": 28,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -8401,7 +8413,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T14:21:38Z"
+  "generated_at_utc": "2026-12-30T14:31:42Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

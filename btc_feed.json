@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T21:17:49.756359+00:00",
+ "generated_at_utc": "2026-12-30T21:52:24.036914+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48380.96,
+  "live_at_export": 48928.15,
   "last_closed_close": 48417.16,
   "snapshot_as_of_tpe": "2026-12-31T04:01:55+08:00"
  },
@@ -79,17 +79,17 @@
   "updated_at": "2026-12-31T04:01:55+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T21:17:02.375726+00:00",
-  "news_raw": -3.1,
-  "news_raw_uncapped": -3.1,
+  "generated_at_utc": "2026-12-30T21:51:39.753205+00:00",
+  "news_raw": -3.18,
+  "news_raw_uncapped": -3.18,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (U segment, bullish+bearish)",
-   "pool_items": 251,
+   "pool_items": 255,
    "selected_events": 10,
    "selected_cluster_sizes": {
-    "event:coinbase:hack_loss": 4
+    "event:coinbase:hack_loss": 3
    },
-   "duplicates_suppressed_in_selected_clusters": 3,
+   "duplicates_suppressed_in_selected_clusters": 2,
    "hard_event_excluded_from_scoring": [
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Confirms $87.5M Loss From Solana Deposit Bug, Traces Attacker’s Earliest Tests to May 2025 Coinbase released an investigation report on its December 25 security incident, confirming an estimated loss of $87.5 million in corporate funds after attackers exploite",
@@ -100,13 +100,13 @@
     {
      "title": "COINTELEGRAPH: Coinbase confirms $87.5M loss from Christmas Day exploit",
      "cluster": null,
-     "composite_if_scored": -2.34,
+     "composite_if_scored": -2.3,
      "hard_event_match": null
     },
     {
      "title": "Grvt (@grvt_io): BREAKING: Alphabet ($GOOGL) says a hacker copied code from two Gemini 4 AI models over Christmas, in its first-ever SEC filing for a material cybersecurity incident, per SEC filings. Google says it has found no sign that customer, user or training data was accessed, and its products",
      "cluster": null,
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.42,
      "hard_event_match": null
     },
     {
@@ -118,13 +118,13 @@
     {
      "title": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
      "cluster": null,
-     "composite_if_scored": -2.71,
+     "composite_if_scored": -2.67,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
      "cluster": null,
-     "composite_if_scored": -0.69,
+     "composite_if_scored": -0.67,
      "hard_event_match": null
     },
     {
@@ -167,12 +167,12 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase confirms $87.5M loss from Christmas Day exploit",
-     "composite_if_scored": -2.34,
+     "composite_if_scored": -2.3,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "Grvt (@grvt_io): BREAKING: Alphabet ($GOOGL) says a hacker copied code from two Gemini 4 AI models over Christmas, in its first-ever SEC filing for a material cybersecurity incident, per SEC filings. Google says it has found no sign that customer, user or training data was accessed, and its products",
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.42,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -182,12 +182,12 @@
     },
     {
      "title": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-     "composite_if_scored": -2.71,
+     "composite_if_scored": -2.67,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
-     "composite_if_scored": -0.69,
+     "composite_if_scored": -0.67,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -222,13 +222,14 @@
     "macro": 3
    },
    "selected_categories": {
+    "altcoin": 1,
     "hack_security": 1,
-    "other": 9
+    "other": 8
    },
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -2.04,
+  "news_smoothed": -2.33,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -265,10 +266,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.04,
+    "favorable_score": -2.33,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1826.38,
     "hypothetical_trail_px": null,
@@ -281,8 +282,8 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.04,
-    "action": "放寬移動停利（冷卻中，本次不重複調整）",
+    "favorable_score": 2.33,
+    "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -296,14 +297,14 @@
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-30T17:31:53.803810+00:00",
      "last_pct": 3,
      "next_allowed_at_utc": "2026-12-30T21:31:53.803810+00:00"
     },
     "suggested_pct": 3,
-    "effective_pct": 0
+    "effective_pct": 3
    },
    "current_position": {
     "dir": -1,
@@ -314,8 +315,8 @@
     "state_updated_at": "2026-12-31T04:01:55+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.04,
-    "action": "放寬移動停利（冷卻中，本次不重複調整）",
+    "favorable_score": 2.33,
+    "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -329,14 +330,14 @@
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-30T17:31:53.803810+00:00",
      "last_pct": 3,
      "next_allowed_at_utc": "2026-12-30T21:31:53.803810+00:00"
     },
     "suggested_pct": 3,
-    "effective_pct": 0
+    "effective_pct": 3
    }
   },
   "hypothetical_adjustment": {
@@ -345,10 +346,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.04,
+    "favorable_score": -2.33,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1826.38,
     "hypothetical_trail_px": null,
@@ -361,8 +362,8 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.04,
-    "action": "放寬移動停利（冷卻中，本次不重複調整）",
+    "favorable_score": 2.33,
+    "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -376,14 +377,14 @@
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-30T17:31:53.803810+00:00",
      "last_pct": 3,
      "next_allowed_at_utc": "2026-12-30T21:31:53.803810+00:00"
     },
     "suggested_pct": 3,
-    "effective_pct": 0
+    "effective_pct": 3
    },
    "current_position": {
     "dir": -1,
@@ -394,8 +395,8 @@
     "state_updated_at": "2026-12-31T04:01:55+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.04,
-    "action": "放寬移動停利（冷卻中，本次不重複調整）",
+    "favorable_score": 2.33,
+    "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
@@ -409,30 +410,30 @@
     "hard_event_favorable": false,
     "exit_evaluation": false,
     "cooldown": {
-     "active": true,
+     "active": false,
      "last_direction": "loosen",
      "last_at_utc": "2026-12-30T17:31:53.803810+00:00",
      "last_pct": 3,
      "next_allowed_at_utc": "2026-12-30T21:31:53.803810+00:00"
     },
     "suggested_pct": 3,
-    "effective_pct": 0
+    "effective_pct": 3
    }
   },
   "news_items": [
    {
-    "type": "social",
-    "title": "Aggr News (@AggrNews): *KEY HURDLE BETWEEN LEADING BITCOIN UPGRADE PROPOSALS REMOVED AS WAYSTONE ADDS STANDALONE SECP256K1 OPTION: FORUMS",
-    "url": "https://x.com/AggrNews/status/2138382851439526000",
-    "published_at": "2026-12-30T21:12:56.285000+00:00",
-    "source": "x.com",
+    "type": "news",
+    "title": "COINDESK: 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+    "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+    "published_at": "2026-12-30T21:43:13.787000+00:00",
+    "source": "coindesk.com",
     "direction_score": 2,
-    "authenticity": 25,
-    "composite": 0.5,
+    "authenticity": 65,
+    "composite": 1.3,
     "category": "other",
     "cluster": null,
     "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T21:12:56.285000+00:00",
+    "cluster_latest_at": "2026-12-30T21:43:13.787000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -445,8 +446,203 @@
     ],
     "decomposition": {
      "人": null,
-     "事": "Aggr News (@AggrNews): *KEY HURDLE BETWEEN LEADING BITCOIN UPGRADE PROPOSALS REMOVED AS WAYSTONE ADDS STANDALONE SECP256",
-     "時": "2026-12-30T21:12:56.285000+00:00",
+     "事": "COINDESK: 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+     "時": "2026-12-30T21:43:13.787000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "quantum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "COMP: Gauntlet Q1 Year 6 risk report for Compound: no bad debt, $84.6M December liquidations, ~$14K loss on Base WETH Comet",
+    "url": "https://www.comp.xyz/t/8382",
+    "published_at": "2026-12-30T21:43:02.508000+00:00",
+    "source": "comp.xyz",
+    "direction_score": -3,
+    "authenticity": 45,
+    "composite": -1.35,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T21:43:02.508000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-liquidations"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "COMP: Gauntlet Q1 Year 6 risk report for Compound: no bad debt, $84",
+     "時": "2026-12-30T21:43:02.508000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "XTZ: Tezos core teams submit Vienna B protocol proposal, adding defenses against quantum and AI threats",
+    "url": "https://forum.tezosagora.org/t/7322",
+    "published_at": "2026-12-30T21:41:31.768000+00:00",
+    "source": "forum.tezosagora.org",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T21:41:31.768000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "XTZ: Tezos core teams submit Vienna B protocol proposal, adding defenses against quantum and AI threats",
+     "時": "2026-12-30T21:41:31.768000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum users could switch to quantum-safe keys in a single transaction without changing their wallet addresses, Vitalik Buterin said Wednesday. Developers agreed Tuesday to upgrade validators first. The wallet upgrade is slated for late Q1 or early Q2 2027.",
+    "url": "https://x.com/TheBlockCo/status/2138389604533506552",
+    "published_at": "2026-12-30T21:39:46.147000+00:00",
+    "source": "x.com",
+    "direction_score": 5,
+    "authenticity": 25,
+    "composite": 0.62,
+    "category": "altcoin",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T21:39:46.147000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+upgrade",
+     "eth-neutral",
+     "+eth-sentiment"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "The Block (@TheBlockCo): THE BLOCK: Ethereum users could switch to quantum-safe keys in a single transaction without cha",
+     "時": "2026-12-30T21:39:46.147000+00:00",
+     "地": null,
+     "物": [
+      "quantum",
+      "wallet",
+      "ethereum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "XTZ: Tezos core devs propose Vienna A protocol upgrade (PsViennaA) aimed at quantum and AI security threats",
+    "url": "https://forum.tezosagora.org/t/7321",
+    "published_at": "2026-12-30T21:39:43.879000+00:00",
+    "source": "forum.tezosagora.org",
+    "direction_score": 2,
+    "authenticity": 45,
+    "composite": 0.9,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T21:39:43.879000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+upgrade"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "XTZ: Tezos core devs propose Vienna A protocol upgrade (PsViennaA) aimed at quantum and AI security threats",
+     "時": "2026-12-30T21:39:43.879000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "TRON DAO (@trondao): More flexibility for everyday transactions on TRON. The latest @TokenPocket_TP update introduces stablecoin gas payments and Gas Account top-ups on TRON. 🔻",
+    "url": "https://x.com/trondao/status/2138387305270288771",
+    "published_at": "2026-12-30T21:30:37.914000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T21:30:37.914000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "TRON DAO (@trondao): More flexibility for everyday transactions on TRON",
+     "時": "2026-12-30T21:30:37.914000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): Bitcoin’s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone Bitcoin developer Matt Corallo said Waystone, a proposed Bitcoin cryptographic upgrade, will allow standalone secp256k1 signatures in its new output type to build",
+    "url": "https://x.com/WuBlockchain/status/2138384197937156533",
+    "published_at": "2026-12-30T21:18:17.331000+00:00",
+    "source": "x.com",
+    "direction_score": 2,
+    "authenticity": 25,
+    "composite": 0.5,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T21:18:17.331000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+upgrade"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): Bitcoin’s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differenc",
+     "時": "2026-12-30T21:18:17.331000+00:00",
      "地": null,
      "物": [
       "bitcoin"
@@ -454,75 +650,17 @@
     }
    },
    {
-    "type": "social",
-    "title": "Antoine Poinsot (@darosior): Update, cross posting our writeup from Delving. --- We are adding the option to use standalone secp256k1 in Waystone and publishing BIPs which describe the full set of consensus changes required for it. We previously proposed a new output type that both avoided relying o",
-    "url": "https://x.com/darosior/status/2138375056006754806",
-    "published_at": "2026-12-30T20:41:57.633000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T20:41:57.633000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Antoine Poinsot (@darosior): Update, cross posting our writeup from Delving",
-     "時": "2026-12-30T20:41:57.633000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "Matt Corallo 🟠 (@TheBlueMatt): Waystone Updates We are adding the option to use standalone secp256k1 in Waystone and publishing BIPs which describe the full set of consensus changes required for it. We previously proposed a new output type that both avoided relying on standalone secp256k1 while intr",
-    "url": "https://x.com/TheBlueMatt/status/2138375016488263980",
-    "published_at": "2026-12-30T20:41:48.293000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T20:41:48.293000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Matt Corallo 🟠 (@TheBlueMatt): Waystone Updates We are adding the option to use standalone secp256k1 in Waystone and pub",
-     "時": "2026-12-30T20:41:48.293000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
     "type": "news",
-    "title": "DECRYPT: Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-    "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-    "published_at": "2026-12-29T21:36:09.191000+00:00",
-    "source": "decrypt.co",
-    "direction_score": -8,
+    "title": "COINDESK: Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+    "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+    "published_at": "2026-12-30T15:11:59.032000+00:00",
+    "source": "coindesk.com",
+    "direction_score": -7,
     "authenticity": 75,
-    "composite": -3.6,
+    "composite": -5.15,
     "category": "hack_security",
     "cluster": "event:coinbase:hack_loss",
-    "cluster_size": 4,
+    "cluster_size": 3,
     "cluster_latest_at": "2026-12-30T20:37:00.492000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
@@ -532,16 +670,18 @@
     "composite_if_scored": null,
     "hard_event_match": null,
     "keyword_hits": [
-     "-stole",
-     "-hacker",
+     "-hack",
+     "sol-neutral",
+     "-sol-sentiment",
      "coinbase-neutral"
     ],
     "decomposition": {
      "人": null,
-     "事": "DECRYPT: Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-     "時": "2026-12-29T21:36:09.191000+00:00",
+     "事": "COINDESK: Coinbase says Solana deposit bug behind $87",
+     "時": "2026-12-30T15:11:59.032000+00:00",
      "地": null,
      "物": [
+      "solana",
       "coinbase"
      ]
     }
@@ -607,124 +747,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "THE STREET: Crypto ATMs must leave the Land of 10,000 Lakes",
-    "url": "https://www.thestreet.com/crypto/markets/crypto-atms-must-leave-the-land-of-10000-lakes",
-    "published_at": "2026-12-30T20:15:28.516000+00:00",
-    "source": "thestreet.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T20:15:28.516000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "THE STREET: Crypto ATMs must leave the Land of 10,000 Lakes",
-     "時": "2026-12-30T20:15:28.516000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-    "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn",
-    "published_at": "2026-12-30T20:10:59.209000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T20:10:59.209000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-     "時": "2026-12-30T20:10:59.209000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "DECRYPT: Synergy Network's Quantum-Safe Coin Launches Stage 2 Presale Following a 158% Price Increase",
-    "url": "https://decrypt.co/385837/synergy-networks-quantum-safe-coin-launches-stage-2-presale-following-a-158-price-increase",
-    "published_at": "2026-12-30T20:08:50.047000+00:00",
-    "source": "decrypt.co",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T20:08:50.047000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "DECRYPT: Synergy Network's Quantum-Safe Coin Launches Stage 2 Presale Following a 158% Price Increase",
-     "時": "2026-12-30T20:08:50.047000+00:00",
-     "地": null,
-     "物": [
-      "quantum"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-    "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout",
-    "published_at": "2026-12-30T19:38:48.525000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T19:38:48.525000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-     "時": "2026-12-30T19:38:48.525000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -752,7 +774,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.34,
+    "composite_if_scored": -2.3,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -767,7 +789,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.44,
+    "composite_if_scored": -0.42,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -797,7 +819,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.71,
+    "composite_if_scored": -2.67,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -812,7 +834,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.69,
+    "composite_if_scored": -0.67,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1001,7 +1023,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T21:17:15Z"
+  "generated_at_utc": "2026-12-30T21:51:49Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1872,7 +1894,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-30T21:17:54.172298+00:00",
+  "updated_at_utc": "2026-12-30T21:52:28.846510+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2017,10 +2039,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T21:17:15.538935+00:00",
-  "events_total": 653,
-  "events_settled": 647,
-  "events_pending": 6,
+  "generated_at_utc": "2026-12-30T21:51:49.250691+00:00",
+  "events_total": 658,
+  "events_settled": 648,
+  "events_pending": 10,
   "keywords_tracked": 144,
   "keywords": [
    {
@@ -2171,7 +2193,7 @@
     "keyword": "eth-sentiment",
     "direction": 1,
     "current_weight": 3,
-    "n_events": 62,
+    "n_events": 63,
     "btc_60m": {
      "n": 62,
      "mean_ret_pct": 0.0843,
@@ -2279,7 +2301,7 @@
     "keyword": "upgrade",
     "direction": 1,
     "current_weight": 2,
-    "n_events": 38,
+    "n_events": 42,
     "btc_60m": {
      "n": 37,
      "mean_ret_pct": -0.0345,
@@ -2315,7 +2337,7 @@
     "keyword": "liquidations",
     "direction": -1,
     "current_weight": -3,
-    "n_events": 35,
+    "n_events": 36,
     "btc_60m": {
      "n": 35,
      "mean_ret_pct": -0.0537,
@@ -2497,11 +2519,11 @@
     "current_weight": -5,
     "n_events": 28,
     "btc_60m": {
-     "n": 27,
-     "mean_ret_pct": -0.1129,
-     "median_ret_pct": -0.2538,
-     "signed_mean_pct": 0.1129,
-     "hit_rate": 0.667
+     "n": 28,
+     "mean_ret_pct": -0.0609,
+     "median_ret_pct": -0.2296,
+     "signed_mean_pct": 0.0609,
+     "hit_rate": 0.643
     },
     "btc_240m": {
      "n": 26,
@@ -2511,11 +2533,11 @@
      "hit_rate": 0.5
     },
     "eth_60m": {
-     "n": 27,
-     "mean_ret_pct": -0.1656,
-     "median_ret_pct": -0.2628,
-     "signed_mean_pct": 0.1656,
-     "hit_rate": 0.667
+     "n": 28,
+     "mean_ret_pct": -0.1289,
+     "median_ret_pct": -0.2304,
+     "signed_mean_pct": 0.1289,
+     "hit_rate": 0.643
     },
     "eth_240m": {
      "n": 26,
@@ -2677,11 +2699,11 @@
     "current_weight": -2,
     "n_events": 21,
     "btc_60m": {
-     "n": 20,
-     "mean_ret_pct": -0.0802,
-     "median_ret_pct": -0.0847,
-     "signed_mean_pct": 0.0802,
-     "hit_rate": 0.65
+     "n": 21,
+     "mean_ret_pct": -0.0124,
+     "median_ret_pct": -0.0716,
+     "signed_mean_pct": 0.0124,
+     "hit_rate": 0.619
     },
     "btc_240m": {
      "n": 20,
@@ -2691,11 +2713,11 @@
      "hit_rate": 0.4
     },
     "eth_60m": {
-     "n": 20,
-     "mean_ret_pct": -0.1137,
-     "median_ret_pct": -0.1459,
-     "signed_mean_pct": 0.1137,
-     "hit_rate": 0.65
+     "n": 21,
+     "mean_ret_pct": -0.0672,
+     "median_ret_pct": -0.1458,
+     "signed_mean_pct": 0.0672,
+     "hit_rate": 0.619
     },
     "eth_240m": {
      "n": 20,
@@ -4844,11 +4866,11 @@
      "hit_rate": 0.5
     },
     "btc_240m": {
-     "n": 3,
-     "mean_ret_pct": -0.4179,
-     "median_ret_pct": 0.3386,
-     "signed_mean_pct": 0.4179,
-     "hit_rate": 0.333
+     "n": 4,
+     "mean_ret_pct": -0.1137,
+     "median_ret_pct": 0.3509,
+     "signed_mean_pct": 0.1137,
+     "hit_rate": 0.25
     },
     "eth_60m": {
      "n": 4,
@@ -4858,11 +4880,11 @@
      "hit_rate": 0.5
     },
     "eth_240m": {
-     "n": 3,
-     "mean_ret_pct": -0.2363,
-     "median_ret_pct": 0.6194,
-     "signed_mean_pct": 0.2363,
-     "hit_rate": 0.333
+     "n": 4,
+     "mean_ret_pct": -0.0645,
+     "median_ret_pct": 0.5352,
+     "signed_mean_pct": 0.0645,
+     "hit_rate": 0.25
     },
     "suggested_weight": null,
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
@@ -7240,8 +7262,8 @@
    "lead_samples": 0,
    "lead_median_min": null,
    "lead_mean_min": null,
-   "matured_24h": 7,
-   "uncorroborated_24h": 7,
+   "matured_24h": 8,
+   "uncorroborated_24h": 8,
    "uncorroborated_rate": 1.0,
    "active_high_today": 0,
    "active_high_24h": 0,
@@ -7257,10 +7279,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-30T21:16:37.138030+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-30T21:46:38.043478+00:00",
+   "last_item_at_utc": "2026-12-30T21:45:49.574315+00:00",
+   "msgs_total": 12,
+   "items_total": 11,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7563,7 +7585,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T21:16:44Z"
+  "generated_at_utc": "2026-12-30T21:51:33Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T02:22:36.065134+00:00",
+ "generated_at_utc": "2026-12-30T02:32:51.578881+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48282.8,
+  "live_at_export": 48326.05,
   "last_closed_close": 48074.98,
   "snapshot_as_of_tpe": "2026-12-30T08:02:00+08:00"
  },
@@ -79,9 +79,9 @@
   "updated_at": "2026-12-30T08:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T02:21:50.878820+00:00",
-  "news_raw": 0.75,
-  "news_raw_uncapped": 0.75,
+  "generated_at_utc": "2026-12-30T02:31:53.994778+00:00",
+  "news_raw": -1.05,
+  "news_raw_uncapped": -1.05,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (S segment, bullish+bearish)",
    "pool_items": 207,
@@ -89,12 +89,6 @@
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
-    {
-     "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker Probed Kraken and KuCoin Before Attack, With No Evidence Either Was Breached The hacker behind Coinbase's Dec. 25 attack conducted 340 tests across multiple crypto platforms, including Kraken and KuCoin, since May 2025, BeInCrypto reported, citing block",
-     "cluster": null,
-     "composite_if_scored": -0.14,
-     "hard_event_match": null
-    },
     {
      "title": "CKB: CKB: Nervos Community Catalyst recaps Fiber Network product hackathon with 239 submissions and $20K prize pool",
      "cluster": null,
@@ -116,7 +110,7 @@
     {
      "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
      "cluster": null,
-     "composite_if_scored": -3.26,
+     "composite_if_scored": -3.24,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -128,7 +122,7 @@
     {
      "title": "UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
      "cluster": null,
-     "composite_if_scored": -1.32,
+     "composite_if_scored": -1.31,
      "hard_event_match": null
     },
     {
@@ -152,7 +146,7 @@
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
      "cluster": null,
-     "composite_if_scored": -1.88,
+     "composite_if_scored": -1.87,
      "hard_event_match": null
     },
     {
@@ -164,13 +158,13 @@
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
      "cluster": null,
-     "composite_if_scored": -2.91,
+     "composite_if_scored": -2.9,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
      "cluster": null,
-     "composite_if_scored": -0.88,
+     "composite_if_scored": -0.87,
      "hard_event_match": null
     },
     {
@@ -194,13 +188,13 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
      "cluster": null,
-     "composite_if_scored": -1.35,
+     "composite_if_scored": -1.34,
      "hard_event_match": null
     },
     {
      "title": "COINTELEGRAPH: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
      "cluster": null,
-     "composite_if_scored": -5.42,
+     "composite_if_scored": -5.39,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -224,7 +218,7 @@
     {
      "title": "BLEEPINGCOMPUTER: Hackers exploit critical RCE flaw in ByteDance AI agent",
      "cluster": null,
-     "composite_if_scored": -3.93,
+     "composite_if_scored": -3.91,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -236,7 +230,7 @@
     {
      "title": "EUROMAIDAN PRESS: Arming Russia has made North Korea richer than ever, and hacking adds billions more. Its hackers stole record $6.95 billion in crypto in 2026",
      "cluster": null,
-     "composite_if_scored": -3.5,
+     "composite_if_scored": -3.48,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -318,13 +312,8 @@
      }
     }
    ],
-   "hard_event_excluded_count": 24,
+   "hard_event_excluded_count": 23,
    "retrospective_old_case_excluded_from_scoring": [
-    {
-     "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker Probed Kraken and KuCoin Before Attack, With No Evidence Either Was Breached The hacker behind Coinbase's Dec. 25 attack conducted 340 tests across multiple crypto platforms, including Kraken and KuCoin, since May 2025, BeInCrypto reported, citing block",
-     "composite_if_scored": -0.14,
-     "excluded_reason": "retrospective_old_case:explicit_past_date_12-25"
-    },
     {
      "title": "SOL: Solana 2026 Year in Review & Network Health Report",
      "composite_if_scored": 0.0,
@@ -332,7 +321,7 @@
     },
     {
      "title": "UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
-     "composite_if_scored": -1.32,
+     "composite_if_scored": -1.31,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -342,7 +331,7 @@
     },
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
-     "composite_if_scored": -1.88,
+     "composite_if_scored": -1.87,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -352,12 +341,12 @@
     },
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
-     "composite_if_scored": -2.91,
+     "composite_if_scored": -2.9,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
-     "composite_if_scored": -0.88,
+     "composite_if_scored": -0.87,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -367,13 +356,13 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
-     "composite_if_scored": -1.35,
+     "composite_if_scored": -1.34,
      "excluded_reason": "retrospective_old_case:explicit_past_date_01-12"
     }
    ],
-   "retrospective_old_case_excluded_count": 10
+   "retrospective_old_case_excluded_count": 9
   },
-  "news_smoothed": 0.75,
+  "news_smoothed": 0.6,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -484,7 +473,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.75,
+    "favorable_score": 0.6,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -500,7 +489,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.75,
+    "favorable_score": -0.6,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -517,9 +506,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T02:09:41.293753+00:00",
+     "last_at_utc": "2026-12-30T02:21:50.878820+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T06:09:41.293753+00:00"
+     "next_allowed_at_utc": "2026-12-30T06:21:50.878820+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -533,7 +522,7 @@
     "state_updated_at": "2026-12-30T08:02:00+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.75,
+    "favorable_score": -0.6,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -550,9 +539,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T02:09:41.293753+00:00",
+     "last_at_utc": "2026-12-30T02:21:50.878820+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T06:09:41.293753+00:00"
+     "next_allowed_at_utc": "2026-12-30T06:21:50.878820+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -564,7 +553,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.75,
+    "favorable_score": 0.6,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -580,7 +569,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.75,
+    "favorable_score": -0.6,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -597,9 +586,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T02:09:41.293753+00:00",
+     "last_at_utc": "2026-12-30T02:21:50.878820+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T06:09:41.293753+00:00"
+     "next_allowed_at_utc": "2026-12-30T06:21:50.878820+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -613,7 +602,7 @@
     "state_updated_at": "2026-12-30T08:02:00+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.75,
+    "favorable_score": -0.6,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -630,15 +619,47 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T02:09:41.293753+00:00",
+     "last_at_utc": "2026-12-30T02:21:50.878820+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T06:09:41.293753+00:00"
+     "next_allowed_at_utc": "2026-12-30T06:21:50.878820+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "NEWSWEEK: Check Your State: Bitcoin ATMs Banned in 4 States, Restricted in 31 More",
+    "url": "https://www.newsweek.com/state-bitcoin-atms-laws-12892652",
+    "published_at": "2026-12-30T02:28:38.983000+00:00",
+    "source": "newsweek.com",
+    "direction_score": -4,
+    "authenticity": 45,
+    "composite": -1.8,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T02:28:38.983000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-banned"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "NEWSWEEK: Check Your State: Bitcoin ATMs Banned in 4 States, Restricted in 31 More",
+     "時": "2026-12-30T02:28:38.983000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Zcash 🛡️ (@Zcash): ## Hinoki, the post-quantum zk-SNARK for Zcash's Ironwood Pool :: The Zakura team has announced Hinoki, a post-quantum proving system designed to replace every zk-SNARK in Zcash as part of NU9. :: Unlike a new shielded pool, Hinoki is designed to preserve the existing Ironwood poo",
@@ -914,54 +935,9 @@
       "bitcoin"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "DAILY BEAST: Suspicious Polymarket Accounts Made Big Bucks on Trump Strikes",
-    "url": "https://www.thedailybeast.com/suspicious-polymarket-accounts-made-big-bucks-on-trump-strikes",
-    "published_at": "2026-12-29T23:08:57.057000+00:00",
-    "source": "thedailybeast.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-29T23:08:57.057000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "DAILY BEAST: Suspicious Polymarket Accounts Made Big Bucks on Trump Strikes",
-     "時": "2026-12-29T23:08:57.057000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
-   {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): Coinbase Hacker Probed Kraken and KuCoin Before Attack, With No Evidence Either Was Breached The hacker behind Coinbase's Dec. 25 attack conducted 340 tests across multiple crypto platforms, including Kraken and KuCoin, since May 2025, BeInCrypto reported, citing block",
-    "url": "https://x.com/WuBlockchain/status/2137738042962276749",
-    "published_at": "2026-12-29T02:30:41.796000+00:00",
-    "source": "x.com",
-    "direction_score": -4,
-    "authenticity": 25,
-    "composite": 0.0,
-    "composite_if_scored": -0.14,
-    "cluster": null,
-    "cluster_size": 1,
-    "excluded_from_scoring": "retrospective_old_case",
-    "hard_event_match": null
-   },
    {
     "type": "news",
     "title": "CKB: CKB: Nervos Community Catalyst recaps Fiber Network product hackathon with 239 submissions and $20K prize pool",
@@ -1007,7 +983,7 @@
     "direction_score": -10,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -3.26,
+    "composite_if_scored": -3.24,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1028,7 +1004,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.32,
+    "composite_if_scored": -1.31,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1079,7 +1055,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.88,
+    "composite_if_scored": -1.87,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1109,7 +1085,7 @@
     "direction_score": -4,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.91,
+    "composite_if_scored": -2.9,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1124,7 +1100,7 @@
     "direction_score": -6,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.88,
+    "composite_if_scored": -0.87,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1175,7 +1151,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.35,
+    "composite_if_scored": -1.34,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1190,7 +1166,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -5.42,
+    "composite_if_scored": -5.39,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1232,7 +1208,7 @@
     "direction_score": -9,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -3.93,
+    "composite_if_scored": -3.91,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1253,7 +1229,7 @@
     "direction_score": -8,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -3.5,
+    "composite_if_scored": -3.48,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1499,7 +1475,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T02:22:02Z"
+  "generated_at_utc": "2026-12-30T02:32:08Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2340,7 +2316,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-30T02:22:41.080267+00:00",
+  "updated_at_utc": "2026-12-30T02:32:54.121712+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2487,10 +2463,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T02:22:02.472305+00:00",
-  "events_total": 602,
+  "generated_at_utc": "2026-12-30T02:32:12.102827+00:00",
+  "events_total": 603,
   "events_settled": 593,
-  "events_pending": 9,
+  "events_pending": 10,
   "keywords_tracked": 137,
   "keywords": [
    {
@@ -6202,6 +6178,42 @@
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
+    "keyword": "banned",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 2,
+    "btc_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.4243,
+     "median_ret_pct": -0.4243,
+     "signed_mean_pct": 0.4243,
+     "hit_rate": 1.0
+    },
+    "btc_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.5102,
+     "median_ret_pct": 0.5102,
+     "signed_mean_pct": -0.5102,
+     "hit_rate": 0.0
+    },
+    "eth_60m": {
+     "n": 1,
+     "mean_ret_pct": -0.5533,
+     "median_ret_pct": -0.5533,
+     "signed_mean_pct": 0.5533,
+     "hit_rate": 1.0
+    },
+    "eth_240m": {
+     "n": 1,
+     "mean_ret_pct": 0.0195,
+     "median_ret_pct": 0.0195,
+     "signed_mean_pct": -0.0195,
+     "hit_rate": 0.0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
     "keyword": "illegal crypto mining",
     "direction": -1,
     "current_weight": -4,
@@ -6886,42 +6898,6 @@
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    },
    {
-    "keyword": "banned",
-    "direction": -1,
-    "current_weight": -4,
-    "n_events": 1,
-    "btc_60m": {
-     "n": 1,
-     "mean_ret_pct": -0.4243,
-     "median_ret_pct": -0.4243,
-     "signed_mean_pct": 0.4243,
-     "hit_rate": 1.0
-    },
-    "btc_240m": {
-     "n": 1,
-     "mean_ret_pct": 0.5102,
-     "median_ret_pct": 0.5102,
-     "signed_mean_pct": -0.5102,
-     "hit_rate": 0.0
-    },
-    "eth_60m": {
-     "n": 1,
-     "mean_ret_pct": -0.5533,
-     "median_ret_pct": -0.5533,
-     "signed_mean_pct": 0.5533,
-     "hit_rate": 1.0
-    },
-    "eth_240m": {
-     "n": 1,
-     "mean_ret_pct": 0.0195,
-     "median_ret_pct": 0.0195,
-     "signed_mean_pct": -0.0195,
-     "hit_rate": 0.0
-    },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
-   },
-   {
     "keyword": "pauses bitcoin purchases",
     "direction": -1,
     "current_weight": -4,
@@ -7535,10 +7511,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-30T01:41:31.437849+00:00",
-   "last_msg_at_utc": "2026-12-30T02:21:33.958438+00:00",
-   "last_item_at_utc": "2026-12-30T02:21:04.989268+00:00",
-   "msgs_total": 13,
-   "items_total": 12,
+   "last_msg_at_utc": "2026-12-30T02:30:49.869817+00:00",
+   "last_item_at_utc": "2026-12-30T02:30:49.888100+00:00",
+   "msgs_total": 16,
+   "items_total": 16,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7837,7 +7813,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T02:21:37Z"
+  "generated_at_utc": "2026-12-30T02:31:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

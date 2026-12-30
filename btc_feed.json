@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T08:39:12.656422+00:00",
+ "generated_at_utc": "2026-12-30T08:47:45.699975+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48765.27,
+  "live_at_export": 48740.19,
   "last_closed_close": 48623.19,
   "snapshot_as_of_tpe": "2026-12-30T16:02:00+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-30T16:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T08:37:01.270376+00:00",
-  "news_raw": 1.13,
-  "news_raw_uncapped": 1.13,
+  "generated_at_utc": "2026-12-30T08:46:47.944985+00:00",
+  "news_raw": 1.12,
+  "news_raw_uncapped": 1.12,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (T segment, bullish+bearish)",
-   "pool_items": 233,
+   "pool_items": 234,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "etf-flow": 2
@@ -100,7 +100,7 @@
     {
      "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
      "cluster": null,
-     "composite_if_scored": -2.72,
+     "composite_if_scored": -2.7,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -112,7 +112,7 @@
     {
      "title": "UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
      "cluster": null,
-     "composite_if_scored": -1.1,
+     "composite_if_scored": -1.09,
      "hard_event_match": null
     },
     {
@@ -136,7 +136,7 @@
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
      "cluster": null,
-     "composite_if_scored": -1.57,
+     "composite_if_scored": -1.56,
      "hard_event_match": null
     },
     {
@@ -148,7 +148,7 @@
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
      "cluster": null,
-     "composite_if_scored": -2.43,
+     "composite_if_scored": -2.42,
      "hard_event_match": null
     },
     {
@@ -178,13 +178,13 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
      "cluster": null,
-     "composite_if_scored": -0.94,
+     "composite_if_scored": -0.93,
      "hard_event_match": null
     },
     {
      "title": "COINTELEGRAPH: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
      "cluster": null,
-     "composite_if_scored": -4.52,
+     "composite_if_scored": -4.5,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -208,7 +208,7 @@
     {
      "title": "BLEEPINGCOMPUTER: Hackers exploit critical RCE flaw in ByteDance AI agent",
      "cluster": null,
-     "composite_if_scored": -3.28,
+     "composite_if_scored": -3.26,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -220,7 +220,7 @@
     {
      "title": "EUROMAIDAN PRESS: Arming Russia has made North Korea richer than ever, and hacking adds billions more. Its hackers stole record $6.95 billion in crypto in 2026",
      "cluster": null,
-     "composite_if_scored": -2.92,
+     "composite_if_scored": -2.91,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -232,7 +232,7 @@
     {
      "title": "DECRYPT: FBI Investigates Hack That Stole Code From Google's Most Powerful AI Model",
      "cluster": null,
-     "composite_if_scored": -4.91,
+     "composite_if_scored": -4.89,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -244,7 +244,7 @@
     {
      "title": "UNCHAINED: Initia Foundation Proposes Shutting Down Its Hacked Blockchain for Good",
      "cluster": null,
-     "composite_if_scored": -3.43,
+     "composite_if_scored": -3.42,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -256,7 +256,7 @@
     {
      "title": "COINTELEGRAPH: Solana lender Save to shut down after exploit, citing AI security risks",
      "cluster": null,
-     "composite_if_scored": -5.12,
+     "composite_if_scored": -5.1,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -268,7 +268,7 @@
     {
      "title": "COINTELEGRAPH: Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
      "cluster": "event:strategy:large_buy",
-     "composite_if_scored": 1.72,
+     "composite_if_scored": 1.71,
      "hard_event_match": {
       "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
       "entity": "strategy",
@@ -280,7 +280,7 @@
     {
      "title": "STRAITS: North Korea stole record $9.1 billion in cryptocurrency in 2026: Seoul",
      "cluster": null,
-     "composite_if_scored": -1.66,
+     "composite_if_scored": -1.65,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -292,7 +292,7 @@
     {
      "title": "NEW STRAITS TIMES: North Korea stole record US$7bil in cryptocurrency in 2026",
      "cluster": null,
-     "composite_if_scored": -1.71,
+     "composite_if_scored": -1.7,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -340,7 +340,7 @@
     {
      "title": "Grvt (@grvt_io): BREAKING: Alphabet ($GOOGL) says a hacker copied code from two Gemini 4 AI models over Christmas, in its first-ever SEC filing for a material cybersecurity incident, per SEC filings. Google says it has found no sign that customer, user or training data was accessed, and its products",
      "cluster": null,
-     "composite_if_scored": -0.91,
+     "composite_if_scored": -0.9,
      "hard_event_match": null
     },
     {
@@ -354,9 +354,15 @@
       "semantic_key": "semantic:unknown:hack_loss:7m",
       "detected_at_utc": "2026-12-29T16:18:05.801240+00:00"
      }
+    },
+    {
+     "title": "Venus Protocol (@VenusProtocol): 2026 was a year of building 🛠️ We rebuilt, and we shipped: 🛡️ Stronger risk defenses 🏦 Fixed Rate Vaults 💧 Liquidity Hub 🧩 Spoke Markets A stronger foundation, more ways to use your assets, and plenty more to come in 2027. Our year in review 👇 Venus in 2026: We Rebui",
+     "cluster": null,
+     "composite_if_scored": 0.0,
+     "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 28,
+   "hard_event_excluded_count": 29,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "SOL: Solana 2026 Year in Review & Network Health Report",
@@ -365,7 +371,7 @@
     },
     {
      "title": "UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
-     "composite_if_scored": -1.1,
+     "composite_if_scored": -1.09,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -375,7 +381,7 @@
     },
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
-     "composite_if_scored": -1.57,
+     "composite_if_scored": -1.56,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -385,7 +391,7 @@
     },
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
-     "composite_if_scored": -2.43,
+     "composite_if_scored": -2.42,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -400,7 +406,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
-     "composite_if_scored": -0.94,
+     "composite_if_scored": -0.93,
      "excluded_reason": "retrospective_old_case:explicit_past_date_01-12"
     },
     {
@@ -415,13 +421,18 @@
     },
     {
      "title": "Grvt (@grvt_io): BREAKING: Alphabet ($GOOGL) says a hacker copied code from two Gemini 4 AI models over Christmas, in its first-ever SEC filing for a material cybersecurity incident, per SEC filings. Google says it has found no sign that customer, user or training data was accessed, and its products",
-     "composite_if_scored": -0.91,
+     "composite_if_scored": -0.9,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
+    },
+    {
+     "title": "Venus Protocol (@VenusProtocol): 2026 was a year of building 🛠️ We rebuilt, and we shipped: 🛡️ Stronger risk defenses 🏦 Fixed Rate Vaults 💧 Liquidity Hub 🧩 Spoke Markets A stronger foundation, more ways to use your assets, and plenty more to come in 2027. Our year in review 👇 Venus in 2026: We Rebui",
+     "composite_if_scored": 0.0,
+     "excluded_reason": "retrospective_or_statistics:year in review"
     }
    ],
-   "retrospective_old_case_excluded_count": 12
+   "retrospective_old_case_excluded_count": 13
   },
-  "news_smoothed": -4.18,
+  "news_smoothed": -3.75,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -532,7 +543,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -4.18,
+    "favorable_score": -3.75,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -548,7 +559,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 4.18,
+    "favorable_score": 3.75,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -565,9 +576,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T08:16:58.080329+00:00",
+     "last_at_utc": "2026-12-30T08:37:01.270376+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T12:16:58.080329+00:00"
+     "next_allowed_at_utc": "2026-12-30T12:37:01.270376+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -581,7 +592,7 @@
     "state_updated_at": "2026-12-30T16:02:00+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 4.18,
+    "favorable_score": 3.75,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -598,9 +609,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T08:16:58.080329+00:00",
+     "last_at_utc": "2026-12-30T08:37:01.270376+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T12:16:58.080329+00:00"
+     "next_allowed_at_utc": "2026-12-30T12:37:01.270376+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -612,7 +623,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -4.18,
+    "favorable_score": -3.75,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -628,7 +639,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 4.18,
+    "favorable_score": 3.75,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -645,9 +656,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T08:16:58.080329+00:00",
+     "last_at_utc": "2026-12-30T08:37:01.270376+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T12:16:58.080329+00:00"
+     "next_allowed_at_utc": "2026-12-30T12:37:01.270376+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -661,7 +672,7 @@
     "state_updated_at": "2026-12-30T16:02:00+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 4.18,
+    "favorable_score": 3.75,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -678,15 +689,43 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T08:16:58.080329+00:00",
+     "last_at_utc": "2026-12-30T08:37:01.270376+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T12:16:58.080329+00:00"
+     "next_allowed_at_utc": "2026-12-30T12:37:01.270376+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "NIGHT: Why AI agents need limits enforced by cryptography",
+    "url": "https://midnight.network/blog/Why%20AI%20agents%20need%20limits%20enforced%20by%20cryptography",
+    "published_at": "2026-12-30T08:41:52.508000+00:00",
+    "source": "midnight.network",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T08:41:52.508000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "NIGHT: Why AI agents need limits enforced by cryptography",
+     "時": "2026-12-30T08:41:52.508000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "BLOOMBERG: Vietnam Allows Local Cryptocurrency Trading After Tough Year for Digital Assets",
@@ -843,7 +882,7 @@
     "source": "thestreet.com",
     "direction_score": 3,
     "authenticity": 55,
-    "composite": 1.13,
+    "composite": 1.12,
     "cluster": "etf-flow",
     "cluster_size": 2,
     "cluster_latest_at": "2026-12-30T08:01:11.449000+00:00",
@@ -960,38 +999,6 @@
       "binance"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "NEW STRAITS TIMES: South Korea blocks Naver's US$11 billion takeover of crypto exchange operator",
-    "url": "https://www.nst.com.my/business/corporate/2026/12/1609115/south-korea-blocks-navers-us11-billion-takeover-crypto-exchange",
-    "published_at": "2026-12-30T07:27:22.228000+00:00",
-    "source": "nst.com.my",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T07:27:22.228000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "NEW STRAITS TIMES: South Korea blocks Naver's US$11 billion takeover of crypto exchange operator",
-     "時": "2026-12-30T07:27:22.228000+00:00",
-     "地": [
-      "korea"
-     ],
-     "物": [
-      "exchange"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -1019,7 +1026,7 @@
     "direction_score": -10,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.72,
+    "composite_if_scored": -2.7,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1040,7 +1047,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.1,
+    "composite_if_scored": -1.09,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1091,7 +1098,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.57,
+    "composite_if_scored": -1.56,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1121,7 +1128,7 @@
     "direction_score": -4,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.43,
+    "composite_if_scored": -2.42,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1187,7 +1194,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.94,
+    "composite_if_scored": -0.93,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1202,7 +1209,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.52,
+    "composite_if_scored": -4.5,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1244,7 +1251,7 @@
     "direction_score": -9,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -3.28,
+    "composite_if_scored": -3.26,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1265,7 +1272,7 @@
     "direction_score": -8,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.92,
+    "composite_if_scored": -2.91,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1286,7 +1293,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.91,
+    "composite_if_scored": -4.89,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1307,7 +1314,7 @@
     "direction_score": -9,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -3.43,
+    "composite_if_scored": -3.42,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1328,7 +1335,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -5.12,
+    "composite_if_scored": -5.1,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1349,7 +1356,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.72,
+    "composite_if_scored": 1.71,
     "cluster": "event:strategy:large_buy",
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1370,7 +1377,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.66,
+    "composite_if_scored": -1.65,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1391,7 +1398,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.71,
+    "composite_if_scored": -1.7,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1484,7 +1491,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.91,
+    "composite_if_scored": -0.9,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1510,6 +1517,21 @@
      "semantic_key": "semantic:unknown:hack_loss:7m",
      "detected_at_utc": "2026-12-29T16:18:05.801240+00:00"
     }
+   },
+   {
+    "type": "social",
+    "title": "Venus Protocol (@VenusProtocol): 2026 was a year of building 🛠️ We rebuilt, and we shipped: 🛡️ Stronger risk defenses 🏦 Fixed Rate Vaults 💧 Liquidity Hub 🧩 Spoke Markets A stronger foundation, more ways to use your assets, and plenty more to come in 2027. Our year in review 👇 Venus in 2026: We Rebui",
+    "url": "https://x.com/VenusProtocol/status/2138193159943504356",
+    "published_at": "2026-12-30T08:39:10.219000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "composite_if_scored": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
    }
   ]
  },
@@ -1537,10 +1559,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "okx_fallback",
+   "price_source": "binance_vision",
    "sim_last_bar_utc": "2026-12-30T04:00:00Z",
-   "last_close": 48620.2,
-   "bars": 1199
+   "last_close": 48623.19,
+   "bars": 999
   },
   "summaries": {
    "baseline": {
@@ -1561,7 +1583,7 @@
     "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48598.9,
+     "entry_px": 48596.83,
      "lock_floor": null,
      "news_early_lock": false,
      "news_tighten": false,
@@ -1588,7 +1610,7 @@
     "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48598.9,
+     "entry_px": 48596.83,
      "lock_floor": null,
      "news_early_lock": false,
      "news_tighten": false,
@@ -1619,7 +1641,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T08:37:22Z"
+  "generated_at_utc": "2026-12-30T08:47:00Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2493,7 +2515,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-30T08:39:18.651871+00:00",
+  "updated_at_utc": "2026-12-30T08:47:48.685077+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2640,7 +2662,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T08:37:23.369272+00:00",
+  "generated_at_utc": "2026-12-30T08:47:04.649878+00:00",
   "events_total": 612,
   "events_settled": 599,
   "events_pending": 13,
@@ -7844,10 +7866,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-30T08:37:49.669107+00:00",
-   "last_msg_at_utc": "2026-12-30T08:39:09.554897+00:00",
-   "last_item_at_utc": "2026-12-30T08:39:09.749820+00:00",
-   "msgs_total": 21,
-   "items_total": 21,
+   "last_msg_at_utc": "2026-12-30T08:41:56.864616+00:00",
+   "last_item_at_utc": "2026-12-30T08:41:57.169974+00:00",
+   "msgs_total": 22,
+   "items_total": 22,
    "reconnects": 4,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -8146,7 +8168,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T08:39:09Z"
+  "generated_at_utc": "2026-12-30T08:46:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

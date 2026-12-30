@@ -281,17 +281,62 @@
     }
 
     /* Unified News Section: Score + Hard Events (left/top) & Latest 10 News (right/bottom) */
+    /* 側邊拖拉：桌面拖分隔把手調整左右比例，手機上下拖調整新聞清單高度 */
     .news-unified-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 12px;
+      gap: 2px;
       min-width: 0;
     }
     @media (min-width: 960px) {
       .news-unified-grid {
-        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        grid-template-columns: minmax(0, var(--news-split, 41.666%)) 18px minmax(0, 1fr);
         align-items: start;
       }
+      .news-unified-grid.news-split-anim {
+        transition: grid-template-columns .38s cubic-bezier(.22, 1.36, .36, 1);
+      }
+    }
+    .news-drag-handle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 22px;
+      cursor: row-resize;
+      touch-action: none;
+      -webkit-tap-highlight-color: transparent;
+      outline: none;
+      user-select: none;
+    }
+    .news-drag-handle .grip {
+      width: 44px;
+      height: 5px;
+      border-radius: 999px;
+      background: #334155;
+      transition: background .18s ease, transform .18s ease;
+    }
+    .news-drag-handle:hover .grip,
+    .news-drag-handle:focus-visible .grip,
+    .news-drag-handle.dragging .grip {
+      background: #38bdf8;
+      transform: scaleX(1.18);
+    }
+    @media (min-width: 960px) {
+      .news-drag-handle {
+        height: auto;
+        align-self: stretch;
+        min-height: 120px;
+        cursor: col-resize;
+      }
+      .news-drag-handle .grip { width: 5px; height: 44px; }
+      .news-drag-handle:hover .grip,
+      .news-drag-handle:focus-visible .grip,
+      .news-drag-handle.dragging .grip { transform: scaleY(1.18); }
+    }
+    #newsList { max-height: var(--news-list-h, 500px); }
+    @media (prefers-reduced-motion: reduce) {
+      .news-unified-grid.news-split-anim { transition: none; }
+      .news-drag-handle .grip { transition: none; }
     }
 
     .score-kpi-grid {
@@ -714,8 +759,10 @@
         <span id="scoresTimestamp" class="text-xs muted mono">分數產出：—</span>
       </div>
 
-      <div class="news-unified-grid">
+      <div class="news-unified-grid" id="newsUnifiedGrid">
         <div id="newsScoreBox" class="flex-col gap-2 min-w-0"></div>
+        <div class="news-drag-handle" id="newsDragHandle" role="separator" tabindex="0"
+             aria-label="拖拉調整新聞評分與清單比例，雙擊還原" title="拖拉調整比例 · 雙擊還原"><span class="grip"></span></div>
         <div class="flex-col gap-2 min-w-0">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <span class="font-bold text-xs muted">最新 10 則新聞</span>

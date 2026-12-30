@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T22:22:21.886505+00:00",
+ "generated_at_utc": "2026-12-30T22:27:25.082409+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49708.11,
+  "live_at_export": 49727.01,
   "last_closed_close": 48417.16,
   "snapshot_as_of_tpe": "2026-12-31T04:01:55+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-31T04:01:55+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T22:21:38.236045+00:00",
+  "generated_at_utc": "2026-12-30T22:26:39.392990+00:00",
   "news_raw": -0.3,
   "news_raw_uncapped": -0.3,
   "dedup_summary": {
@@ -116,7 +116,7 @@
     {
      "title": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
      "cluster": null,
-     "composite_if_scored": -2.63,
+     "composite_if_scored": -2.62,
      "hard_event_match": null
     },
     {
@@ -186,7 +186,7 @@
     },
     {
      "title": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-     "composite_if_scored": -2.63,
+     "composite_if_scored": -2.62,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -238,7 +238,7 @@
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -1.42,
+  "news_smoothed": -1.38,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -275,10 +275,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.42,
+    "favorable_score": -1.38,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 4,
+    "pct": 3,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1826.38,
     "hypothetical_trail_px": null,
@@ -291,7 +291,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.42,
+    "favorable_score": 1.38,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -324,7 +324,7 @@
     "state_updated_at": "2026-12-31T04:01:55+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.42,
+    "favorable_score": 1.38,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -355,10 +355,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.42,
+    "favorable_score": -1.38,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 4,
+    "pct": 3,
     "pct_basis": "移動停利距離 |trail_px - extreme_close|",
     "basis_distance": 1826.38,
     "hypothetical_trail_px": null,
@@ -371,7 +371,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.42,
+    "favorable_score": 1.38,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -404,7 +404,7 @@
     "state_updated_at": "2026-12-31T04:01:55+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.42,
+    "favorable_score": 1.38,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -818,7 +818,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.63,
+    "composite_if_scored": -2.62,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1037,7 +1037,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T22:21:46Z"
+  "generated_at_utc": "2026-12-30T22:26:50Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1908,7 +1908,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-30T22:22:25.340833+00:00",
+  "updated_at_utc": "2026-12-30T22:27:28.395250+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2053,7 +2053,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T22:21:46.256548+00:00",
+  "generated_at_utc": "2026-12-30T22:26:50.572911+00:00",
   "events_total": 661,
   "events_settled": 649,
   "events_pending": 12,
@@ -7276,8 +7276,8 @@
    "lead_samples": 0,
    "lead_median_min": null,
    "lead_mean_min": null,
-   "matured_24h": 8,
-   "uncorroborated_24h": 8,
+   "matured_24h": 10,
+   "uncorroborated_24h": 10,
    "uncorroborated_rate": 1.0,
    "active_high_today": 0,
    "active_high_24h": 0,
@@ -7292,11 +7292,11 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-30T21:16:37.138030+00:00",
-   "last_msg_at_utc": "2026-12-30T22:20:19.504852+00:00",
-   "last_item_at_utc": "2026-12-30T22:20:19.605072+00:00",
-   "msgs_total": 26,
-   "items_total": 26,
+   "connected_at_utc": "2026-12-30T22:26:29.899729+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7599,7 +7599,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T22:21:32Z"
+  "generated_at_utc": "2026-12-30T22:26:34Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T13:42:31.213895+00:00",
+ "generated_at_utc": "2026-12-30T13:47:31.505777+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48652.01,
+  "live_at_export": 48742.05,
   "last_closed_close": 48673.83,
   "snapshot_as_of_tpe": "2026-12-30T20:01:56+08:00"
  },
@@ -79,7 +79,7 @@
   "updated_at": "2026-12-30T20:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T13:41:42.938058+00:00",
+  "generated_at_utc": "2026-12-30T13:46:42.139429+00:00",
   "news_raw": 0.9,
   "news_raw_uncapped": 0.9,
   "dedup_summary": {
@@ -92,7 +92,7 @@
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
      "cluster": null,
-     "composite_if_scored": -1.36,
+     "composite_if_scored": -1.35,
      "hard_event_match": null
     },
     {
@@ -104,13 +104,13 @@
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
      "cluster": null,
-     "composite_if_scored": -2.1,
+     "composite_if_scored": -2.09,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
      "cluster": null,
-     "composite_if_scored": -0.46,
+     "composite_if_scored": -0.45,
      "hard_event_match": null
     },
     {
@@ -140,7 +140,7 @@
     {
      "title": "COINTELEGRAPH: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
      "cluster": null,
-     "composite_if_scored": -3.91,
+     "composite_if_scored": -3.9,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -164,7 +164,7 @@
     {
      "title": "BLEEPINGCOMPUTER: Hackers exploit critical RCE flaw in ByteDance AI agent",
      "cluster": null,
-     "composite_if_scored": -2.83,
+     "composite_if_scored": -2.82,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -188,7 +188,7 @@
     {
      "title": "DECRYPT: FBI Investigates Hack That Stole Code From Google's Most Powerful AI Model",
      "cluster": null,
-     "composite_if_scored": -4.25,
+     "composite_if_scored": -4.24,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -200,7 +200,7 @@
     {
      "title": "UNCHAINED: Initia Foundation Proposes Shutting Down Its Hacked Blockchain for Good",
      "cluster": null,
-     "composite_if_scored": -2.97,
+     "composite_if_scored": -2.96,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -212,7 +212,7 @@
     {
      "title": "COINTELEGRAPH: Solana lender Save to shut down after exploit, citing AI security risks",
      "cluster": null,
-     "composite_if_scored": -4.42,
+     "composite_if_scored": -4.41,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -278,13 +278,13 @@
     {
      "title": "COINTELEGRAPH: Coinbase confirms $87.5M loss from Christmas Day exploit",
      "cluster": null,
-     "composite_if_scored": -2.92,
+     "composite_if_scored": -2.91,
      "hard_event_match": null
     },
     {
      "title": "AL JAZEERA: North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
      "cluster": null,
-     "composite_if_scored": -1.67,
+     "composite_if_scored": -1.66,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -406,7 +406,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
-     "composite_if_scored": -1.36,
+     "composite_if_scored": -1.35,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -416,12 +416,12 @@
     },
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
-     "composite_if_scored": -2.1,
+     "composite_if_scored": -2.09,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
-     "composite_if_scored": -0.46,
+     "composite_if_scored": -0.45,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -441,7 +441,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase confirms $87.5M loss from Christmas Day exploit",
-     "composite_if_scored": -2.92,
+     "composite_if_scored": -2.91,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -633,9 +633,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T13:31:43.917882+00:00",
+     "last_at_utc": "2026-12-30T13:41:42.938058+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T17:31:43.917882+00:00"
+     "next_allowed_at_utc": "2026-12-30T17:41:42.938058+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -666,9 +666,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T13:31:43.917882+00:00",
+     "last_at_utc": "2026-12-30T13:41:42.938058+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T17:31:43.917882+00:00"
+     "next_allowed_at_utc": "2026-12-30T17:41:42.938058+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -713,9 +713,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T13:31:43.917882+00:00",
+     "last_at_utc": "2026-12-30T13:41:42.938058+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T17:31:43.917882+00:00"
+     "next_allowed_at_utc": "2026-12-30T17:41:42.938058+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -746,15 +746,44 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T13:31:43.917882+00:00",
+     "last_at_utc": "2026-12-30T13:41:42.938058+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T17:31:43.917882+00:00"
+     "next_allowed_at_utc": "2026-12-30T17:41:42.938058+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Arbitrum (@arbitrum): JUST IN: Stablecoin card spend crosses $700M in total volume on Arbitrum One With @immersve (https://x.com/immersve), @KoloHub (https://x.com/KoloHub), @useTria (https://x.com/useTria) and more leading the charge <https://x.com/arbitrum/status/2138058862984909091?s=20> || ||",
+    "url": "https://discord.com/channels/585084330037084172/1011661546289627207/1587828885742157896",
+    "published_at": "2026-12-30T13:45:09.244000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T13:45:09.244000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Arbitrum (@arbitrum): JUST IN: Stablecoin card spend crosses $700M in total volume on Arbitrum One With @immersve (https",
+     "時": "2026-12-30T13:45:09.244000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "MEDIUM: IOST: IOST and Tangem Celebrate 2026 with Japan's Crypto Community",
@@ -1044,37 +1073,6 @@
       "wallet"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "FORTUNE: Current price of Bitcoin for December 30, 2026",
-    "url": "https://fortune.com/article/price-of-bitcoin-12-30-2026",
-    "published_at": "2026-12-30T13:15:41.586000+00:00",
-    "source": "fortune.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T13:15:41.586000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "FORTUNE: Current price of Bitcoin for December 30, 2026",
-     "時": "2026-12-30T13:15:41.586000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -1087,7 +1085,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.36,
+    "composite_if_scored": -1.35,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1117,7 +1115,7 @@
     "direction_score": -4,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.1,
+    "composite_if_scored": -2.09,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1132,7 +1130,7 @@
     "direction_score": -6,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.46,
+    "composite_if_scored": -0.45,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1198,7 +1196,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -3.91,
+    "composite_if_scored": -3.9,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1240,7 +1238,7 @@
     "direction_score": -9,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.83,
+    "composite_if_scored": -2.82,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1282,7 +1280,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.25,
+    "composite_if_scored": -4.24,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1303,7 +1301,7 @@
     "direction_score": -9,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.97,
+    "composite_if_scored": -2.96,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1324,7 +1322,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.42,
+    "composite_if_scored": -4.41,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1444,7 +1442,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.92,
+    "composite_if_scored": -2.91,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1459,7 +1457,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.67,
+    "composite_if_scored": -1.66,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1795,7 +1793,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T13:41:52Z"
+  "generated_at_utc": "2026-12-30T13:46:53Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2682,7 +2680,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-30T13:42:34.408902+00:00",
+  "updated_at_utc": "2026-12-30T13:47:33.535923+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2829,7 +2827,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T13:41:55.332688+00:00",
+  "generated_at_utc": "2026-12-30T13:46:55.253982+00:00",
   "events_total": 630,
   "events_settled": 617,
   "events_pending": 13,
@@ -8113,10 +8111,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-30T13:41:31.412134+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-30T13:47:04.140838+00:00",
+   "last_item_at_utc": "2026-12-30T13:47:04.192333+00:00",
+   "msgs_total": 5,
+   "items_total": 5,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -8419,7 +8417,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T13:41:36Z"
+  "generated_at_utc": "2026-12-30T13:47:04Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

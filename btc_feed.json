@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T12:23:24.919764+00:00",
+ "generated_at_utc": "2026-12-30T12:27:34.203827+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48708.2,
+  "live_at_export": 48763.06,
   "last_closed_close": 48673.83,
   "snapshot_as_of_tpe": "2026-12-30T20:01:56+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-30T20:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T12:21:51.772140+00:00",
+  "generated_at_utc": "2026-12-30T12:26:47.210335+00:00",
   "news_raw": -0.24,
   "news_raw_uncapped": -0.24,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (T segment, bullish+bearish)",
-   "pool_items": 242,
+   "pool_items": 241,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "etf-flow": 4
@@ -142,13 +142,13 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
      "cluster": null,
-     "composite_if_scored": -0.76,
+     "composite_if_scored": -0.75,
      "hard_event_match": null
     },
     {
      "title": "COINTELEGRAPH: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
      "cluster": null,
-     "composite_if_scored": -4.06,
+     "composite_if_scored": -4.05,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -184,7 +184,7 @@
     {
      "title": "EUROMAIDAN PRESS: Arming Russia has made North Korea richer than ever, and hacking adds billions more. Its hackers stole record $6.95 billion in crypto in 2026",
      "cluster": null,
-     "composite_if_scored": -2.62,
+     "composite_if_scored": -2.61,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -196,7 +196,7 @@
     {
      "title": "DECRYPT: FBI Investigates Hack That Stole Code From Google's Most Powerful AI Model",
      "cluster": null,
-     "composite_if_scored": -4.41,
+     "composite_if_scored": -4.4,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -208,7 +208,7 @@
     {
      "title": "UNCHAINED: Initia Foundation Proposes Shutting Down Its Hacked Blockchain for Good",
      "cluster": null,
-     "composite_if_scored": -3.08,
+     "composite_if_scored": -3.07,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -244,7 +244,7 @@
     {
      "title": "STRAITS: North Korea stole record $9.1 billion in cryptocurrency in 2026: Seoul",
      "cluster": null,
-     "composite_if_scored": -1.49,
+     "composite_if_scored": -1.48,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -256,7 +256,7 @@
     {
      "title": "NEW STRAITS TIMES: North Korea stole record US$7bil in cryptocurrency in 2026",
      "cluster": null,
-     "composite_if_scored": -1.54,
+     "composite_if_scored": -1.53,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -268,7 +268,7 @@
     {
      "title": "CNA: North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
      "cluster": null,
-     "composite_if_scored": -1.63,
+     "composite_if_scored": -1.62,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -346,7 +346,7 @@
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
      "cluster": null,
-     "composite_if_scored": -1.16,
+     "composite_if_scored": -1.15,
      "hard_event_match": null
     },
     {
@@ -420,7 +420,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
-     "composite_if_scored": -0.76,
+     "composite_if_scored": -0.75,
      "excluded_reason": "retrospective_old_case:explicit_past_date_01-12"
     },
     {
@@ -450,7 +450,7 @@
     },
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
-     "composite_if_scored": -1.16,
+     "composite_if_scored": -1.15,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -466,7 +466,7 @@
    ],
    "retrospective_old_case_excluded_count": 15
   },
-  "news_smoothed": 0.04,
+  "news_smoothed": 0.03,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -577,7 +577,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.04,
+    "favorable_score": 0.03,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -593,7 +593,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.04,
+    "favorable_score": -0.03,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -610,9 +610,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T12:16:50.432656+00:00",
+     "last_at_utc": "2026-12-30T12:21:51.772140+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T16:16:50.432656+00:00"
+     "next_allowed_at_utc": "2026-12-30T16:21:51.772140+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -626,7 +626,7 @@
     "state_updated_at": "2026-12-30T20:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.04,
+    "favorable_score": -0.03,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -643,9 +643,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T12:16:50.432656+00:00",
+     "last_at_utc": "2026-12-30T12:21:51.772140+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T16:16:50.432656+00:00"
+     "next_allowed_at_utc": "2026-12-30T16:21:51.772140+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -657,7 +657,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": 0.04,
+    "favorable_score": 0.03,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -673,7 +673,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": -0.04,
+    "favorable_score": -0.03,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -690,9 +690,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T12:16:50.432656+00:00",
+     "last_at_utc": "2026-12-30T12:21:51.772140+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T16:16:50.432656+00:00"
+     "next_allowed_at_utc": "2026-12-30T16:21:51.772140+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -706,7 +706,7 @@
     "state_updated_at": "2026-12-30T20:01:56+08:00"
    },
    "applies_to_current": {
-    "favorable_score": -0.04,
+    "favorable_score": -0.03,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -723,9 +723,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T12:16:50.432656+00:00",
+     "last_at_utc": "2026-12-30T12:21:51.772140+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T16:16:50.432656+00:00"
+     "next_allowed_at_utc": "2026-12-30T16:21:51.772140+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -1184,7 +1184,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.76,
+    "composite_if_scored": -0.75,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1199,7 +1199,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.06,
+    "composite_if_scored": -4.05,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1262,7 +1262,7 @@
     "direction_score": -8,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.62,
+    "composite_if_scored": -2.61,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1283,7 +1283,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.41,
+    "composite_if_scored": -4.4,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1304,7 +1304,7 @@
     "direction_score": -9,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -3.08,
+    "composite_if_scored": -3.07,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1367,7 +1367,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.49,
+    "composite_if_scored": -1.48,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1388,7 +1388,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.54,
+    "composite_if_scored": -1.53,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1409,7 +1409,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.63,
+    "composite_if_scored": -1.62,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1568,7 +1568,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.16,
+    "composite_if_scored": -1.15,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1754,7 +1754,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T12:22:10Z"
+  "generated_at_utc": "2026-12-30T12:27:01Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2641,7 +2641,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-30T12:23:27.472943+00:00",
+  "updated_at_utc": "2026-12-30T12:27:36.241496+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2788,7 +2788,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T12:22:10.749488+00:00",
+  "generated_at_utc": "2026-12-30T12:27:01.385100+00:00",
   "events_total": 625,
   "events_settled": 612,
   "events_pending": 13,
@@ -8052,10 +8052,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-30T12:09:26.778253+00:00",
-   "last_msg_at_utc": "2026-12-30T12:15:05.949202+00:00",
-   "last_item_at_utc": "2026-12-30T12:15:06.015529+00:00",
-   "msgs_total": 15,
-   "items_total": 15,
+   "last_msg_at_utc": "2026-12-30T12:23:58.874668+00:00",
+   "last_item_at_utc": "2026-12-30T12:23:58.900879+00:00",
+   "msgs_total": 16,
+   "items_total": 16,
    "reconnects": 1,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -8358,7 +8358,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T12:21:39Z"
+  "generated_at_utc": "2026-12-30T12:26:35Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

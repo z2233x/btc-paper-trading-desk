@@ -511,20 +511,11 @@ function renderAgentCards() {
       }).join("")
     : `<div class="text-xs muted" style="margin-top:4px;">目前無當日活躍硬事件。</div>`;
 
-  const hardExcludedArr = Array.isArray(sc.hard_event_excluded_items)
-    ? sc.hard_event_excluded_items : [];
-  const hardExcludedHtml = hardExcludedArr.length
-    ? `<details class="info-fold" style="margin-top:6px;" ${foldAttr("hard-excluded")}>
-        <summary class="info-fold-sum">
-          <span class="info-fold-label">同事件已去重排除 ${hardExcludedArr.length} 則</span>
-        </summary>
-        <div class="info-fold-body break-any">${hardExcludedArr.map((i) =>
-          `${esc(String(i.title || "").slice(0, 60))}…（若計分 ${fmtSignedSpace(i.composite_if_scored)}）`
-        ).join("；")}</div>
-      </details>`
-    : "";
+  // 已排除評分的同事件轉載/重報（sc.hard_event_excluded_items）不顯示
+  // （2026-12-30 使用者指示）：新聞清單只顯示實際計分的代表事件，
+  // 資料與評分邏輯不變，僅顯示層移除排除清單。
 
-  const newsItemsArr = Array.isArray(sc.news_items) ? sc.news_items.slice(0, 10) : [];
+  const newsItemsArr = Array.isArray(sc.news_items) ? sc.news_items.filter((i) => !i.excluded_from_scoring && i.is_cluster_representative !== false).slice(0, 10) : [];
   const totalComposite = newsItemsArr.length && newsItemsArr.every((i) => Number.isFinite(Number(i.composite)))
     ? newsItemsArr.reduce((a, i) => a + Number(i.composite), 0)
     : Number(sc.news_raw_uncapped);
@@ -632,7 +623,6 @@ function renderAgentCards() {
             <span class="text-2xs muted mono">台北時間</span>
           </div>
           ${hardEventsHtml}
-          ${hardExcludedHtml}
         </div>
       </div>
     `;
@@ -1044,7 +1034,7 @@ function renderNewsList() {
   const countEl = document.getElementById("newsCountBadge");
   if (!box || !state.feed) return;
 
-  const items = (state.feed.scores?.news_items || []).slice(0, 10);
+  const items = (state.feed.scores?.news_items || []).filter((i) => !i.excluded_from_scoring && i.is_cluster_representative !== false).slice(0, 10);
   if (countEl) countEl.textContent = `最新 ${items.length} 則`;
 
   if (!items.length) {

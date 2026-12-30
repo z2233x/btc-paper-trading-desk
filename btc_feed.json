@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T19:57:33.707877+00:00",
+ "generated_at_utc": "2026-12-30T20:02:34.715948+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48393.18,
-  "last_closed_close": 48891.74,
-  "snapshot_as_of_tpe": "2026-12-31T00:01:59+08:00"
+  "live_at_export": 48366.78,
+  "last_closed_close": 48417.16,
+  "snapshot_as_of_tpe": "2026-12-31T04:01:55+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -51,10 +51,10 @@
    "longest_losing_streak": 0
   },
   "bollinger": {
-   "upper": 50082.92,
-   "mid": 48729.95,
-   "lower": 47376.98,
-   "atr14": 738.03,
+   "upper": 49871.7,
+   "mid": 48649.92,
+   "lower": 47428.14,
+   "atr14": 739.91,
    "position": "inside"
   },
   "news_adjustment": {
@@ -76,10 +76,10 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2026-12-31T00:01:59+08:00"
+  "updated_at": "2026-12-31T04:01:55+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T19:56:49.210603+00:00",
+  "generated_at_utc": "2026-12-30T20:01:44.987507+00:00",
   "news_raw": 0.0,
   "news_raw_uncapped": 0.0,
   "dedup_summary": {
@@ -98,7 +98,7 @@
     {
      "title": "COINTELEGRAPH: Coinbase confirms $87.5M loss from Christmas Day exploit",
      "cluster": null,
-     "composite_if_scored": -2.44,
+     "composite_if_scored": -2.43,
      "hard_event_match": null
     },
     {
@@ -116,13 +116,13 @@
     {
      "title": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
      "cluster": null,
-     "composite_if_scored": -2.82,
+     "composite_if_scored": -2.81,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
      "cluster": null,
-     "composite_if_scored": -0.75,
+     "composite_if_scored": -0.74,
      "hard_event_match": null
     },
     {
@@ -165,7 +165,7 @@
     },
     {
      "title": "COINTELEGRAPH: Coinbase confirms $87.5M loss from Christmas Day exploit",
-     "composite_if_scored": -2.44,
+     "composite_if_scored": -2.43,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -180,12 +180,12 @@
     },
     {
      "title": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-     "composite_if_scored": -2.82,
+     "composite_if_scored": -2.81,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
-     "composite_if_scored": -0.75,
+     "composite_if_scored": -0.74,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -228,7 +228,7 @@
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -2.07,
+  "news_smoothed": -1.98,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -265,7 +265,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.07,
+    "favorable_score": -1.98,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 5,
@@ -281,7 +281,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.07,
+    "favorable_score": 1.98,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 3,
@@ -314,7 +314,7 @@
     "state_updated_at": "2026-12-31T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.07,
+    "favorable_score": 1.98,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 3,
@@ -345,7 +345,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.07,
+    "favorable_score": -1.98,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 5,
@@ -361,7 +361,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.07,
+    "favorable_score": 1.98,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 3,
@@ -394,7 +394,7 @@
     "state_updated_at": "2026-12-31T00:01:59+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 2.07,
+    "favorable_score": 1.98,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 3,
@@ -765,7 +765,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.44,
+    "composite_if_scored": -2.43,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -810,7 +810,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.82,
+    "composite_if_scored": -2.81,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -825,7 +825,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.75,
+    "composite_if_scored": -0.74,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -933,8 +933,8 @@
   },
   "meta": {
    "price_source": "binance_vision",
-   "sim_last_bar_utc": "2026-12-30T12:00:00Z",
-   "last_close": 48891.74,
+   "sim_last_bar_utc": "2026-12-30T16:00:00Z",
+   "last_close": 48417.16,
    "bars": 999
   },
   "summaries": {
@@ -1014,7 +1014,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T19:56:56Z"
+  "generated_at_utc": "2026-12-30T20:01:53Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1563,16 +1563,16 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 1610.56,
-   "mid": 1562.4,
-   "lower": 1514.23,
-   "atr14": 27.04,
+   "upper": 1605.75,
+   "mid": 1560.52,
+   "lower": 1515.29,
+   "atr14": 27.23,
    "position": "inside"
   },
   "price": {
-   "live_at_export": 1576.22,
-   "last_closed_close": 1577.61,
-   "snapshot_as_of_tpe": "2026-12-31T00:02:07+08:00",
+   "live_at_export": 1560.25,
+   "last_closed_close": 1560.82,
+   "snapshot_as_of_tpe": "2026-12-31T04:01:58+08:00",
    "price_source": "binance_vision"
   },
   "shadow": {
@@ -1581,24 +1581,8 @@
    "start_equity": 10000.0,
    "note": "ETH前瞻影子帳10000乾淨起算，只記錄不下單；同BTC 4h+lock口徑；不干擾BTC主帳；新聞未套用；歷史回測ETH期望值與BTC相當、近期更強，非前瞻證明"
   },
-  "updated_at": "2026-12-31T00:02:07+08:00",
+  "updated_at": "2026-12-31T04:01:58+08:00",
   "recent_events": [
-   {
-    "ts": "2026-12-28T16:02:26+08:00",
-    "event": "entry_signal",
-    "symbol": "ETHUSDT",
-    "tf": "4h",
-    "bar_open_utc": "2026-12-28T04:00:00+00:00",
-    "dir": -1,
-    "signal_close": 1531.21,
-    "bb_upper": 1613.81,
-    "bb_mid": 1579.28,
-    "bb_lower": 1544.76,
-    "atr14": 29.33,
-    "planned_entry": "next_open",
-    "planned_hard_stop_dist": 58.65,
-    "equity": 10000.0
-   },
    {
     "ts": "2026-12-28T20:02:18+08:00",
     "event": "entry_fill",
@@ -1901,7 +1885,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-30T19:57:37.984445+00:00",
+  "updated_at_utc": "2026-12-30T20:02:36.978005+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2046,7 +2030,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T19:56:56.419471+00:00",
+  "generated_at_utc": "2026-12-30T20:01:54.124035+00:00",
   "events_total": 651,
   "events_settled": 641,
   "events_pending": 10,
@@ -7286,10 +7270,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-30T19:31:33.182148+00:00",
-   "last_msg_at_utc": "2026-12-30T19:55:32.177663+00:00",
-   "last_item_at_utc": "2026-12-30T19:55:32.220277+00:00",
-   "msgs_total": 6,
-   "items_total": 6,
+   "last_msg_at_utc": "2026-12-30T19:59:20.400086+00:00",
+   "last_item_at_utc": "2026-12-30T19:59:20.428658+00:00",
+   "msgs_total": 7,
+   "items_total": 7,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7592,32 +7576,11 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T19:56:38Z"
+  "generated_at_utc": "2026-12-30T20:01:37Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
  "recent_events": [
-  {
-   "ts": "2026-12-28T16:02:11+08:00",
-   "event": "trail_update",
-   "symbol": "BTCUSDT",
-   "tf": "4h",
-   "bar_open_utc": "2026-12-28T04:00:00+00:00",
-   "dir": -1,
-   "close": 48008.42,
-   "extreme_close": 48008.42,
-   "trail_px": 50133.96,
-   "trail_px_base": 50133.96,
-   "base_would_exit": false,
-   "news_adj": null,
-   "hard_stop": 50285.3,
-   "trail_px_news": null,
-   "lock_floor": null,
-   "lock_activated": false,
-   "peak_profit_px": 588.41,
-   "exit_binding": "atr_trail",
-   "news_would_exit": null
-  },
   {
    "ts": "2026-12-28T20:01:59+08:00",
    "event": "trail_update",
@@ -7899,6 +7862,27 @@
    "bar_open_utc": "2026-12-30T12:00:00+00:00",
    "dir": -1,
    "close": 48891.74,
+   "extreme_close": 47848.6,
+   "trail_px": 49674.98,
+   "trail_px_base": 49674.98,
+   "base_would_exit": false,
+   "news_adj": null,
+   "hard_stop": 50285.3,
+   "trail_px_news": null,
+   "lock_floor": null,
+   "lock_activated": false,
+   "peak_profit_px": 748.23,
+   "exit_binding": "atr_trail",
+   "news_would_exit": null
+  },
+  {
+   "ts": "2026-12-31T04:01:55+08:00",
+   "event": "trail_update",
+   "symbol": "BTCUSDT",
+   "tf": "4h",
+   "bar_open_utc": "2026-12-30T16:00:00+00:00",
+   "dir": -1,
+   "close": 48417.16,
    "extreme_close": 47848.6,
    "trail_px": 49674.98,
    "trail_px_base": 49674.98,

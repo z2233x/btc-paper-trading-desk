@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T22:42:30.413962+00:00",
+ "generated_at_utc": "2026-12-30T22:47:22.640638+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49789.79,
+  "live_at_export": 49775.03,
   "last_closed_close": 48417.16,
   "snapshot_as_of_tpe": "2026-12-31T04:01:55+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-31T04:01:55+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T22:41:43.246310+00:00",
+  "generated_at_utc": "2026-12-30T22:46:38.578129+00:00",
   "news_raw": -1.8,
   "news_raw_uncapped": -1.8,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (U segment, bullish+bearish)",
-   "pool_items": 261,
+   "pool_items": 262,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -122,7 +122,7 @@
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
      "cluster": null,
-     "composite_if_scored": -0.64,
+     "composite_if_scored": -0.63,
      "hard_event_match": null
     },
     {
@@ -146,7 +146,7 @@
     {
      "title": "DECRYPT: Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
      "cluster": null,
-     "composite_if_scored": -4.54,
+     "composite_if_scored": -4.53,
      "hard_event_match": null
     },
     {
@@ -191,7 +191,7 @@
     },
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
-     "composite_if_scored": -0.64,
+     "composite_if_scored": -0.63,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -211,7 +211,7 @@
     },
     {
      "title": "DECRYPT: Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
-     "composite_if_scored": -4.54,
+     "composite_if_scored": -4.53,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -231,14 +231,13 @@
     "macro": 3
    },
    "selected_categories": {
-    "altcoin": 1,
     "hack_security": 1,
-    "other": 8
+    "other": 9
    },
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -1.37,
+  "news_smoothed": -1.39,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -275,7 +274,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.37,
+    "favorable_score": -1.39,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -291,7 +290,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.37,
+    "favorable_score": 1.39,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -324,7 +323,7 @@
     "state_updated_at": "2026-12-31T04:01:55+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.37,
+    "favorable_score": 1.39,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -355,7 +354,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.37,
+    "favorable_score": -1.39,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
@@ -371,7 +370,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.37,
+    "favorable_score": 1.39,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -404,7 +403,7 @@
     "state_updated_at": "2026-12-31T04:01:55+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 1.37,
+    "favorable_score": 1.39,
     "action": "放寬移動停利（冷卻中，本次不重複調整）",
     "direction": "loosen",
     "pct": 2,
@@ -430,6 +429,39 @@
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "THE INFORMATION: Coinbase Says Deposit Bug Led to $87.5 Million Corporate Fund Loss",
+    "url": "https://www.theinformation.com/briefings/coinbase-says-deposit-bug-led-87-5-million-corporate-fund-loss?unlock=71ccb1",
+    "published_at": "2026-12-30T22:44:03.984000+00:00",
+    "source": "theinformation.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T22:44:03.984000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "coinbase-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "THE INFORMATION: Coinbase Says Deposit Bug Led to $87",
+     "時": "2026-12-30T22:44:03.984000+00:00",
+     "地": null,
+     "物": [
+      "coinbase"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "The Block (@TheBlockCo): Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360?utm_source=twitter&utm_medium=social",
@@ -710,41 +742,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "THE BLOCK: 'All done behind the scenes': Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets",
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
-    "published_at": "2026-12-30T22:00:11.314000+00:00",
-    "source": "theblock.co",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "category": "altcoin",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T22:00:11.314000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "THE BLOCK: 'All done behind the scenes': Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets",
-     "時": "2026-12-30T22:00:11.314000+00:00",
-     "地": null,
-     "物": [
-      "quantum",
-      "wallet",
-      "ethereum"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -832,7 +829,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.64,
+    "composite_if_scored": -0.63,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -892,7 +889,7 @@
     "direction_score": -7,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.54,
+    "composite_if_scored": -4.53,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1036,7 +1033,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T22:41:52Z"
+  "generated_at_utc": "2026-12-30T22:46:44Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1907,7 +1904,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-30T22:42:32.900746+00:00",
+  "updated_at_utc": "2026-12-30T22:47:25.236214+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2052,7 +2049,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T22:41:53.051210+00:00",
+  "generated_at_utc": "2026-12-30T22:46:44.862064+00:00",
   "events_total": 661,
   "events_settled": 650,
   "events_pending": 11,
@@ -2316,11 +2313,11 @@
     "current_weight": 2,
     "n_events": 42,
     "btc_60m": {
-     "n": 41,
-     "mean_ret_pct": 0.2124,
-     "median_ret_pct": 0.0875,
-     "signed_mean_pct": 0.2124,
-     "hit_rate": 0.537
+     "n": 42,
+     "mean_ret_pct": 0.2493,
+     "median_ret_pct": 0.0883,
+     "signed_mean_pct": 0.2493,
+     "hit_rate": 0.548
     },
     "btc_240m": {
      "n": 37,
@@ -2330,11 +2327,11 @@
      "hit_rate": 0.351
     },
     "eth_60m": {
-     "n": 41,
-     "mean_ret_pct": 0.1411,
-     "median_ret_pct": 0.0155,
-     "signed_mean_pct": 0.1411,
-     "hit_rate": 0.537
+     "n": 42,
+     "mean_ret_pct": 0.1572,
+     "median_ret_pct": 0.0368,
+     "signed_mean_pct": 0.1572,
+     "hit_rate": 0.548
     },
     "eth_240m": {
      "n": 37,
@@ -2352,11 +2349,11 @@
     "current_weight": -3,
     "n_events": 36,
     "btc_60m": {
-     "n": 35,
-     "mean_ret_pct": -0.0537,
-     "median_ret_pct": 0.0192,
-     "signed_mean_pct": 0.0537,
-     "hit_rate": 0.457
+     "n": 36,
+     "mean_ret_pct": -0.0033,
+     "median_ret_pct": 0.0345,
+     "signed_mean_pct": 0.0033,
+     "hit_rate": 0.444
     },
     "btc_240m": {
      "n": 35,
@@ -2366,11 +2363,11 @@
      "hit_rate": 0.514
     },
     "eth_60m": {
-     "n": 35,
-     "mean_ret_pct": -0.0946,
-     "median_ret_pct": 0.0673,
-     "signed_mean_pct": 0.0946,
-     "hit_rate": 0.457
+     "n": 36,
+     "mean_ret_pct": -0.0693,
+     "median_ret_pct": 0.0691,
+     "signed_mean_pct": 0.0693,
+     "hit_rate": 0.444
     },
     "eth_240m": {
      "n": 35,
@@ -7292,10 +7289,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-30T22:31:51.944391+00:00",
-   "last_msg_at_utc": "2026-12-30T22:31:06.382728+00:00",
-   "last_item_at_utc": "2026-12-30T22:31:06.410585+00:00",
-   "msgs_total": 2,
-   "items_total": 2,
+   "last_msg_at_utc": "2026-12-30T22:44:08.229774+00:00",
+   "last_item_at_utc": "2026-12-30T22:44:08.289563+00:00",
+   "msgs_total": 3,
+   "items_total": 3,
    "reconnects": 4,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7598,7 +7595,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T22:41:35Z"
+  "generated_at_utc": "2026-12-30T22:46:30Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

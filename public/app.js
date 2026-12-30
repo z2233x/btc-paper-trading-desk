@@ -1481,6 +1481,100 @@ async function fetchFeed(force = false) {
   }
 }
 
+
+// ── 新聞評分側邊拖拉 ─────────────────────────────────────────────
+// 桌面（>=960px）：左右拖分隔把手調整評分/清單比例，磁吸 35%/41.7%/50%，放開彈簧定位。
+// 手機：上下拖調整新聞清單高度，磁吸 320/500/640px。雙擊還原預設，比例存 localStorage。
+// 只改顯示層，不碰評分資料與過濾邏輯。
+function initNewsDrag() {
+  const grid = document.getElementById("newsUnifiedGrid");
+  const handle = document.getElementById("newsDragHandle");
+  if (!grid || !handle) return;
+  const mq = window.matchMedia("(min-width: 960px)");
+  const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+  const snap = (v, points, tol) => {
+    for (const pt of points) if (Math.abs(v - pt) <= tol) return pt;
+    return v;
+  };
+  const save = (k, v) => { try { localStorage.setItem(k, String(v)); } catch {} };
+  const load = (k) => { try { const v = parseFloat(localStorage.getItem(k)); return Number.isFinite(v) ? v : null; } catch { return null; } };
+
+  const savedSplit = load("newsSplitPct");
+  if (savedSplit != null) grid.style.setProperty("--news-split", clamp(savedSplit, 28, 62) + "%");
+  const savedH = load("newsListH");
+  if (savedH != null) grid.style.setProperty("--news-list-h", clamp(savedH, 240, 720) + "px");
+
+  const applySplit = (pct, animate) => {
+    pct = clamp(pct, 28, 62);
+    if (animate) {
+      grid.classList.add("news-split-anim");
+      setTimeout(() => grid.classList.remove("news-split-anim"), 420);
+    }
+    grid.style.setProperty("--news-split", pct + "%");
+    save("newsSplitPct", pct);
+    return pct;
+  };
+  const applyHeight = (h) => {
+    h = clamp(Math.round(h), 240, 720);
+    grid.style.setProperty("--news-list-h", h + "px");
+    save("newsListH", h);
+    return h;
+  };
+  const currentSplit = () => {
+    const v = parseFloat(grid.style.getPropertyValue("--news-split"));
+    return Number.isFinite(v) ? v : 41.666;
+  };
+  const currentHeight = () => {
+    const v = parseFloat(grid.style.getPropertyValue("--news-list-h"));
+    return Number.isFinite(v) ? v : 500;
+  };
+
+  let drag = null;
+  handle.addEventListener("pointerdown", (e) => {
+    drag = {
+      x: e.clientX, y: e.clientY,
+      split: currentSplit(), height: currentHeight(),
+      rect: grid.getBoundingClientRect(),
+    };
+    handle.classList.add("dragging");
+    handle.setPointerCapture(e.pointerId);
+    e.preventDefault();
+  });
+  handle.addEventListener("pointermove", (e) => {
+    if (!drag) return;
+    if (mq.matches) {
+      const pct = ((e.clientX - drag.rect.left) / drag.rect.width) * 100;
+      applySplit(pct, false);
+    } else {
+      applyHeight(drag.height + (e.clientY - drag.y));
+    }
+  });
+  const endDrag = () => {
+    if (!drag) return;
+    drag = null;
+    handle.classList.remove("dragging");
+    if (mq.matches) applySplit(snap(currentSplit(), [35, 41.666, 50], 2.5), true);
+    else applyHeight(snap(currentHeight(), [320, 500, 640], 28));
+  };
+  handle.addEventListener("pointerup", endDrag);
+  handle.addEventListener("pointercancel", endDrag);
+  handle.addEventListener("dblclick", () => {
+    if (mq.matches) applySplit(41.666, true);
+    else applyHeight(500);
+  });
+  handle.addEventListener("keydown", (e) => {
+    const step = e.shiftKey ? 5 : 2;
+    if (mq.matches && (e.key === "ArrowLeft" || e.key === "ArrowRight")) {
+      applySplit(currentSplit() + (e.key === "ArrowRight" ? step : -step), true);
+      e.preventDefault();
+    } else if (!mq.matches && (e.key === "ArrowUp" || e.key === "ArrowDown")) {
+      applyHeight(currentHeight() + (e.key === "ArrowDown" ? step * 10 : -step * 10));
+      e.preventDefault();
+    }
+  });
+}
+initNewsDrag();
+
 document.getElementById("refreshBtn")?.addEventListener("click", () => fetchFeed(true));
 document.getElementById("refreshBtn")?.addEventListener("click", () => fetchQuant(true));
 

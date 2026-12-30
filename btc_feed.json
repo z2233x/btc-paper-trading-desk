@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T02:10:36.371521+00:00",
+ "generated_at_utc": "2026-12-30T02:22:36.065134+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48211.18,
+  "live_at_export": 48282.8,
   "last_closed_close": 48074.98,
   "snapshot_as_of_tpe": "2026-12-30T08:02:00+08:00"
  },
@@ -79,12 +79,12 @@
   "updated_at": "2026-12-30T08:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T02:09:41.293753+00:00",
+  "generated_at_utc": "2026-12-30T02:21:50.878820+00:00",
   "news_raw": 0.75,
   "news_raw_uncapped": 0.75,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (S segment, bullish+bearish)",
-   "pool_items": 208,
+   "pool_items": 207,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -116,7 +116,7 @@
     {
      "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
      "cluster": null,
-     "composite_if_scored": -3.28,
+     "composite_if_scored": -3.26,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -152,7 +152,7 @@
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
      "cluster": null,
-     "composite_if_scored": -1.89,
+     "composite_if_scored": -1.88,
      "hard_event_match": null
     },
     {
@@ -164,13 +164,13 @@
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
      "cluster": null,
-     "composite_if_scored": -2.93,
+     "composite_if_scored": -2.91,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
      "cluster": null,
-     "composite_if_scored": -0.89,
+     "composite_if_scored": -0.88,
      "hard_event_match": null
     },
     {
@@ -194,13 +194,13 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
      "cluster": null,
-     "composite_if_scored": -1.36,
+     "composite_if_scored": -1.35,
      "hard_event_match": null
     },
     {
      "title": "COINTELEGRAPH: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
      "cluster": null,
-     "composite_if_scored": -5.45,
+     "composite_if_scored": -5.42,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -224,7 +224,7 @@
     {
      "title": "BLEEPINGCOMPUTER: Hackers exploit critical RCE flaw in ByteDance AI agent",
      "cluster": null,
-     "composite_if_scored": -3.95,
+     "composite_if_scored": -3.93,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -236,7 +236,7 @@
     {
      "title": "EUROMAIDAN PRESS: Arming Russia has made North Korea richer than ever, and hacking adds billions more. Its hackers stole record $6.95 billion in crypto in 2026",
      "cluster": null,
-     "composite_if_scored": -3.52,
+     "composite_if_scored": -3.5,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -342,7 +342,7 @@
     },
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
-     "composite_if_scored": -1.89,
+     "composite_if_scored": -1.88,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -352,12 +352,12 @@
     },
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
-     "composite_if_scored": -2.93,
+     "composite_if_scored": -2.91,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
-     "composite_if_scored": -0.89,
+     "composite_if_scored": -0.88,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -367,7 +367,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
-     "composite_if_scored": -1.36,
+     "composite_if_scored": -1.35,
      "excluded_reason": "retrospective_old_case:explicit_past_date_01-12"
     }
    ],
@@ -517,9 +517,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T02:09:24.896139+00:00",
+     "last_at_utc": "2026-12-30T02:09:41.293753+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T06:09:24.896139+00:00"
+     "next_allowed_at_utc": "2026-12-30T06:09:41.293753+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -550,9 +550,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T02:09:24.896139+00:00",
+     "last_at_utc": "2026-12-30T02:09:41.293753+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T06:09:24.896139+00:00"
+     "next_allowed_at_utc": "2026-12-30T06:09:41.293753+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -597,9 +597,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T02:09:24.896139+00:00",
+     "last_at_utc": "2026-12-30T02:09:41.293753+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T06:09:24.896139+00:00"
+     "next_allowed_at_utc": "2026-12-30T06:09:41.293753+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -630,15 +630,45 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T02:09:24.896139+00:00",
+     "last_at_utc": "2026-12-30T02:09:41.293753+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T06:09:24.896139+00:00"
+     "next_allowed_at_utc": "2026-12-30T06:09:41.293753+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Zcash 🛡️ (@Zcash): ## Hinoki, the post-quantum zk-SNARK for Zcash's Ironwood Pool :: The Zakura team has announced Hinoki, a post-quantum proving system designed to replace every zk-SNARK in Zcash as part of NU9. :: Unlike a new shielded pool, Hinoki is designed to preserve the existing Ironwood poo",
+    "url": "https://discord.com/channels/978714252934258779/1101553339755413564/1587655153241034904",
+    "published_at": "2026-12-30T02:14:48.012000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T02:14:48.012000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Zcash 🛡️ (@Zcash): ## Hinoki, the post-quantum zk-SNARK for Zcash's Ironwood Pool :: The Zakura team has announced Hinok",
+     "時": "2026-12-30T02:14:48.012000+00:00",
+     "地": null,
+     "物": [
+      "quantum"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "DECRYPT: Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
@@ -828,38 +858,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Lista DAO (@lista_dao): The Hyperithm XRP Vault has been delisted. If you still have a deposit in the vault, your funds are safe and remain fully withdrawable. Go to My Dashboard, find the position, and withdraw. https://lista.org/dashboard",
-    "url": "https://x.com/lista_dao/status/2138077614418079892",
-    "published_at": "2026-12-30T01:00:01.918000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T01:00:01.918000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "xrp-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Lista DAO (@lista_dao): The Hyperithm XRP Vault has been delisted",
-     "時": "2026-12-30T01:00:01.918000+00:00",
-     "地": null,
-     "物": [
-      "xrp"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "FINANCIAL NEWS: Seven crypto firms approach FCA for authorisation ahead of new digital assets regime",
     "url": "https://www.fnlondon.com/articles/seven-crypto-firms-approach-fca-for-authorisation-ahead-of-new-digital-assets-regime-964e07a3",
@@ -1009,7 +1007,7 @@
     "direction_score": -10,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -3.28,
+    "composite_if_scored": -3.26,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1081,7 +1079,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.89,
+    "composite_if_scored": -1.88,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1111,7 +1109,7 @@
     "direction_score": -4,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.93,
+    "composite_if_scored": -2.91,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1126,7 +1124,7 @@
     "direction_score": -6,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.89,
+    "composite_if_scored": -0.88,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1177,7 +1175,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.36,
+    "composite_if_scored": -1.35,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1192,7 +1190,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -5.45,
+    "composite_if_scored": -5.42,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1234,7 +1232,7 @@
     "direction_score": -9,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -3.95,
+    "composite_if_scored": -3.93,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1255,7 +1253,7 @@
     "direction_score": -8,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -3.52,
+    "composite_if_scored": -3.5,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1501,7 +1499,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T02:09:48Z"
+  "generated_at_utc": "2026-12-30T02:22:02Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2341,8 +2339,8 @@
   "since": "2026-12-28",
   "mode": "shadow_record_only",
   "min_n": 10,
-  "sync_status": "quant_api_unreachable:TimeoutError",
-  "updated_at_utc": "2026-12-30T02:10:47.582675+00:00",
+  "sync_status": "synced_from_quant_api",
+  "updated_at_utc": "2026-12-30T02:22:41.080267+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2489,10 +2487,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T02:09:49.256562+00:00",
+  "generated_at_utc": "2026-12-30T02:22:02.472305+00:00",
   "events_total": 602,
-  "events_settled": 592,
-  "events_pending": 10,
+  "events_settled": 593,
+  "events_pending": 9,
   "keywords_tracked": 137,
   "keywords": [
    {
@@ -4128,11 +4126,11 @@
      "hit_rate": 0.625
     },
     "btc_240m": {
-     "n": 7,
-     "mean_ret_pct": 0.7945,
-     "median_ret_pct": 0.9458,
-     "signed_mean_pct": 0.7945,
-     "hit_rate": 0.857
+     "n": 8,
+     "mean_ret_pct": 0.7069,
+     "median_ret_pct": 0.7384,
+     "signed_mean_pct": 0.7069,
+     "hit_rate": 0.875
     },
     "eth_60m": {
      "n": 8,
@@ -4142,14 +4140,14 @@
      "hit_rate": 0.5
     },
     "eth_240m": {
-     "n": 7,
-     "mean_ret_pct": 0.8293,
-     "median_ret_pct": 0.8138,
-     "signed_mean_pct": 0.8293,
-     "hit_rate": 0.857
+     "n": 8,
+     "mean_ret_pct": 0.7257,
+     "median_ret_pct": 0.7404,
+     "signed_mean_pct": 0.7257,
+     "hit_rate": 0.875
     },
-    "suggested_weight": 0.41,
-    "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=0.7945%"
+    "suggested_weight": 0.4,
+    "suggested_basis": "n=8 shrink=0.29 signed_mean_4h=0.7069%"
    },
    {
     "keyword": "crash",
@@ -7537,10 +7535,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-30T01:41:31.437849+00:00",
-   "last_msg_at_utc": "2026-12-30T02:06:24.306728+00:00",
-   "last_item_at_utc": "2026-12-30T02:06:24.381840+00:00",
-   "msgs_total": 8,
-   "items_total": 8,
+   "last_msg_at_utc": "2026-12-30T02:21:33.958438+00:00",
+   "last_item_at_utc": "2026-12-30T02:21:04.989268+00:00",
+   "msgs_total": 13,
+   "items_total": 12,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7839,7 +7837,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T02:09:19Z"
+  "generated_at_utc": "2026-12-30T02:21:37Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

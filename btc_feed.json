@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-30T08:19:14.566006+00:00",
+ "generated_at_utc": "2026-12-30T08:39:12.656422+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": null,
+  "live_at_export": 48765.27,
   "last_closed_close": 48623.19,
   "snapshot_as_of_tpe": "2026-12-30T16:02:00+08:00"
  },
@@ -79,17 +79,17 @@
   "updated_at": "2026-12-30T16:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-30T08:16:58.080329+00:00",
-  "news_raw": 1.35,
-  "news_raw_uncapped": 1.35,
+  "generated_at_utc": "2026-12-30T08:37:01.270376+00:00",
+  "news_raw": 1.13,
+  "news_raw_uncapped": 1.13,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting (T segment, bullish+bearish)",
-   "pool_items": 232,
+   "pool_items": 233,
    "selected_events": 10,
    "selected_cluster_sizes": {
-    "etf-flow": 3
+    "etf-flow": 2
    },
-   "duplicates_suppressed_in_selected_clusters": 2,
+   "duplicates_suppressed_in_selected_clusters": 1,
    "hard_event_excluded_from_scoring": [
     {
      "title": "SOL: Solana 2026 Year in Review & Network Health Report",
@@ -100,7 +100,7 @@
     {
      "title": "TIMES OF INDIA: North Korea stole $6.95 billion in crypto in 2026: How hackers used American tech, stolen videos and ChatGPT in a record theft spree",
      "cluster": null,
-     "composite_if_scored": -2.75,
+     "composite_if_scored": -2.72,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -112,7 +112,7 @@
     {
      "title": "UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
      "cluster": null,
-     "composite_if_scored": -1.11,
+     "composite_if_scored": -1.1,
      "hard_event_match": null
     },
     {
@@ -136,25 +136,25 @@
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
      "cluster": null,
-     "composite_if_scored": -1.59,
+     "composite_if_scored": -1.57,
      "hard_event_match": null
     },
     {
      "title": "Initia 🪢 (@initia): Sunset to Sunrise: Migrating to Ethereum Over the past months, you’ve had to ask us more than once when you’d get access to your funds. We’re sorry we put you in that position. Our first priority is getting assets back to you. Subject to approval and available funding, the Initia",
      "cluster": null,
-     "composite_if_scored": -0.21,
+     "composite_if_scored": -0.2,
      "hard_event_match": null
     },
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
      "cluster": null,
-     "composite_if_scored": -2.45,
+     "composite_if_scored": -2.43,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
      "cluster": null,
-     "composite_if_scored": -0.62,
+     "composite_if_scored": -0.61,
      "hard_event_match": null
     },
     {
@@ -178,13 +178,13 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
      "cluster": null,
-     "composite_if_scored": -0.96,
+     "composite_if_scored": -0.94,
      "hard_event_match": null
     },
     {
      "title": "COINTELEGRAPH: Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
      "cluster": null,
-     "composite_if_scored": -4.57,
+     "composite_if_scored": -4.52,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -208,7 +208,7 @@
     {
      "title": "BLEEPINGCOMPUTER: Hackers exploit critical RCE flaw in ByteDance AI agent",
      "cluster": null,
-     "composite_if_scored": -3.31,
+     "composite_if_scored": -3.28,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -220,7 +220,7 @@
     {
      "title": "EUROMAIDAN PRESS: Arming Russia has made North Korea richer than ever, and hacking adds billions more. Its hackers stole record $6.95 billion in crypto in 2026",
      "cluster": null,
-     "composite_if_scored": -2.95,
+     "composite_if_scored": -2.92,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -232,7 +232,7 @@
     {
      "title": "DECRYPT: FBI Investigates Hack That Stole Code From Google's Most Powerful AI Model",
      "cluster": null,
-     "composite_if_scored": -4.96,
+     "composite_if_scored": -4.91,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -244,7 +244,7 @@
     {
      "title": "UNCHAINED: Initia Foundation Proposes Shutting Down Its Hacked Blockchain for Good",
      "cluster": null,
-     "composite_if_scored": -3.47,
+     "composite_if_scored": -3.43,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -256,7 +256,7 @@
     {
      "title": "COINTELEGRAPH: Solana lender Save to shut down after exploit, citing AI security risks",
      "cluster": null,
-     "composite_if_scored": -5.17,
+     "composite_if_scored": -5.12,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -268,7 +268,7 @@
     {
      "title": "COINTELEGRAPH: Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
      "cluster": "event:strategy:large_buy",
-     "composite_if_scored": 1.73,
+     "composite_if_scored": 1.72,
      "hard_event_match": {
       "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
       "entity": "strategy",
@@ -280,7 +280,7 @@
     {
      "title": "STRAITS: North Korea stole record $9.1 billion in cryptocurrency in 2026: Seoul",
      "cluster": null,
-     "composite_if_scored": -1.67,
+     "composite_if_scored": -1.66,
      "hard_event_match": {
       "title": "CRV: Incident disclosure: CRV/ETH pool clean-up",
       "entity": "unknown",
@@ -292,7 +292,7 @@
     {
      "title": "NEW STRAITS TIMES: North Korea stole record US$7bil in cryptocurrency in 2026",
      "cluster": null,
-     "composite_if_scored": -1.73,
+     "composite_if_scored": -1.71,
      "hard_event_match": {
       "title": "THE BLOCK: Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
       "entity": "unknown",
@@ -340,7 +340,7 @@
     {
      "title": "Grvt (@grvt_io): BREAKING: Alphabet ($GOOGL) says a hacker copied code from two Gemini 4 AI models over Christmas, in its first-ever SEC filing for a material cybersecurity incident, per SEC filings. Google says it has found no sign that customer, user or training data was accessed, and its products",
      "cluster": null,
-     "composite_if_scored": -0.93,
+     "composite_if_scored": -0.91,
      "hard_event_match": null
     },
     {
@@ -365,7 +365,7 @@
     },
     {
      "title": "UNCHAINED: Coinbase's Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
-     "composite_if_scored": -1.11,
+     "composite_if_scored": -1.1,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -375,22 +375,22 @@
     },
     {
      "title": "INIT: Initia Foundation proposes sunsetting Initia L1 and migrating INIT 1:1 to ERC-20 on Ethereum, covering December 16 exploit losses",
-     "composite_if_scored": -1.59,
+     "composite_if_scored": -1.57,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
      "title": "Initia 🪢 (@initia): Sunset to Sunrise: Migrating to Ethereum Over the past months, you’ve had to ask us more than once when you’d get access to your funds. We’re sorry we put you in that position. Our first priority is getting assets back to you. Subject to approval and available funding, the Initia",
-     "composite_if_scored": -0.21,
+     "composite_if_scored": -0.2,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
      "title": "FORBES: Coinbase's Christmas Day Theft And The Cost Of Instant Withdrawals",
-     "composite_if_scored": -2.45,
+     "composite_if_scored": -2.43,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Initia is shutting down its Layer 1 blockchain and migrating its token to Ethereum following three exploits in less than two months. A Tuesday tweet cited the rising costs of securing its network against increasingly AI-assisted attacks. The foundation plans to co",
-     "composite_if_scored": -0.62,
+     "composite_if_scored": -0.61,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-16"
     },
     {
@@ -400,7 +400,7 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase Ventures and Dragonfly-Backed Solana Lending Protocol Save (Formerly Solend) to Shut Down Solana lending protocol Save (formerly Solend) has announced that it is shutting down and has paused deposits and borrowing. Users must repay outstanding loans before Jan",
-     "composite_if_scored": -0.96,
+     "composite_if_scored": -0.94,
      "excluded_reason": "retrospective_old_case:explicit_past_date_01-12"
     },
     {
@@ -415,13 +415,13 @@
     },
     {
      "title": "Grvt (@grvt_io): BREAKING: Alphabet ($GOOGL) says a hacker copied code from two Gemini 4 AI models over Christmas, in its first-ever SEC filing for a material cybersecurity incident, per SEC filings. Google says it has found no sign that customer, user or training data was accessed, and its products",
-     "composite_if_scored": -0.93,
+     "composite_if_scored": -0.91,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     }
    ],
    "retrospective_old_case_excluded_count": 12
   },
-  "news_smoothed": -5.17,
+  "news_smoothed": -4.18,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -532,7 +532,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -5.17,
+    "favorable_score": -4.18,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -548,7 +548,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 5.17,
+    "favorable_score": 4.18,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -565,9 +565,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T08:01:50.459849+00:00",
+     "last_at_utc": "2026-12-30T08:16:58.080329+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T12:01:50.459849+00:00"
+     "next_allowed_at_utc": "2026-12-30T12:16:58.080329+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -581,7 +581,7 @@
     "state_updated_at": "2026-12-30T16:02:00+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 5.17,
+    "favorable_score": 4.18,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -598,9 +598,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T08:01:50.459849+00:00",
+     "last_at_utc": "2026-12-30T08:16:58.080329+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T12:01:50.459849+00:00"
+     "next_allowed_at_utc": "2026-12-30T12:16:58.080329+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -612,7 +612,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -5.17,
+    "favorable_score": -4.18,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -628,7 +628,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 5.17,
+    "favorable_score": 4.18,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -645,9 +645,9 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T08:01:50.459849+00:00",
+     "last_at_utc": "2026-12-30T08:16:58.080329+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T12:01:50.459849+00:00"
+     "next_allowed_at_utc": "2026-12-30T12:16:58.080329+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
@@ -661,7 +661,7 @@
     "state_updated_at": "2026-12-30T16:02:00+08:00"
    },
    "applies_to_current": {
-    "favorable_score": 5.17,
+    "favorable_score": 4.18,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -678,15 +678,75 @@
     "cooldown": {
      "active": false,
      "last_direction": "tighten",
-     "last_at_utc": "2026-12-30T08:01:50.459849+00:00",
+     "last_at_utc": "2026-12-30T08:16:58.080329+00:00",
      "last_pct": 50,
-     "next_allowed_at_utc": "2026-12-30T12:01:50.459849+00:00"
+     "next_allowed_at_utc": "2026-12-30T12:16:58.080329+00:00"
     },
     "suggested_pct": 50,
     "effective_pct": 50
    }
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "BLOOMBERG: Vietnam Allows Local Cryptocurrency Trading After Tough Year for Digital Assets",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-30/vietnam-allows-local-cryptocurrency-trading-after-tough-year-for-digital-assets",
+    "published_at": "2026-12-30T08:26:22.684000+00:00",
+    "source": "bloomberg.com",
+    "direction_score": 0,
+    "authenticity": 85,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T08:26:22.684000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "BLOOMBERG: Vietnam Allows Local Cryptocurrency Trading After Tough Year for Digital Assets",
+     "時": "2026-12-30T08:26:22.684000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "SOSOVALUE: 2026 Stablecoin Supply by Chain: Ethereum vs. Tron",
+    "url": "https://sosovalue.com/blog/2026-stablecoin-supply-ethereum-tron",
+    "published_at": "2026-12-30T08:20:52.802000+00:00",
+    "source": "sosovalue.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-30T08:20:52.802000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "SOSOVALUE: 2026 Stablecoin Supply by Chain: Ethereum vs",
+     "時": "2026-12-30T08:20:52.802000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "COINTELEGRAPH: What EU crypto users need to know about the Jan. 1 tax deadline",
@@ -777,15 +837,15 @@
    },
    {
     "type": "news",
-    "title": "COINTELEGRAPH: Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-    "url": "https://cointelegraph.com/news/bitcoin-etf-inflow-streak-449-million-three-day",
-    "published_at": "2026-12-29T08:29:50.177000+00:00",
-    "source": "cointelegraph.com",
+    "title": "THE STREET: Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
+    "url": "https://www.thestreet.com/crypto/markets/before-the-bell-cuba-strike-fails-to-derail-bitcoin-etf-inflows",
+    "published_at": "2026-12-29T13:27:43.838000+00:00",
+    "source": "thestreet.com",
     "direction_score": 3,
-    "authenticity": 75,
-    "composite": 1.35,
+    "authenticity": 55,
+    "composite": 1.13,
     "cluster": "etf-flow",
-    "cluster_size": 3,
+    "cluster_size": 2,
     "cluster_latest_at": "2026-12-30T08:01:11.449000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
@@ -799,8 +859,8 @@
     ],
     "decomposition": {
      "人": null,
-     "事": "COINTELEGRAPH: Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-     "時": "2026-12-29T08:29:50.177000+00:00",
+     "事": "THE STREET: Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
+     "時": "2026-12-29T13:27:43.838000+00:00",
      "地": null,
      "物": [
       "bitcoin",
@@ -932,69 +992,6 @@
       "exchange"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "TECHINASIA: India probes CoinSwitch over $5b in cross-border crypto flows",
-    "url": "https://www.techinasia.com/news/india-probes-coinswitch-5b-crossborder-crypto-flows",
-    "published_at": "2026-12-30T07:22:25.942000+00:00",
-    "source": "techinasia.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T07:22:25.942000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "TECHINASIA: India probes CoinSwitch over $5b in cross-border crypto flows",
-     "時": "2026-12-30T07:22:25.942000+00:00",
-     "地": [
-      "china"
-     ],
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "Binance Wallet (@BinanceWallet)",
-    "url": "",
-    "published_at": "2026-12-30T07:16:49.475000+00:00",
-    "source": "",
-    "direction_score": 0,
-    "authenticity": 0,
-    "composite": 0.0,
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-30T07:16:49.475000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "binance-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Binance Wallet (@BinanceWallet)",
-     "時": "2026-12-30T07:16:49.475000+00:00",
-     "地": null,
-     "物": [
-      "wallet",
-      "binance"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -1022,7 +1019,7 @@
     "direction_score": -10,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.75,
+    "composite_if_scored": -2.72,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1043,7 +1040,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.11,
+    "composite_if_scored": -1.1,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1094,7 +1091,7 @@
     "direction_score": -5,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.59,
+    "composite_if_scored": -1.57,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1109,7 +1106,7 @@
     "direction_score": -2,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.21,
+    "composite_if_scored": -0.2,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1124,7 +1121,7 @@
     "direction_score": -4,
     "authenticity": 85,
     "composite": 0.0,
-    "composite_if_scored": -2.45,
+    "composite_if_scored": -2.43,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1139,7 +1136,7 @@
     "direction_score": -6,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.62,
+    "composite_if_scored": -0.61,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1190,7 +1187,7 @@
     "direction_score": -8,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.96,
+    "composite_if_scored": -0.94,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1205,7 +1202,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.57,
+    "composite_if_scored": -4.52,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1247,7 +1244,7 @@
     "direction_score": -9,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -3.31,
+    "composite_if_scored": -3.28,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1268,7 +1265,7 @@
     "direction_score": -8,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -2.95,
+    "composite_if_scored": -2.92,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1289,7 +1286,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -4.96,
+    "composite_if_scored": -4.91,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1310,7 +1307,7 @@
     "direction_score": -9,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -3.47,
+    "composite_if_scored": -3.43,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1331,7 +1328,7 @@
     "direction_score": -9,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -5.17,
+    "composite_if_scored": -5.12,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1352,7 +1349,7 @@
     "direction_score": 3,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": 1.73,
+    "composite_if_scored": 1.72,
     "cluster": "event:strategy:large_buy",
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1373,7 +1370,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.67,
+    "composite_if_scored": -1.66,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1394,7 +1391,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.73,
+    "composite_if_scored": -1.71,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1487,7 +1484,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.93,
+    "composite_if_scored": -0.91,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1540,10 +1537,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "binance_vision",
+   "price_source": "okx_fallback",
    "sim_last_bar_utc": "2026-12-30T04:00:00Z",
-   "last_close": 48623.19,
-   "bars": 999
+   "last_close": 48620.2,
+   "bars": 1199
   },
   "summaries": {
    "baseline": {
@@ -1564,7 +1561,7 @@
     "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48596.83,
+     "entry_px": 48598.9,
      "lock_floor": null,
      "news_early_lock": false,
      "news_tighten": false,
@@ -1591,7 +1588,7 @@
     "news_relax_trades": 0,
     "open_position": {
      "dir": -1,
-     "entry_px": 48596.83,
+     "entry_px": 48598.9,
      "lock_floor": null,
      "news_early_lock": false,
      "news_tighten": false,
@@ -1622,7 +1619,7 @@
    }
   },
   "trades": [],
-  "generated_at_utc": "2026-12-30T08:17:20Z"
+  "generated_at_utc": "2026-12-30T08:37:22Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -2496,7 +2493,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-30T08:19:20.069262+00:00",
+  "updated_at_utc": "2026-12-30T08:39:18.651871+00:00",
   "archived_entries": 2,
   "summary": {
    "n_closed": 0,
@@ -2643,10 +2640,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-30T08:17:21.273171+00:00",
+  "generated_at_utc": "2026-12-30T08:37:23.369272+00:00",
   "events_total": 612,
-  "events_settled": 598,
-  "events_pending": 14,
+  "events_settled": 599,
+  "events_pending": 13,
   "keywords_tracked": 142,
   "keywords": [
    {
@@ -3094,11 +3091,11 @@
      "hit_rate": 0.481
     },
     "btc_240m": {
-     "n": 26,
-     "mean_ret_pct": 0.0934,
-     "median_ret_pct": 0.3725,
-     "signed_mean_pct": 0.0934,
-     "hit_rate": 0.769
+     "n": 27,
+     "mean_ret_pct": 0.1448,
+     "median_ret_pct": 0.3831,
+     "signed_mean_pct": 0.1448,
+     "hit_rate": 0.778
     },
     "eth_60m": {
      "n": 27,
@@ -3108,14 +3105,14 @@
      "hit_rate": 0.519
     },
     "eth_240m": {
-     "n": 26,
-     "mean_ret_pct": -0.0017,
-     "median_ret_pct": 0.4683,
-     "signed_mean_pct": -0.0017,
-     "hit_rate": 0.654
+     "n": 27,
+     "mean_ret_pct": 0.0806,
+     "median_ret_pct": 0.4718,
+     "signed_mean_pct": 0.0806,
+     "hit_rate": 0.667
     },
-    "suggested_weight": 0.11,
-    "suggested_basis": "n=26 shrink=0.57 signed_mean_4h=0.0934%"
+    "suggested_weight": 0.17,
+    "suggested_basis": "n=27 shrink=0.57 signed_mean_4h=0.1448%"
    },
    {
     "keyword": "exploit",
@@ -3166,11 +3163,11 @@
      "hit_rate": 0.455
     },
     "btc_240m": {
-     "n": 20,
-     "mean_ret_pct": -0.0516,
-     "median_ret_pct": 0.1145,
-     "signed_mean_pct": 0.0516,
-     "hit_rate": 0.45
+     "n": 21,
+     "mean_ret_pct": 0.0215,
+     "median_ret_pct": 0.1153,
+     "signed_mean_pct": -0.0215,
+     "hit_rate": 0.429
     },
     "eth_60m": {
      "n": 22,
@@ -3180,14 +3177,14 @@
      "hit_rate": 0.318
     },
     "eth_240m": {
-     "n": 20,
-     "mean_ret_pct": -0.0128,
-     "median_ret_pct": 0.0271,
-     "signed_mean_pct": 0.0128,
-     "hit_rate": 0.5
+     "n": 21,
+     "mean_ret_pct": 0.0936,
+     "median_ret_pct": 0.2132,
+     "signed_mean_pct": -0.0936,
+     "hit_rate": 0.476
     },
-    "suggested_weight": -0.05,
-    "suggested_basis": "n=20 shrink=0.50 signed_mean_4h=0.0516%"
+    "suggested_weight": 0.02,
+    "suggested_basis": "n=21 shrink=0.51 signed_mean_4h=-0.0215%"
    },
    {
     "keyword": "sol-sentiment",
@@ -7846,12 +7843,12 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-30T07:14:13.622882+00:00",
-   "last_msg_at_utc": "2026-12-30T08:15:59.574481+00:00",
-   "last_item_at_utc": "2026-12-30T08:15:59.658060+00:00",
-   "msgs_total": 15,
-   "items_total": 15,
-   "reconnects": 0,
+   "connected_at_utc": "2026-12-30T08:37:49.669107+00:00",
+   "last_msg_at_utc": "2026-12-30T08:39:09.554897+00:00",
+   "last_item_at_utc": "2026-12-30T08:39:09.749820+00:00",
+   "msgs_total": 21,
+   "items_total": 21,
+   "reconnects": 4,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
@@ -8149,7 +8146,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-30T08:16:43Z"
+  "generated_at_utc": "2026-12-30T08:39:09Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-31T23:06:41.343522+00:00",
+ "generated_at_utc": "2026-12-31T23:27:56.037647+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49462.14,
+  "live_at_export": 49299.92,
   "last_closed_close": 49342.73,
   "snapshot_as_of_tpe": "2027-01-01T04:02:15+08:00"
  },
@@ -63,7 +63,7 @@
   "updated_at": "2027-01-01T04:02:15+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-31T23:05:49.679850+00:00",
+  "generated_at_utc": "2026-12-31T23:26:28.198110+00:00",
   "news_raw": -1.5,
   "news_raw_uncapped": -1.5,
   "dedup_summary": {
@@ -94,13 +94,13 @@
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
      "cluster": null,
-     "composite_if_scored": -1.5,
+     "composite_if_scored": -1.48,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
      "cluster": null,
-     "composite_if_scored": -0.51,
+     "composite_if_scored": -0.5,
      "hard_event_match": null
     },
     {
@@ -118,7 +118,7 @@
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
      "cluster": null,
-     "composite_if_scored": 0.99,
+     "composite_if_scored": 0.97,
      "hard_event_match": null
     },
     {
@@ -130,13 +130,13 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
      "cluster": null,
-     "composite_if_scored": -1.46,
+     "composite_if_scored": -1.43,
      "hard_event_match": null
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
      "cluster": null,
-     "composite_if_scored": -0.86,
+     "composite_if_scored": -0.84,
      "hard_event_match": null
     },
     {
@@ -171,12 +171,12 @@
     },
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
-     "composite_if_scored": -1.5,
+     "composite_if_scored": -1.48,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
-     "composite_if_scored": -0.51,
+     "composite_if_scored": -0.5,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-06"
     },
     {
@@ -191,7 +191,7 @@
     },
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
-     "composite_if_scored": 0.99,
+     "composite_if_scored": 0.97,
      "excluded_reason": "retrospective_or_statistics:year in review"
     },
     {
@@ -201,12 +201,12 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
-     "composite_if_scored": -1.46,
+     "composite_if_scored": -1.43,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
-     "composite_if_scored": -0.86,
+     "composite_if_scored": -0.84,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-27"
     }
    ],
@@ -233,7 +233,7 @@
    ],
    "quota_excluded_count": 1
   },
-  "news_smoothed": -2.05,
+  "news_smoothed": -1.96,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -280,7 +280,7 @@
    "binance_announce": "ok:10",
    "rss:cointelegraph.com": "ok:15",
    "rss:theblock.co": "ok:15",
-   "rss:decrypt.co": "ok:15"
+   "rss:decrypt.co": "error:TimeoutError"
   },
   "gate_note": "P段（2026-12-27 22:05 CST起跨日重報去重窗7天+日曆舊案排除，Coinbase聖誕舊聞重報不判新硬事件；N段回顧/調查舊案不進top10評分；M段取消Twitter/X硬事件來源，普通評分社群保留；利多硬事件ETF核准/大額買入/監管利多/主權採用，hard_event_direction=bullish/bearish；只抓當日、同事件不進top10評分只計一次）閘門樣本重新累積：672筆+7天、+4h命中>55%、corr>0.15；F–O段不計入；新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock），假設調整只記錄",
   "news_adjustment_applied": false,
@@ -294,7 +294,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.05,
+    "favorable_score": -1.96,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -310,7 +310,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 2.05,
+    "favorable_score": 1.96,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -334,7 +334,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.05,
+    "favorable_score": -1.96,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -350,7 +350,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 2.05,
+    "favorable_score": 1.96,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -737,7 +737,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.5,
+    "composite_if_scored": -1.48,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -752,7 +752,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.51,
+    "composite_if_scored": -0.5,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -797,7 +797,7 @@
     "direction_score": 5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": 0.99,
+    "composite_if_scored": 0.97,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -827,7 +827,7 @@
     "direction_score": -7,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.46,
+    "composite_if_scored": -1.43,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -842,7 +842,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.86,
+    "composite_if_scored": -0.84,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1063,7 +1063,7 @@
     }
    }
   ],
-  "generated_at_utc": "2026-12-31T23:05:59Z"
+  "generated_at_utc": "2026-12-31T23:27:09Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1944,7 +1944,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-31T23:06:45.873202+00:00",
+  "updated_at_utc": "2026-12-31T23:27:59.156920+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -2128,7 +2128,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-31T23:06:00.057737+00:00",
+  "generated_at_utc": "2026-12-31T23:27:12.884915+00:00",
   "events_total": 741,
   "events_settled": 738,
   "events_pending": 3,
@@ -7606,10 +7606,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-31T22:45:34.197767+00:00",
-   "last_msg_at_utc": "2026-12-31T22:50:16.857589+00:00",
-   "last_item_at_utc": "2026-12-31T22:50:11.824990+00:00",
-   "msgs_total": 3,
-   "items_total": 2,
+   "last_msg_at_utc": "2026-12-31T23:13:34.405041+00:00",
+   "last_item_at_utc": "2026-12-31T23:13:34.423977+00:00",
+   "msgs_total": 5,
+   "items_total": 5,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7912,7 +7912,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-31T23:05:41Z"
+  "generated_at_utc": "2026-12-31T23:26:12Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

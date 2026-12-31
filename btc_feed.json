@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-31T14:27:02.954448+00:00",
+ "generated_at_utc": "2026-12-31T14:46:34.324194+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 50831.9,
+  "live_at_export": 50981.75,
   "last_closed_close": 51068.96,
   "snapshot_as_of_tpe": "2026-12-31T20:01:56+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2026-12-31T20:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-31T14:26:04.449969+00:00",
-  "news_raw": 0.45,
-  "news_raw_uncapped": 0.45,
+  "generated_at_utc": "2026-12-31T14:45:44.275761+00:00",
+  "news_raw": -2.85,
+  "news_raw_uncapped": -2.85,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (V segment, bullish+bearish)",
-   "pool_items": 256,
+   "pool_items": 250,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -82,7 +82,7 @@
     {
      "title": "DECRYPT: Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
      "cluster": null,
-     "composite_if_scored": -2.88,
+     "composite_if_scored": -2.85,
      "hard_event_match": null
     },
     {
@@ -94,7 +94,7 @@
     {
      "title": "COINTELEGRAPH: Bittensor co-founder pledges to repay users after $39M hack",
      "cluster": null,
-     "composite_if_scored": -2.17,
+     "composite_if_scored": -2.15,
      "hard_event_match": {
       "title": "KUCOIN: Quantum Computers Have Stolen $0 From Crypto Wallets, but Bittensor's Post-Quantum Upgrade Lost $37M",
       "entity": "kucoin",
@@ -106,19 +106,19 @@
     {
      "title": "Openτensor Foundaτion (@opentensor): Earlier today, an attacker took control of six Bittensor accounts and transferred approximately 229,000 TAO out of five of them. About 159,000 TAO then left the chain through bridges. The attacker exploited a wallet migration feature introduced on December 10 tha",
      "cluster": null,
-     "composite_if_scored": -0.54,
+     "composite_if_scored": -0.53,
      "hard_event_match": null
     },
     {
      "title": "Tradoor.io - Options Trading Made Easy (@tradoor_io): 🌍 Crypto 2026: A Year in Review 2026 was a year of major progress for crypto. From growing institutional adoption and regulated 24/7 derivatives trading to faster blockchain infrastructure, the industry laid a stronger foundation for growth in 20",
      "cluster": null,
-     "composite_if_scored": 0.58,
+     "composite_if_scored": 0.57,
      "hard_event_match": null
     },
     {
      "title": "KUCOIN: Quantum Computers Have Stolen $0 From Crypto Wallets, but Bittensor's Post-Quantum Upgrade Lost $37M",
      "cluster": "event:kucoin:hack_loss",
-     "composite_if_scored": -1.35,
+     "composite_if_scored": -1.34,
      "hard_event_match": {
       "title": "KUCOIN: Quantum Computers Have Stolen $0 From Crypto Wallets, but Bittensor's Post-Quantum Upgrade Lost $37M",
       "entity": "kucoin",
@@ -173,7 +173,7 @@
     },
     {
      "title": "DECRYPT: Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
-     "composite_if_scored": -2.88,
+     "composite_if_scored": -2.85,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -183,12 +183,12 @@
     },
     {
      "title": "Openτensor Foundaτion (@opentensor): Earlier today, an attacker took control of six Bittensor accounts and transferred approximately 229,000 TAO out of five of them. About 159,000 TAO then left the chain through bridges. The attacker exploited a wallet migration feature introduced on December 10 tha",
-     "composite_if_scored": -0.54,
+     "composite_if_scored": -0.53,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-10"
     },
     {
      "title": "Tradoor.io - Options Trading Made Easy (@tradoor_io): 🌍 Crypto 2026: A Year in Review 2026 was a year of major progress for crypto. From growing institutional adoption and regulated 24/7 derivatives trading to faster blockchain infrastructure, the industry laid a stronger foundation for growth in 20",
-     "composite_if_scored": 0.58,
+     "composite_if_scored": 0.57,
      "excluded_reason": "retrospective_or_statistics:year in review"
     },
     {
@@ -231,24 +231,12 @@
     "altcoin": 2,
     "etf": 1,
     "hack_security": 1,
-    "other": 5,
-    "whale_buy": 1
+    "other": 6
    },
-   "quota_excluded_from_scoring": [
-    {
-     "title": "FORTUNE: Current price of Ethereum for December 31, 2026",
-     "category": "altcoin",
-     "composite_if_scored": 0.0,
-     "quota_excluded": {
-      "category": "altcoin",
-      "cap": 2,
-      "reason": "U段類別配額 altcoin<=2 已滿"
-     }
-    }
-   ],
-   "quota_excluded_count": 1
+   "quota_excluded_from_scoring": [],
+   "quota_excluded_count": 0
   },
-  "news_smoothed": -0.71,
+  "news_smoothed": -1.04,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -309,7 +297,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.71,
+    "favorable_score": -1.04,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -325,7 +313,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.71,
+    "favorable_score": 1.04,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -349,7 +337,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.71,
+    "favorable_score": -1.04,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -365,7 +353,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.71,
+    "favorable_score": 1.04,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -384,6 +372,71 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "BLEEPINGCOMPUTER: Zoho confirms data breach after hackers compromise employee accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
+    "published_at": "2026-12-31T14:45:31.920000+00:00",
+    "source": "bleepingcomputer.com",
+    "direction_score": -8,
+    "authenticity": 45,
+    "composite": -3.6,
+    "category": "hack_security",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T14:45:31.920000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-breach",
+     "-hackers",
+     "cybersec-neutral",
+     "-cybersec-event"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "BLEEPINGCOMPUTER: Zoho confirms data breach after hackers compromise employee accounts",
+     "時": "2026-12-31T14:45:31.920000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "CoinDesk (@CoinDesk): Institutional adoption of crypto is “dramatically different” and “much stickier” than it once was, says @ThomasUhm of QRT, at Consensus Hong Kong. 32 DAYS until the people driving institutional adoption are back.",
+    "url": "https://x.com/CoinDesk/status/2138645099710222681",
+    "published_at": "2026-12-31T14:35:00.930000+00:00",
+    "source": "x.com",
+    "direction_score": 3,
+    "authenticity": 25,
+    "composite": 0.75,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T14:35:00.930000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+adoption"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "CoinDesk (@CoinDesk): Institutional adoption of crypto is “dramatically different” and “much stickier” than it once was,",
+     "時": "2026-12-31T14:35:00.930000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "social",
     "title": "Lorenzo Protocol (@LorenzoProtocol): 2026 has been a year of significant milestones and expansion for Lorenzo Protocol $BANK. We expanded our OTF ecosystem with sUSD1+ OTF going live on Plume Mainnet in January and the launch of BNB+ OTF. We also introduced Lorenzo Earn with PancakeLP Vault as its f",
@@ -511,39 +564,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "SOON - Solana Optimistic Network (Mainnet Arc) (@soon_svm): Here’s to everything we’ve built, everything we’ve learned, and everything still ahead of us. Thank you for being part of the SOON journey in 2026. ❤️ Wishing you a year filled with new opportunities, good health, and even better memories. ",
-    "url": "https://x.com/soon_svm/status/2138640210057666920",
-    "published_at": "2026-12-31T14:15:35.136000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "category": "altcoin",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T14:15:35.136000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "sol-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "SOON - Solana Optimistic Network (Mainnet Arc) (@soon_svm): Here’s to everything we’ve built, everything we’ve learned, ",
-     "時": "2026-12-31T14:15:35.136000+00:00",
-     "地": null,
-     "物": [
-      "solana"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "Donald J. Trump (@realDonaldTrump)",
     "url": "",
@@ -636,17 +656,17 @@
    },
    {
     "type": "news",
-    "title": "CROWDFUNDINSIDER: BitMart Liquidators and Founder Sheldon Xia Argue Over Unauthorized Crypto Transfers as Withdrawals Remain Frozen Ahead of January Hearing",
-    "url": "https://www.crowdfundinsider.com/2026/12/333155-bitmart-liquidators-and-founder-sheldon-xia-argue-over-unauthorized-crypto-transfers-as-withdrawals-remain-frozen-ahead-of-january-hearing",
-    "published_at": "2026-12-31T13:42:28.228000+00:00",
-    "source": "crowdfundinsider.com",
-    "direction_score": -3,
+    "title": "FORTUNE: Current price of Ethereum for December 31, 2026",
+    "url": "https://fortune.com/article/price-of-ethereum-12-31-2026",
+    "published_at": "2026-12-31T14:00:19.946000+00:00",
+    "source": "fortune.com",
+    "direction_score": 0,
     "authenticity": 45,
-    "composite": -1.35,
-    "category": "hack_security",
+    "composite": 0.0,
+    "category": "altcoin",
     "cluster": null,
     "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T13:42:28.228000+00:00",
+    "cluster_latest_at": "2026-12-31T14:00:19.946000+00:00",
     "dedup_factor": 1.0,
     "is_cluster_representative": true,
     "hard_event": false,
@@ -655,47 +675,15 @@
     "composite_if_scored": null,
     "hard_event_match": null,
     "keyword_hits": [
-     "-unauthorized"
+     "eth-neutral"
     ],
     "decomposition": {
      "人": null,
-     "事": "CROWDFUNDINSIDER: BitMart Liquidators and Founder Sheldon Xia Argue Over Unauthorized Crypto Transfers as Withdrawals Re",
-     "時": "2026-12-31T13:42:28.228000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "CROWDFUNDINSIDER: Kazakhstan Begins Channeling Locally Mined Bitcoin (BTC) into National State Crypto Reserve via Strategic Mining Program",
-    "url": "https://www.crowdfundinsider.com/2026/12/333162-kazakhstan-begins-channeling-locally-mined-bitcoin-btc-into-national-state-crypto-reserve-via-strategic-mining-program",
-    "published_at": "2026-12-31T13:41:12.183000+00:00",
-    "source": "crowdfundinsider.com",
-    "direction_score": 4,
-    "authenticity": 45,
-    "composite": 1.8,
-    "category": "whale_buy",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T13:41:12.183000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+state crypto reserve"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "CROWDFUNDINSIDER: Kazakhstan Begins Channeling Locally Mined Bitcoin (BTC) into National State Crypto Reserve via Strate",
-     "時": "2026-12-31T13:41:12.183000+00:00",
+     "事": "FORTUNE: Current price of Ethereum for December 31, 2026",
+     "時": "2026-12-31T14:00:19.946000+00:00",
      "地": null,
      "物": [
-      "bitcoin",
-      "btc"
+      "ethereum"
      ]
     }
    }
@@ -725,7 +713,7 @@
     "direction_score": -7,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.88,
+    "composite_if_scored": -2.85,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -755,7 +743,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.17,
+    "composite_if_scored": -2.15,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -776,7 +764,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.54,
+    "composite_if_scored": -0.53,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -791,7 +779,7 @@
     "direction_score": 3,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": 0.58,
+    "composite_if_scored": 0.57,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -806,7 +794,7 @@
     "direction_score": -3,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.35,
+    "composite_if_scored": -1.34,
     "cluster": "event:kucoin:hack_loss",
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1086,7 +1074,7 @@
     "news_trigger_smoothed": {}
    }
   ],
-  "generated_at_utc": "2026-12-31T14:26:16Z"
+  "generated_at_utc": "2026-12-31T14:45:51Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1968,7 +1956,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-31T14:27:08.680846+00:00",
+  "updated_at_utc": "2026-12-31T14:46:39.131061+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -2152,9 +2140,9 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-31T14:26:20.527269+00:00",
-  "events_total": 726,
-  "events_settled": 704,
+  "generated_at_utc": "2026-12-31T14:45:51.450215+00:00",
+  "events_total": 728,
+  "events_settled": 706,
   "events_pending": 22,
   "keywords_tracked": 150,
   "keywords": [
@@ -2740,11 +2728,11 @@
     "current_weight": 3,
     "n_events": 25,
     "btc_60m": {
-     "n": 24,
-     "mean_ret_pct": 0.436,
-     "median_ret_pct": 0.2789,
-     "signed_mean_pct": 0.436,
-     "hit_rate": 0.708
+     "n": 25,
+     "mean_ret_pct": 0.4325,
+     "median_ret_pct": 0.3504,
+     "signed_mean_pct": 0.4325,
+     "hit_rate": 0.72
     },
     "btc_240m": {
      "n": 22,
@@ -2754,11 +2742,11 @@
      "hit_rate": 0.727
     },
     "eth_60m": {
-     "n": 24,
-     "mean_ret_pct": 0.5076,
-     "median_ret_pct": 0.361,
-     "signed_mean_pct": 0.5076,
-     "hit_rate": 0.708
+     "n": 25,
+     "mean_ret_pct": 0.5167,
+     "median_ret_pct": 0.4042,
+     "signed_mean_pct": 0.5167,
+     "hit_rate": 0.72
     },
     "eth_240m": {
      "n": 22,
@@ -2987,6 +2975,42 @@
     "suggested_basis": "n=21 shrink=0.51 signed_mean_4h=-0.0661%"
    },
    {
+    "keyword": "hackers",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 19,
+    "btc_60m": {
+     "n": 18,
+     "mean_ret_pct": 0.0096,
+     "median_ret_pct": 0.0741,
+     "signed_mean_pct": -0.0096,
+     "hit_rate": 0.333
+    },
+    "btc_240m": {
+     "n": 18,
+     "mean_ret_pct": 0.1505,
+     "median_ret_pct": 0.088,
+     "signed_mean_pct": -0.1505,
+     "hit_rate": 0.333
+    },
+    "eth_60m": {
+     "n": 18,
+     "mean_ret_pct": 0.0542,
+     "median_ret_pct": 0.1573,
+     "signed_mean_pct": -0.0542,
+     "hit_rate": 0.222
+    },
+    "eth_240m": {
+     "n": 18,
+     "mean_ret_pct": 0.2894,
+     "median_ret_pct": 0.3475,
+     "signed_mean_pct": -0.2894,
+     "hit_rate": 0.167
+    },
+    "suggested_weight": 0.14,
+    "suggested_basis": "n=18 shrink=0.47 signed_mean_4h=-0.1505%"
+   },
+   {
     "keyword": "xrp-sentiment",
     "direction": 1,
     "current_weight": 2,
@@ -3021,42 +3045,6 @@
     },
     "suggested_weight": 0.19,
     "suggested_basis": "n=17 shrink=0.46 signed_mean_4h=0.2098%"
-   },
-   {
-    "keyword": "hackers",
-    "direction": -1,
-    "current_weight": -4,
-    "n_events": 18,
-    "btc_60m": {
-     "n": 18,
-     "mean_ret_pct": 0.0096,
-     "median_ret_pct": 0.0741,
-     "signed_mean_pct": -0.0096,
-     "hit_rate": 0.333
-    },
-    "btc_240m": {
-     "n": 18,
-     "mean_ret_pct": 0.1505,
-     "median_ret_pct": 0.088,
-     "signed_mean_pct": -0.1505,
-     "hit_rate": 0.333
-    },
-    "eth_60m": {
-     "n": 18,
-     "mean_ret_pct": 0.0542,
-     "median_ret_pct": 0.1573,
-     "signed_mean_pct": -0.0542,
-     "hit_rate": 0.222
-    },
-    "eth_240m": {
-     "n": 18,
-     "mean_ret_pct": 0.2894,
-     "median_ret_pct": 0.3475,
-     "signed_mean_pct": -0.2894,
-     "hit_rate": 0.167
-    },
-    "suggested_weight": 0.14,
-    "suggested_basis": "n=18 shrink=0.47 signed_mean_4h=-0.1505%"
    },
    {
     "keyword": "bought",
@@ -3179,11 +3167,11 @@
      "hit_rate": 0.333
     },
     "btc_240m": {
-     "n": 14,
-     "mean_ret_pct": 0.1225,
-     "median_ret_pct": 0.1347,
-     "signed_mean_pct": -0.1225,
-     "hit_rate": 0.429
+     "n": 15,
+     "mean_ret_pct": 0.1081,
+     "median_ret_pct": 0.0199,
+     "signed_mean_pct": -0.1081,
+     "hit_rate": 0.467
     },
     "eth_60m": {
      "n": 15,
@@ -3193,14 +3181,14 @@
      "hit_rate": 0.333
     },
     "eth_240m": {
-     "n": 14,
-     "mean_ret_pct": 0.2816,
-     "median_ret_pct": 0.2922,
-     "signed_mean_pct": -0.2816,
-     "hit_rate": 0.214
+     "n": 15,
+     "mean_ret_pct": 0.2926,
+     "median_ret_pct": 0.3617,
+     "signed_mean_pct": -0.2926,
+     "hit_rate": 0.2
     },
-    "suggested_weight": 0.1,
-    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=-0.1225%"
+    "suggested_weight": 0.09,
+    "suggested_basis": "n=15 shrink=0.43 signed_mean_4h=-0.1081%"
    },
    {
     "keyword": "xrp-sentiment",
@@ -3347,6 +3335,42 @@
     "suggested_basis": "n=13 shrink=0.39 signed_mean_4h=0.1915%"
    },
    {
+    "keyword": "breach",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 12,
+    "btc_60m": {
+     "n": 11,
+     "mean_ret_pct": -0.2125,
+     "median_ret_pct": -0.0099,
+     "signed_mean_pct": 0.2125,
+     "hit_rate": 0.545
+    },
+    "btc_240m": {
+     "n": 11,
+     "mean_ret_pct": -0.3108,
+     "median_ret_pct": 0.0008,
+     "signed_mean_pct": 0.3108,
+     "hit_rate": 0.455
+    },
+    "eth_60m": {
+     "n": 11,
+     "mean_ret_pct": -0.1828,
+     "median_ret_pct": 0.0406,
+     "signed_mean_pct": 0.1828,
+     "hit_rate": 0.455
+    },
+    "eth_240m": {
+     "n": 11,
+     "mean_ret_pct": -0.2796,
+     "median_ret_pct": 0.0748,
+     "signed_mean_pct": 0.2796,
+     "hit_rate": 0.455
+    },
+    "suggested_weight": -0.22,
+    "suggested_basis": "n=11 shrink=0.35 signed_mean_4h=0.3108%"
+   },
+   {
     "keyword": "exchange-withdrawal",
     "direction": 1,
     "current_weight": 3,
@@ -3491,42 +3515,6 @@
     "suggested_basis": "n=11 shrink=0.35 signed_mean_4h=0.3554%"
    },
    {
-    "keyword": "breach",
-    "direction": -1,
-    "current_weight": -4,
-    "n_events": 11,
-    "btc_60m": {
-     "n": 11,
-     "mean_ret_pct": -0.2125,
-     "median_ret_pct": -0.0099,
-     "signed_mean_pct": 0.2125,
-     "hit_rate": 0.545
-    },
-    "btc_240m": {
-     "n": 11,
-     "mean_ret_pct": -0.3108,
-     "median_ret_pct": 0.0008,
-     "signed_mean_pct": 0.3108,
-     "hit_rate": 0.455
-    },
-    "eth_60m": {
-     "n": 11,
-     "mean_ret_pct": -0.1828,
-     "median_ret_pct": 0.0406,
-     "signed_mean_pct": 0.1828,
-     "hit_rate": 0.455
-    },
-    "eth_240m": {
-     "n": 11,
-     "mean_ret_pct": -0.2796,
-     "median_ret_pct": 0.0748,
-     "signed_mean_pct": 0.2796,
-     "hit_rate": 0.455
-    },
-    "suggested_weight": -0.22,
-    "suggested_basis": "n=11 shrink=0.35 signed_mean_4h=0.3108%"
-   },
-   {
     "keyword": "sell-off",
     "direction": -1,
     "current_weight": -3,
@@ -3633,6 +3621,78 @@
     },
     "suggested_weight": 0.26,
     "suggested_basis": "n=10 shrink=0.33 signed_mean_4h=-0.3869%"
+   },
+   {
+    "keyword": "adoption",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 10,
+    "btc_60m": {
+     "n": 9,
+     "mean_ret_pct": -0.4673,
+     "median_ret_pct": -0.3427,
+     "signed_mean_pct": -0.4673,
+     "hit_rate": 0.111
+    },
+    "btc_240m": {
+     "n": 9,
+     "mean_ret_pct": -0.3178,
+     "median_ret_pct": -0.3818,
+     "signed_mean_pct": -0.3178,
+     "hit_rate": 0.222
+    },
+    "eth_60m": {
+     "n": 9,
+     "mean_ret_pct": -0.5459,
+     "median_ret_pct": -0.4057,
+     "signed_mean_pct": -0.5459,
+     "hit_rate": 0.222
+    },
+    "eth_240m": {
+     "n": 9,
+     "mean_ret_pct": -0.246,
+     "median_ret_pct": -0.0991,
+     "signed_mean_pct": -0.246,
+     "hit_rate": 0.444
+    },
+    "suggested_weight": -0.2,
+    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=-0.3178%"
+   },
+   {
+    "keyword": "cybersec-event",
+    "direction": -1,
+    "current_weight": -3,
+    "n_events": 10,
+    "btc_60m": {
+     "n": 9,
+     "mean_ret_pct": -0.3845,
+     "median_ret_pct": -0.3846,
+     "signed_mean_pct": 0.3845,
+     "hit_rate": 0.556
+    },
+    "btc_240m": {
+     "n": 9,
+     "mean_ret_pct": -0.5824,
+     "median_ret_pct": -0.0774,
+     "signed_mean_pct": 0.5824,
+     "hit_rate": 0.556
+    },
+    "eth_60m": {
+     "n": 9,
+     "mean_ret_pct": -0.4424,
+     "median_ret_pct": -0.3047,
+     "signed_mean_pct": 0.4424,
+     "hit_rate": 0.667
+    },
+    "eth_240m": {
+     "n": 9,
+     "mean_ret_pct": -0.6536,
+     "median_ret_pct": -0.1526,
+     "signed_mean_pct": 0.6536,
+     "hit_rate": 0.556
+    },
+    "suggested_weight": -0.36,
+    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=0.5824%"
    },
    {
     "keyword": "sold",
@@ -3815,78 +3875,6 @@
     "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=-0.0681%"
    },
    {
-    "keyword": "adoption",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 9,
-    "btc_60m": {
-     "n": 9,
-     "mean_ret_pct": -0.4673,
-     "median_ret_pct": -0.3427,
-     "signed_mean_pct": -0.4673,
-     "hit_rate": 0.111
-    },
-    "btc_240m": {
-     "n": 9,
-     "mean_ret_pct": -0.3178,
-     "median_ret_pct": -0.3818,
-     "signed_mean_pct": -0.3178,
-     "hit_rate": 0.222
-    },
-    "eth_60m": {
-     "n": 9,
-     "mean_ret_pct": -0.5459,
-     "median_ret_pct": -0.4057,
-     "signed_mean_pct": -0.5459,
-     "hit_rate": 0.222
-    },
-    "eth_240m": {
-     "n": 9,
-     "mean_ret_pct": -0.246,
-     "median_ret_pct": -0.0991,
-     "signed_mean_pct": -0.246,
-     "hit_rate": 0.444
-    },
-    "suggested_weight": -0.2,
-    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=-0.3178%"
-   },
-   {
-    "keyword": "cybersec-event",
-    "direction": -1,
-    "current_weight": -3,
-    "n_events": 9,
-    "btc_60m": {
-     "n": 9,
-     "mean_ret_pct": -0.3845,
-     "median_ret_pct": -0.3846,
-     "signed_mean_pct": 0.3845,
-     "hit_rate": 0.556
-    },
-    "btc_240m": {
-     "n": 9,
-     "mean_ret_pct": -0.5824,
-     "median_ret_pct": -0.0774,
-     "signed_mean_pct": 0.5824,
-     "hit_rate": 0.556
-    },
-    "eth_60m": {
-     "n": 9,
-     "mean_ret_pct": -0.4424,
-     "median_ret_pct": -0.3047,
-     "signed_mean_pct": 0.4424,
-     "hit_rate": 0.667
-    },
-    "eth_240m": {
-     "n": 9,
-     "mean_ret_pct": -0.6536,
-     "median_ret_pct": -0.1526,
-     "signed_mean_pct": 0.6536,
-     "hit_rate": 0.556
-    },
-    "suggested_weight": -0.36,
-    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=0.5824%"
-   },
-   {
     "keyword": "fraud",
     "direction": -1,
     "current_weight": -4,
@@ -3899,11 +3887,11 @@
      "hit_rate": 0.444
     },
     "btc_240m": {
-     "n": 8,
-     "mean_ret_pct": -0.25,
-     "median_ret_pct": -0.2136,
-     "signed_mean_pct": 0.25,
-     "hit_rate": 0.625
+     "n": 9,
+     "mean_ret_pct": -0.2131,
+     "median_ret_pct": -0.1696,
+     "signed_mean_pct": 0.2131,
+     "hit_rate": 0.556
     },
     "eth_60m": {
      "n": 9,
@@ -3913,14 +3901,14 @@
      "hit_rate": 0.333
     },
     "eth_240m": {
-     "n": 8,
-     "mean_ret_pct": -0.3109,
-     "median_ret_pct": -0.2944,
-     "signed_mean_pct": 0.3109,
-     "hit_rate": 0.625
+     "n": 9,
+     "mean_ret_pct": -0.2005,
+     "median_ret_pct": -0.1062,
+     "signed_mean_pct": 0.2005,
+     "hit_rate": 0.556
     },
-    "suggested_weight": -0.14,
-    "suggested_basis": "n=8 shrink=0.29 signed_mean_4h=0.25%"
+    "suggested_weight": -0.13,
+    "suggested_basis": "n=9 shrink=0.31 signed_mean_4h=0.2131%"
    },
    {
     "keyword": "etfs shed",
@@ -4612,11 +4600,11 @@
     "current_weight": -3,
     "n_events": 6,
     "btc_60m": {
-     "n": 5,
-     "mean_ret_pct": 0.0068,
-     "median_ret_pct": 0.1155,
-     "signed_mean_pct": -0.0068,
-     "hit_rate": 0.4
+     "n": 6,
+     "mean_ret_pct": 0.0578,
+     "median_ret_pct": 0.2141,
+     "signed_mean_pct": -0.0578,
+     "hit_rate": 0.333
     },
     "btc_240m": {
      "n": 5,
@@ -4626,11 +4614,11 @@
      "hit_rate": 0.2
     },
     "eth_60m": {
-     "n": 5,
-     "mean_ret_pct": -0.0148,
-     "median_ret_pct": 0.0472,
-     "signed_mean_pct": 0.0148,
-     "hit_rate": 0.4
+     "n": 6,
+     "mean_ret_pct": 0.0829,
+     "median_ret_pct": 0.2308,
+     "signed_mean_pct": -0.0829,
+     "hit_rate": 0.333
     },
     "eth_240m": {
      "n": 5,
@@ -5224,11 +5212,11 @@
     "current_weight": 4,
     "n_events": 4,
     "btc_60m": {
-     "n": 3,
-     "mean_ret_pct": -0.0332,
-     "median_ret_pct": 0.0367,
-     "signed_mean_pct": -0.0332,
-     "hit_rate": 0.667
+     "n": 4,
+     "mean_ret_pct": 0.0602,
+     "median_ret_pct": 0.1564,
+     "signed_mean_pct": 0.0602,
+     "hit_rate": 0.75
     },
     "btc_240m": {
      "n": 3,
@@ -5238,11 +5226,11 @@
      "hit_rate": 0.333
     },
     "eth_60m": {
-     "n": 3,
-     "mean_ret_pct": -0.1011,
-     "median_ret_pct": -0.0135,
-     "signed_mean_pct": -0.1011,
-     "hit_rate": 0.333
+     "n": 4,
+     "mean_ret_pct": 0.072,
+     "median_ret_pct": 0.1181,
+     "signed_mean_pct": 0.072,
+     "hit_rate": 0.5
     },
     "eth_240m": {
      "n": 3,
@@ -7621,11 +7609,11 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-31T13:25:39.729941+00:00",
-   "last_msg_at_utc": "2026-12-31T14:22:03.164193+00:00",
-   "last_item_at_utc": "2026-12-31T14:21:55.779710+00:00",
-   "msgs_total": 21,
-   "items_total": 20,
+   "connected_at_utc": "2026-12-31T14:35:42.504353+00:00",
+   "last_msg_at_utc": "2026-12-31T14:45:36.300177+00:00",
+   "last_item_at_utc": "2026-12-31T14:45:36.377613+00:00",
+   "msgs_total": 2,
+   "items_total": 2,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7928,7 +7916,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-31T14:25:53Z"
+  "generated_at_utc": "2026-12-31T14:45:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

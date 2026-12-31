@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-31T17:46:36.188932+00:00",
+ "generated_at_utc": "2026-12-31T17:55:47.010435+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49204.96,
+  "live_at_export": 49064.6,
   "last_closed_close": 49647.44,
   "snapshot_as_of_tpe": "2027-01-01T00:01:55+08:00"
  },
@@ -1515,36 +1515,20 @@
   "interval": "4h",
   "strategy": "ETH forward shadow: 4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 user approved; shadow only, BTC main untouched)",
   "start_equity_usdt": 10000.0,
-  "equity_usdt": 9895.375886964415,
-  "equity_cost2_usdt": 9891.721383832988,
+  "equity_usdt": 9792.767026722851,
+  "equity_cost2_usdt": 9785.49666701272,
   "peak_equity_usdt": 10000.0,
-  "max_drawdown": -0.010462411303558516,
-  "position": {
-   "dir": 1,
-   "entry_open_ms": 1798689600000,
-   "entry_px": 1645.06,
-   "hard_stop": 1582.7091113096503,
-   "extreme_close": 1645.73,
-   "trail_px": 1572.1575498171615,
-   "trail_px_base": 1572.1575498171615,
-   "trail_px_news": null,
-   "news_adj": null,
-   "lock_floor": null,
-   "peak_profit_px": 0.6700000000000728,
-   "notional_frac": 0.26383906220964787,
-   "atr_signal": 31.175444345174842,
-   "signal_open_ms": 1798675200000,
-   "exit_binding": "atr_trail"
-  },
+  "max_drawdown": -0.02072329732771483,
+  "position": null,
   "pending_entry": null,
   "pending_exit": null,
   "stats": {
-   "trades": 1,
+   "trades": 2,
    "wins": 0,
-   "sum_net_ret": -0.04008034826683031,
-   "sum_net_ret_cost2": -0.04148034826683031,
-   "cur_losing_streak": 1,
-   "longest_losing_streak": 1
+   "sum_net_ret": -0.07938224162655558,
+   "sum_net_ret_cost2": -0.08218224162655557,
+   "cur_losing_streak": 2,
+   "longest_losing_streak": 2
   },
   "bollinger": {
    "upper": 1646.54,
@@ -1565,29 +1549,8 @@
    "start_equity": 10000.0,
    "note": "ETH前瞻影子帳10000乾淨起算，只記錄不下單；同BTC 4h+lock口徑；不干擾BTC主帳；新聞未套用；歷史回測ETH期望值與BTC相當、近期更強，非前瞻證明"
   },
-  "updated_at": "2027-01-01T00:01:59+08:00",
+  "updated_at": "2027-01-01T01:55:32+08:00",
   "recent_events": [
-   {
-    "ts": "2026-12-29T12:01:58+08:00",
-    "event": "trail_update",
-    "symbol": "ETHUSDT",
-    "tf": "4h",
-    "bar_open_utc": "2026-12-29T00:00:00+00:00",
-    "dir": -1,
-    "close": 1583.15,
-    "extreme_close": 1528.65,
-    "trail_px": 1596.99,
-    "trail_px_base": 1596.99,
-    "base_would_exit": false,
-    "news_adj": null,
-    "hard_stop": 1589.66,
-    "trail_px_news": null,
-    "lock_floor": null,
-    "lock_activated": false,
-    "peak_profit_px": 2.36,
-    "exit_binding": "atr_trail",
-    "news_would_exit": null
-   },
    {
     "ts": "2026-12-29T16:02:02+08:00",
     "event": "trail_update",
@@ -1855,6 +1818,42 @@
     "peak_profit_px": 0.67,
     "exit_binding": "atr_trail",
     "news_would_exit": null
+   },
+   {
+    "ts": "2027-01-01T01:55:32+08:00",
+    "event": "exit_fill",
+    "symbol": "ETHUSDT",
+    "tf": "4h",
+    "bar_open_utc": "2026-12-31T16:00:00+00:00",
+    "dir": 1,
+    "reason": "hard_stop_intraday_5m",
+    "entry_px": 1645.06,
+    "exit_px": 1582.71,
+    "entry_bar_utc": "2026-12-31T04:00:00+00:00",
+    "gross_ret": -0.037902,
+    "net_ret": -0.039302,
+    "net_ret_cost2": -0.040702,
+    "notional_frac": 0.263839,
+    "pnl_usdt": -102.61,
+    "pnl_usdt_cost2": -106.22,
+    "equity_after": 9792.77,
+    "equity_cost2_after": 9785.5,
+    "trail_px_effective": 1572.16,
+    "trail_px_base": 1572.16,
+    "trail_px_news": null,
+    "lock_floor": null,
+    "lock_activated": false,
+    "peak_profit_px": 0.67,
+    "capture_rate": -93.061,
+    "news_adj": null,
+    "drawdown": -0.020723,
+    "settle_basis": "hard_stop_price",
+    "check_live_px": 1580.21,
+    "delay_slippage_px": 2.5,
+    "delay_slippage_usdt": 3.97,
+    "guard_trigger_px": null,
+    "guard_trigger_ts_utc": null,
+    "delay_sec": null
    }
   ]
  },
@@ -1864,7 +1863,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-31T17:46:41.077399+00:00",
+  "updated_at_utc": "2026-12-31T17:55:49.261124+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -7810,7 +7809,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-31T17:45:38Z"
+  "generated_at_utc": "2026-12-31T17:55:35Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

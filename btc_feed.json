@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-31T18:06:44.149241+00:00",
+ "generated_at_utc": "2026-12-31T18:26:43.840011+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49129.1,
+  "live_at_export": 49125.11,
   "last_closed_close": 49647.44,
   "snapshot_as_of_tpe": "2027-01-01T00:01:55+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2027-01-01T00:01:55+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-31T18:05:49.753991+00:00",
+  "generated_at_utc": "2026-12-31T18:25:58.363172+00:00",
   "news_raw": -3.6,
   "news_raw_uncapped": -3.6,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (V segment, bullish+bearish)",
-   "pool_items": 243,
+   "pool_items": 242,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -76,13 +76,13 @@
     {
      "title": "Openτensor Foundaτion (@opentensor): Earlier today, an attacker took control of six Bittensor accounts and transferred approximately 229,000 TAO out of five of them. About 159,000 TAO then left the chain through bridges. The attacker exploited a wallet migration feature introduced on December 10 tha",
      "cluster": null,
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.43,
      "hard_event_match": null
     },
     {
      "title": "Tradoor.io - Options Trading Made Easy (@tradoor_io): 🌍 Crypto 2026: A Year in Review 2026 was a year of major progress for crypto. From growing institutional adoption and regulated 24/7 derivatives trading to faster blockchain infrastructure, the industry laid a stronger foundation for growth in 20",
      "cluster": null,
-     "composite_if_scored": 0.47,
+     "composite_if_scored": 0.46,
      "hard_event_match": null
     },
     {
@@ -100,13 +100,13 @@
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
      "cluster": null,
-     "composite_if_scored": -1.73,
+     "composite_if_scored": -1.71,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
      "cluster": null,
-     "composite_if_scored": -0.68,
+     "composite_if_scored": -0.66,
      "hard_event_match": null
     },
     {
@@ -144,12 +144,12 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "Openτensor Foundaτion (@opentensor): Earlier today, an attacker took control of six Bittensor accounts and transferred approximately 229,000 TAO out of five of them. About 159,000 TAO then left the chain through bridges. The attacker exploited a wallet migration feature introduced on December 10 tha",
-     "composite_if_scored": -0.44,
+     "composite_if_scored": -0.43,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-10"
     },
     {
      "title": "Tradoor.io - Options Trading Made Easy (@tradoor_io): 🌍 Crypto 2026: A Year in Review 2026 was a year of major progress for crypto. From growing institutional adoption and regulated 24/7 derivatives trading to faster blockchain infrastructure, the industry laid a stronger foundation for growth in 20",
-     "composite_if_scored": 0.47,
+     "composite_if_scored": 0.46,
      "excluded_reason": "retrospective_or_statistics:year in review"
     },
     {
@@ -164,12 +164,12 @@
     },
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
-     "composite_if_scored": -1.73,
+     "composite_if_scored": -1.71,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
-     "composite_if_scored": -0.68,
+     "composite_if_scored": -0.66,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-06"
     },
     {
@@ -211,7 +211,7 @@
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -2.18,
+  "news_smoothed": -2.41,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -248,10 +248,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.18,
+    "favorable_score": -2.41,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 2262.88,
     "hypothetical_trail_px": null,
@@ -264,10 +264,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.18,
+    "favorable_score": 2.41,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 3,
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 2262.88,
     "hypothetical_trail_px": null,
@@ -288,10 +288,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.18,
+    "favorable_score": -2.41,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 2262.88,
     "hypothetical_trail_px": null,
@@ -304,10 +304,10 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.18,
+    "favorable_score": 2.41,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 3,
+    "pct": 4,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 2262.88,
     "hypothetical_trail_px": null,
@@ -647,7 +647,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.44,
+    "composite_if_scored": -0.43,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -662,7 +662,7 @@
     "direction_score": 3,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": 0.47,
+    "composite_if_scored": 0.46,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -707,7 +707,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.73,
+    "composite_if_scored": -1.71,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -722,7 +722,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.68,
+    "composite_if_scored": -0.66,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -981,7 +981,7 @@
     "news_trigger_smoothed": {}
    }
   ],
-  "generated_at_utc": "2026-12-31T18:06:04Z"
+  "generated_at_utc": "2026-12-31T18:26:03Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1862,7 +1862,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-31T18:06:46.263585+00:00",
+  "updated_at_utc": "2026-12-31T18:26:48.707798+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -2046,10 +2046,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-31T18:06:04.407354+00:00",
+  "generated_at_utc": "2026-12-31T18:26:04.049045+00:00",
   "events_total": 738,
-  "events_settled": 723,
-  "events_pending": 15,
+  "events_settled": 724,
+  "events_pending": 14,
   "keywords_tracked": 150,
   "keywords": [
    {
@@ -5089,11 +5089,11 @@
      "hit_rate": 0.75
     },
     "btc_240m": {
-     "n": 3,
-     "mean_ret_pct": 0.3272,
-     "median_ret_pct": 0.2178,
-     "signed_mean_pct": -0.3272,
-     "hit_rate": 0.0
+     "n": 4,
+     "mean_ret_pct": -0.6524,
+     "median_ret_pct": 0.1951,
+     "signed_mean_pct": 0.6524,
+     "hit_rate": 0.25
     },
     "eth_60m": {
      "n": 4,
@@ -5103,11 +5103,11 @@
      "hit_rate": 0.5
     },
     "eth_240m": {
-     "n": 3,
-     "mean_ret_pct": 0.2522,
-     "median_ret_pct": 0.2793,
-     "signed_mean_pct": -0.2522,
-     "hit_rate": 0.0
+     "n": 4,
+     "mean_ret_pct": -0.7263,
+     "median_ret_pct": 0.2319,
+     "signed_mean_pct": 0.7263,
+     "hit_rate": 0.25
     },
     "suggested_weight": null,
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
@@ -7502,10 +7502,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-31T17:05:44.599997+00:00",
-   "last_msg_at_utc": "2026-12-31T18:01:13.321324+00:00",
-   "last_item_at_utc": "2026-12-31T18:01:13.356254+00:00",
-   "msgs_total": 19,
-   "items_total": 19,
+   "last_msg_at_utc": "2026-12-31T18:23:41.242553+00:00",
+   "last_item_at_utc": "2026-12-31T18:23:41.263322+00:00",
+   "msgs_total": 22,
+   "items_total": 22,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7808,7 +7808,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-31T18:05:40Z"
+  "generated_at_utc": "2026-12-31T18:25:46Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

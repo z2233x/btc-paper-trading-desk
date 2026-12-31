@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-31T22:26:30.006367+00:00",
+ "generated_at_utc": "2026-12-31T22:46:28.896372+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49622.17,
+  "live_at_export": 49670.0,
   "last_closed_close": 49342.73,
   "snapshot_as_of_tpe": "2027-01-01T04:02:15+08:00"
  },
@@ -63,7 +63,7 @@
   "updated_at": "2027-01-01T04:02:15+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-31T22:25:41.692717+00:00",
+  "generated_at_utc": "2026-12-31T22:45:43.778416+00:00",
   "news_raw": -1.5,
   "news_raw_uncapped": -1.5,
   "dedup_summary": {
@@ -76,7 +76,7 @@
     {
      "title": "Tradoor.io - Options Trading Made Easy (@tradoor_io): 🌍 Crypto 2026: A Year in Review 2026 was a year of major progress for crypto. From growing institutional adoption and regulated 24/7 derivatives trading to faster blockchain infrastructure, the industry laid a stronger foundation for growth in 20",
      "cluster": null,
-     "composite_if_scored": 0.37,
+     "composite_if_scored": 0.36,
      "hard_event_match": null
     },
     {
@@ -94,13 +94,13 @@
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
      "cluster": null,
-     "composite_if_scored": -1.53,
+     "composite_if_scored": -1.51,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
      "cluster": null,
-     "composite_if_scored": -0.53,
+     "composite_if_scored": -0.52,
      "hard_event_match": null
     },
     {
@@ -118,7 +118,7 @@
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
      "cluster": null,
-     "composite_if_scored": 1.03,
+     "composite_if_scored": 1.01,
      "hard_event_match": null
     },
     {
@@ -130,13 +130,13 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
      "cluster": null,
-     "composite_if_scored": -1.52,
+     "composite_if_scored": -1.49,
      "hard_event_match": null
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
      "cluster": null,
-     "composite_if_scored": -0.9,
+     "composite_if_scored": -0.88,
      "hard_event_match": null
     },
     {
@@ -156,7 +156,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "Tradoor.io - Options Trading Made Easy (@tradoor_io): 🌍 Crypto 2026: A Year in Review 2026 was a year of major progress for crypto. From growing institutional adoption and regulated 24/7 derivatives trading to faster blockchain infrastructure, the industry laid a stronger foundation for growth in 20",
-     "composite_if_scored": 0.37,
+     "composite_if_scored": 0.36,
      "excluded_reason": "retrospective_or_statistics:year in review"
     },
     {
@@ -171,12 +171,12 @@
     },
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
-     "composite_if_scored": -1.53,
+     "composite_if_scored": -1.51,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
-     "composite_if_scored": -0.53,
+     "composite_if_scored": -0.52,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-06"
     },
     {
@@ -191,7 +191,7 @@
     },
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
-     "composite_if_scored": 1.03,
+     "composite_if_scored": 1.01,
      "excluded_reason": "retrospective_or_statistics:year in review"
     },
     {
@@ -201,12 +201,12 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
-     "composite_if_scored": -1.52,
+     "composite_if_scored": -1.49,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
-     "composite_if_scored": -0.9,
+     "composite_if_scored": -0.88,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-27"
     }
    ],
@@ -233,7 +233,7 @@
    ],
    "quota_excluded_count": 1
   },
-  "news_smoothed": -2.27,
+  "news_smoothed": -2.15,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -294,7 +294,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.27,
+    "favorable_score": -2.15,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -310,7 +310,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 2.27,
+    "favorable_score": 2.15,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -334,7 +334,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.27,
+    "favorable_score": -2.15,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -350,7 +350,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 2.27,
+    "favorable_score": 2.15,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -369,6 +369,95 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "ZEC: Zcash grant application: $45K for ZEC Route & ZecPocket to open-source non-custodial swap and wallet tools",
+    "url": "https://forum.zcashcommunity.com/t/60713",
+    "published_at": "2026-12-31T22:35:49.813000+00:00",
+    "source": "forum.zcashcommunity.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T22:35:49.813000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "ZEC: Zcash grant application: $45K for ZEC Route & ZecPocket to open-source non-custodial swap and wallet tools",
+     "時": "2026-12-31T22:35:49.813000+00:00",
+     "地": null,
+     "物": [
+      "wallet"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "The Block (@TheBlockCo): THE BLOCK: Crypto startups raised more than $12 billion in 2026, about 40% less than in 2025, according to The Block's data. The number of deals dropped 62% to just over 480. Prediction markets accounted for 27% of funding, with Polymarket and Kalshi behind four of the year'",
+    "url": "https://x.com/TheBlockCo/status/2138765993161748924",
+    "published_at": "2026-12-31T22:35:24.138000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T22:35:24.138000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "The Block (@TheBlockCo): THE BLOCK: Crypto startups raised more than $12 billion in 2026, about 40% less than in 2025, a",
+     "時": "2026-12-31T22:35:24.138000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "news",
+    "title": "THE BLOCK: Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+    "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+    "published_at": "2026-12-31T22:31:23.334000+00:00",
+    "source": "theblock.co",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T22:31:23.334000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "THE BLOCK: Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+     "時": "2026-12-31T22:31:23.334000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "BARRONS: Coinbase Can Succeed in International Markets, Too, Says Analyst. Plus, 4 More Stocks",
@@ -591,99 +680,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "TRUMP TO CREATE AUTO INVESTMENT INCENTIVE PROGRAM",
-    "url": "",
-    "published_at": "2026-12-31T21:23:13.687000+00:00",
-    "source": "bloomberg",
-    "direction_score": 0,
-    "authenticity": 0,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T21:23:13.687000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "TRUMP TO CREATE AUTO INVESTMENT INCENTIVE PROGRAM",
-     "時": "2026-12-31T21:23:13.687000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
-    "url": "",
-    "published_at": "2026-12-31T21:22:38.080000+00:00",
-    "source": "bloomberg",
-    "direction_score": 0,
-    "authenticity": 0,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T21:22:38.080000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "TRUMP DOES NOT SPECIFY EFFECTIVE DATE FOR HIGHER CANADA TARIFFS",
-     "時": "2026-12-31T21:22:38.080000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "news",
-    "title": "ZEC: Gleyo, a Zcash community rewards app, posts its 2026 recap and 2027 plans for wallet integration and infrastructure work",
-    "url": "https://forum.zcashcommunity.com/t/60712",
-    "published_at": "2026-12-31T21:21:57.322000+00:00",
-    "source": "forum.zcashcommunity.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T21:21:57.322000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "ZEC: Gleyo, a Zcash community rewards app, posts its 2026 recap and 2027 plans for wallet integration and infrastructure",
-     "時": "2026-12-31T21:21:57.322000+00:00",
-     "地": null,
-     "物": [
-      "wallet"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -696,7 +692,7 @@
     "direction_score": 3,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": 0.37,
+    "composite_if_scored": 0.36,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -741,7 +737,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.53,
+    "composite_if_scored": -1.51,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -756,7 +752,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.53,
+    "composite_if_scored": -0.52,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -801,7 +797,7 @@
     "direction_score": 5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": 1.03,
+    "composite_if_scored": 1.01,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -831,7 +827,7 @@
     "direction_score": -7,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.52,
+    "composite_if_scored": -1.49,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -846,7 +842,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.9,
+    "composite_if_scored": -0.88,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1067,7 +1063,7 @@
     }
    }
   ],
-  "generated_at_utc": "2026-12-31T22:25:50Z"
+  "generated_at_utc": "2026-12-31T22:45:49Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1948,7 +1944,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-31T22:26:33.757955+00:00",
+  "updated_at_utc": "2026-12-31T22:46:32.849708+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -2132,10 +2128,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-31T22:25:50.849612+00:00",
+  "generated_at_utc": "2026-12-31T22:45:49.960933+00:00",
   "events_total": 741,
-  "events_settled": 737,
-  "events_pending": 4,
+  "events_settled": 738,
+  "events_pending": 3,
   "keywords_tracked": 150,
   "keywords": [
    {
@@ -2396,11 +2392,11 @@
     "current_weight": -3,
     "n_events": 46,
     "btc_60m": {
-     "n": 45,
-     "mean_ret_pct": 0.1017,
-     "median_ret_pct": -0.042,
-     "signed_mean_pct": -0.1017,
-     "hit_rate": 0.511
+     "n": 46,
+     "mean_ret_pct": 0.1088,
+     "median_ret_pct": -0.0175,
+     "signed_mean_pct": -0.1088,
+     "hit_rate": 0.5
     },
     "btc_240m": {
      "n": 45,
@@ -2410,11 +2406,11 @@
      "hit_rate": 0.378
     },
     "eth_60m": {
-     "n": 45,
-     "mean_ret_pct": 0.0749,
-     "median_ret_pct": 0.0197,
-     "signed_mean_pct": -0.0749,
-     "hit_rate": 0.489
+     "n": 46,
+     "mean_ret_pct": 0.0893,
+     "median_ret_pct": 0.045,
+     "signed_mean_pct": -0.0893,
+     "hit_rate": 0.478
     },
     "eth_240m": {
      "n": 45,
@@ -3152,11 +3148,11 @@
     "current_weight": -3,
     "n_events": 15,
     "btc_60m": {
-     "n": 14,
-     "mean_ret_pct": 0.0993,
-     "median_ret_pct": 0.1241,
-     "signed_mean_pct": -0.0993,
-     "hit_rate": 0.357
+     "n": 15,
+     "mean_ret_pct": 0.1213,
+     "median_ret_pct": 0.1366,
+     "signed_mean_pct": -0.1213,
+     "hit_rate": 0.333
     },
     "btc_240m": {
      "n": 14,
@@ -3166,11 +3162,11 @@
      "hit_rate": 0.429
     },
     "eth_60m": {
-     "n": 14,
-     "mean_ret_pct": 0.0428,
-     "median_ret_pct": -0.0304,
-     "signed_mean_pct": -0.0428,
-     "hit_rate": 0.5
+     "n": 15,
+     "mean_ret_pct": 0.0893,
+     "median_ret_pct": 0.0199,
+     "signed_mean_pct": -0.0893,
+     "hit_rate": 0.467
     },
     "eth_240m": {
      "n": 14,
@@ -4023,11 +4019,11 @@
      "hit_rate": 0.375
     },
     "btc_240m": {
-     "n": 7,
-     "mean_ret_pct": -0.1965,
-     "median_ret_pct": -0.046,
-     "signed_mean_pct": 0.1965,
-     "hit_rate": 0.571
+     "n": 8,
+     "mean_ret_pct": -0.0552,
+     "median_ret_pct": 0.1018,
+     "signed_mean_pct": 0.0552,
+     "hit_rate": 0.5
     },
     "eth_60m": {
      "n": 8,
@@ -4037,14 +4033,14 @@
      "hit_rate": 0.375
     },
     "eth_240m": {
-     "n": 7,
-     "mean_ret_pct": -0.0805,
-     "median_ret_pct": 0.2227,
-     "signed_mean_pct": 0.0805,
-     "hit_rate": 0.429
+     "n": 8,
+     "mean_ret_pct": 0.1171,
+     "median_ret_pct": 0.304,
+     "signed_mean_pct": -0.1171,
+     "hit_rate": 0.375
     },
-    "suggested_weight": -0.1,
-    "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=0.1965%"
+    "suggested_weight": -0.03,
+    "suggested_basis": "n=8 shrink=0.29 signed_mean_4h=0.0552%"
    },
    {
     "keyword": "adds-btc",
@@ -7609,11 +7605,11 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-31T21:15:43.709857+00:00",
-   "last_msg_at_utc": "2026-12-31T22:23:46.190539+00:00",
-   "last_item_at_utc": "2026-12-31T22:23:46.215038+00:00",
-   "msgs_total": 16,
-   "items_total": 16,
+   "connected_at_utc": "2026-12-31T22:45:34.197767+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7916,7 +7912,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-31T22:25:34Z"
+  "generated_at_utc": "2026-12-31T22:45:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

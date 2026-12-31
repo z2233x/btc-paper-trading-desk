@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-31T03:46:46.678237+00:00",
+ "generated_at_utc": "2026-12-31T04:06:54.173446+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 51057.5,
-  "last_closed_close": 49999.98,
-  "snapshot_as_of_tpe": "2026-12-31T08:01:55+08:00"
+  "live_at_export": 51292.53,
+  "last_closed_close": 51128.1,
+  "snapshot_as_of_tpe": "2026-12-31T12:02:00+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -35,10 +35,10 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 49887.65,
-   "mid": 48652.93,
-   "lower": 47418.21,
-   "atr14": 824.43,
+   "upper": 50203.83,
+   "mid": 48699.4,
+   "lower": 47194.97,
+   "atr14": 889.79,
    "position": "above_upper"
   },
   "news_adjustment": {
@@ -60,12 +60,12 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2026-12-31T08:36:28+08:00"
+  "updated_at": "2026-12-31T12:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-31T03:45:53.153374+00:00",
-  "news_raw": -6.15,
-  "news_raw_uncapped": -6.15,
+  "generated_at_utc": "2026-12-31T04:06:02.889385+00:00",
+  "news_raw": -4.65,
+  "news_raw_uncapped": -4.65,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (V segment, bullish+bearish)",
    "pool_items": 264,
@@ -74,15 +74,9 @@
    "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
-     "title": "COINTELEGRAPH: Coinbase confirms $87.5M loss from Christmas Day exploit",
-     "cluster": null,
-     "composite_if_scored": -1.94,
-     "hard_event_match": null
-    },
-    {
      "title": "Grvt (@grvt_io): BREAKING: Alphabet ($GOOGL) says a hacker copied code from two Gemini 4 AI models over Christmas, in its first-ever SEC filing for a material cybersecurity incident, per SEC filings. Google says it has found no sign that customer, user or training data was accessed, and its products",
      "cluster": null,
-     "composite_if_scored": -0.3,
+     "composite_if_scored": -0.29,
      "hard_event_match": null
     },
     {
@@ -94,7 +88,7 @@
     {
      "title": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
      "cluster": null,
-     "composite_if_scored": -2.25,
+     "composite_if_scored": -2.23,
      "hard_event_match": null
     },
     {
@@ -124,7 +118,7 @@
     {
      "title": "DECRYPT: Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
      "cluster": null,
-     "composite_if_scored": -3.92,
+     "composite_if_scored": -3.89,
      "hard_event_match": null
     },
     {
@@ -136,20 +130,15 @@
     {
      "title": "Openτensor Foundaτion (@opentensor): Earlier today, an attacker took control of six Bittensor accounts and transferred approximately 229,000 TAO out of five of them. About 159,000 TAO then left the chain through bridges. The attacker exploited a wallet migration feature introduced on December 10 tha",
      "cluster": null,
-     "composite_if_scored": -1.0,
+     "composite_if_scored": -0.98,
      "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 11,
+   "hard_event_excluded_count": 10,
    "retrospective_old_case_excluded_from_scoring": [
     {
-     "title": "COINTELEGRAPH: Coinbase confirms $87.5M loss from Christmas Day exploit",
-     "composite_if_scored": -1.94,
-     "excluded_reason": "retrospective_old_case:christmas_reference_past"
-    },
-    {
      "title": "Grvt (@grvt_io): BREAKING: Alphabet ($GOOGL) says a hacker copied code from two Gemini 4 AI models over Christmas, in its first-ever SEC filing for a material cybersecurity incident, per SEC filings. Google says it has found no sign that customer, user or training data was accessed, and its products",
-     "composite_if_scored": -0.3,
+     "composite_if_scored": -0.29,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -159,7 +148,7 @@
     },
     {
      "title": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-     "composite_if_scored": -2.25,
+     "composite_if_scored": -2.23,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -184,7 +173,7 @@
     },
     {
      "title": "DECRYPT: Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
-     "composite_if_scored": -3.92,
+     "composite_if_scored": -3.89,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -194,24 +183,25 @@
     },
     {
      "title": "Openτensor Foundaτion (@opentensor): Earlier today, an attacker took control of six Bittensor accounts and transferred approximately 229,000 TAO out of five of them. About 159,000 TAO then left the chain through bridges. The attacker exploited a wallet migration feature introduced on December 10 tha",
-     "composite_if_scored": -1.0,
+     "composite_if_scored": -0.98,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-10"
     }
    ],
-   "retrospective_old_case_excluded_count": 11,
+   "retrospective_old_case_excluded_count": 10,
    "category_quota": {
     "altcoin": 2,
     "macro": 3
    },
    "selected_categories": {
     "hack_security": 1,
-    "other": 6,
-    "regulatory": 3
+    "other": 5,
+    "regulatory": 3,
+    "whale_buy": 1
    },
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -2.89,
+  "news_smoothed": -3.16,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -248,12 +238,12 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.89,
+    "favorable_score": -3.16,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2061.07,
+    "basis_distance": 2224.47,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -264,12 +254,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.89,
+    "favorable_score": 3.16,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 4,
+    "pct": 5,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2061.07,
+    "basis_distance": 2224.47,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -288,12 +278,12 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.89,
+    "favorable_score": -3.16,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2061.07,
+    "basis_distance": 2224.47,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -304,12 +294,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.89,
+    "favorable_score": 3.16,
     "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 4,
+    "pct": 5,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 2061.07,
+    "basis_distance": 2224.47,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -323,6 +313,71 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): Arthur Hayes: UNI Is One of the Most Direct Ways to Bet on Asset Tokenization On December 24, BitMEX co-founder Arthur Hayes @CryptoHayes said in an interview with When Shift Happens @KevinWSHPod that as financial assets such as stocks and bonds increasingly move on-ch",
+    "url": "https://x.com/WuBlockchain/status/2138485298975912345",
+    "published_at": "2026-12-31T04:00:01.450000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T04:00:01.450000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Wu Blockchain (@WuBlockchain): Arthur Hayes: UNI Is One of the Most Direct Ways to Bet on Asset Tokenization On December",
+     "時": "2026-12-31T04:00:01.450000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "Lookonchain (@lookonchain): Whales are accumulating $ZEC! Over the past 20 hours, t1MYTM has withdrawn another 8,112 $ZEC ($7.92M) from exchanges. Over the past 14 hours, t3TFwP has withdrawn another 15,750 $ZEC ($15.2M) from #Binance. https://arkm.com/explorer/address/t3TFwPuumbL3daxgngWrfkXeBS1Apr",
+    "url": "https://x.com/lookonchain/status/2138483474764042482",
+    "published_at": "2026-12-31T03:52:46.622000+00:00",
+    "source": "x.com",
+    "direction_score": 6,
+    "authenticity": 25,
+    "composite": 1.5,
+    "category": "whale_buy",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T03:52:46.622000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+accumulating",
+     "+exchange-withdrawal",
+     "binance-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "Lookonchain (@lookonchain): Whales are accumulating $ZEC",
+     "時": "2026-12-31T03:52:46.622000+00:00",
+     "地": null,
+     "物": [
+      "exchange",
+      "binance"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "CNBC: Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
@@ -419,35 +474,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Lookonchain (@lookonchain): The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14.03M) short and is close to liquidation. Liq. price: $1,016.18 https://hypurrscan.io/address/0x95fe29eed021527633001a5ede4dfd869902f8fa#perps",
-    "url": "https://x.com/lookonchain/status/2138471685066310133",
-    "published_at": "2026-12-31T03:05:55.820000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T03:05:55.820000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Lookonchain (@lookonchain): The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14",
-     "時": "2026-12-31T03:05:55.820000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
     "type": "news",
     "title": "PRESIDENT TRUMP SIGNED LEGISLATION TO BAN CHINESE CARS THROUGH AT LEAST 2042 INTO LAW ON WEDNESDAY - WHITE HOUSE OFFICIAL",
     "url": "",
@@ -476,37 +502,6 @@
      ],
      "事": "PRESIDENT TRUMP SIGNED LEGISLATION TO BAN CHINESE CARS THROUGH AT LEAST 2042 INTO LAW ON WEDNESDAY - WHITE HOUSE OFFICIA",
      "時": "2026-12-31T03:03:43.963000+00:00",
-     "地": null,
-     "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "Donald J. Trump (@realDonaldTrump): RT @Schoenlaw",
-    "url": "https://truthsocial.com/@realDonaldTrump/117878662018538215",
-    "published_at": "2026-12-31T02:54:06.910000+00:00",
-    "source": "truthsocial.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T02:54:06.910000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Donald J",
-     "時": "2026-12-31T02:54:06.910000+00:00",
      "地": null,
      "物": null
     }
@@ -644,21 +639,6 @@
   ],
   "hard_event_excluded_items": [
    {
-    "type": "news",
-    "title": "COINTELEGRAPH: Coinbase confirms $87.5M loss from Christmas Day exploit",
-    "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
-    "published_at": "2026-12-30T03:58:23.312000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": -5,
-    "authenticity": 65,
-    "composite": 0.0,
-    "composite_if_scored": -1.94,
-    "cluster": null,
-    "cluster_size": 1,
-    "excluded_from_scoring": "retrospective_old_case",
-    "hard_event_match": null
-   },
-   {
     "type": "social",
     "title": "Grvt (@grvt_io): BREAKING: Alphabet ($GOOGL) says a hacker copied code from two Gemini 4 AI models over Christmas, in its first-ever SEC filing for a material cybersecurity incident, per SEC filings. Google says it has found no sign that customer, user or training data was accessed, and its products",
     "url": "https://x.com/grvt_io/status/2138137915305898399",
@@ -667,7 +647,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.3,
+    "composite_if_scored": -0.29,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -697,7 +677,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.25,
+    "composite_if_scored": -2.23,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -772,7 +752,7 @@
     "direction_score": -7,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -3.92,
+    "composite_if_scored": -3.89,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -802,7 +782,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.0,
+    "composite_if_scored": -0.98,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -840,70 +820,54 @@
   },
   "meta": {
    "price_source": "binance_vision",
-   "sim_last_bar_utc": "2026-12-30T20:00:00Z",
-   "last_close": 49999.98,
+   "sim_last_bar_utc": "2026-12-31T00:00:00Z",
+   "last_close": 51128.1,
    "bars": 999
   },
   "summaries": {
    "baseline": {
     "mode": "baseline",
     "tf": "4h",
-    "trades": 0,
+    "trades": 1,
     "wins": 0,
-    "win_rate": null,
-    "total_pnl_usdt": 0.0,
-    "equity": 10000.0,
-    "equity_cost2": 10000.0,
-    "max_drawdown": 0.0,
-    "avg_capture_rate": null,
-    "capture_samples": 0,
+    "win_rate": 0.0,
+    "total_pnl_usdt": -87.13,
+    "equity": 9912.87,
+    "equity_cost2": 9908.84,
+    "max_drawdown": -0.008713,
+    "avg_capture_rate": -1.8772,
+    "capture_samples": 1,
     "halted": false,
     "news_early_lock_trades": 0,
     "news_tighten_trades": 0,
     "news_relax_trades": 0,
     "be_activated_trades": 0,
     "breakeven_exits": 0,
-    "open_position": {
-     "dir": -1,
-     "entry_px": 48596.83,
-     "lock_floor": null,
-     "be_floor": null,
-     "news_early_lock": false,
-     "news_tighten": false,
-     "news_relax": false
-    },
+    "open_position": null,
     "pending_entry": null,
-    "pending_exit": "atr_trail"
+    "pending_exit": null
    },
    "lock_only": {
     "mode": "lock_only",
     "tf": "4h",
-    "trades": 0,
+    "trades": 1,
     "wins": 0,
-    "win_rate": null,
-    "total_pnl_usdt": 0.0,
-    "equity": 10000.0,
-    "equity_cost2": 10000.0,
-    "max_drawdown": 0.0,
-    "avg_capture_rate": null,
-    "capture_samples": 0,
+    "win_rate": 0.0,
+    "total_pnl_usdt": -87.13,
+    "equity": 9912.87,
+    "equity_cost2": 9908.84,
+    "max_drawdown": -0.008713,
+    "avg_capture_rate": -1.8772,
+    "capture_samples": 1,
     "halted": false,
     "news_early_lock_trades": 0,
     "news_tighten_trades": 0,
     "news_relax_trades": 0,
     "be_activated_trades": 0,
     "breakeven_exits": 0,
-    "open_position": {
-     "dir": -1,
-     "entry_px": 48596.83,
-     "lock_floor": null,
-     "be_floor": null,
-     "news_early_lock": false,
-     "news_tighten": false,
-     "news_relax": false
-    },
+    "open_position": null,
     "pending_entry": null,
-    "pending_exit": "atr_trail"
+    "pending_exit": null
    },
    "lock_news": {
     "mode": "lock_news",
@@ -923,12 +887,16 @@
     "news_relax_trades": 0,
     "be_activated_trades": 0,
     "breakeven_exits": 0,
-    "open_position": null,
-    "pending_entry": {
+    "open_position": {
      "dir": 1,
-     "signal_open_ms": 1798660800000,
-     "atr_signal": 824.4279573224645
+     "entry_px": 49999.99,
+     "lock_floor": 50676.86,
+     "be_floor": null,
+     "news_early_lock": true,
+     "news_tighten": false,
+     "news_relax": false
     },
+    "pending_entry": null,
     "pending_exit": null
    },
    "breakeven_e2": {
@@ -954,8 +922,51 @@
     "pending_exit": null
    }
   },
-  "trades": [],
-  "generated_at_utc": "2026-12-31T03:46:05Z"
+  "trades": [
+   {
+    "mode": "baseline",
+    "tf": "4h",
+    "dir": -1,
+    "reason": "atr_trail",
+    "entry_bar_utc": "2026-12-28T04:00:00Z",
+    "exit_bar_utc": "2026-12-31T00:00:00Z",
+    "entry_px": 48596.83,
+    "exit_px": 49999.99,
+    "net_ret": -0.030273,
+    "pnl_usdt": -87.13,
+    "equity_after": 9912.87,
+    "peak_profit_px": 747.47,
+    "capture_rate": -1.8772,
+    "lock_activated": false,
+    "be_activated": false,
+    "news_early_lock": false,
+    "news_tighten": false,
+    "news_relax": false,
+    "news_trigger_smoothed": {}
+   },
+   {
+    "mode": "lock_only",
+    "tf": "4h",
+    "dir": -1,
+    "reason": "atr_trail",
+    "entry_bar_utc": "2026-12-28T04:00:00Z",
+    "exit_bar_utc": "2026-12-31T00:00:00Z",
+    "entry_px": 48596.83,
+    "exit_px": 49999.99,
+    "net_ret": -0.030273,
+    "pnl_usdt": -87.13,
+    "equity_after": 9912.87,
+    "peak_profit_px": 747.47,
+    "capture_rate": -1.8772,
+    "lock_activated": false,
+    "be_activated": false,
+    "news_early_lock": false,
+    "news_tighten": false,
+    "news_relax": false,
+    "news_trigger_smoothed": {}
+   }
+  ],
+  "generated_at_utc": "2026-12-31T04:06:14Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1493,7 +1504,11 @@
   "peak_equity_usdt": 10000.0,
   "max_drawdown": -0.010462411303558516,
   "position": null,
-  "pending_entry": null,
+  "pending_entry": {
+   "dir": 1,
+   "signal_open_ms": 1798675200000,
+   "atr_signal": 31.175444345174842
+  },
   "pending_exit": null,
   "stats": {
    "trades": 1,
@@ -1504,16 +1519,16 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 1605.07,
-   "mid": 1560.36,
-   "lower": 1515.65,
-   "atr14": 28.66,
-   "position": "inside"
+   "upper": 1616.77,
+   "mid": 1562.23,
+   "lower": 1507.7,
+   "atr14": 31.18,
+   "position": "above_upper"
   },
   "price": {
-   "live_at_export": 1597.62,
-   "last_closed_close": 1596.18,
-   "snapshot_as_of_tpe": "2026-12-31T08:02:00+08:00",
+   "live_at_export": 1647.8,
+   "last_closed_close": 1645.05,
+   "snapshot_as_of_tpe": "2026-12-31T12:02:05+08:00",
    "price_source": "binance_vision"
   },
   "shadow": {
@@ -1522,42 +1537,8 @@
    "start_equity": 10000.0,
    "note": "ETH前瞻影子帳10000乾淨起算，只記錄不下單；同BTC 4h+lock口徑；不干擾BTC主帳；新聞未套用；歷史回測ETH期望值與BTC相當、近期更強，非前瞻證明"
   },
-  "updated_at": "2026-12-31T08:02:00+08:00",
+  "updated_at": "2026-12-31T12:02:05+08:00",
   "recent_events": [
-   {
-    "ts": "2026-12-28T20:02:18+08:00",
-    "event": "entry_fill",
-    "symbol": "ETHUSDT",
-    "tf": "4h",
-    "bar_open_utc": "2026-12-28T08:00:00+00:00",
-    "dir": -1,
-    "fill_px": 1531.01,
-    "hard_stop": 1589.66,
-    "notional_frac": 0.261036,
-    "notional_usdt": 2610.36,
-    "equity": 10000.0
-   },
-   {
-    "ts": "2026-12-28T20:02:18+08:00",
-    "event": "trail_update",
-    "symbol": "ETHUSDT",
-    "tf": "4h",
-    "bar_open_utc": "2026-12-28T08:00:00+00:00",
-    "dir": -1,
-    "close": 1528.65,
-    "extreme_close": 1528.65,
-    "trail_px": 1599.87,
-    "trail_px_base": 1599.87,
-    "base_would_exit": false,
-    "news_adj": null,
-    "hard_stop": 1589.66,
-    "trail_px_news": null,
-    "lock_floor": null,
-    "lock_activated": false,
-    "peak_profit_px": 2.36,
-    "exit_binding": "atr_trail",
-    "news_would_exit": null
-   },
    {
     "ts": "2026-12-29T00:02:02+08:00",
     "event": "trail_update",
@@ -1817,6 +1798,22 @@
     "capture_rate": -25.0932,
     "news_adj": null,
     "drawdown": -0.010462
+   },
+   {
+    "ts": "2026-12-31T12:02:05+08:00",
+    "event": "entry_signal",
+    "symbol": "ETHUSDT",
+    "tf": "4h",
+    "bar_open_utc": "2026-12-31T00:00:00+00:00",
+    "dir": 1,
+    "signal_close": 1645.05,
+    "bb_upper": 1616.77,
+    "bb_mid": 1562.23,
+    "bb_lower": 1507.7,
+    "atr14": 31.18,
+    "planned_entry": "next_open",
+    "planned_hard_stop_dist": 62.35,
+    "equity": 9895.38
    }
   ]
  },
@@ -1826,34 +1823,34 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-31T03:46:50.695137+00:00",
-  "archived_entries": 2,
+  "updated_at_utc": "2026-12-31T04:06:58.626006+00:00",
+  "archived_entries": 3,
   "summary": {
-   "n_closed": 0,
-   "n_open": 1,
+   "n_closed": 1,
+   "n_open": 0,
    "wins": 0,
-   "win_rate": null,
-   "expectancy_usdt": null,
-   "expectancy_net_ret": null,
-   "sum_pnl_usdt": 0,
-   "sum_blocked_pnl_usdt": 0,
-   "avg_capture": null,
+   "win_rate": 0,
+   "expectancy_usdt": -87.13,
+   "expectancy_net_ret": -0.00871,
+   "sum_pnl_usdt": -87.13,
+   "sum_blocked_pnl_usdt": -87.13,
+   "avg_capture": -1.524,
    "ready": false,
-   "progress": "0/10"
+   "progress": "1/10"
   },
   "by_category": {
    "filter_rejected": {
-    "n_closed": 0,
-    "n_open": 1,
+    "n_closed": 1,
+    "n_open": 0,
     "wins": 0,
-    "win_rate": null,
-    "expectancy_usdt": null,
-    "expectancy_net_ret": null,
-    "sum_pnl_usdt": 0,
-    "sum_blocked_pnl_usdt": 0,
-    "avg_capture": null,
+    "win_rate": 0,
+    "expectancy_usdt": -87.13,
+    "expectancy_net_ret": -0.00871,
+    "sum_pnl_usdt": -87.13,
+    "sum_blocked_pnl_usdt": -87.13,
+    "avg_capture": -1.524,
     "ready": false,
-    "progress": "0/10"
+    "progress": "1/10"
    },
    "risk_blocked": {
     "n_closed": 0,
@@ -1895,7 +1892,7 @@
    "ready": false,
    "progress": "0/10"
   },
-  "hard_event_unknown_signals": 0,
+  "hard_event_unknown_signals": 1,
   "entries": [
    {
     "id": "live|pending_entry|-1|2026-12-28T00:00:00Z",
@@ -1925,6 +1922,45 @@
      "filter_pass": false,
      "grade": "B"
     }
+   },
+   {
+    "id": "2026-12-28T00:00:00Z|-1",
+    "status": "closed",
+    "categories": [
+     "filter_rejected"
+    ],
+    "reasons": [
+     "訊號過濾淘汰（量能 1.17x、寬度百分位 0.008，需 ≥1.2x 且 ≤80%）"
+    ],
+    "dir": -1,
+    "signal_bar_utc": "2026-12-28T00:00:00Z",
+    "entry_bar_utc": "2026-12-28T04:00:00Z",
+    "exit_bar_utc": "2026-12-31T00:00:00Z",
+    "entry_px": 48596.83,
+    "exit_px": 49999.99,
+    "exit_reason": "trail",
+    "bars_held": 18,
+    "notional_frac": 0.2878,
+    "risk_mult": 1,
+    "gross_ret": -0.02887,
+    "net_ret": -0.00871,
+    "pnl_usdt": -87.13,
+    "blocked_pnl_usdt": -87.13,
+    "r_mult": -0.83,
+    "mfe_ret": 0.01894,
+    "capture": -1.524,
+    "quality": {
+     "vol_ratio": 1.17,
+     "bw": 0.033,
+     "bw_pct": 0.008,
+     "atr_ratio": 0.811,
+     "band_px": 48698.42,
+     "pass_vol": false,
+     "pass_bw": true,
+     "filter_pass": false,
+     "grade": "B"
+    },
+    "news_at_signal": null
    },
    {
     "id": "live|open|-1|48596.83",
@@ -1971,11 +2007,11 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-31T03:46:05.910934+00:00",
-  "events_total": 681,
+  "generated_at_utc": "2026-12-31T04:06:12.288080+00:00",
+  "events_total": 682,
   "events_settled": 668,
-  "events_pending": 13,
-  "keywords_tracked": 148,
+  "events_pending": 14,
+  "keywords_tracked": 149,
   "keywords": [
    {
     "keyword": "inflows",
@@ -3202,6 +3238,42 @@
     "suggested_basis": "n=12 shrink=0.38 signed_mean_4h=-0.226%"
    },
    {
+    "keyword": "exchange-withdrawal",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 12,
+    "btc_60m": {
+     "n": 11,
+     "mean_ret_pct": 0.222,
+     "median_ret_pct": 0.3598,
+     "signed_mean_pct": 0.222,
+     "hit_rate": 0.727
+    },
+    "btc_240m": {
+     "n": 8,
+     "mean_ret_pct": 0.3897,
+     "median_ret_pct": 0.4862,
+     "signed_mean_pct": 0.3897,
+     "hit_rate": 0.75
+    },
+    "eth_60m": {
+     "n": 11,
+     "mean_ret_pct": 0.2895,
+     "median_ret_pct": 0.2222,
+     "signed_mean_pct": 0.2895,
+     "hit_rate": 0.818
+    },
+    "eth_240m": {
+     "n": 8,
+     "mean_ret_pct": 0.4185,
+     "median_ret_pct": 0.3397,
+     "signed_mean_pct": 0.4185,
+     "hit_rate": 0.75
+    },
+    "suggested_weight": 0.22,
+    "suggested_basis": "n=8 shrink=0.29 signed_mean_4h=0.3897%"
+   },
+   {
     "keyword": "purchase",
     "direction": 1,
     "current_weight": 3,
@@ -3380,42 +3452,6 @@
     },
     "suggested_weight": 0.08,
     "suggested_basis": "n=11 shrink=0.35 signed_mean_4h=-0.1167%"
-   },
-   {
-    "keyword": "exchange-withdrawal",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 11,
-    "btc_60m": {
-     "n": 11,
-     "mean_ret_pct": 0.222,
-     "median_ret_pct": 0.3598,
-     "signed_mean_pct": 0.222,
-     "hit_rate": 0.727
-    },
-    "btc_240m": {
-     "n": 8,
-     "mean_ret_pct": 0.3897,
-     "median_ret_pct": 0.4862,
-     "signed_mean_pct": 0.3897,
-     "hit_rate": 0.75
-    },
-    "eth_60m": {
-     "n": 11,
-     "mean_ret_pct": 0.2895,
-     "median_ret_pct": 0.2222,
-     "signed_mean_pct": 0.2895,
-     "hit_rate": 0.818
-    },
-    "eth_240m": {
-     "n": 8,
-     "mean_ret_pct": 0.4185,
-     "median_ret_pct": 0.3397,
-     "signed_mean_pct": 0.4185,
-     "hit_rate": 0.75
-    },
-    "suggested_weight": 0.22,
-    "suggested_basis": "n=8 shrink=0.29 signed_mean_4h=0.3897%"
    },
    {
     "keyword": "buys",
@@ -5403,10 +5439,10 @@
     "current_weight": -4,
     "n_events": 3,
     "btc_60m": {
-     "n": 2,
-     "mean_ret_pct": 0.4105,
-     "median_ret_pct": 0.4105,
-     "signed_mean_pct": -0.4105,
+     "n": 3,
+     "mean_ret_pct": 0.5648,
+     "median_ret_pct": 0.4546,
+     "signed_mean_pct": -0.5648,
      "hit_rate": 0.0
     },
     "btc_240m": {
@@ -5417,10 +5453,10 @@
      "hit_rate": 0.5
     },
     "eth_60m": {
-     "n": 2,
-     "mean_ret_pct": 0.6139,
-     "median_ret_pct": 0.6139,
-     "signed_mean_pct": -0.6139,
+     "n": 3,
+     "mean_ret_pct": 0.4863,
+     "median_ret_pct": 0.4186,
+     "signed_mean_pct": -0.4863,
      "hit_rate": 0.0
     },
     "eth_240m": {
@@ -7296,6 +7332,26 @@
     },
     "suggested_weight": null,
     "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+   },
+   {
+    "keyword": "accumulating",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 1,
+    "btc_60m": {
+     "n": 0
+    },
+    "btc_240m": {
+     "n": 0
+    },
+    "eth_60m": {
+     "n": 0
+    },
+    "eth_240m": {
+     "n": 0
+    },
+    "suggested_weight": null,
+    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
    }
   ]
  },
@@ -7346,11 +7402,11 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2026-12-31T02:55:39.997400+00:00",
-   "last_msg_at_utc": "2026-12-31T03:43:02.770540+00:00",
-   "last_item_at_utc": "2026-12-31T03:43:02.793411+00:00",
-   "msgs_total": 7,
-   "items_total": 7,
+   "connected_at_utc": "2026-12-31T04:05:48.473258+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7653,7 +7709,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-31T03:45:41Z"
+  "generated_at_utc": "2026-12-31T04:05:53Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

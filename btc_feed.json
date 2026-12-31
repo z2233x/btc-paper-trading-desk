@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-31T17:55:47.010435+00:00",
+ "generated_at_utc": "2026-12-31T18:06:44.149241+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49064.6,
+  "live_at_export": 49129.1,
   "last_closed_close": 49647.44,
   "snapshot_as_of_tpe": "2027-01-01T00:01:55+08:00"
  },
@@ -63,28 +63,26 @@
   "updated_at": "2027-01-01T00:01:55+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-31T17:45:48.232941+00:00",
-  "news_raw": -1.45,
-  "news_raw_uncapped": -1.45,
+  "generated_at_utc": "2026-12-31T18:05:49.753991+00:00",
+  "news_raw": -3.6,
+  "news_raw_uncapped": -3.6,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (V segment, bullish+bearish)",
-   "pool_items": 240,
+   "pool_items": 243,
    "selected_events": 10,
-   "selected_cluster_sizes": {
-    "saylor": 2
-   },
-   "duplicates_suppressed_in_selected_clusters": 1,
+   "selected_cluster_sizes": {},
+   "duplicates_suppressed_in_selected_clusters": 0,
    "hard_event_excluded_from_scoring": [
     {
      "title": "Openτensor Foundaτion (@opentensor): Earlier today, an attacker took control of six Bittensor accounts and transferred approximately 229,000 TAO out of five of them. About 159,000 TAO then left the chain through bridges. The attacker exploited a wallet migration feature introduced on December 10 tha",
      "cluster": null,
-     "composite_if_scored": -0.45,
+     "composite_if_scored": -0.44,
      "hard_event_match": null
     },
     {
      "title": "Tradoor.io - Options Trading Made Easy (@tradoor_io): 🌍 Crypto 2026: A Year in Review 2026 was a year of major progress for crypto. From growing institutional adoption and regulated 24/7 derivatives trading to faster blockchain infrastructure, the industry laid a stronger foundation for growth in 20",
      "cluster": null,
-     "composite_if_scored": 0.48,
+     "composite_if_scored": 0.47,
      "hard_event_match": null
     },
     {
@@ -102,13 +100,13 @@
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
      "cluster": null,
-     "composite_if_scored": -1.75,
+     "composite_if_scored": -1.73,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
      "cluster": null,
-     "composite_if_scored": -0.69,
+     "composite_if_scored": -0.68,
      "hard_event_match": null
     },
     {
@@ -134,18 +132,24 @@
      "cluster": null,
      "composite_if_scored": 0.0,
      "hard_event_match": null
+    },
+    {
+     "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
+     "cluster": null,
+     "composite_if_scored": -1.75,
+     "hard_event_match": null
     }
    ],
-   "hard_event_excluded_count": 10,
+   "hard_event_excluded_count": 11,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "Openτensor Foundaτion (@opentensor): Earlier today, an attacker took control of six Bittensor accounts and transferred approximately 229,000 TAO out of five of them. About 159,000 TAO then left the chain through bridges. The attacker exploited a wallet migration feature introduced on December 10 tha",
-     "composite_if_scored": -0.45,
+     "composite_if_scored": -0.44,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-10"
     },
     {
      "title": "Tradoor.io - Options Trading Made Easy (@tradoor_io): 🌍 Crypto 2026: A Year in Review 2026 was a year of major progress for crypto. From growing institutional adoption and regulated 24/7 derivatives trading to faster blockchain infrastructure, the industry laid a stronger foundation for growth in 20",
-     "composite_if_scored": 0.48,
+     "composite_if_scored": 0.47,
      "excluded_reason": "retrospective_or_statistics:year in review"
     },
     {
@@ -160,12 +164,12 @@
     },
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
-     "composite_if_scored": -1.75,
+     "composite_if_scored": -1.73,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
-     "composite_if_scored": -0.69,
+     "composite_if_scored": -0.68,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-06"
     },
     {
@@ -187,34 +191,27 @@
      "title": "eCash (@eCash): 2026 marked 5 years of eCash! 🎉 From network upgrades and improved wallets to new ways to use $XEC, it was a year of progress and challenges that tested our ecosystem. Let’s look back at the key milestones that shaped eCash in 2026. 👇 eCash Year in Review — 2026 2026 marked five year",
      "composite_if_scored": 0.0,
      "excluded_reason": "retrospective_or_statistics:year in review"
+    },
+    {
+     "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
+     "composite_if_scored": -1.75,
+     "excluded_reason": "retrospective_old_case:christmas_reference_past"
     }
    ],
-   "retrospective_old_case_excluded_count": 10,
+   "retrospective_old_case_excluded_count": 11,
    "category_quota": {
     "altcoin": 2,
     "macro": 3
    },
    "selected_categories": {
-    "altcoin": 2,
-    "other": 5,
-    "regulatory": 2,
-    "whale_buy": 1
+    "hack_security": 1,
+    "other": 8,
+    "regulatory": 1
    },
-   "quota_excluded_from_scoring": [
-    {
-     "title": "THORChain (@THORChain): : Triggered by: High_outbound_volume_600 : Alert Type: High_outbound_volume_600 (C-13956) RI details:: (-- END OF ALERTED STATE --) Started at [2026-12-31 15:53:23]: High volume of transactions detected in THORChain outbound queue: Transaction Count: 505 (Ended ~1 hour ago) :",
-     "category": "altcoin",
-     "composite_if_scored": 0.0,
-     "quota_excluded": {
-      "category": "altcoin",
-      "cap": 2,
-      "reason": "U段類別配額 altcoin<=2 已滿"
-     }
-    }
-   ],
-   "quota_excluded_count": 1
+   "quota_excluded_from_scoring": [],
+   "quota_excluded_count": 0
   },
-  "news_smoothed": -1.92,
+  "news_smoothed": -2.18,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -251,7 +248,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.92,
+    "favorable_score": -2.18,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 5,
@@ -267,7 +264,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.92,
+    "favorable_score": 2.18,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
@@ -291,7 +288,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.92,
+    "favorable_score": -2.18,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 5,
@@ -307,7 +304,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.92,
+    "favorable_score": 2.18,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
@@ -326,6 +323,165 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "DECRYPT: Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+    "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+    "published_at": "2026-12-31T18:01:09.104000+00:00",
+    "source": "decrypt.co",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T18:01:09.104000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "DECRYPT: Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+     "時": "2026-12-31T18:01:09.104000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
+   {
+    "type": "social",
+    "title": "stacks.btc (@Stacks): 2027 Fast Forward: @ZestProtocol founder Tycho Onnasch on what's next for Stacks DeFi. In 2027, Zest plans to fully launch Bitcoin Collateral Vaults, letting holders lock BTC on L1 and borrow stablecoins against it. What should Zest ship first?",
+    "url": "https://x.com/Stacks/status/2138696950350495994",
+    "published_at": "2026-12-31T18:01:03.114000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T18:01:03.114000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "stacks",
+     "時": "2026-12-31T18:01:03.114000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "btc"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "NYPOST: Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin",
+    "url": "https://nypost.com/2026/12/31/business/crypto-hackers-stole-record-10b-in-2026-as-ai-fears-weigh-on-bitcoin",
+    "published_at": "2026-12-31T18:00:54.028000+00:00",
+    "source": "nypost.com",
+    "direction_score": -8,
+    "authenticity": 45,
+    "composite": -3.6,
+    "category": "hack_security",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T18:00:54.028000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-stole",
+     "-hackers"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "NYPOST: Crypto hackers stole record $10B in 2026 as AI fears, rising rates weigh on Bitcoin",
+     "時": "2026-12-31T18:00:54.028000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "CoinDesk (@CoinDesk): Stay ahead of the market with the CoinDesk app. Exclusively sponsored by @Grayscale Investments https://linktr.ee/coindeskapp",
+    "url": "https://x.com/CoinDesk/status/2138696699581522291",
+    "published_at": "2026-12-31T18:00:03.283000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T18:00:03.283000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "grayscale-neutral"
+    ],
+    "decomposition": {
+     "人": [
+      "grayscale"
+     ],
+     "事": "CoinDesk (@CoinDesk): Stay ahead of the market with the CoinDesk app",
+     "時": "2026-12-31T18:00:03.283000+00:00",
+     "地": null,
+     "物": [
+      "grayscale"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: Crypto's New Year's resolutions: What industry leaders want to see in 2027",
+    "url": "https://cointelegraph.com/news/cryptos-new-years-resolutions-what-industry-leaders-want-2027",
+    "published_at": "2026-12-31T18:00:00.031000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2026-12-31T18:00:00.031000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "COINTELEGRAPH: Crypto's New Year's resolutions: What industry leaders want to see in 2027",
+     "時": "2026-12-31T18:00:00.031000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "NYPOST: US seizes $475M of Iran's crypto— and is sending it straight to American victims of terror state",
@@ -447,39 +603,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Canton Network (@CantonNetwork): Canton spans institutional repo and crypto-native venues. With universal burn approved, enterprise deployments are set to join protocol fees alongside DEXs, ATSs, wallets, borrowing, and more. @Wesarn_real discusses with @BeInCrypto the range of activity on Canton.",
-    "url": "https://x.com/CantonNetwork/status/2138688636090531915",
-    "published_at": "2026-12-31T17:28:00.709000+00:00",
-    "source": "x.com",
-    "direction_score": 3,
-    "authenticity": 25,
-    "composite": 0.75,
-    "category": "regulatory",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T17:28:00.709000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "+approved"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Canton Network (@CantonNetwork): Canton spans institutional repo and crypto-native venues",
-     "時": "2026-12-31T17:28:00.709000+00:00",
-     "地": null,
-     "物": [
-      "wallet"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "Coinbase Wallet (@CoinbaseWallet)",
     "url": "",
@@ -512,145 +635,6 @@
       "coinbase"
      ]
     }
-   },
-   {
-    "type": "social",
-    "title": "Coinbase Wallet (@CoinbaseWallet): Give Coinbase Wallet a New Year's resolution. What should we ship in 2027?",
-    "url": "https://x.com/CoinbaseWallet/status/2138685509476175911",
-    "published_at": "2026-12-31T17:15:35.265000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T17:15:35.265000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "Coinbase Wallet (@CoinbaseWallet): Give Coinbase Wallet a New Year's resolution",
-     "時": "2026-12-31T17:15:35.265000+00:00",
-     "地": null,
-     "物": [
-      "wallet",
-      "coinbase"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-    "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
-    "published_at": "2026-12-31T17:02:14.892000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "category": "altcoin",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T17:02:14.892000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-     "時": "2026-12-31T17:02:14.892000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "THE BLOCK: Ethereum Fell From 80% of RWA Volume to 14%. Here's Who Took It",
-    "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
-    "published_at": "2026-12-31T17:00:10.395000+00:00",
-    "source": "theblock.co",
-    "direction_score": 0,
-    "authenticity": 65,
-    "composite": 0.0,
-    "category": "altcoin",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T17:00:10.395000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "THE BLOCK: Ethereum Fell From 80% of RWA Volume to 14%",
-     "時": "2026-12-31T17:00:10.395000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "THE STREET: How MicroStrategy, BlackRock and Tesla handled Bitcoin crash in 2026",
-    "url": "https://www.thestreet.com/crypto/markets/how-microstrategy-blackrock-and-tesla-handled-bitcoin-crash-in-2026",
-    "published_at": "2026-12-31T12:30:27.704000+00:00",
-    "source": "thestreet.com",
-    "direction_score": -4,
-    "authenticity": 55,
-    "composite": -2.2,
-    "category": "whale_buy",
-    "cluster": "saylor",
-    "cluster_size": 2,
-    "cluster_latest_at": "2026-12-31T16:44:54.568000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-crash",
-     "saylor-neutral",
-     "blackrock-neutral"
-    ],
-    "decomposition": {
-     "人": [
-      "blackrock"
-     ],
-     "事": "THE STREET: How MicroStrategy, BlackRock and Tesla handled Bitcoin crash in 2026",
-     "時": "2026-12-31T12:30:27.704000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "microstrategy",
-      "blackrock"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -663,7 +647,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.45,
+    "composite_if_scored": -0.44,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -678,7 +662,7 @@
     "direction_score": 3,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": 0.48,
+    "composite_if_scored": 0.47,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -723,7 +707,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.75,
+    "composite_if_scored": -1.73,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -738,7 +722,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.69,
+    "composite_if_scored": -0.68,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -799,6 +783,21 @@
     "authenticity": 25,
     "composite": 0.0,
     "composite_if_scored": 0.0,
+    "cluster": null,
+    "cluster_size": 1,
+    "excluded_from_scoring": "retrospective_old_case",
+    "hard_event_match": null
+   },
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
+    "url": "https://x.com/WuBlockchain/status/2138696704987955342",
+    "published_at": "2026-12-31T18:00:04.568000+00:00",
+    "source": "x.com",
+    "direction_score": -7,
+    "authenticity": 25,
+    "composite": 0.0,
+    "composite_if_scored": -1.75,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -982,7 +981,7 @@
     "news_trigger_smoothed": {}
    }
   ],
-  "generated_at_utc": "2026-12-31T17:45:57Z"
+  "generated_at_utc": "2026-12-31T18:06:04Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1863,7 +1862,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-31T17:55:49.261124+00:00",
+  "updated_at_utc": "2026-12-31T18:06:46.263585+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -2047,10 +2046,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-31T17:45:57.426118+00:00",
-  "events_total": 736,
+  "generated_at_utc": "2026-12-31T18:06:04.407354+00:00",
+  "events_total": 738,
   "events_settled": 723,
-  "events_pending": 13,
+  "events_pending": 15,
   "keywords_tracked": 150,
   "keywords": [
    {
@@ -2453,7 +2452,7 @@
     "keyword": "hack",
     "direction": -1,
     "current_weight": -5,
-    "n_events": 29,
+    "n_events": 30,
     "btc_60m": {
      "n": 29,
      "mean_ret_pct": -0.0325,
@@ -2599,11 +2598,11 @@
     "current_weight": 3,
     "n_events": 26,
     "btc_60m": {
-     "n": 25,
-     "mean_ret_pct": 0.4325,
-     "median_ret_pct": 0.3504,
-     "signed_mean_pct": 0.4325,
-     "hit_rate": 0.72
+     "n": 26,
+     "mean_ret_pct": 0.4206,
+     "median_ret_pct": 0.2762,
+     "signed_mean_pct": 0.4206,
+     "hit_rate": 0.731
     },
     "btc_240m": {
      "n": 25,
@@ -2613,11 +2612,11 @@
      "hit_rate": 0.64
     },
     "eth_60m": {
-     "n": 25,
-     "mean_ret_pct": 0.5167,
-     "median_ret_pct": 0.4042,
-     "signed_mean_pct": 0.5167,
-     "hit_rate": 0.72
+     "n": 26,
+     "mean_ret_pct": 0.4927,
+     "median_ret_pct": 0.361,
+     "signed_mean_pct": 0.4927,
+     "hit_rate": 0.692
     },
     "eth_240m": {
      "n": 25,
@@ -2671,11 +2670,11 @@
     "current_weight": 2,
     "n_events": 23,
     "btc_60m": {
-     "n": 22,
-     "mean_ret_pct": 0.0481,
-     "median_ret_pct": -0.0003,
-     "signed_mean_pct": 0.0481,
-     "hit_rate": 0.5
+     "n": 23,
+     "mean_ret_pct": 0.0514,
+     "median_ret_pct": 0.0414,
+     "signed_mean_pct": 0.0514,
+     "hit_rate": 0.522
     },
     "btc_240m": {
      "n": 22,
@@ -2685,11 +2684,11 @@
      "hit_rate": 0.636
     },
     "eth_60m": {
-     "n": 22,
-     "mean_ret_pct": 0.088,
-     "median_ret_pct": -0.0847,
-     "signed_mean_pct": 0.088,
-     "hit_rate": 0.455
+     "n": 23,
+     "mean_ret_pct": 0.0795,
+     "median_ret_pct": -0.0921,
+     "signed_mean_pct": 0.0795,
+     "hit_rate": 0.435
     },
     "eth_240m": {
      "n": 22,
@@ -2777,7 +2776,7 @@
     "keyword": "sol-sentiment",
     "direction": -1,
     "current_weight": -2,
-    "n_events": 21,
+    "n_events": 22,
     "btc_60m": {
      "n": 21,
      "mean_ret_pct": -0.0124,
@@ -2885,7 +2884,7 @@
     "keyword": "hackers",
     "direction": -1,
     "current_weight": -4,
-    "n_events": 20,
+    "n_events": 21,
     "btc_60m": {
      "n": 20,
      "mean_ret_pct": -0.1379,
@@ -3062,6 +3061,42 @@
     "suggested_basis": "n=16 shrink=0.44 signed_mean_4h=-0.2417%"
    },
    {
+    "keyword": "stole",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 15,
+    "btc_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.151,
+     "median_ret_pct": 0.1178,
+     "signed_mean_pct": -0.151,
+     "hit_rate": 0.286
+    },
+    "btc_240m": {
+     "n": 14,
+     "mean_ret_pct": 0.168,
+     "median_ret_pct": 0.1347,
+     "signed_mean_pct": -0.168,
+     "hit_rate": 0.429
+    },
+    "eth_60m": {
+     "n": 14,
+     "mean_ret_pct": 0.2196,
+     "median_ret_pct": 0.1165,
+     "signed_mean_pct": -0.2196,
+     "hit_rate": 0.286
+    },
+    "eth_240m": {
+     "n": 14,
+     "mean_ret_pct": 0.3601,
+     "median_ret_pct": 0.3879,
+     "signed_mean_pct": -0.3601,
+     "hit_rate": 0.143
+    },
+    "suggested_weight": 0.14,
+    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=-0.168%"
+   },
+   {
     "keyword": "xrp-sentiment",
     "direction": -1,
     "current_weight": -2,
@@ -3168,42 +3203,6 @@
     },
     "suggested_weight": 0.27,
     "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=-0.3248%"
-   },
-   {
-    "keyword": "stole",
-    "direction": -1,
-    "current_weight": -4,
-    "n_events": 14,
-    "btc_60m": {
-     "n": 14,
-     "mean_ret_pct": 0.151,
-     "median_ret_pct": 0.1178,
-     "signed_mean_pct": -0.151,
-     "hit_rate": 0.286
-    },
-    "btc_240m": {
-     "n": 14,
-     "mean_ret_pct": 0.168,
-     "median_ret_pct": 0.1347,
-     "signed_mean_pct": -0.168,
-     "hit_rate": 0.429
-    },
-    "eth_60m": {
-     "n": 14,
-     "mean_ret_pct": 0.2196,
-     "median_ret_pct": 0.1165,
-     "signed_mean_pct": -0.2196,
-     "hit_rate": 0.286
-    },
-    "eth_240m": {
-     "n": 14,
-     "mean_ret_pct": 0.3601,
-     "median_ret_pct": 0.3879,
-     "signed_mean_pct": -0.3601,
-     "hit_rate": 0.143
-    },
-    "suggested_weight": 0.14,
-    "suggested_basis": "n=14 shrink=0.41 signed_mean_4h=-0.168%"
    },
    {
     "keyword": "liquidated",
@@ -7503,10 +7502,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-31T17:05:44.599997+00:00",
-   "last_msg_at_utc": "2026-12-31T17:41:45.397552+00:00",
-   "last_item_at_utc": "2026-12-31T17:41:45.434866+00:00",
-   "msgs_total": 13,
-   "items_total": 13,
+   "last_msg_at_utc": "2026-12-31T18:01:13.321324+00:00",
+   "last_item_at_utc": "2026-12-31T18:01:13.356254+00:00",
+   "msgs_total": 19,
+   "items_total": 19,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7809,7 +7808,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-31T17:55:35Z"
+  "generated_at_utc": "2026-12-31T18:05:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

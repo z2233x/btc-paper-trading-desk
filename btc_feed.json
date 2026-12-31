@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2026-12-31T04:06:54.173446+00:00",
+ "generated_at_utc": "2026-12-31T04:26:35.333230+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 51292.53,
+  "live_at_export": 51192.34,
   "last_closed_close": 51128.1,
   "snapshot_as_of_tpe": "2026-12-31T12:02:00+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2026-12-31T12:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2026-12-31T04:06:02.889385+00:00",
+  "generated_at_utc": "2026-12-31T04:25:48.677527+00:00",
   "news_raw": -4.65,
   "news_raw_uncapped": -4.65,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (V segment, bullish+bearish)",
-   "pool_items": 264,
+   "pool_items": 262,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -88,13 +88,13 @@
     {
      "title": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
      "cluster": null,
-     "composite_if_scored": -2.23,
+     "composite_if_scored": -2.21,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
      "cluster": null,
-     "composite_if_scored": -0.47,
+     "composite_if_scored": -0.46,
      "hard_event_match": null
     },
     {
@@ -118,7 +118,7 @@
     {
      "title": "DECRYPT: Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
      "cluster": null,
-     "composite_if_scored": -3.89,
+     "composite_if_scored": -3.84,
      "hard_event_match": null
     },
     {
@@ -130,7 +130,7 @@
     {
      "title": "Openτensor Foundaτion (@opentensor): Earlier today, an attacker took control of six Bittensor accounts and transferred approximately 229,000 TAO out of five of them. About 159,000 TAO then left the chain through bridges. The attacker exploited a wallet migration feature introduced on December 10 tha",
      "cluster": null,
-     "composite_if_scored": -0.98,
+     "composite_if_scored": -0.96,
      "hard_event_match": null
     }
    ],
@@ -148,12 +148,12 @@
     },
     {
      "title": "THE BLOCK: Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-     "composite_if_scored": -2.23,
+     "composite_if_scored": -2.21,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
      "title": "The Block (@TheBlockCo): Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701?utm_source=twitter&utm_medium=social",
-     "composite_if_scored": -0.47,
+     "composite_if_scored": -0.46,
      "excluded_reason": "retrospective_or_statistics:\\b(theft|stolen|hacks?|losses|breaches)\\b.{0,40}\\b(tops?|exceeds?|surpass(?:es)?|reach(?:es)?|hits?|cross(?:es)?)\\b.{0,40}\\bin 20\\d\\d\\b"
     },
     {
@@ -173,7 +173,7 @@
     },
     {
      "title": "DECRYPT: Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
-     "composite_if_scored": -3.89,
+     "composite_if_scored": -3.84,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -183,7 +183,7 @@
     },
     {
      "title": "Openτensor Foundaτion (@opentensor): Earlier today, an attacker took control of six Bittensor accounts and transferred approximately 229,000 TAO out of five of them. About 159,000 TAO then left the chain through bridges. The attacker exploited a wallet migration feature introduced on December 10 tha",
-     "composite_if_scored": -0.98,
+     "composite_if_scored": -0.96,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-10"
     }
    ],
@@ -201,7 +201,7 @@
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -3.16,
+  "news_smoothed": -3.39,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -238,7 +238,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -3.16,
+    "favorable_score": -3.39,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 8,
@@ -254,7 +254,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 3.16,
+    "favorable_score": 3.39,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
@@ -278,7 +278,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -3.16,
+    "favorable_score": -3.39,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 8,
@@ -294,7 +294,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 3.16,
+    "favorable_score": 3.39,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
@@ -677,7 +677,7 @@
     "direction_score": -5,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -2.23,
+    "composite_if_scored": -2.21,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -692,7 +692,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.47,
+    "composite_if_scored": -0.46,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -752,7 +752,7 @@
     "direction_score": -7,
     "authenticity": 65,
     "composite": 0.0,
-    "composite_if_scored": -3.89,
+    "composite_if_scored": -3.84,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -782,7 +782,7 @@
     "direction_score": -5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.98,
+    "composite_if_scored": -0.96,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -966,7 +966,7 @@
     "news_trigger_smoothed": {}
    }
   ],
-  "generated_at_utc": "2026-12-31T04:06:14Z"
+  "generated_at_utc": "2026-12-31T04:25:58Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1823,7 +1823,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2026-12-31T04:06:58.626006+00:00",
+  "updated_at_utc": "2026-12-31T04:26:39.638740+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -2007,10 +2007,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2026-12-31T04:06:12.288080+00:00",
+  "generated_at_utc": "2026-12-31T04:25:58.506462+00:00",
   "events_total": 682,
-  "events_settled": 668,
-  "events_pending": 14,
+  "events_settled": 670,
+  "events_pending": 12,
   "keywords_tracked": 149,
   "keywords": [
    {
@@ -2415,11 +2415,11 @@
     "current_weight": -5,
     "n_events": 29,
     "btc_60m": {
-     "n": 28,
-     "mean_ret_pct": -0.0609,
-     "median_ret_pct": -0.2296,
-     "signed_mean_pct": 0.0609,
-     "hit_rate": 0.643
+     "n": 29,
+     "mean_ret_pct": -0.0325,
+     "median_ret_pct": -0.2054,
+     "signed_mean_pct": 0.0325,
+     "hit_rate": 0.621
     },
     "btc_240m": {
      "n": 28,
@@ -2429,11 +2429,11 @@
      "hit_rate": 0.464
     },
     "eth_60m": {
-     "n": 28,
-     "mean_ret_pct": -0.1289,
-     "median_ret_pct": -0.2304,
-     "signed_mean_pct": 0.1289,
-     "hit_rate": 0.643
+     "n": 29,
+     "mean_ret_pct": -0.1106,
+     "median_ret_pct": -0.198,
+     "signed_mean_pct": 0.1106,
+     "hit_rate": 0.621
     },
     "eth_240m": {
      "n": 28,
@@ -2667,11 +2667,11 @@
     "current_weight": -4,
     "n_events": 22,
     "btc_60m": {
-     "n": 21,
-     "mean_ret_pct": 0.0518,
-     "median_ret_pct": 0.1869,
-     "signed_mean_pct": -0.0518,
-     "hit_rate": 0.381
+     "n": 22,
+     "mean_ret_pct": 0.0842,
+     "median_ret_pct": 0.2001,
+     "signed_mean_pct": -0.0842,
+     "hit_rate": 0.364
     },
     "btc_240m": {
      "n": 21,
@@ -2681,11 +2681,11 @@
      "hit_rate": 0.476
     },
     "eth_60m": {
-     "n": 21,
-     "mean_ret_pct": 0.0203,
-     "median_ret_pct": 0.0846,
-     "signed_mean_pct": -0.0203,
-     "hit_rate": 0.429
+     "n": 22,
+     "mean_ret_pct": 0.0376,
+     "median_ret_pct": 0.1148,
+     "signed_mean_pct": -0.0376,
+     "hit_rate": 0.409
     },
     "eth_240m": {
      "n": 21,
@@ -2746,11 +2746,11 @@
      "hit_rate": 0.714
     },
     "btc_240m": {
-     "n": 20,
-     "mean_ret_pct": 0.645,
-     "median_ret_pct": 0.7376,
-     "signed_mean_pct": 0.645,
-     "hit_rate": 0.75
+     "n": 21,
+     "mean_ret_pct": 0.7269,
+     "median_ret_pct": 0.7694,
+     "signed_mean_pct": 0.7269,
+     "hit_rate": 0.762
     },
     "eth_60m": {
      "n": 21,
@@ -2760,14 +2760,14 @@
      "hit_rate": 0.762
     },
     "eth_240m": {
-     "n": 20,
-     "mean_ret_pct": 0.7835,
-     "median_ret_pct": 0.761,
-     "signed_mean_pct": 0.7835,
-     "hit_rate": 0.75
+     "n": 21,
+     "mean_ret_pct": 0.8905,
+     "median_ret_pct": 0.8853,
+     "signed_mean_pct": 0.8905,
+     "hit_rate": 0.762
     },
-    "suggested_weight": 0.65,
-    "suggested_basis": "n=20 shrink=0.50 signed_mean_4h=0.645%"
+    "suggested_weight": 0.74,
+    "suggested_basis": "n=21 shrink=0.51 signed_mean_4h=0.7269%"
    },
    {
     "keyword": "grayscale-buying",
@@ -4510,11 +4510,11 @@
      "hit_rate": 0.6
     },
     "btc_240m": {
-     "n": 4,
-     "mean_ret_pct": 0.4729,
-     "median_ret_pct": 0.7771,
-     "signed_mean_pct": 0.4729,
-     "hit_rate": 0.75
+     "n": 5,
+     "mean_ret_pct": 0.8513,
+     "median_ret_pct": 1.4358,
+     "signed_mean_pct": 0.8513,
+     "hit_rate": 0.8
     },
     "eth_60m": {
      "n": 5,
@@ -4524,14 +4524,14 @@
      "hit_rate": 0.6
     },
     "eth_240m": {
-     "n": 4,
-     "mean_ret_pct": 0.6202,
-     "median_ret_pct": 0.6609,
-     "signed_mean_pct": 0.6202,
-     "hit_rate": 0.75
+     "n": 5,
+     "mean_ret_pct": 1.1024,
+     "median_ret_pct": 1.0233,
+     "signed_mean_pct": 1.1024,
+     "hit_rate": 0.8
     },
-    "suggested_weight": null,
-    "suggested_basis": "樣本不足（BTC 4h n<5），不給建議權重"
+    "suggested_weight": 0.34,
+    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=0.8513%"
    },
    {
     "keyword": "bearish",
@@ -4899,10 +4899,10 @@
     "current_weight": 3,
     "n_events": 4,
     "btc_60m": {
-     "n": 3,
-     "mean_ret_pct": 0.2741,
-     "median_ret_pct": 0.2046,
-     "signed_mean_pct": 0.2741,
+     "n": 4,
+     "mean_ret_pct": 0.3964,
+     "median_ret_pct": 0.3744,
+     "signed_mean_pct": 0.3964,
      "hit_rate": 1.0
     },
     "btc_240m": {
@@ -4913,10 +4913,10 @@
      "hit_rate": 0.333
     },
     "eth_60m": {
-     "n": 3,
-     "mean_ret_pct": 0.2686,
-     "median_ret_pct": 0.2395,
-     "signed_mean_pct": 0.2686,
+     "n": 4,
+     "mean_ret_pct": 0.3017,
+     "median_ret_pct": 0.3202,
+     "signed_mean_pct": 0.3017,
      "hit_rate": 1.0
     },
     "eth_240m": {
@@ -7403,10 +7403,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2026-12-31T04:05:48.473258+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2026-12-31T04:14:35.364983+00:00",
+   "last_item_at_utc": "2026-12-31T04:14:35.423834+00:00",
+   "msgs_total": 1,
+   "items_total": 1,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7709,7 +7709,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2026-12-31T04:05:53Z"
+  "generated_at_utc": "2026-12-31T04:25:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2027-01-01T11:26:35.201942+00:00",
+ "generated_at_utc": "2027-01-01T11:46:43.151347+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49565.24,
+  "live_at_export": null,
   "last_closed_close": 49422.96,
   "snapshot_as_of_tpe": "2027-01-01T16:02:08+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2027-01-01T16:02:08+08:00"
  },
  "scores": {
-  "generated_at_utc": "2027-01-01T11:25:43.862106+00:00",
+  "generated_at_utc": "2027-01-01T11:45:50.037225+00:00",
   "news_raw": 0.0,
   "news_raw_uncapped": 0.0,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (W segment, bullish+bearish)",
-   "pool_items": 163,
+   "pool_items": 160,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -76,7 +76,7 @@
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
      "cluster": null,
-     "composite_if_scored": -0.25,
+     "composite_if_scored": -0.24,
      "hard_event_match": null
     },
     {
@@ -94,7 +94,7 @@
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
      "cluster": null,
-     "composite_if_scored": 0.48,
+     "composite_if_scored": 0.47,
      "hard_event_match": null
     },
     {
@@ -106,19 +106,19 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
      "cluster": null,
-     "composite_if_scored": -0.72,
+     "composite_if_scored": -0.7,
      "hard_event_match": null
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
      "cluster": null,
-     "composite_if_scored": -0.42,
+     "composite_if_scored": -0.41,
      "hard_event_match": null
     },
     {
      "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
      "cluster": null,
-     "composite_if_scored": -1.4,
+     "composite_if_scored": -1.39,
      "hard_event_match": {
       "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
       "entity": "coinbase",
@@ -132,7 +132,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
-     "composite_if_scored": -0.25,
+     "composite_if_scored": -0.24,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-06"
     },
     {
@@ -147,7 +147,7 @@
     },
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
-     "composite_if_scored": 0.48,
+     "composite_if_scored": 0.47,
      "excluded_reason": "retrospective_or_statistics:year in review"
     },
     {
@@ -157,12 +157,12 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
-     "composite_if_scored": -0.72,
+     "composite_if_scored": -0.7,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
-     "composite_if_scored": -0.42,
+     "composite_if_scored": -0.41,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-27"
     }
    ],
@@ -180,7 +180,7 @@
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -1.14,
+  "news_smoothed": -0.96,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -241,7 +241,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.14,
+    "favorable_score": -0.96,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -257,7 +257,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.14,
+    "favorable_score": 0.96,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -281,7 +281,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.14,
+    "favorable_score": -0.96,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -297,7 +297,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.14,
+    "favorable_score": 0.96,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -643,7 +643,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.25,
+    "composite_if_scored": -0.24,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -688,7 +688,7 @@
     "direction_score": 5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": 0.48,
+    "composite_if_scored": 0.47,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -718,7 +718,7 @@
     "direction_score": -7,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.72,
+    "composite_if_scored": -0.7,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -733,7 +733,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.42,
+    "composite_if_scored": -0.41,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -748,7 +748,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.4,
+    "composite_if_scored": -1.39,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -791,10 +791,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "okx_fallback",
+   "price_source": "binance_vision",
    "sim_last_bar_utc": "2027-01-01T04:00:00Z",
-   "last_close": 49421.6,
-   "bars": 1199
+   "last_close": 49422.96,
+   "bars": 999
   },
   "summaries": {
    "baseline": {
@@ -803,11 +803,11 @@
     "trades": 1,
     "wins": 0,
     "win_rate": 0.0,
-    "total_pnl_usdt": -86.22,
-    "equity": 9913.78,
-    "equity_cost2": 9909.77,
-    "max_drawdown": -0.008622,
-    "avg_capture_rate": -1.863,
+    "total_pnl_usdt": -87.13,
+    "equity": 9912.87,
+    "equity_cost2": 9908.84,
+    "max_drawdown": -0.008713,
+    "avg_capture_rate": -1.8772,
     "capture_samples": 1,
     "halted": false,
     "news_early_lock_trades": 0,
@@ -825,11 +825,11 @@
     "trades": 1,
     "wins": 0,
     "win_rate": 0.0,
-    "total_pnl_usdt": -86.22,
-    "equity": 9913.78,
-    "equity_cost2": 9909.77,
-    "max_drawdown": -0.008622,
-    "avg_capture_rate": -1.863,
+    "total_pnl_usdt": -87.13,
+    "equity": 9912.87,
+    "equity_cost2": 9908.84,
+    "max_drawdown": -0.008713,
+    "avg_capture_rate": -1.8772,
     "capture_samples": 1,
     "halted": false,
     "news_early_lock_trades": 0,
@@ -847,11 +847,11 @@
     "trades": 1,
     "wins": 0,
     "win_rate": 0.0,
-    "total_pnl_usdt": -25.08,
-    "equity": 9974.92,
-    "equity_cost2": 9970.7,
-    "max_drawdown": -0.002508,
-    "avg_capture_rate": -0.2749,
+    "total_pnl_usdt": -25.63,
+    "equity": 9974.37,
+    "equity_cost2": 9970.13,
+    "max_drawdown": -0.002563,
+    "avg_capture_rate": -0.2788,
     "capture_samples": 1,
     "halted": false,
     "news_early_lock_trades": 1,
@@ -894,13 +894,13 @@
     "reason": "atr_trail",
     "entry_bar_utc": "2026-12-28T04:00:00Z",
     "exit_bar_utc": "2026-12-31T00:00:00Z",
-    "entry_px": 48598.9,
-    "exit_px": 49996.7,
-    "net_ret": -0.030162,
-    "pnl_usdt": -86.22,
-    "equity_after": 9913.78,
-    "peak_profit_px": 750.3,
-    "capture_rate": -1.863,
+    "entry_px": 48596.83,
+    "exit_px": 49999.99,
+    "net_ret": -0.030273,
+    "pnl_usdt": -87.13,
+    "equity_after": 9912.87,
+    "peak_profit_px": 747.47,
+    "capture_rate": -1.8772,
     "lock_activated": false,
     "be_activated": false,
     "news_early_lock": false,
@@ -915,13 +915,13 @@
     "reason": "atr_trail",
     "entry_bar_utc": "2026-12-28T04:00:00Z",
     "exit_bar_utc": "2026-12-31T00:00:00Z",
-    "entry_px": 48598.9,
-    "exit_px": 49996.7,
-    "net_ret": -0.030162,
-    "pnl_usdt": -86.22,
-    "equity_after": 9913.78,
-    "peak_profit_px": 750.3,
-    "capture_rate": -1.863,
+    "entry_px": 48596.83,
+    "exit_px": 49999.99,
+    "net_ret": -0.030273,
+    "pnl_usdt": -87.13,
+    "equity_after": 9912.87,
+    "peak_profit_px": 747.47,
+    "capture_rate": -1.8772,
     "lock_activated": false,
     "be_activated": false,
     "news_early_lock": false,
@@ -936,13 +936,13 @@
     "reason": "peak_lock",
     "entry_bar_utc": "2026-12-31T00:00:00Z",
     "exit_bar_utc": "2026-12-31T16:00:00Z",
-    "entry_px": 49996.7,
-    "exit_px": 49650.8,
-    "net_ret": -0.008318,
-    "pnl_usdt": -25.08,
-    "equity_after": 9974.92,
-    "peak_profit_px": 1258.1,
-    "capture_rate": -0.2749,
+    "entry_px": 49999.99,
+    "exit_px": 49647.44,
+    "net_ret": -0.008451,
+    "pnl_usdt": -25.63,
+    "equity_after": 9974.37,
+    "peak_profit_px": 1264.69,
+    "capture_rate": -0.2788,
     "lock_activated": true,
     "be_activated": false,
     "news_early_lock": true,
@@ -954,7 +954,7 @@
     }
    }
   ],
-  "generated_at_utc": "2027-01-01T11:25:52Z"
+  "generated_at_utc": "2027-01-01T11:46:01Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1793,7 +1793,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2027-01-01T11:26:37.899715+00:00",
+  "updated_at_utc": "2027-01-01T11:46:47.862495+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -1977,10 +1977,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2027-01-01T11:25:52.217435+00:00",
+  "generated_at_utc": "2027-01-01T11:46:01.636096+00:00",
   "events_total": 752,
-  "events_settled": 747,
-  "events_pending": 5,
+  "events_settled": 748,
+  "events_pending": 4,
   "keywords_tracked": 152,
   "keywords": [
    {
@@ -2284,11 +2284,11 @@
      "hit_rate": 0.425
     },
     "btc_240m": {
-     "n": 38,
-     "mean_ret_pct": -0.0664,
-     "median_ret_pct": -0.0753,
-     "signed_mean_pct": 0.0664,
-     "hit_rate": 0.526
+     "n": 39,
+     "mean_ret_pct": -0.0566,
+     "median_ret_pct": -0.0034,
+     "signed_mean_pct": 0.0566,
+     "hit_rate": 0.513
     },
     "eth_60m": {
      "n": 40,
@@ -2298,14 +2298,14 @@
      "hit_rate": 0.45
     },
     "eth_240m": {
-     "n": 38,
-     "mean_ret_pct": 0.026,
-     "median_ret_pct": -0.0848,
-     "signed_mean_pct": -0.026,
-     "hit_rate": 0.526
+     "n": 39,
+     "mean_ret_pct": 0.0537,
+     "median_ret_pct": -0.0756,
+     "signed_mean_pct": -0.0537,
+     "hit_rate": 0.513
     },
-    "suggested_weight": -0.09,
-    "suggested_basis": "n=38 shrink=0.66 signed_mean_4h=0.0664%"
+    "suggested_weight": -0.07,
+    "suggested_basis": "n=39 shrink=0.66 signed_mean_4h=0.0566%"
    },
    {
     "keyword": "support",
@@ -3868,11 +3868,11 @@
      "hit_rate": 0.75
     },
     "btc_240m": {
-     "n": 6,
-     "mean_ret_pct": -0.3914,
-     "median_ret_pct": -0.296,
-     "signed_mean_pct": -0.3914,
-     "hit_rate": 0.5
+     "n": 7,
+     "mean_ret_pct": -0.2901,
+     "median_ret_pct": 0.1349,
+     "signed_mean_pct": -0.2901,
+     "hit_rate": 0.571
     },
     "eth_60m": {
      "n": 8,
@@ -3882,14 +3882,14 @@
      "hit_rate": 0.75
     },
     "eth_240m": {
-     "n": 6,
-     "mean_ret_pct": -0.2637,
-     "median_ret_pct": 0.0497,
-     "signed_mean_pct": -0.2637,
-     "hit_rate": 0.667
+     "n": 7,
+     "mean_ret_pct": -0.0679,
+     "median_ret_pct": 0.0557,
+     "signed_mean_pct": -0.0679,
+     "hit_rate": 0.714
     },
-    "suggested_weight": -0.18,
-    "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.3914%"
+    "suggested_weight": -0.15,
+    "suggested_basis": "n=7 shrink=0.26 signed_mean_4h=-0.2901%"
    },
    {
     "keyword": "rate hike",
@@ -3969,11 +3969,11 @@
     "current_weight": -2,
     "n_events": 8,
     "btc_60m": {
-     "n": 7,
-     "mean_ret_pct": 0.0568,
-     "median_ret_pct": -0.1724,
-     "signed_mean_pct": -0.0568,
-     "hit_rate": 0.571
+     "n": 8,
+     "mean_ret_pct": 0.0569,
+     "median_ret_pct": -0.0574,
+     "signed_mean_pct": -0.0569,
+     "hit_rate": 0.5
     },
     "btc_240m": {
      "n": 7,
@@ -3983,11 +3983,11 @@
      "hit_rate": 0.429
     },
     "eth_60m": {
-     "n": 7,
-     "mean_ret_pct": 0.0057,
-     "median_ret_pct": -0.1772,
-     "signed_mean_pct": -0.0057,
-     "hit_rate": 0.571
+     "n": 8,
+     "mean_ret_pct": 0.0169,
+     "median_ret_pct": -0.0412,
+     "signed_mean_pct": -0.0169,
+     "hit_rate": 0.5
     },
     "eth_240m": {
      "n": 7,
@@ -7479,10 +7479,10 @@
    "gate_note": "新聞調整2026-12-27退回影子未套用（主引擎升級4h+lock）；驗證照常累積至12/29閘門判讀，永不自動套用、硬停損不動"
   },
   "summary": {
-   "candidates_formal": 14,
+   "candidates_formal": 15,
    "candidates_high": 9,
    "candidates_bullish": 2,
-   "candidates_bearish": 12,
+   "candidates_bearish": 13,
    "corroborated": 0,
    "corroboration_source": "rss+exchange_announcement (G段)",
    "lead_samples": 0,
@@ -7527,46 +7527,15 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2027-01-01T11:25:33.550347+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2027-01-01T11:43:21.587816+00:00",
+   "last_item_at_utc": "2027-01-01T11:43:21.647165+00:00",
+   "msgs_total": 2,
+   "items_total": 2,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
   "recent_candidates": [
-   {
-    "id": "treenews:1798520908854CCNCCrFNphw2sa2pp",
-    "source_feed": "treenews",
-    "detected_at_utc": "2026-12-29T05:08:28.124252+00:00",
-    "published_at_utc": "2026-12-29T05:08:28.855000+00:00",
-    "publish_lag_sec": -1,
-    "title": "CKB: CKB: Nervos Community Catalyst recaps Fiber Network product hackathon with 239 submissions and $20K prize pool",
-    "url": "https://talk.nervos.org/t/11600",
-    "source": "Proposals",
-    "kind": null,
-    "importance": null,
-    "main_stock": null,
-    "symbols": [
-     "CKB_USDT"
-    ],
-    "reason": "被駭大額損失",
-    "relevance": "low",
-    "hard_event_direction": "bearish",
-    "detected_via": "ws",
-    "semantic": {
-     "entity": "unknown",
-     "event_type": "hack_loss",
-     "amount_usd": null,
-     "direction": "bearish",
-     "key": "semantic:unknown:hack_loss:na"
-    },
-    "semantic_key": "semantic:unknown:hack_loss:na",
-    "backfilled": false,
-    "corroboration_first_seen_utc": null,
-    "lead_vs_corroboration_min": null
-   },
    {
     "id": "treenews:1798535408416TOINKs6bici2HhuAtsvaCiarts",
     "source_feed": "treenews",
@@ -7831,9 +7800,38 @@
     "backfilled": false,
     "corroboration_first_seen_utc": null,
     "lead_vs_corroboration_min": null
+   },
+   {
+    "id": "treenews:1798803797311CRhsa2kows1e",
+    "source_feed": "treenews",
+    "detected_at_utc": "2027-01-01T11:43:21.587947+00:00",
+    "published_at_utc": "2027-01-01T11:43:17.311000+00:00",
+    "publish_lag_sec": 4,
+    "title": "COINTELEGRAPH: Relay halts services as 2027 kicks off with suspected $11M exploit",
+    "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+    "source": "Blogs",
+    "kind": null,
+    "importance": null,
+    "main_stock": null,
+    "symbols": [],
+    "reason": "被駭大額損失",
+    "relevance": "low",
+    "hard_event_direction": "bearish",
+    "detected_via": "ws",
+    "semantic": {
+     "entity": "unknown",
+     "event_type": "hack_loss",
+     "amount_usd": 11000000.0,
+     "direction": "bearish",
+     "key": "semantic:unknown:hack_loss:11m"
+    },
+    "semantic_key": "semantic:unknown:hack_loss:11m",
+    "backfilled": false,
+    "corroboration_first_seen_utc": null,
+    "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2027-01-01T11:25:35Z"
+  "generated_at_utc": "2027-01-01T11:45:41Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

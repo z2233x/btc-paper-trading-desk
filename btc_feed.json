@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2027-01-01T15:46:41.585248+00:00",
+ "generated_at_utc": "2027-01-01T16:06:42.724453+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 48995.03,
-  "last_closed_close": 49471.4,
-  "snapshot_as_of_tpe": "2027-01-01T20:02:06+08:00"
+  "live_at_export": 49076.08,
+  "last_closed_close": 49102.2,
+  "snapshot_as_of_tpe": "2027-01-02T00:01:56+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -35,10 +35,10 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 51206.98,
-   "mid": 49171.28,
-   "lower": 47135.57,
-   "atr14": 780.59,
+   "upper": 51216.69,
+   "mid": 49202.17,
+   "lower": 47187.65,
+   "atr14": 790.37,
    "position": "inside"
   },
   "news_adjustment": {
@@ -60,26 +60,25 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2027-01-01T20:02:06+08:00"
+  "updated_at": "2027-01-02T00:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2027-01-01T15:45:54.965088+00:00",
-  "news_raw": -3.75,
-  "news_raw_uncapped": -3.75,
+  "generated_at_utc": "2027-01-01T16:05:57.106721+00:00",
+  "news_raw": 0.5,
+  "news_raw_uncapped": 0.5,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (W segment, bullish+bearish)",
-   "pool_items": 133,
+   "pool_items": 129,
    "selected_events": 10,
    "selected_cluster_sizes": {
-    "saylor": 4,
-    "etf-flow": 1
+    "saylor": 4
    },
    "duplicates_suppressed_in_selected_clusters": 3,
    "hard_event_excluded_from_scoring": [
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
      "cluster": null,
-     "composite_if_scored": 0.38,
+     "composite_if_scored": 0.37,
      "hard_event_match": null
     },
     {
@@ -91,33 +90,21 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
      "cluster": null,
-     "composite_if_scored": -0.56,
+     "composite_if_scored": -0.55,
      "hard_event_match": null
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
      "cluster": null,
-     "composite_if_scored": -0.33,
+     "composite_if_scored": -0.32,
      "hard_event_match": null
-    },
-    {
-     "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
-     "cluster": null,
-     "composite_if_scored": -1.24,
-     "hard_event_match": {
-      "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
-      "entity": "coinbase",
-      "event_type": "exchange_halt",
-      "semantic_key": "semantic:coinbase:exchange_halt:na",
-      "detected_at_utc": "2026-12-31T20:45:46.745481+00:00"
-     }
     }
    ],
-   "hard_event_excluded_count": 5,
+   "hard_event_excluded_count": 4,
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
-     "composite_if_scored": 0.38,
+     "composite_if_scored": 0.37,
      "excluded_reason": "retrospective_or_statistics:year in review"
     },
     {
@@ -127,12 +114,12 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
-     "composite_if_scored": -0.56,
+     "composite_if_scored": -0.55,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
-     "composite_if_scored": -0.33,
+     "composite_if_scored": -0.32,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-27"
     }
    ],
@@ -142,15 +129,14 @@
     "macro": 3
    },
    "selected_categories": {
-    "etf": 1,
-    "hack_security": 1,
-    "other": 7,
+    "altcoin": 1,
+    "other": 8,
     "whale_buy": 1
    },
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -3.94,
+  "news_smoothed": -3.24,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -161,31 +147,7 @@
   "agreement": null,
   "leading_detail": null,
   "leading_composite_discontinued": "2026-12-24",
-  "hard_events": [
-   {
-    "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
-    "reason": "交易所暫停提領/倒閉/擠兌",
-    "hard_event_direction": "bearish",
-    "source": "Blogs",
-    "url": "https://view.tree.news/stories/vzcQAGicRLaWnsWvSiKsWw",
-    "hard_event_relevance": "high",
-    "detected_at_utc": "2026-12-31T20:45:46.745481+00:00",
-    "published_at_utc": "2026-12-31T20:45:07.498000+00:00",
-    "semantic_key": "semantic:coinbase:exchange_halt:na",
-    "entity": "coinbase",
-    "event_type": "exchange_halt",
-    "amount_usd": null,
-    "kind": "outage",
-    "importance": 3,
-    "main_stock": "COIN",
-    "symbols": [],
-    "source_feed": "treenews",
-    "hard_event_source": "treenews_primary",
-    "duplicate_count": 1,
-    "counted_in_score": false,
-    "scoring_note": "硬事件規則計一次，不進 top10 評分（避免重複計分）"
-   }
-  ],
+  "hard_events": [],
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "twitter_hard_event_excluded": true,
   "retrospective_old_case_excluded": true,
@@ -211,35 +173,35 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -3.94,
-    "action": "大幅收緊移動停利＋出場評估",
+    "favorable_score": -3.24,
+    "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 50,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1951.48,
+    "basis_distance": 1975.92,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
-    "hard_event_adverse": true,
+    "hard_event_bearish": 0,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 3.94,
-    "action": "放寬移動停利（硬事件有利）",
+    "favorable_score": 3.24,
+    "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 15,
+    "pct": 5,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1951.48,
+    "basis_distance": 1975.92,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false
    },
    "current_position": null,
@@ -251,41 +213,141 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -3.94,
-    "action": "大幅收緊移動停利＋出場評估",
+    "favorable_score": -3.24,
+    "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 50,
+    "pct": 8,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1951.48,
+    "basis_distance": 1975.92,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
-    "hard_event_adverse": true,
+    "hard_event_bearish": 0,
+    "hard_event_adverse": false,
     "hard_event_favorable": false,
-    "exit_evaluation": true
+    "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 3.94,
-    "action": "放寬移動停利（硬事件有利）",
+    "favorable_score": 3.24,
+    "action": "放寬移動停利",
     "direction": "loosen",
-    "pct": 15,
+    "pct": 5,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1951.48,
+    "basis_distance": 1975.92,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
-    "hard_event": true,
+    "hard_event": false,
     "hard_event_bullish": 0,
-    "hard_event_bearish": 1,
+    "hard_event_bearish": 0,
     "hard_event_adverse": false,
-    "hard_event_favorable": true,
+    "hard_event_favorable": false,
     "exit_evaluation": false
    },
    "current_position": null,
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "DECRYPT: Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+    "url": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+    "published_at": "2027-01-01T16:01:10.813000+00:00",
+    "source": "decrypt.co",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2027-01-01T16:01:10.813000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "DECRYPT: Is Your Bitcoin Exposed to Quantum Computers",
+     "時": "2027-01-01T16:01:10.813000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "quantum"
+     ]
+    }
+   },
+   {
+    "type": "social",
+    "title": "AltLayer (@alt_layer): Ethereum PQAI | 1 Jan Izar drafts aim to preserve pending proposer payments and clarify refunds for eligible legacy deposits. Also: PQ deposit rules, withdrawals, slashing, presale recovery and ML-DSA-65 Frame support. Details ↓ https://pqtracker.xyz/chains/ethereum",
+    "url": "https://x.com/alt_layer/status/2139029129622405138",
+    "published_at": "2027-01-01T16:01:00.698000+00:00",
+    "source": "x.com",
+    "direction_score": 2,
+    "authenticity": 25,
+    "composite": 0.5,
+    "category": "altcoin",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2027-01-01T16:01:00.698000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "+support",
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "AltLayer (@alt_layer): Ethereum PQAI | 1 Jan Izar drafts aim to preserve pending proposer payments and clarify refunds f",
+     "時": "2027-01-01T16:01:00.698000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
+   {
+    "type": "news",
+    "title": "KUCOIN: Why Has Bitcoin Mining Difficulty Fallen 14.6% in 2026, and What Does It Mean for Miners?",
+    "url": "https://www.kucoin.com/blog/bitcoin-mining-difficulty-fall-2026",
+    "published_at": "2027-01-01T16:00:58.514000+00:00",
+    "source": "kucoin.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2027-01-01T16:00:58.514000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "kucoin-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "KUCOIN: Why Has Bitcoin Mining Difficulty Fallen 14",
+     "時": "2027-01-01T16:00:58.514000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "kucoin"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "TrumpMeme (@GetTrumpMemes): Happy New Year! 🎊",
@@ -413,39 +475,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Artificial Superintelligence Alliance (@ASI_Alliance): This week, the NSA, NIST and their federal partners urged organizations to accelerate the transition to post-quantum cryptography, citing recent advances in cryptanalysis and quantum computing. The new guidance recommends phasing out Ed25519, us",
-    "url": "https://x.com/ASI_Alliance/status/2139022478311645571",
-    "published_at": "2027-01-01T15:34:35.031000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2027-01-01T15:34:35.031000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Artificial Superintelligence Alliance (@ASI_Alliance): This week, the NSA, NIST and their federal partners urged organiz",
-     "時": "2027-01-01T15:34:35.031000+00:00",
-     "地": null,
-     "物": [
-      "quantum",
-      "wallet",
-      "exchange"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "Donald J. Trump (@realDonaldTrump)",
     "url": "",
@@ -535,71 +564,6 @@
       "wallet"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "COINTELEGRAPH: US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-    "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
-    "published_at": "2027-01-01T13:33:15.625000+00:00",
-    "source": "cointelegraph.com",
-    "direction_score": -3,
-    "authenticity": 65,
-    "composite": -1.95,
-    "category": "etf",
-    "cluster": "etf-flow",
-    "cluster_size": 1,
-    "cluster_latest_at": "2027-01-01T13:33:15.625000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-outflows"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "COINTELEGRAPH: US Bitcoin ETFs post first annual net outflows as investors pull $7",
-     "時": "2027-01-01T13:33:15.625000+00:00",
-     "地": null,
-     "物": [
-      "bitcoin",
-      "etf"
-     ]
-    }
-   },
-   {
-    "type": "news",
-    "title": "TIMES OF INDIA: Bank of Maharashtra Rs 92.54 crore fraud: Police find possible Chinese link, woman accused of converting cryptocurrency into cash",
-    "url": "https://timesofindia.indiatimes.com/technology/tech-news/bank-of-maharashtra-rs-92-54-crore-fraud-police-find-possible-chinese-link-woman-accused-of-converting-cryptocurrency-into-cash/articleshow/137225935.cms",
-    "published_at": "2027-01-01T13:33:06.282000+00:00",
-    "source": "timesofindia.indiatimes.com",
-    "direction_score": -4,
-    "authenticity": 45,
-    "composite": -1.8,
-    "category": "hack_security",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2027-01-01T13:33:06.282000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-fraud"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "TIMES OF INDIA: Bank of Maharashtra Rs 92",
-     "時": "2027-01-01T13:33:06.282000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -612,7 +576,7 @@
     "direction_score": 5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": 0.38,
+    "composite_if_scored": 0.37,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -642,7 +606,7 @@
     "direction_score": -7,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.56,
+    "composite_if_scored": -0.55,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -657,32 +621,11 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.33,
+    "composite_if_scored": -0.32,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
     "hard_event_match": null
-   },
-   {
-    "type": "news",
-    "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
-    "url": "https://view.tree.news/stories/vzcQAGicRLaWnsWvSiKsWw",
-    "published_at": "2026-12-31T20:45:07.498000+00:00",
-    "source": "view.tree.news",
-    "direction_score": -4,
-    "authenticity": 45,
-    "composite": 0.0,
-    "composite_if_scored": -1.24,
-    "cluster": null,
-    "cluster_size": 1,
-    "excluded_from_scoring": "active_hard_event",
-    "hard_event_match": {
-     "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
-     "entity": "coinbase",
-     "event_type": "exchange_halt",
-     "semantic_key": "semantic:coinbase:exchange_halt:na",
-     "detected_at_utc": "2026-12-31T20:45:46.745481+00:00"
-    }
    }
   ]
  },
@@ -716,8 +659,8 @@
   },
   "meta": {
    "price_source": "binance_vision",
-   "sim_last_bar_utc": "2027-01-01T08:00:00Z",
-   "last_close": 49468.14,
+   "sim_last_bar_utc": "2027-01-01T12:00:00Z",
+   "last_close": 49102.2,
    "bars": 999
   },
   "summaries": {
@@ -878,7 +821,7 @@
     }
    }
   ],
-  "generated_at_utc": "2027-01-01T15:46:00Z"
+  "generated_at_utc": "2027-01-01T16:06:01Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1427,16 +1370,16 @@
    "longest_losing_streak": 2
   },
   "bollinger": {
-   "upper": 1654.4,
-   "mid": 1584.42,
-   "lower": 1514.44,
-   "atr14": 28.47,
+   "upper": 1657.55,
+   "mid": 1587.46,
+   "lower": 1517.38,
+   "atr14": 28.52,
    "position": "inside"
   },
   "price": {
-   "live_at_export": 1614.86,
-   "last_closed_close": 1614.0,
-   "snapshot_as_of_tpe": "2027-01-01T20:02:13+08:00",
+   "live_at_export": 1616.48,
+   "last_closed_close": 1617.02,
+   "snapshot_as_of_tpe": "2027-01-02T00:02:00+08:00",
    "price_source": "binance_vision"
   },
   "shadow": {
@@ -1445,29 +1388,8 @@
    "start_equity": 10000.0,
    "note": "ETH前瞻影子帳10000乾淨起算，只記錄不下單；同BTC 4h+lock口徑；不干擾BTC主帳；新聞未套用；歷史回測ETH期望值與BTC相當、近期更強，非前瞻證明"
   },
-  "updated_at": "2027-01-01T20:02:13+08:00",
+  "updated_at": "2027-01-02T00:02:00+08:00",
   "recent_events": [
-   {
-    "ts": "2026-12-30T00:02:17+08:00",
-    "event": "trail_update",
-    "symbol": "ETHUSDT",
-    "tf": "4h",
-    "bar_open_utc": "2026-12-29T12:00:00+00:00",
-    "dir": -1,
-    "close": 1544.65,
-    "extreme_close": 1528.65,
-    "trail_px": 1596.82,
-    "trail_px_base": 1596.82,
-    "base_would_exit": false,
-    "news_adj": null,
-    "hard_stop": 1589.66,
-    "trail_px_news": null,
-    "lock_floor": null,
-    "lock_activated": false,
-    "peak_profit_px": 2.36,
-    "exit_binding": "atr_trail",
-    "news_would_exit": null
-   },
    {
     "ts": "2026-12-30T04:02:12+08:00",
     "event": "trail_update",
@@ -1717,7 +1639,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2027-01-01T15:46:44.446834+00:00",
+  "updated_at_utc": "2027-01-01T16:06:46.694323+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -1901,10 +1823,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2027-01-01T15:46:00.345005+00:00",
-  "events_total": 756,
+  "generated_at_utc": "2027-01-01T16:06:01.550635+00:00",
+  "events_total": 757,
   "events_settled": 750,
-  "events_pending": 6,
+  "events_pending": 7,
   "keywords_tracked": 152,
   "keywords": [
    {
@@ -2196,6 +2118,42 @@
     "suggested_basis": "n=46 shrink=0.70 signed_mean_4h=-0.3586%"
    },
    {
+    "keyword": "support",
+    "direction": 1,
+    "current_weight": 2,
+    "n_events": 40,
+    "btc_60m": {
+     "n": 39,
+     "mean_ret_pct": -0.022,
+     "median_ret_pct": -0.0347,
+     "signed_mean_pct": -0.022,
+     "hit_rate": 0.41
+    },
+    "btc_240m": {
+     "n": 39,
+     "mean_ret_pct": -0.3376,
+     "median_ret_pct": -0.0488,
+     "signed_mean_pct": -0.3376,
+     "hit_rate": 0.487
+    },
+    "eth_60m": {
+     "n": 39,
+     "mean_ret_pct": -0.0264,
+     "median_ret_pct": -0.0127,
+     "signed_mean_pct": -0.0264,
+     "hit_rate": 0.487
+    },
+    "eth_240m": {
+     "n": 39,
+     "mean_ret_pct": -0.3408,
+     "median_ret_pct": -0.0431,
+     "signed_mean_pct": -0.3408,
+     "hit_rate": 0.487
+    },
+    "suggested_weight": -0.45,
+    "suggested_basis": "n=39 shrink=0.66 signed_mean_4h=-0.3376%"
+   },
+   {
     "keyword": "liquidations",
     "direction": -1,
     "current_weight": -3,
@@ -2230,42 +2188,6 @@
     },
     "suggested_weight": -0.01,
     "suggested_basis": "n=39 shrink=0.66 signed_mean_4h=0.0065%"
-   },
-   {
-    "keyword": "support",
-    "direction": 1,
-    "current_weight": 2,
-    "n_events": 39,
-    "btc_60m": {
-     "n": 39,
-     "mean_ret_pct": -0.022,
-     "median_ret_pct": -0.0347,
-     "signed_mean_pct": -0.022,
-     "hit_rate": 0.41
-    },
-    "btc_240m": {
-     "n": 39,
-     "mean_ret_pct": -0.3376,
-     "median_ret_pct": -0.0488,
-     "signed_mean_pct": -0.3376,
-     "hit_rate": 0.487
-    },
-    "eth_60m": {
-     "n": 39,
-     "mean_ret_pct": -0.0264,
-     "median_ret_pct": -0.0127,
-     "signed_mean_pct": -0.0264,
-     "hit_rate": 0.487
-    },
-    "eth_240m": {
-     "n": 39,
-     "mean_ret_pct": -0.3408,
-     "median_ret_pct": -0.0431,
-     "signed_mean_pct": -0.3408,
-     "hit_rate": 0.487
-    },
-    "suggested_weight": -0.45,
-    "suggested_basis": "n=39 shrink=0.66 signed_mean_4h=-0.3376%"
    },
    {
     "keyword": "fidelity-buying",
@@ -7415,46 +7337,24 @@
    "matured_24h": 13,
    "uncorroborated_24h": 13,
    "uncorroborated_rate": 1.0,
-   "active_high_today": 1,
-   "active_high_24h": 1,
+   "active_high_today": 0,
+   "active_high_24h": 0,
    "new_notify_this_run": 0,
    "pending_notify": 0
   },
   "hard_event_source": "treenews_primary+rss_exchange_gapfill",
   "primary_since_utc": "2026-12-26T22:40:00+00:00",
-  "hard_events": [
-   {
-    "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
-    "reason": "交易所暫停提領/倒閉/擠兌",
-    "hard_event_direction": "bearish",
-    "source": "Blogs",
-    "url": "https://view.tree.news/stories/vzcQAGicRLaWnsWvSiKsWw",
-    "hard_event_relevance": "high",
-    "detected_at_utc": "2026-12-31T20:45:46.745481+00:00",
-    "published_at_utc": "2026-12-31T20:45:07.498000+00:00",
-    "semantic_key": "semantic:coinbase:exchange_halt:na",
-    "entity": "coinbase",
-    "event_type": "exchange_halt",
-    "amount_usd": null,
-    "kind": "outage",
-    "importance": 3,
-    "main_stock": "COIN",
-    "symbols": [],
-    "source_feed": "treenews",
-    "hard_event_source": "treenews_primary",
-    "duplicate_count": 1
-   }
-  ],
+  "hard_events": [],
   "hard_event_window": "today_taipei_published",
   "hard_events_new": [],
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2027-01-01T14:35:36.802244+00:00",
-   "last_msg_at_utc": "2027-01-01T15:42:26.382656+00:00",
-   "last_item_at_utc": "2027-01-01T15:41:50.490244+00:00",
-   "msgs_total": 14,
-   "items_total": 13,
+   "last_msg_at_utc": "2027-01-01T16:01:15.003542+00:00",
+   "last_item_at_utc": "2027-01-01T16:01:02.749023+00:00",
+   "msgs_total": 18,
+   "items_total": 17,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7755,32 +7655,11 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2027-01-01T15:45:40Z"
+  "generated_at_utc": "2027-01-01T16:05:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
  "recent_events": [
-  {
-   "ts": "2026-12-29T20:01:57+08:00",
-   "event": "trail_update",
-   "symbol": "BTCUSDT",
-   "tf": "4h",
-   "bar_open_utc": "2026-12-29T08:00:00+00:00",
-   "dir": -1,
-   "close": 48287.06,
-   "extreme_close": 48008.42,
-   "trail_px": 49954.72,
-   "trail_px_base": 49954.72,
-   "base_would_exit": false,
-   "news_adj": null,
-   "hard_stop": 50285.3,
-   "trail_px_news": null,
-   "lock_floor": null,
-   "lock_activated": false,
-   "peak_profit_px": 588.41,
-   "exit_binding": "atr_trail",
-   "news_would_exit": null
-  },
   {
    "ts": "2026-12-30T00:01:59+08:00",
    "event": "trail_update",

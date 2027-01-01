@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2027-01-01T01:06:32.633228+00:00",
+ "generated_at_utc": "2027-01-01T01:26:40.789116+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49247.69,
+  "live_at_export": 49215.51,
   "last_closed_close": 49382.95,
   "snapshot_as_of_tpe": "2027-01-01T08:01:59+08:00"
  },
@@ -63,7 +63,7 @@
   "updated_at": "2027-01-01T08:01:59+08:00"
  },
  "scores": {
-  "generated_at_utc": "2027-01-01T01:05:47.556927+00:00",
+  "generated_at_utc": "2027-01-01T01:25:49.827024+00:00",
   "news_raw": 0.0,
   "news_raw_uncapped": 0.0,
   "dedup_summary": {
@@ -94,13 +94,13 @@
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
      "cluster": null,
-     "composite_if_scored": -1.41,
+     "composite_if_scored": -1.4,
      "hard_event_match": null
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
      "cluster": null,
-     "composite_if_scored": -0.45,
+     "composite_if_scored": -0.44,
      "hard_event_match": null
     },
     {
@@ -118,7 +118,7 @@
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
      "cluster": null,
-     "composite_if_scored": 0.88,
+     "composite_if_scored": 0.86,
      "hard_event_match": null
     },
     {
@@ -130,13 +130,13 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
      "cluster": null,
-     "composite_if_scored": -1.3,
+     "composite_if_scored": -1.28,
      "hard_event_match": null
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
      "cluster": null,
-     "composite_if_scored": -0.77,
+     "composite_if_scored": -0.75,
      "hard_event_match": null
     },
     {
@@ -171,12 +171,12 @@
     },
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
-     "composite_if_scored": -1.41,
+     "composite_if_scored": -1.4,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
-     "composite_if_scored": -0.45,
+     "composite_if_scored": -0.44,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-06"
     },
     {
@@ -191,7 +191,7 @@
     },
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
-     "composite_if_scored": 0.88,
+     "composite_if_scored": 0.86,
      "excluded_reason": "retrospective_or_statistics:year in review"
     },
     {
@@ -201,12 +201,12 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
-     "composite_if_scored": -1.3,
+     "composite_if_scored": -1.28,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
-     "composite_if_scored": -0.77,
+     "composite_if_scored": -0.75,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-27"
     }
    ],
@@ -222,7 +222,7 @@
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -0.96,
+  "news_smoothed": -0.81,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -283,7 +283,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.96,
+    "favorable_score": -0.81,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -299,7 +299,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.96,
+    "favorable_score": 0.81,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -323,7 +323,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.96,
+    "favorable_score": -0.81,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -339,7 +339,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.96,
+    "favorable_score": 0.81,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -358,6 +358,37 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "WSJ: Bitcoin fails every test",
+    "url": "https://cn.wsj.com/articles/%E6%AF%94%E7%89%B9%E5%B8%81%E6%9C%AA%E8%83%BD%E9%80%9A%E8%BF%87%E4%BB%BB%E4%BD%95%E4%B8%80%E9%A1%B9%E8%80%83%E9%AA%8C-fd27fb40",
+    "published_at": "2027-01-01T01:24:28.806000+00:00",
+    "source": "cn.wsj.com",
+    "direction_score": 0,
+    "authenticity": 45,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2027-01-01T01:24:28.806000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "WSJ: Bitcoin fails every test",
+     "時": "2027-01-01T01:24:28.806000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "FORBES: U.S. Central Command Seizes $475 Million In Iranian Cryptocurrency",
@@ -630,39 +661,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "BARRONS: Coinbase Can Succeed in International Markets, Too, Says Analyst. Plus, 4 More Stocks",
-    "url": "https://view.tree.news/stories/vzv6MbW6Qs2-OKJM0u1eLA",
-    "published_at": "2026-12-31T22:01:41.416000+00:00",
-    "source": "view.tree.news",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2026-12-31T22:01:41.416000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "coinbase-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "BARRONS: Coinbase Can Succeed in International Markets, Too, Says Analyst",
-     "時": "2026-12-31T22:01:41.416000+00:00",
-     "地": null,
-     "物": [
-      "coinbase"
-     ]
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -720,7 +718,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.41,
+    "composite_if_scored": -1.4,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -735,7 +733,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.45,
+    "composite_if_scored": -0.44,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -780,7 +778,7 @@
     "direction_score": 5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": 0.88,
+    "composite_if_scored": 0.86,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -810,7 +808,7 @@
     "direction_score": -7,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -1.3,
+    "composite_if_scored": -1.28,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -825,7 +823,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.77,
+    "composite_if_scored": -0.75,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -1046,7 +1044,7 @@
     }
    }
   ],
-  "generated_at_utc": "2027-01-01T01:05:53Z"
+  "generated_at_utc": "2027-01-01T01:26:00Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1906,7 +1904,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2027-01-01T01:06:35.788808+00:00",
+  "updated_at_utc": "2027-01-01T01:26:43.404479+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -2090,7 +2088,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2027-01-01T01:05:53.285704+00:00",
+  "generated_at_utc": "2027-01-01T01:26:00.958862+00:00",
   "events_total": 740,
   "events_settled": 737,
   "events_pending": 3,
@@ -7568,10 +7566,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2027-01-01T01:05:35.475352+00:00",
-   "last_msg_at_utc": null,
-   "last_item_at_utc": null,
-   "msgs_total": 0,
-   "items_total": 0,
+   "last_msg_at_utc": "2027-01-01T01:24:33.064352+00:00",
+   "last_item_at_utc": "2027-01-01T01:24:33.134337+00:00",
+   "msgs_total": 2,
+   "items_total": 2,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7874,7 +7872,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2027-01-01T01:05:37Z"
+  "generated_at_utc": "2027-01-01T01:25:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

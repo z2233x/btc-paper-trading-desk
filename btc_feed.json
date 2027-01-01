@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2027-01-01T12:06:43.793431+00:00",
+ "generated_at_utc": "2027-01-01T12:26:45.857659+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49528.8,
+  "live_at_export": 49465.44,
   "last_closed_close": 49471.4,
   "snapshot_as_of_tpe": "2027-01-01T20:02:06+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2027-01-01T20:02:06+08:00"
  },
  "scores": {
-  "generated_at_utc": "2027-01-01T12:05:51.116699+00:00",
+  "generated_at_utc": "2027-01-01T12:25:51.690866+00:00",
   "news_raw": 0.5,
   "news_raw_uncapped": 0.5,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (W segment, bullish+bearish)",
-   "pool_items": 157,
+   "pool_items": 156,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -76,7 +76,7 @@
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
      "cluster": null,
-     "composite_if_scored": -0.24,
+     "composite_if_scored": -0.23,
      "hard_event_match": null
     },
     {
@@ -94,7 +94,7 @@
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
      "cluster": null,
-     "composite_if_scored": 0.47,
+     "composite_if_scored": 0.46,
      "hard_event_match": null
     },
     {
@@ -106,19 +106,19 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
      "cluster": null,
-     "composite_if_scored": -0.69,
+     "composite_if_scored": -0.68,
      "hard_event_match": null
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
      "cluster": null,
-     "composite_if_scored": -0.41,
+     "composite_if_scored": -0.4,
      "hard_event_match": null
     },
     {
      "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
      "cluster": null,
-     "composite_if_scored": -1.37,
+     "composite_if_scored": -1.36,
      "hard_event_match": {
       "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
       "entity": "coinbase",
@@ -132,7 +132,7 @@
    "retrospective_old_case_excluded_from_scoring": [
     {
      "title": "The Block (@TheBlockCo): THE BLOCK: Ethereum Foundation researcher Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds as soon as they can do so safely. He estimated that roughly $500 million remains at risk in pools across multiple chains. Drake said Tornado ",
-     "composite_if_scored": -0.24,
+     "composite_if_scored": -0.23,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-06"
     },
     {
@@ -147,7 +147,7 @@
     },
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
-     "composite_if_scored": 0.47,
+     "composite_if_scored": 0.46,
      "excluded_reason": "retrospective_or_statistics:year in review"
     },
     {
@@ -157,12 +157,12 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
-     "composite_if_scored": -0.69,
+     "composite_if_scored": -0.68,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
-     "composite_if_scored": -0.41,
+     "composite_if_scored": -0.4,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-27"
     }
    ],
@@ -180,7 +180,7 @@
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -0.73,
+  "news_smoothed": -0.54,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -241,7 +241,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.73,
+    "favorable_score": -0.54,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -257,7 +257,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.73,
+    "favorable_score": 0.54,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -281,7 +281,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -0.73,
+    "favorable_score": -0.54,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -297,7 +297,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 0.73,
+    "favorable_score": 0.54,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -316,6 +316,37 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+    "url": "https://cointelegraph.com/news/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks",
+    "published_at": "2027-01-01T12:20:58.697000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2027-01-01T12:20:58.697000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "COINTELEGRAPH: Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+     "時": "2027-01-01T12:20:58.697000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Metis🌿 (@MetisL2): The daily leaderboard does not determine the final winners. At the end of each month: -A month-end snapshot is taken. -Full funding-source and wallet checks are performed. -Metis reviewers examine the evidence for the Top 3 projects. -Projects receive 7 days to respond to any find",
@@ -599,37 +630,6 @@
       "quantum"
      ]
     }
-   },
-   {
-    "type": "news",
-    "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%~",
-    "url": "",
-    "published_at": "2027-01-01T05:04:42.837000+00:00",
-    "source": "bloomberg",
-    "direction_score": 0,
-    "authenticity": 0,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2027-01-01T05:04:42.837000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%~",
-     "時": "2027-01-01T05:04:42.837000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -642,7 +642,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.24,
+    "composite_if_scored": -0.23,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -687,7 +687,7 @@
     "direction_score": 5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": 0.47,
+    "composite_if_scored": 0.46,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -717,7 +717,7 @@
     "direction_score": -7,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.69,
+    "composite_if_scored": -0.68,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -732,7 +732,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.41,
+    "composite_if_scored": -0.4,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -747,7 +747,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.37,
+    "composite_if_scored": -1.36,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -790,10 +790,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "binance_vision",
+   "price_source": "okx_fallback",
    "sim_last_bar_utc": "2027-01-01T08:00:00Z",
-   "last_close": 49468.14,
-   "bars": 999
+   "last_close": 49471.4,
+   "bars": 1199
   },
   "summaries": {
    "baseline": {
@@ -802,11 +802,11 @@
     "trades": 1,
     "wins": 0,
     "win_rate": 0.0,
-    "total_pnl_usdt": -87.13,
-    "equity": 9912.87,
-    "equity_cost2": 9908.84,
-    "max_drawdown": -0.008713,
-    "avg_capture_rate": -1.8772,
+    "total_pnl_usdt": -86.22,
+    "equity": 9913.78,
+    "equity_cost2": 9909.77,
+    "max_drawdown": -0.008622,
+    "avg_capture_rate": -1.863,
     "capture_samples": 1,
     "halted": false,
     "news_early_lock_trades": 0,
@@ -824,11 +824,11 @@
     "trades": 1,
     "wins": 0,
     "win_rate": 0.0,
-    "total_pnl_usdt": -87.13,
-    "equity": 9912.87,
-    "equity_cost2": 9908.84,
-    "max_drawdown": -0.008713,
-    "avg_capture_rate": -1.8772,
+    "total_pnl_usdt": -86.22,
+    "equity": 9913.78,
+    "equity_cost2": 9909.77,
+    "max_drawdown": -0.008622,
+    "avg_capture_rate": -1.863,
     "capture_samples": 1,
     "halted": false,
     "news_early_lock_trades": 0,
@@ -846,11 +846,11 @@
     "trades": 1,
     "wins": 0,
     "win_rate": 0.0,
-    "total_pnl_usdt": -25.63,
-    "equity": 9974.37,
-    "equity_cost2": 9970.13,
-    "max_drawdown": -0.002563,
-    "avg_capture_rate": -0.2788,
+    "total_pnl_usdt": -25.08,
+    "equity": 9974.92,
+    "equity_cost2": 9970.7,
+    "max_drawdown": -0.002508,
+    "avg_capture_rate": -0.2749,
     "capture_samples": 1,
     "halted": false,
     "news_early_lock_trades": 1,
@@ -893,13 +893,13 @@
     "reason": "atr_trail",
     "entry_bar_utc": "2026-12-28T04:00:00Z",
     "exit_bar_utc": "2026-12-31T00:00:00Z",
-    "entry_px": 48596.83,
-    "exit_px": 49999.99,
-    "net_ret": -0.030273,
-    "pnl_usdt": -87.13,
-    "equity_after": 9912.87,
-    "peak_profit_px": 747.47,
-    "capture_rate": -1.8772,
+    "entry_px": 48598.9,
+    "exit_px": 49996.7,
+    "net_ret": -0.030162,
+    "pnl_usdt": -86.22,
+    "equity_after": 9913.78,
+    "peak_profit_px": 750.3,
+    "capture_rate": -1.863,
     "lock_activated": false,
     "be_activated": false,
     "news_early_lock": false,
@@ -914,13 +914,13 @@
     "reason": "atr_trail",
     "entry_bar_utc": "2026-12-28T04:00:00Z",
     "exit_bar_utc": "2026-12-31T00:00:00Z",
-    "entry_px": 48596.83,
-    "exit_px": 49999.99,
-    "net_ret": -0.030273,
-    "pnl_usdt": -87.13,
-    "equity_after": 9912.87,
-    "peak_profit_px": 747.47,
-    "capture_rate": -1.8772,
+    "entry_px": 48598.9,
+    "exit_px": 49996.7,
+    "net_ret": -0.030162,
+    "pnl_usdt": -86.22,
+    "equity_after": 9913.78,
+    "peak_profit_px": 750.3,
+    "capture_rate": -1.863,
     "lock_activated": false,
     "be_activated": false,
     "news_early_lock": false,
@@ -935,13 +935,13 @@
     "reason": "peak_lock",
     "entry_bar_utc": "2026-12-31T00:00:00Z",
     "exit_bar_utc": "2026-12-31T16:00:00Z",
-    "entry_px": 49999.99,
-    "exit_px": 49647.44,
-    "net_ret": -0.008451,
-    "pnl_usdt": -25.63,
-    "equity_after": 9974.37,
-    "peak_profit_px": 1264.69,
-    "capture_rate": -0.2788,
+    "entry_px": 49996.7,
+    "exit_px": 49650.8,
+    "net_ret": -0.008318,
+    "pnl_usdt": -25.08,
+    "equity_after": 9974.92,
+    "peak_profit_px": 1258.1,
+    "capture_rate": -0.2749,
     "lock_activated": true,
     "be_activated": false,
     "news_early_lock": true,
@@ -953,7 +953,7 @@
     }
    }
   ],
-  "generated_at_utc": "2027-01-01T12:05:57Z"
+  "generated_at_utc": "2027-01-01T12:25:58Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1792,7 +1792,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2027-01-01T12:06:48.748742+00:00",
+  "updated_at_utc": "2027-01-01T12:26:50.761701+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -1976,7 +1976,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2027-01-01T12:05:57.683129+00:00",
+  "generated_at_utc": "2027-01-01T12:25:59.020251+00:00",
   "events_total": 751,
   "events_settled": 748,
   "events_pending": 3,
@@ -2312,11 +2312,11 @@
     "current_weight": 2,
     "n_events": 39,
     "btc_60m": {
-     "n": 38,
-     "mean_ret_pct": -0.0153,
-     "median_ret_pct": -0.0295,
-     "signed_mean_pct": -0.0153,
-     "hit_rate": 0.421
+     "n": 39,
+     "mean_ret_pct": -0.022,
+     "median_ret_pct": -0.0347,
+     "signed_mean_pct": -0.022,
+     "hit_rate": 0.41
     },
     "btc_240m": {
      "n": 38,
@@ -2326,11 +2326,11 @@
      "hit_rate": 0.5
     },
     "eth_60m": {
-     "n": 38,
-     "mean_ret_pct": -0.0199,
-     "median_ret_pct": 0.0082,
-     "signed_mean_pct": -0.0199,
-     "hit_rate": 0.5
+     "n": 39,
+     "mean_ret_pct": -0.0264,
+     "median_ret_pct": -0.0127,
+     "signed_mean_pct": -0.0264,
+     "hit_rate": 0.487
     },
     "eth_240m": {
      "n": 38,
@@ -7526,10 +7526,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2027-01-01T11:25:33.550347+00:00",
-   "last_msg_at_utc": "2027-01-01T12:05:52.043127+00:00",
-   "last_item_at_utc": "2027-01-01T12:05:52.075391+00:00",
-   "msgs_total": 7,
-   "items_total": 7,
+   "last_msg_at_utc": "2027-01-01T12:25:53.690278+00:00",
+   "last_item_at_utc": "2027-01-01T12:25:53.718236+00:00",
+   "msgs_total": 10,
+   "items_total": 10,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7830,7 +7830,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2027-01-01T12:05:52Z"
+  "generated_at_utc": "2027-01-01T12:25:53Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2027-01-01T08:27:26.366059+00:00",
+ "generated_at_utc": "2027-01-01T08:47:00.253868+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 49435.22,
+  "live_at_export": 49412.67,
   "last_closed_close": 49422.96,
   "snapshot_as_of_tpe": "2027-01-01T16:02:08+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2027-01-01T16:02:08+08:00"
  },
  "scores": {
-  "generated_at_utc": "2027-01-01T08:26:20.542435+00:00",
-  "news_raw": -2.42,
-  "news_raw_uncapped": -2.42,
+  "generated_at_utc": "2027-01-01T08:46:12.906310+00:00",
+  "news_raw": -2.4,
+  "news_raw_uncapped": -2.4,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (W segment, bullish+bearish)",
-   "pool_items": 189,
+   "pool_items": 184,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -88,7 +88,7 @@
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
      "cluster": null,
-     "composite_if_scored": -1.14,
+     "composite_if_scored": -1.13,
      "hard_event_match": null
     },
     {
@@ -112,7 +112,7 @@
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
      "cluster": null,
-     "composite_if_scored": 0.58,
+     "composite_if_scored": 0.57,
      "hard_event_match": null
     },
     {
@@ -124,19 +124,19 @@
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
      "cluster": null,
-     "composite_if_scored": -0.85,
+     "composite_if_scored": -0.84,
      "hard_event_match": null
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
      "cluster": null,
-     "composite_if_scored": -0.5,
+     "composite_if_scored": -0.49,
      "hard_event_match": null
     },
     {
      "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
      "cluster": null,
-     "composite_if_scored": -1.53,
+     "composite_if_scored": -1.51,
      "hard_event_match": {
       "title": "BARRONS: Coinbase, Kalshi Stock Perps Face Trading Halt After Judge Suspends CFTC Approval",
       "entity": "coinbase",
@@ -160,7 +160,7 @@
     },
     {
      "title": "TIMES OF INDIA: Coinbase provides update on Christmas Day hacking incident, says attacker prepared for months before exploiting a flaw and stole corporate funds worth",
-     "composite_if_scored": -1.14,
+     "composite_if_scored": -1.13,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
@@ -180,7 +180,7 @@
     },
     {
      "title": "Solana Foundation (@SolanaFndn): Crypto's consumer culture lives on Solana. This year that looked like WSOP poker buy-ins, trading tokens from cashtags on X, and a Claynosaurz series on Prime Video. Solana's 2026 Year in Review: https://solana.com/news/network-health-report-2026",
-     "composite_if_scored": 0.58,
+     "composite_if_scored": 0.57,
      "excluded_reason": "retrospective_or_statistics:year in review"
     },
     {
@@ -190,12 +190,12 @@
     },
     {
      "title": "Wu Blockchain (@WuBlockchain): Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers On December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC.",
-     "composite_if_scored": -0.85,
+     "composite_if_scored": -0.84,
      "excluded_reason": "retrospective_old_case:christmas_reference_past"
     },
     {
      "title": "eCash (@eCash): It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. Let’s dive in! 👇 eCash Monthly Recap - December 2026 It’s time for a recap! Catch up on the latest eCash news, development updates, and ecosystem growth from December. L",
-     "composite_if_scored": -0.5,
+     "composite_if_scored": -0.49,
      "excluded_reason": "retrospective_old_case:explicit_past_date_12-27"
     }
    ],
@@ -211,7 +211,7 @@
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -1.59,
+  "news_smoothed": -1.71,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -272,7 +272,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.59,
+    "favorable_score": -1.71,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -288,7 +288,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.59,
+    "favorable_score": 1.71,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -312,7 +312,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.59,
+    "favorable_score": -1.71,
     "action": "大幅收緊移動停利＋出場評估",
     "direction": "tighten",
     "pct": 50,
@@ -328,7 +328,7 @@
     "exit_evaluation": true
    },
    "if_short": {
-    "favorable_score": 1.59,
+    "favorable_score": 1.71,
     "action": "放寬移動停利（硬事件有利）",
     "direction": "loosen",
     "pct": 15,
@@ -647,7 +647,7 @@
     "source": "forbes.com",
     "direction_score": -3,
     "authenticity": 85,
-    "composite": -2.42,
+    "composite": -2.4,
     "category": "regulatory",
     "cluster": null,
     "cluster_size": 1,
@@ -713,7 +713,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.14,
+    "composite_if_scored": -1.13,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -773,7 +773,7 @@
     "direction_score": 5,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": 0.58,
+    "composite_if_scored": 0.57,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -803,7 +803,7 @@
     "direction_score": -7,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.85,
+    "composite_if_scored": -0.84,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -818,7 +818,7 @@
     "direction_score": -4,
     "authenticity": 25,
     "composite": 0.0,
-    "composite_if_scored": -0.5,
+    "composite_if_scored": -0.49,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "retrospective_old_case",
@@ -833,7 +833,7 @@
     "direction_score": -4,
     "authenticity": 45,
     "composite": 0.0,
-    "composite_if_scored": -1.53,
+    "composite_if_scored": -1.51,
     "cluster": null,
     "cluster_size": 1,
     "excluded_from_scoring": "active_hard_event",
@@ -1039,7 +1039,7 @@
     }
    }
   ],
-  "generated_at_utc": "2027-01-01T08:26:29Z"
+  "generated_at_utc": "2027-01-01T08:46:18Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1878,7 +1878,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2027-01-01T08:27:30.725123+00:00",
+  "updated_at_utc": "2027-01-01T08:47:05.487074+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -2062,9 +2062,9 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2027-01-01T08:26:29.952344+00:00",
-  "events_total": 750,
-  "events_settled": 746,
+  "generated_at_utc": "2027-01-01T08:46:19.004145+00:00",
+  "events_total": 749,
+  "events_settled": 745,
   "events_pending": 4,
   "keywords_tracked": 152,
   "keywords": [
@@ -2072,37 +2072,37 @@
     "keyword": "inflows",
     "direction": 1,
     "current_weight": 3,
-    "n_events": 96,
+    "n_events": 95,
     "btc_60m": {
-     "n": 96,
-     "mean_ret_pct": 0.2233,
-     "median_ret_pct": 0.1472,
-     "signed_mean_pct": 0.2233,
-     "hit_rate": 0.615
+     "n": 95,
+     "mean_ret_pct": 0.2309,
+     "median_ret_pct": 0.1516,
+     "signed_mean_pct": 0.2309,
+     "hit_rate": 0.621
     },
     "btc_240m": {
-     "n": 96,
-     "mean_ret_pct": 0.434,
-     "median_ret_pct": 0.3695,
-     "signed_mean_pct": 0.434,
-     "hit_rate": 0.698
+     "n": 95,
+     "mean_ret_pct": 0.441,
+     "median_ret_pct": 0.3831,
+     "signed_mean_pct": 0.441,
+     "hit_rate": 0.705
     },
     "eth_60m": {
-     "n": 96,
-     "mean_ret_pct": 0.217,
-     "median_ret_pct": 0.1426,
-     "signed_mean_pct": 0.217,
-     "hit_rate": 0.635
+     "n": 95,
+     "mean_ret_pct": 0.2236,
+     "median_ret_pct": 0.1557,
+     "signed_mean_pct": 0.2236,
+     "hit_rate": 0.642
     },
     "eth_240m": {
-     "n": 96,
-     "mean_ret_pct": 0.3969,
-     "median_ret_pct": 0.3322,
-     "signed_mean_pct": 0.3969,
-     "hit_rate": 0.656
+     "n": 95,
+     "mean_ret_pct": 0.4013,
+     "median_ret_pct": 0.3417,
+     "signed_mean_pct": 0.4013,
+     "hit_rate": 0.663
     },
-    "suggested_weight": 0.72,
-    "suggested_basis": "n=96 shrink=0.83 signed_mean_4h=0.434%"
+    "suggested_weight": 0.73,
+    "suggested_basis": "n=95 shrink=0.83 signed_mean_4h=0.441%"
    },
    {
     "keyword": "outflows",
@@ -2362,11 +2362,11 @@
     "current_weight": -3,
     "n_events": 40,
     "btc_60m": {
-     "n": 38,
-     "mean_ret_pct": -0.0047,
-     "median_ret_pct": 0.0345,
-     "signed_mean_pct": 0.0047,
-     "hit_rate": 0.447
+     "n": 39,
+     "mean_ret_pct": -0.0035,
+     "median_ret_pct": 0.0405,
+     "signed_mean_pct": 0.0035,
+     "hit_rate": 0.436
     },
     "btc_240m": {
      "n": 38,
@@ -2376,11 +2376,11 @@
      "hit_rate": 0.526
     },
     "eth_60m": {
-     "n": 38,
-     "mean_ret_pct": -0.07,
-     "median_ret_pct": 0.0435,
-     "signed_mean_pct": 0.07,
-     "hit_rate": 0.474
+     "n": 39,
+     "mean_ret_pct": -0.0606,
+     "median_ret_pct": 0.0673,
+     "signed_mean_pct": 0.0606,
+     "hit_rate": 0.462
     },
     "eth_240m": {
      "n": 38,
@@ -3946,11 +3946,11 @@
     "current_weight": 3,
     "n_events": 8,
     "btc_60m": {
-     "n": 6,
-     "mean_ret_pct": 0.0886,
-     "median_ret_pct": 0.0399,
-     "signed_mean_pct": 0.0886,
-     "hit_rate": 0.667
+     "n": 7,
+     "mean_ret_pct": 0.0817,
+     "median_ret_pct": 0.0405,
+     "signed_mean_pct": 0.0817,
+     "hit_rate": 0.714
     },
     "btc_240m": {
      "n": 6,
@@ -3960,11 +3960,11 @@
      "hit_rate": 0.5
     },
     "eth_60m": {
-     "n": 6,
-     "mean_ret_pct": 0.1104,
-     "median_ret_pct": 0.1378,
-     "signed_mean_pct": 0.1104,
-     "hit_rate": 0.667
+     "n": 7,
+     "mean_ret_pct": 0.1369,
+     "median_ret_pct": 0.1841,
+     "signed_mean_pct": 0.1369,
+     "hit_rate": 0.714
     },
     "eth_240m": {
      "n": 6,
@@ -7573,8 +7573,8 @@
    "lead_samples": 0,
    "lead_median_min": null,
    "lead_mean_min": null,
-   "matured_24h": 12,
-   "uncorroborated_24h": 12,
+   "matured_24h": 13,
+   "uncorroborated_24h": 13,
    "uncorroborated_rate": 1.0,
    "active_high_today": 1,
    "active_high_24h": 1,
@@ -7611,11 +7611,11 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2027-01-01T07:15:38.125160+00:00",
-   "last_msg_at_utc": "2027-01-01T08:00:01.904516+00:00",
-   "last_item_at_utc": "2027-01-01T08:00:02.024031+00:00",
-   "msgs_total": 5,
-   "items_total": 5,
+   "connected_at_utc": "2027-01-01T08:45:47.384251+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7918,7 +7918,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2027-01-01T08:26:00Z"
+  "generated_at_utc": "2027-01-01T08:45:49Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

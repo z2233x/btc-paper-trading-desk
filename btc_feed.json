@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2027-01-02T12:06:32.719878+00:00",
+ "generated_at_utc": "2027-01-02T12:26:44.447082+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 47153.61,
+  "live_at_export": 47157.75,
   "last_closed_close": 47173.46,
   "snapshot_as_of_tpe": "2027-01-02T20:01:55+08:00"
  },
@@ -63,9 +63,9 @@
   "updated_at": "2027-01-02T20:01:55+08:00"
  },
  "scores": {
-  "generated_at_utc": "2027-01-02T12:05:42.531617+00:00",
-  "news_raw": -3.75,
-  "news_raw_uncapped": -3.75,
+  "generated_at_utc": "2027-01-02T12:25:49.659102+00:00",
+  "news_raw": -3.48,
+  "news_raw_uncapped": -3.48,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (X segment, bullish+bearish)",
    "pool_items": 104,
@@ -114,6 +114,16 @@
    },
    "quota_excluded_from_scoring": [
     {
+     "title": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956) RI details:: 🟡 Stuck Transactions for more than 600 blocks Detected! Tx: 1B96\\.\\.280D (https://runescan.io/tx/1B96EC59D10FDD1DE3780C0C54449D9381FE80039EBEB5B9ACAC3A1CA253280D) OU",
+     "category": "altcoin",
+     "composite_if_scored": 0.0,
+     "quota_excluded": {
+      "category": "altcoin",
+      "cap": 2,
+      "reason": "U段類別配額 altcoin<=2 已滿"
+     }
+    },
+    {
      "title": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956) RI details:: 🟡 Stuck Transactions for more than 600 blocks Detected! Tx: 5954\\.\\.7678 (https://runescan.io/tx/595447201C5418E4DE1060DB5E8EAD6AB46DAFB2FAC8EC97AE78196DFE167678) OU",
      "category": "altcoin",
      "composite_if_scored": 0.0,
@@ -134,9 +144,9 @@
      }
     }
    ],
-   "quota_excluded_count": 2
+   "quota_excluded_count": 3
   },
-  "news_smoothed": -3.24,
+  "news_smoothed": -3.28,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -173,7 +183,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -3.24,
+    "favorable_score": -3.28,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 8,
@@ -189,7 +199,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 3.24,
+    "favorable_score": 3.28,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
@@ -213,7 +223,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -3.24,
+    "favorable_score": -3.28,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 8,
@@ -229,7 +239,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 3.24,
+    "favorable_score": 3.28,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 5,
@@ -248,6 +258,49 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Wu Blockchain (@WuBlockchain): 2026 Top 10 Project Updates Hyperliquid Hits Record Protocol Revenue, Stablecoin Chains Arc and Tempo Launch Mainnets, Multiple Ethereum L2s Shut Down, Ethereum and Solana Accelerate Post-Quantum Upgrades, Robinhood Chain Tops $99B in DEX Volume, and Aave V4 Launches o",
+    "url": "https://x.com/WuBlockchain/status/2139333757190779043",
+    "published_at": "2027-01-02T12:11:29.884000+00:00",
+    "source": "x.com",
+    "direction_score": 1,
+    "authenticity": 25,
+    "composite": 0.25,
+    "category": "altcoin",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2027-01-02T12:11:29.884000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-shut down",
+     "eth-neutral",
+     "+eth-sentiment",
+     "sol-neutral",
+     "+sol-sentiment",
+     "robinhood-neutral"
+    ],
+    "decomposition": {
+     "人": [
+      "robinhood"
+     ],
+     "事": "Wu Blockchain (@WuBlockchain): 2026 Top 10 Project Updates Hyperliquid Hits Record Protocol Revenue, Stablecoin Chains A",
+     "時": "2027-01-02T12:11:29.884000+00:00",
+     "地": null,
+     "物": [
+      "quantum",
+      "ethereum",
+      "solana",
+      "robinhood"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "TASS-RU: Bitcoin price fell by more than 6% amid US and Israeli strikes on Iran",
@@ -308,39 +361,6 @@
      "時": "2027-01-02T11:07:33.842000+00:00",
      "地": null,
      "物": null
-    }
-   },
-   {
-    "type": "social",
-    "title": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956) RI details:: 🟡 Stuck Transactions for more than 600 blocks Detected! Tx: 1B96\\.\\.280D (https://runescan.io/tx/1B96EC59D10FDD1DE3780C0C54449D9381FE80039EBEB5B9ACAC3A1CA253280D) OU",
-    "url": "https://discord.com/channels/838986635756044328/1305970141808295976/1588858323665428606",
-    "published_at": "2027-01-02T09:55:45.756000+00:00",
-    "source": "discord.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "category": "altcoin",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2027-01-02T09:55:45.756000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "eth-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956",
-     "時": "2027-01-02T09:55:45.756000+00:00",
-     "地": null,
-     "物": [
-      "ethereum"
-     ]
     }
    },
    {
@@ -475,7 +495,7 @@
     "source": "cointelegraph.com",
     "direction_score": -3,
     "authenticity": 75,
-    "composite": -1.4,
+    "composite": -1.38,
     "category": "etf",
     "cluster": "etf-flow",
     "cluster_size": 3,
@@ -789,7 +809,7 @@
     }
    }
   ],
-  "generated_at_utc": "2027-01-02T12:05:47Z"
+  "generated_at_utc": "2027-01-02T12:25:54Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1565,7 +1585,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2027-01-02T12:06:37.029571+00:00",
+  "updated_at_utc": "2027-01-02T12:26:48.957484+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -1749,10 +1769,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2027-01-02T12:05:47.265322+00:00",
-  "events_total": 772,
+  "generated_at_utc": "2027-01-02T12:25:54.872920+00:00",
+  "events_total": 773,
   "events_settled": 771,
-  "events_pending": 1,
+  "events_pending": 2,
   "keywords_tracked": 156,
   "keywords": [
    {
@@ -1828,6 +1848,42 @@
     "suggested_basis": "n=87 shrink=0.81 signed_mean_4h=-0.3212%"
    },
    {
+    "keyword": "eth-sentiment",
+    "direction": 1,
+    "current_weight": 3,
+    "n_events": 67,
+    "btc_60m": {
+     "n": 66,
+     "mean_ret_pct": 0.1636,
+     "median_ret_pct": 0.1143,
+     "signed_mean_pct": 0.1636,
+     "hit_rate": 0.576
+    },
+    "btc_240m": {
+     "n": 66,
+     "mean_ret_pct": 0.3334,
+     "median_ret_pct": 0.2052,
+     "signed_mean_pct": 0.3334,
+     "hit_rate": 0.606
+    },
+    "eth_60m": {
+     "n": 66,
+     "mean_ret_pct": 0.1435,
+     "median_ret_pct": 0.1344,
+     "signed_mean_pct": 0.1435,
+     "hit_rate": 0.591
+    },
+    "eth_240m": {
+     "n": 66,
+     "mean_ret_pct": 0.3967,
+     "median_ret_pct": 0.2614,
+     "signed_mean_pct": 0.3967,
+     "hit_rate": 0.591
+    },
+    "suggested_weight": 0.51,
+    "suggested_basis": "n=66 shrink=0.77 signed_mean_4h=0.3334%"
+   },
+   {
     "keyword": "rally",
     "direction": 1,
     "current_weight": 2,
@@ -1862,42 +1918,6 @@
     },
     "suggested_weight": 0.01,
     "suggested_basis": "n=67 shrink=0.77 signed_mean_4h=0.005%"
-   },
-   {
-    "keyword": "eth-sentiment",
-    "direction": 1,
-    "current_weight": 3,
-    "n_events": 66,
-    "btc_60m": {
-     "n": 66,
-     "mean_ret_pct": 0.1636,
-     "median_ret_pct": 0.1143,
-     "signed_mean_pct": 0.1636,
-     "hit_rate": 0.576
-    },
-    "btc_240m": {
-     "n": 66,
-     "mean_ret_pct": 0.3334,
-     "median_ret_pct": 0.2052,
-     "signed_mean_pct": 0.3334,
-     "hit_rate": 0.606
-    },
-    "eth_60m": {
-     "n": 66,
-     "mean_ret_pct": 0.1435,
-     "median_ret_pct": 0.1344,
-     "signed_mean_pct": 0.1435,
-     "hit_rate": 0.591
-    },
-    "eth_240m": {
-     "n": 66,
-     "mean_ret_pct": 0.3967,
-     "median_ret_pct": 0.2614,
-     "signed_mean_pct": 0.3967,
-     "hit_rate": 0.591
-    },
-    "suggested_weight": 0.51,
-    "suggested_basis": "n=66 shrink=0.77 signed_mean_4h=0.3334%"
    },
    {
     "keyword": "blackrock-buying",
@@ -2371,7 +2391,7 @@
     "keyword": "sol-sentiment",
     "direction": 1,
     "current_weight": 2,
-    "n_events": 24,
+    "n_events": 25,
     "btc_60m": {
      "n": 24,
      "mean_ret_pct": 0.092,
@@ -4312,6 +4332,42 @@
     "suggested_basis": "n=6 shrink=0.23 signed_mean_4h=-0.4653%"
    },
    {
+    "keyword": "shut down",
+    "direction": -1,
+    "current_weight": -4,
+    "n_events": 6,
+    "btc_60m": {
+     "n": 5,
+     "mean_ret_pct": -0.1569,
+     "median_ret_pct": 0.0472,
+     "signed_mean_pct": 0.1569,
+     "hit_rate": 0.4
+    },
+    "btc_240m": {
+     "n": 5,
+     "mean_ret_pct": 0.0802,
+     "median_ret_pct": 0.0989,
+     "signed_mean_pct": -0.0802,
+     "hit_rate": 0.4
+    },
+    "eth_60m": {
+     "n": 5,
+     "mean_ret_pct": -0.3,
+     "median_ret_pct": -0.0844,
+     "signed_mean_pct": 0.3,
+     "hit_rate": 0.8
+    },
+    "eth_240m": {
+     "n": 5,
+     "mean_ret_pct": 0.0,
+     "median_ret_pct": -0.0177,
+     "signed_mean_pct": -0.0,
+     "hit_rate": 0.6
+    },
+    "suggested_weight": 0.03,
+    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.0802%"
+   },
+   {
     "keyword": "unauthorized",
     "direction": -1,
     "current_weight": -3,
@@ -4670,42 +4726,6 @@
     },
     "suggested_weight": 0.16,
     "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=0.399%"
-   },
-   {
-    "keyword": "shut down",
-    "direction": -1,
-    "current_weight": -4,
-    "n_events": 5,
-    "btc_60m": {
-     "n": 5,
-     "mean_ret_pct": -0.1569,
-     "median_ret_pct": 0.0472,
-     "signed_mean_pct": 0.1569,
-     "hit_rate": 0.4
-    },
-    "btc_240m": {
-     "n": 5,
-     "mean_ret_pct": 0.0802,
-     "median_ret_pct": 0.0989,
-     "signed_mean_pct": -0.0802,
-     "hit_rate": 0.4
-    },
-    "eth_60m": {
-     "n": 5,
-     "mean_ret_pct": -0.3,
-     "median_ret_pct": -0.0844,
-     "signed_mean_pct": 0.3,
-     "hit_rate": 0.8
-    },
-    "eth_240m": {
-     "n": 5,
-     "mean_ret_pct": 0.0,
-     "median_ret_pct": -0.0177,
-     "signed_mean_pct": -0.0,
-     "hit_rate": 0.6
-    },
-    "suggested_weight": 0.03,
-    "suggested_basis": "n=5 shrink=0.20 signed_mean_4h=-0.0802%"
    },
    {
     "keyword": "bearish",
@@ -7420,12 +7440,12 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2027-01-02T11:55:37.129814+00:00",
-   "last_msg_at_utc": "2027-01-02T12:00:04.559641+00:00",
-   "last_item_at_utc": "2027-01-02T12:00:02.656584+00:00",
-   "msgs_total": 3,
-   "items_total": 2,
-   "reconnects": 0,
+   "connected_at_utc": "2027-01-02T12:12:31.858464+00:00",
+   "last_msg_at_utc": "2027-01-02T12:17:04.803956+00:00",
+   "last_item_at_utc": "2027-01-02T12:17:04.827779+00:00",
+   "msgs_total": 5,
+   "items_total": 5,
+   "reconnects": 6,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
@@ -7725,7 +7745,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2027-01-02T12:05:34Z"
+  "generated_at_utc": "2027-01-02T12:25:36Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

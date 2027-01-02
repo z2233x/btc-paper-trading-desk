@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2027-01-02T05:07:03.345464+00:00",
+ "generated_at_utc": "2027-01-02T05:27:05.046883+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 47037.73,
+  "live_at_export": 46893.36,
   "last_closed_close": 47291.41,
   "snapshot_as_of_tpe": "2027-01-02T12:02:00+08:00"
  },
@@ -63,15 +63,17 @@
   "updated_at": "2027-01-02T12:02:00+08:00"
  },
  "scores": {
-  "generated_at_utc": "2027-01-02T05:06:06.167491+00:00",
-  "news_raw": 0.38,
-  "news_raw_uncapped": 0.38,
+  "generated_at_utc": "2027-01-02T05:26:07.137680+00:00",
+  "news_raw": -1.31,
+  "news_raw_uncapped": -1.31,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (X segment, bullish+bearish)",
    "pool_items": 109,
    "selected_events": 10,
-   "selected_cluster_sizes": {},
-   "duplicates_suppressed_in_selected_clusters": 0,
+   "selected_cluster_sizes": {
+    "etf-flow": 3
+   },
+   "duplicates_suppressed_in_selected_clusters": 2,
    "hard_event_excluded_from_scoring": [
     {
      "title": "FORBES: Crypto Hacks Hit $9 Billion As AI Makes Small Projects Prey",
@@ -105,12 +107,13 @@
     "macro": 3
    },
    "selected_categories": {
-    "other": 10
+    "etf": 1,
+    "other": 9
    },
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -1.95,
+  "news_smoothed": -1.85,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -147,7 +150,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.95,
+    "favorable_score": -1.85,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 5,
@@ -163,7 +166,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.95,
+    "favorable_score": 1.85,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
@@ -187,7 +190,7 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.95,
+    "favorable_score": -1.85,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 5,
@@ -203,7 +206,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.95,
+    "favorable_score": 1.85,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
@@ -222,6 +225,40 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "news",
+    "title": "COINTELEGRAPH: US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+    "published_at": "2027-01-01T13:33:15.625000+00:00",
+    "source": "cointelegraph.com",
+    "direction_score": -3,
+    "authenticity": 75,
+    "composite": -1.69,
+    "category": "etf",
+    "cluster": "etf-flow",
+    "cluster_size": 3,
+    "cluster_latest_at": "2027-01-02T05:08:16.714000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "-outflows"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "COINTELEGRAPH: US Bitcoin ETFs post first annual net outflows as investors pull $7",
+     "時": "2027-01-01T13:33:15.625000+00:00",
+     "地": null,
+     "物": [
+      "bitcoin",
+      "etf"
+     ]
+    }
+   },
    {
     "type": "social",
     "title": "Wu Blockchain (@WuBlockchain): Franklin Templeton Predicts AI Could Identify Satoshi Nakamoto in 2027 Franklin Templeton released 14 crypto predictions for 2027, including that AI could confirm the identity of Bitcoin creator Satoshi Nakamoto. The asset manager also expects Bitcoin to introduce opti",
@@ -507,37 +544,6 @@
      "地": null,
      "物": null
     }
-   },
-   {
-    "type": "news",
-    "title": "TRUMP TOLD FOX NEWS IT'S EASIER TO BEAT IRAN THAN TO MAKE A DEAL",
-    "url": "",
-    "published_at": "2027-01-02T01:51:14.308000+00:00",
-    "source": "terminal",
-    "direction_score": 0,
-    "authenticity": 0,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2027-01-02T01:51:14.308000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": [
-      "trump"
-     ],
-     "事": "TRUMP TOLD FOX NEWS IT'S EASIER TO BEAT IRAN THAN TO MAKE A DEAL",
-     "時": "2027-01-02T01:51:14.308000+00:00",
-     "地": null,
-     "物": null
-    }
    }
   ],
   "hard_event_excluded_items": [
@@ -765,7 +771,7 @@
     }
    }
   ],
-  "generated_at_utc": "2027-01-02T05:06:16Z"
+  "generated_at_utc": "2027-01-02T05:26:13Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1562,7 +1568,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2027-01-02T05:07:07.808140+00:00",
+  "updated_at_utc": "2027-01-02T05:27:10.133000+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -1746,10 +1752,10 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2027-01-02T05:06:16.204529+00:00",
-  "events_total": 769,
+  "generated_at_utc": "2027-01-02T05:26:13.129573+00:00",
+  "events_total": 770,
   "events_settled": 766,
-  "events_pending": 3,
+  "events_pending": 4,
   "keywords_tracked": 156,
   "keywords": [
    {
@@ -1792,7 +1798,7 @@
     "keyword": "outflows",
     "direction": -1,
     "current_weight": -3,
-    "n_events": 86,
+    "n_events": 87,
     "btc_60m": {
      "n": 86,
      "mean_ret_pct": 0.0677,
@@ -2980,7 +2986,7 @@
     "keyword": "sell-off",
     "direction": -1,
     "current_weight": -3,
-    "n_events": 12,
+    "n_events": 13,
     "btc_60m": {
      "n": 12,
      "mean_ret_pct": -0.0509,
@@ -7417,11 +7423,11 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2027-01-02T04:15:40.832311+00:00",
-   "last_msg_at_utc": "2027-01-02T04:59:13.576159+00:00",
-   "last_item_at_utc": "2027-01-02T04:59:13.660097+00:00",
-   "msgs_total": 6,
-   "items_total": 6,
+   "connected_at_utc": "2027-01-02T05:25:49.993010+00:00",
+   "last_msg_at_utc": null,
+   "last_item_at_utc": null,
+   "msgs_total": 0,
+   "items_total": 0,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7722,7 +7728,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2027-01-02T05:05:52Z"
+  "generated_at_utc": "2027-01-02T05:25:51Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

@@ -186,3 +186,12 @@
 - `NOTES_ANTIGRAVITY.md` 本地版目前只寫到 U 段（12/30），上面的 W 段／E2／Groq／結算口徑尚未寫進去。引用 segment 或帳本數字前，先核對 feed 的 `segment` 欄位，不要沿用舊筆記數字。
 - 修改 `public/app.js` 或 `public/index.html` 前，先 pull 遠端 main 最新版，推完讀回逐字節驗證、核對元素 id（2026-12-27 前端覆蓋事故的規則不變）。
 - 網站待 redeploy 的推送（lock_news 第三欄、已排除同事件不顯示、新聞側邊拖拉）是否已上線尚未確認，不要宣稱已上線。
+
+## 2027-01-02 增補二：新聞評分 segment X
+
+- 上午推送的「2027-01-02 現況增補」寫的是 segment W；同日 10:22（台北時間）使用者核准加入「優先組＋誤判守衛」後，新聞評分已升為 **segment X**，本節取代增補一中關於 W 段的現況描述。
+- Segment X 起始：2027-01-02 10:22 Asia/Taipei（2027-01-02T02:22:00Z），EMA reseed；閘門自 X 重新累積，F–W 不計入，標準不變（≥672 筆＋≥7 天、+4h 命中 >55%、corr >0.15）。新聞調整仍為影子，未套用主帳。
+- 詞表：利多 124／利空 193（原 124/190）。
+- X 加入內容：`security incident` -4（需加密/協議上下文）；suspends/pauses + services/operations 片語 -4（平台上下文、裸 suspends 不收、事件起因已計分時抑制不雙計）；`temporarily unavailable` -3（平台上下文）；`hacking`/`hacks` -5（複數 hacks 年度彙總守衛）。誤判守衛：fell/drawdown 鄰近抑制 all-time high；support/supports 需加密上下文；crash…party 比喻抑制 crash。低優先組、宏觀組未加。
+- 驗證：Relay Protocol Security Incident 0→-4；Bitcoin Fell From All-Time High +3→0；白宮民調 support +5→0；真訊號不誤傷。6 支 fixture 全過。首個 X 樣本 raw/smoothed -4.61，feed 已同步（segment="X"）。
+- 週一（2027-01-04）週會討論新聞閘門時以 X 段為準；W 段僅為歷史。

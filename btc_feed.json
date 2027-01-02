@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2027-01-01T23:46:30.385499+00:00",
+ "generated_at_utc": "2027-01-02T00:06:41.555404+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,9 +12,9 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 47284.26,
-  "last_closed_close": 49090.9,
-  "snapshot_as_of_tpe": "2027-01-02T04:01:57+08:00"
+  "live_at_export": 47275.6,
+  "last_closed_close": 47381.01,
+  "snapshot_as_of_tpe": "2027-01-02T08:01:56+08:00"
  },
  "engine": {
   "strategy": "4h BB20,2 breakout + hard_stop 2xATR intrabar + trail2.5 + peak lock 1.5ATR/60% (2026-12-27 upgrade; news shadow only)",
@@ -35,10 +35,10 @@
    "longest_losing_streak": 1
   },
   "bollinger": {
-   "upper": 51211.34,
-   "mid": 49241.15,
-   "lower": 47270.95,
-   "atr14": 771.68,
+   "upper": 51291.63,
+   "mid": 49197.51,
+   "lower": 47103.4,
+   "atr14": 862.8,
    "position": "inside"
   },
   "news_adjustment": {
@@ -60,15 +60,15 @@
    "note": "舊1h帳封存保留不混帳；新4h主帳10000乾淨起算"
   },
   "interval": "4h",
-  "updated_at": "2027-01-02T04:01:57+08:00"
+  "updated_at": "2027-01-02T08:01:56+08:00"
  },
  "scores": {
-  "generated_at_utc": "2027-01-01T23:45:44.747593+00:00",
+  "generated_at_utc": "2027-01-02T00:05:49.093690+00:00",
   "news_raw": -1.8,
   "news_raw_uncapped": -1.8,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (W segment, bullish+bearish)",
-   "pool_items": 113,
+   "pool_items": 110,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -100,7 +100,7 @@
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -1.31,
+  "news_smoothed": -1.39,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -137,12 +137,12 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.31,
+    "favorable_score": -1.39,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1929.2,
+    "basis_distance": 2157.0,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -153,12 +153,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.31,
+    "favorable_score": 1.39,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1929.2,
+    "basis_distance": 2157.0,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -177,12 +177,12 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -1.31,
+    "favorable_score": -1.39,
     "action": "收緊移動停利",
     "direction": "tighten",
     "pct": 3,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1929.2,
+    "basis_distance": 2157.0,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -193,12 +193,12 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 1.31,
+    "favorable_score": 1.39,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 2,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
-    "basis_distance": 1929.2,
+    "basis_distance": 2157.0,
     "hypothetical_trail_px": null,
     "hypothetical_hard_stop_px": null,
     "hard_event": false,
@@ -574,8 +574,8 @@
   },
   "meta": {
    "price_source": "binance_vision",
-   "sim_last_bar_utc": "2027-01-01T16:00:00Z",
-   "last_close": 49089.83,
+   "sim_last_bar_utc": "2027-01-01T20:00:00Z",
+   "last_close": 47381.01,
    "bars": 999
   },
   "summaries": {
@@ -736,7 +736,7 @@
     }
    }
   ],
-  "generated_at_utc": "2027-01-01T23:45:48Z"
+  "generated_at_utc": "2027-01-02T00:05:56Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1285,17 +1285,17 @@
    "longest_losing_streak": 2
   },
   "bollinger": {
-   "upper": 1659.11,
-   "mid": 1590.56,
-   "lower": 1522.02,
-   "atr14": 28.01,
+   "upper": 1658.63,
+   "mid": 1590.88,
+   "lower": 1523.13,
+   "atr14": 30.96,
    "position": "inside"
   },
   "price": {
-   "live_at_export": 1613.4,
-   "last_closed_close": 1611.49,
-   "snapshot_as_of_tpe": "2027-01-02T04:02:16+08:00",
-   "price_source": "okx_fallback"
+   "live_at_export": 1546.05,
+   "last_closed_close": 1550.28,
+   "snapshot_as_of_tpe": "2027-01-02T08:02:01+08:00",
+   "price_source": "binance_vision"
   },
   "shadow": {
    "mode": "forward_shadow_only",
@@ -1303,29 +1303,8 @@
    "start_equity": 10000.0,
    "note": "ETH前瞻影子帳10000乾淨起算，只記錄不下單；同BTC 4h+lock口徑；不干擾BTC主帳；新聞未套用；歷史回測ETH期望值與BTC相當、近期更強，非前瞻證明"
   },
-  "updated_at": "2027-01-02T04:02:16+08:00",
+  "updated_at": "2027-01-02T08:02:01+08:00",
   "recent_events": [
-   {
-    "ts": "2026-12-30T04:02:12+08:00",
-    "event": "trail_update",
-    "symbol": "ETHUSDT",
-    "tf": "4h",
-    "bar_open_utc": "2026-12-29T16:00:00+00:00",
-    "dir": -1,
-    "close": 1531.26,
-    "extreme_close": 1528.65,
-    "trail_px": 1596.65,
-    "trail_px_base": 1596.65,
-    "base_would_exit": false,
-    "news_adj": null,
-    "hard_stop": 1589.66,
-    "trail_px_news": null,
-    "lock_floor": null,
-    "lock_activated": false,
-    "peak_profit_px": 2.36,
-    "exit_binding": "atr_trail",
-    "news_would_exit": null
-   },
    {
     "ts": "2026-12-30T08:02:17+08:00",
     "event": "trail_update",
@@ -1554,7 +1533,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2027-01-01T23:46:34.233737+00:00",
+  "updated_at_utc": "2027-01-02T00:06:45.591255+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -1738,7 +1717,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2027-01-01T23:45:48.888841+00:00",
+  "generated_at_utc": "2027-01-02T00:05:56.813526+00:00",
   "events_total": 763,
   "events_settled": 760,
   "events_pending": 3,
@@ -7266,10 +7245,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2027-01-01T22:55:40.167863+00:00",
-   "last_msg_at_utc": "2027-01-01T23:42:18.276526+00:00",
-   "last_item_at_utc": "2027-01-01T23:42:18.324837+00:00",
-   "msgs_total": 14,
-   "items_total": 14,
+   "last_msg_at_utc": "2027-01-01T23:46:56.007434+00:00",
+   "last_item_at_utc": "2027-01-01T23:46:56.027917+00:00",
+   "msgs_total": 15,
+   "items_total": 15,
    "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7570,32 +7549,11 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2027-01-01T23:45:34Z"
+  "generated_at_utc": "2027-01-02T00:05:39Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
  "recent_events": [
-  {
-   "ts": "2026-12-30T00:01:59+08:00",
-   "event": "trail_update",
-   "symbol": "BTCUSDT",
-   "tf": "4h",
-   "bar_open_utc": "2026-12-29T12:00:00+00:00",
-   "dir": -1,
-   "close": 48276.84,
-   "extreme_close": 48008.42,
-   "trail_px": 49945.28,
-   "trail_px_base": 49945.28,
-   "base_would_exit": false,
-   "news_adj": null,
-   "hard_stop": 50285.3,
-   "trail_px_news": null,
-   "lock_floor": null,
-   "lock_activated": false,
-   "peak_profit_px": 588.41,
-   "exit_binding": "atr_trail",
-   "news_would_exit": null
-  },
   {
    "ts": "2026-12-30T04:02:08+08:00",
    "event": "trail_update",

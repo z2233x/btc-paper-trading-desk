@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2027-01-02T14:46:45.804086+00:00",
+ "generated_at_utc": "2027-01-02T15:06:45.003430+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 46769.04,
+  "live_at_export": 46712.24,
   "last_closed_close": 47173.46,
   "snapshot_as_of_tpe": "2027-01-02T20:01:55+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2027-01-02T20:01:55+08:00"
  },
  "scores": {
-  "generated_at_utc": "2027-01-02T14:45:52.448009+00:00",
-  "news_raw": -1.31,
-  "news_raw_uncapped": -1.31,
+  "generated_at_utc": "2027-01-02T15:05:55.082222+00:00",
+  "news_raw": -1.54,
+  "news_raw_uncapped": -1.54,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (X segment, bullish+bearish)",
-   "pool_items": 93,
+   "pool_items": 94,
    "selected_events": 10,
    "selected_cluster_sizes": {},
    "duplicates_suppressed_in_selected_clusters": 0,
@@ -105,15 +105,14 @@
     "macro": 3
    },
    "selected_categories": {
-    "altcoin": 1,
     "hack_security": 1,
-    "other": 7,
+    "other": 8,
     "regulatory": 1
    },
    "quota_excluded_from_scoring": [],
    "quota_excluded_count": 0
   },
-  "news_smoothed": -2.61,
+  "news_smoothed": -2.45,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -150,10 +149,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.61,
+    "favorable_score": -2.45,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 2082.3,
     "hypothetical_trail_px": null,
@@ -166,7 +165,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.61,
+    "favorable_score": 2.45,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
@@ -190,10 +189,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.61,
+    "favorable_score": -2.45,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 7,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 2082.3,
     "hypothetical_trail_px": null,
@@ -206,7 +205,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.61,
+    "favorable_score": 2.45,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 4,
@@ -225,6 +224,35 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "Celo (@Celo): This year, Celo's stablecoin economy keeps growing EURØP, the MiCA-compliant euro stablecoin from @Schuman_io, will be the first to join the ecosystem in 2027. Stay tuned, it’ll be live on the network *very* soon",
+    "url": "https://x.com/Celo/status/2139376183297056997",
+    "published_at": "2027-01-02T15:00:04.835000+00:00",
+    "source": "x.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2027-01-02T15:00:04.835000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "Celo (@Celo): This year, Celo's stablecoin economy keeps growing EURØP, the MiCA-compliant euro stablecoin from @Schuman",
+     "時": "2027-01-02T15:00:04.835000+00:00",
+     "地": null,
+     "物": null
+    }
+   },
    {
     "type": "news",
     "title": "WSJ: Oil Futures Surge Towards $100 a Barrel on Crypto Exchange Hyperliquid",
@@ -414,49 +442,6 @@
     }
    },
    {
-    "type": "social",
-    "title": "Wu Blockchain (@WuBlockchain): 2026 Top 10 Project Updates Hyperliquid Hits Record Protocol Revenue, Stablecoin Chains Arc and Tempo Launch Mainnets, Multiple Ethereum L2s Shut Down, Ethereum and Solana Accelerate Post-Quantum Upgrades, Robinhood Chain Tops $99B in DEX Volume, and Aave V4 Launches o",
-    "url": "https://x.com/WuBlockchain/status/2139333757190779043",
-    "published_at": "2027-01-02T12:11:29.884000+00:00",
-    "source": "x.com",
-    "direction_score": 1,
-    "authenticity": 25,
-    "composite": 0.24,
-    "category": "altcoin",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2027-01-02T12:11:29.884000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "-shut down",
-     "eth-neutral",
-     "+eth-sentiment",
-     "sol-neutral",
-     "+sol-sentiment",
-     "robinhood-neutral"
-    ],
-    "decomposition": {
-     "人": [
-      "robinhood"
-     ],
-     "事": "Wu Blockchain (@WuBlockchain): 2026 Top 10 Project Updates Hyperliquid Hits Record Protocol Revenue, Stablecoin Chains A",
-     "時": "2027-01-02T12:11:29.884000+00:00",
-     "地": null,
-     "物": [
-      "quantum",
-      "ethereum",
-      "solana",
-      "robinhood"
-     ]
-    }
-   },
-   {
     "type": "news",
     "title": "TASS-RU: Bitcoin price fell by more than 6% amid US and Israeli strikes on Iran",
     "url": "https://tass.ru/ekonomika/28472767",
@@ -524,7 +509,7 @@
     "source": "cointelegraph.com",
     "direction_score": -5,
     "authenticity": 65,
-    "composite": -3.25,
+    "composite": -3.24,
     "category": "hack_security",
     "cluster": null,
     "cluster_size": 1,
@@ -773,7 +758,7 @@
     }
    }
   ],
-  "generated_at_utc": "2027-01-02T14:46:00Z"
+  "generated_at_utc": "2027-01-02T15:05:59Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1549,7 +1534,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2027-01-02T14:46:47.853876+00:00",
+  "updated_at_utc": "2027-01-02T15:06:49.051079+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -1733,7 +1718,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2027-01-02T14:46:00.431291+00:00",
+  "generated_at_utc": "2027-01-02T15:05:59.597650+00:00",
   "events_total": 774,
   "events_settled": 772,
   "events_pending": 2,
@@ -7405,10 +7390,10 @@
   "ws_status": {
    "connected": true,
    "connected_at_utc": "2027-01-02T12:12:31.858464+00:00",
-   "last_msg_at_utc": "2027-01-02T14:19:17.205146+00:00",
-   "last_item_at_utc": "2027-01-02T14:19:17.247540+00:00",
-   "msgs_total": 27,
-   "items_total": 27,
+   "last_msg_at_utc": "2027-01-02T15:04:53.066055+00:00",
+   "last_item_at_utc": "2027-01-02T15:04:53.162925+00:00",
+   "msgs_total": 30,
+   "items_total": 30,
    "reconnects": 6,
    "channel": "wss://news.treeofalpha.com/ws"
   },
@@ -7709,7 +7694,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2027-01-02T14:45:42Z"
+  "generated_at_utc": "2027-01-02T15:05:40Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",

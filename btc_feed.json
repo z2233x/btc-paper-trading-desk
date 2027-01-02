@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_utc": "2027-01-02T09:46:35.656033+00:00",
+ "generated_at_utc": "2027-01-02T10:06:49.806232+00:00",
  "mode": "paper_trading",
  "disclaimer": "紙上交易數據，非投資建議、不保證獲利；主引擎2026-12-27升級4h+峰值鎖定1.5ATR/60%（新帳10000乾淨起算，舊1h 4筆9962.23封存不混帳）；新聞調整退回影子未套用，不干擾4h主帳；未套用到真實資金。出場對照僅保留4h baseline vs lock_only。",
  "cadence": {
@@ -12,7 +12,7 @@
  },
  "price": {
   "symbol": "BTCUSDT",
-  "live_at_export": 47010.4,
+  "live_at_export": 46960.14,
   "last_closed_close": 46784.56,
   "snapshot_as_of_tpe": "2027-01-02T16:01:55+08:00"
  },
@@ -63,12 +63,12 @@
   "updated_at": "2027-01-02T16:01:55+08:00"
  },
  "scores": {
-  "generated_at_utc": "2027-01-02T09:45:42.661998+00:00",
-  "news_raw": -3.84,
-  "news_raw_uncapped": -3.84,
+  "generated_at_utc": "2027-01-02T10:05:50.771003+00:00",
+  "news_raw": -3.83,
+  "news_raw_uncapped": -3.83,
   "dedup_summary": {
    "basis": "semantic event cluster representative-only + active hard-event single-counting + category quota altcoin<=2/macro<=3 (X segment, bullish+bearish)",
-   "pool_items": 111,
+   "pool_items": 110,
    "selected_events": 10,
    "selected_cluster_sizes": {
     "etf-flow": 3
@@ -112,10 +112,21 @@
     "hack_security": 1,
     "other": 6
    },
-   "quota_excluded_from_scoring": [],
-   "quota_excluded_count": 0
+   "quota_excluded_from_scoring": [
+    {
+     "title": "SOL: Solana Changelog: December 31, 2026",
+     "category": "altcoin",
+     "composite_if_scored": 0.0,
+     "quota_excluded": {
+      "category": "altcoin",
+      "cap": 2,
+      "reason": "U段類別配額 altcoin<=2 已滿"
+     }
+    }
+   ],
+   "quota_excluded_count": 1
   },
-  "news_smoothed": -2.0,
+  "news_smoothed": -2.29,
   "news_raw_auth_sq": null,
   "news_smoothed_auth_sq": null,
   "auth_sq_variant": null,
@@ -152,10 +163,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.0,
+    "favorable_score": -2.29,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 2131.9,
     "hypothetical_trail_px": null,
@@ -168,7 +179,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.0,
+    "favorable_score": 2.29,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
@@ -192,10 +203,10 @@
    "shadow_since": "2026-12-27",
    "basis_note": "pct 為移動停利距離的百分比；收緊上限 25%、放寬上限 15% 且只放寬移動停利、永不放寬硬停損；硬事件（TreeNews主源+公告/RSS補漏活躍high，含利多：ETF核准/大額買入/監管利多/主權採用；Twitter/X來源不判硬事件，M段2026-12-27；回顧/調查報導舊案不算新硬事件，N段2026-12-27）不利持倉（利空對多單、利多對空單）時 50% 大幅收緊＋出場評估，有利持倉（利多對多單、利空對空單）放寬上限15%（2026-12-27 主引擎升級4h+lock後新聞調整退回影子未套用：只記錄假設調整，不干擾4h主帳出場）；活躍硬事件同事件不進top10評分，只計一次避免重複計分；硬事件只抓當日（台北日期、發布時間為準）最新新聞，非當日不進活躍清單、舊的移除",
    "if_long": {
-    "favorable_score": -2.0,
+    "favorable_score": -2.29,
     "action": "收緊移動停利",
     "direction": "tighten",
-    "pct": 5,
+    "pct": 6,
     "pct_basis": "無持倉，以 2.5×ATR 估計移動停利距離（無調整價格）",
     "basis_distance": 2131.9,
     "hypothetical_trail_px": null,
@@ -208,7 +219,7 @@
     "exit_evaluation": false
    },
    "if_short": {
-    "favorable_score": 2.0,
+    "favorable_score": 2.29,
     "action": "放寬移動停利",
     "direction": "loosen",
     "pct": 3,
@@ -227,6 +238,39 @@
    "applies_to_current": null
   },
   "news_items": [
+   {
+    "type": "social",
+    "title": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956) RI details:: 🟡 Stuck Transactions for more than 600 blocks Detected! Tx: 1B96\\.\\.280D (https://runescan.io/tx/1B96EC59D10FDD1DE3780C0C54449D9381FE80039EBEB5B9ACAC3A1CA253280D) OU",
+    "url": "https://discord.com/channels/838986635756044328/1305970141808295976/1588858323665428606",
+    "published_at": "2027-01-02T09:55:45.756000+00:00",
+    "source": "discord.com",
+    "direction_score": 0,
+    "authenticity": 25,
+    "composite": 0.0,
+    "category": "altcoin",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2027-01-02T09:55:45.756000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [
+     "eth-neutral"
+    ],
+    "decomposition": {
+     "人": null,
+     "事": "THORChain (@THORChain): : Triggered by: Stuck transaction monitoring : Alert Type: Stuck transaction monitoring (C-13956",
+     "時": "2027-01-02T09:55:45.756000+00:00",
+     "地": null,
+     "物": [
+      "ethereum"
+     ]
+    }
+   },
    {
     "type": "news",
     "title": "BLOOMBERG: Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
@@ -353,70 +397,6 @@
    },
    {
     "type": "news",
-    "title": "SOL: Solana Changelog: December 31, 2026",
-    "url": "https://solana.com/news/solana-changelog-december-31-2026",
-    "published_at": "2027-01-02T07:50:57.796000+00:00",
-    "source": "solana.com",
-    "direction_score": 0,
-    "authenticity": 45,
-    "composite": 0.0,
-    "category": "altcoin",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2027-01-02T07:50:57.796000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [
-     "sol-neutral"
-    ],
-    "decomposition": {
-     "人": null,
-     "事": "SOL: Solana Changelog: December 31, 2026",
-     "時": "2027-01-02T07:50:57.796000+00:00",
-     "地": null,
-     "物": [
-      "solana"
-     ]
-    }
-   },
-   {
-    "type": "social",
-    "title": "Chromia | Power to the Public (@Chromia): Happy new year from chromia 🎉 in 2026 atbash launched on chromia, so ai agents get checked before they act 2027 is our post-quantum year. testnet planned for Q1, mainnet and key migration for Q2, tested in stages before anything reaches mainnet",
-    "url": "https://x.com/Chromia/status/2139247063548465230",
-    "published_at": "2027-01-02T06:27:00.179000+00:00",
-    "source": "x.com",
-    "direction_score": 0,
-    "authenticity": 25,
-    "composite": 0.0,
-    "category": "other",
-    "cluster": null,
-    "cluster_size": 1,
-    "cluster_latest_at": "2027-01-02T06:27:00.179000+00:00",
-    "dedup_factor": 1.0,
-    "is_cluster_representative": true,
-    "hard_event": false,
-    "hard_event_relevance": null,
-    "excluded_from_scoring": null,
-    "composite_if_scored": null,
-    "hard_event_match": null,
-    "keyword_hits": [],
-    "decomposition": {
-     "人": null,
-     "事": "Chromia | Power to the Public (@Chromia): Happy new year from chromia 🎉 in 2026 atbash launched on chromia, so ai agents",
-     "時": "2027-01-02T06:27:00.179000+00:00",
-     "地": null,
-     "物": [
-      "quantum"
-     ]
-    }
-   },
-   {
-    "type": "news",
     "title": "SCMP: Escalation 'upended outlook': oil surges, bitcoin tumbles after fresh US strikes on Iran",
     "url": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
     "published_at": "2027-01-02T06:17:16.958000+00:00",
@@ -456,7 +436,7 @@
     "source": "cointelegraph.com",
     "direction_score": -3,
     "authenticity": 75,
-    "composite": -1.49,
+    "composite": -1.48,
     "category": "etf",
     "cluster": "etf-flow",
     "cluster_size": 3,
@@ -543,6 +523,39 @@
      "地": null,
      "物": null
     }
+   },
+   {
+    "type": "news",
+    "title": "COINDESK: Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+    "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+    "published_at": "2027-01-02T02:25:48.936000+00:00",
+    "source": "coindesk.com",
+    "direction_score": 0,
+    "authenticity": 65,
+    "composite": 0.0,
+    "category": "other",
+    "cluster": null,
+    "cluster_size": 1,
+    "cluster_latest_at": "2027-01-02T02:25:48.936000+00:00",
+    "dedup_factor": 1.0,
+    "is_cluster_representative": true,
+    "hard_event": false,
+    "hard_event_relevance": null,
+    "excluded_from_scoring": null,
+    "composite_if_scored": null,
+    "hard_event_match": null,
+    "keyword_hits": [],
+    "decomposition": {
+     "人": null,
+     "事": "COINDESK: Bitcoin sinks to $47,000 as U",
+     "時": "2027-01-02T02:25:48.936000+00:00",
+     "地": [
+      "u.s."
+     ],
+     "物": [
+      "bitcoin"
+     ]
+    }
    }
   ],
   "hard_event_excluded_items": [
@@ -607,10 +620,10 @@
    "lock4h_shadow": "維持停止，與本對照帳不重複"
   },
   "meta": {
-   "price_source": "binance_vision",
+   "price_source": "okx_fallback",
    "sim_last_bar_utc": "2027-01-02T04:00:00Z",
-   "last_close": 46784.56,
-   "bars": 999
+   "last_close": 46793.7,
+   "bars": 1199
   },
   "summaries": {
    "baseline": {
@@ -619,11 +632,11 @@
     "trades": 1,
     "wins": 0,
     "win_rate": 0.0,
-    "total_pnl_usdt": -87.13,
-    "equity": 9912.87,
-    "equity_cost2": 9908.84,
-    "max_drawdown": -0.008713,
-    "avg_capture_rate": -1.8772,
+    "total_pnl_usdt": -86.22,
+    "equity": 9913.78,
+    "equity_cost2": 9909.77,
+    "max_drawdown": -0.008622,
+    "avg_capture_rate": -1.863,
     "capture_samples": 1,
     "halted": false,
     "news_early_lock_trades": 0,
@@ -641,11 +654,11 @@
     "trades": 1,
     "wins": 0,
     "win_rate": 0.0,
-    "total_pnl_usdt": -87.13,
-    "equity": 9912.87,
-    "equity_cost2": 9908.84,
-    "max_drawdown": -0.008713,
-    "avg_capture_rate": -1.8772,
+    "total_pnl_usdt": -86.22,
+    "equity": 9913.78,
+    "equity_cost2": 9909.77,
+    "max_drawdown": -0.008622,
+    "avg_capture_rate": -1.863,
     "capture_samples": 1,
     "halted": false,
     "news_early_lock_trades": 0,
@@ -663,11 +676,11 @@
     "trades": 1,
     "wins": 0,
     "win_rate": 0.0,
-    "total_pnl_usdt": -25.63,
-    "equity": 9974.37,
-    "equity_cost2": 9970.13,
-    "max_drawdown": -0.002563,
-    "avg_capture_rate": -0.2788,
+    "total_pnl_usdt": -25.08,
+    "equity": 9974.92,
+    "equity_cost2": 9970.7,
+    "max_drawdown": -0.002508,
+    "avg_capture_rate": -0.2749,
     "capture_samples": 1,
     "halted": false,
     "news_early_lock_trades": 1,
@@ -710,13 +723,13 @@
     "reason": "atr_trail",
     "entry_bar_utc": "2026-12-28T04:00:00Z",
     "exit_bar_utc": "2026-12-31T00:00:00Z",
-    "entry_px": 48596.83,
-    "exit_px": 49999.99,
-    "net_ret": -0.030273,
-    "pnl_usdt": -87.13,
-    "equity_after": 9912.87,
-    "peak_profit_px": 747.47,
-    "capture_rate": -1.8772,
+    "entry_px": 48598.9,
+    "exit_px": 49996.7,
+    "net_ret": -0.030162,
+    "pnl_usdt": -86.22,
+    "equity_after": 9913.78,
+    "peak_profit_px": 750.3,
+    "capture_rate": -1.863,
     "lock_activated": false,
     "be_activated": false,
     "news_early_lock": false,
@@ -731,13 +744,13 @@
     "reason": "atr_trail",
     "entry_bar_utc": "2026-12-28T04:00:00Z",
     "exit_bar_utc": "2026-12-31T00:00:00Z",
-    "entry_px": 48596.83,
-    "exit_px": 49999.99,
-    "net_ret": -0.030273,
-    "pnl_usdt": -87.13,
-    "equity_after": 9912.87,
-    "peak_profit_px": 747.47,
-    "capture_rate": -1.8772,
+    "entry_px": 48598.9,
+    "exit_px": 49996.7,
+    "net_ret": -0.030162,
+    "pnl_usdt": -86.22,
+    "equity_after": 9913.78,
+    "peak_profit_px": 750.3,
+    "capture_rate": -1.863,
     "lock_activated": false,
     "be_activated": false,
     "news_early_lock": false,
@@ -752,13 +765,13 @@
     "reason": "peak_lock",
     "entry_bar_utc": "2026-12-31T00:00:00Z",
     "exit_bar_utc": "2026-12-31T16:00:00Z",
-    "entry_px": 49999.99,
-    "exit_px": 49647.44,
-    "net_ret": -0.008451,
-    "pnl_usdt": -25.63,
-    "equity_after": 9974.37,
-    "peak_profit_px": 1264.69,
-    "capture_rate": -0.2788,
+    "entry_px": 49996.7,
+    "exit_px": 49650.8,
+    "net_ret": -0.008318,
+    "pnl_usdt": -25.08,
+    "equity_after": 9974.92,
+    "peak_profit_px": 1258.1,
+    "capture_rate": -0.2749,
     "lock_activated": true,
     "be_activated": false,
     "news_early_lock": true,
@@ -770,7 +783,7 @@
     }
    }
   ],
-  "generated_at_utc": "2027-01-02T09:45:47Z"
+  "generated_at_utc": "2027-01-02T10:06:01Z"
  },
  "exit_shadow_restored": "2026-12-27",
  "multi_coin_shadow": {
@@ -1546,7 +1559,7 @@
   "mode": "shadow_record_only",
   "min_n": 10,
   "sync_status": "synced_from_quant_api",
-  "updated_at_utc": "2027-01-02T09:46:40.189887+00:00",
+  "updated_at_utc": "2027-01-02T10:06:55.350328+00:00",
   "archived_entries": 3,
   "summary": {
    "n_closed": 1,
@@ -1730,7 +1743,7 @@
    "suggested_weight": "n>=5 才給；shrink=n/(n+20)，raw=signed_mean_ret4h_btc_pct/0.5，clamp ±6，帶方向符號",
    "caveats": "一則多關鍵字、事件窗重疊、主流幣相關，相關非因果，有效樣本小於名目 n；舊聞重報以重報時間入樣"
   },
-  "generated_at_utc": "2027-01-02T09:45:47.743261+00:00",
+  "generated_at_utc": "2027-01-02T10:06:01.663836+00:00",
   "events_total": 772,
   "events_settled": 770,
   "events_pending": 2,
@@ -2066,11 +2079,11 @@
     "current_weight": -5,
     "n_events": 31,
     "btc_60m": {
-     "n": 30,
-     "mean_ret_pct": -0.0669,
-     "median_ret_pct": -0.1669,
-     "signed_mean_pct": 0.0669,
-     "hit_rate": 0.633
+     "n": 31,
+     "mean_ret_pct": -0.066,
+     "median_ret_pct": -0.1284,
+     "signed_mean_pct": 0.066,
+     "hit_rate": 0.645
     },
     "btc_240m": {
      "n": 30,
@@ -2080,11 +2093,11 @@
      "hit_rate": 0.467
     },
     "eth_60m": {
-     "n": 30,
-     "mean_ret_pct": -0.1224,
-     "median_ret_pct": -0.1802,
-     "signed_mean_pct": 0.1224,
-     "hit_rate": 0.633
+     "n": 31,
+     "mean_ret_pct": -0.1236,
+     "median_ret_pct": -0.1623,
+     "signed_mean_pct": 0.1236,
+     "hit_rate": 0.645
     },
     "eth_240m": {
      "n": 30,
@@ -7401,12 +7414,12 @@
   "hard_events_new_pending": [],
   "ws_status": {
    "connected": true,
-   "connected_at_utc": "2027-01-02T08:53:39.761519+00:00",
-   "last_msg_at_utc": "2027-01-02T09:37:00.022713+00:00",
-   "last_item_at_utc": "2027-01-02T09:37:00.047673+00:00",
-   "msgs_total": 20,
-   "items_total": 20,
-   "reconnects": 4,
+   "connected_at_utc": "2027-01-02T09:55:36.900596+00:00",
+   "last_msg_at_utc": "2027-01-02T09:55:45.006338+00:00",
+   "last_item_at_utc": null,
+   "msgs_total": 1,
+   "items_total": 0,
+   "reconnects": 0,
    "channel": "wss://news.treeofalpha.com/ws"
   },
   "hypo_exit_samples": [],
@@ -7706,7 +7719,7 @@
     "lead_vs_corroboration_min": null
    }
   ],
-  "generated_at_utc": "2027-01-02T09:45:33Z"
+  "generated_at_utc": "2027-01-02T10:05:41Z"
  },
  "treenews_shadow": null,
  "treenews_shadow_discontinued": "2026-12-27",
